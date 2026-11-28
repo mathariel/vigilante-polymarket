@@ -1,84 +1,84 @@
 {
- "actualizado": 1795894049529,
- "inicio": 1795139903055,
+ "actualizado": 1795897064236,
+ "inicio": 1795142865521,
  "ejecucion": {
-  "inicio": 1795891049251,
-  "fin": 1795894049529,
-  "mensajes": 11159229,
-  "reconexiones": 1,
-  "eventos": 663,
+  "inicio": 1795894063898,
+  "fin": 1795897064236,
+  "mensajes": 10534868,
+  "reconexiones": 0,
+  "eventos": 642,
   "errores": [],
-  "nuevos": 97,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.66
+  "nuevos": 35,
+  "nuevosRentables": 2,
+  "nuevosNeta": 3.63
  },
- "total": 10148,
- "falsos": 5327,
+ "total": 10181,
+ "falsos": 5338,
  "largos": {
-  "episodios": 16858,
-  "eventos": 135,
+  "episodios": 16812,
+  "eventos": 137,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 80,
+  "episodios": 87,
   "eventos": 32
  },
  "mediana": 0.281,
  "captura": [
   {
    "s": 0.5,
-   "n": 4119,
-   "gan": 14093.41,
-   "nNeta": 1367,
-   "neta": 3827.58
+   "n": 4139,
+   "gan": 14272.21,
+   "nNeta": 1371,
+   "neta": 3832.53
   },
   {
    "s": 2,
-   "n": 1867,
-   "gan": 6571.79,
-   "nNeta": 536,
-   "neta": 1286.11
+   "n": 1877,
+   "gan": 6729.62,
+   "nNeta": 537,
+   "neta": 1286.6
   },
   {
    "s": 5,
-   "n": 1005,
-   "gan": 3616.14,
+   "n": 1010,
+   "gan": 3768.28,
    "nNeta": 238,
    "neta": 391.49
   },
   {
    "s": 30,
-   "n": 351,
-   "gan": 1599.25,
+   "n": 353,
+   "gan": 1741.36,
    "nNeta": 63,
    "neta": 70.64
   }
  ],
- "rentables": 3059,
+ "rentables": 3069,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 159,
+   "ops": 161,
    "descartadas": 441,
-   "neta": 234.36,
-   "dias": 8.69,
-   "semana": 188.7
+   "neta": 236.77,
+   "dias": 8.73,
+   "semana": 189.88
   },
   {
    "capital": 1000,
-   "ops": 179,
+   "ops": 181,
    "descartadas": 441,
-   "neta": 368.02,
-   "dias": 8.69,
-   "semana": 296.31
+   "neta": 371.65,
+   "dias": 8.73,
+   "semana": 298.04
   },
   {
    "capital": 2000,
-   "ops": 199,
+   "ops": 201,
    "descartadas": 441,
-   "neta": 611.45,
-   "dias": 8.69,
-   "semana": 492.32
+   "neta": 615.08,
+   "dias": 8.73,
+   "semana": 493.26
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 132.5,
-   "episodios": 6283,
-   "sospechosas": 87,
-   "realistaNeta": 1027.34,
+   "horas": 133.3,
+   "episodios": 6318,
+   "sospechosas": 88,
+   "realistaNeta": 1030.97,
    "capital": {
-    "500": 129.59,
-    "1000": 189.3,
-    "2000": 326.99
+    "500": 132,
+    "1000": 192.93,
+    "2000": 330.62
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 160,
+  "n": 161,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9988,
-  "n": 2419,
-  "gan": 7805.07,
-  "nNeta": 682,
-  "neta": 1478.76
+  "conDato": 10020,
+  "n": 2430,
+  "gan": 7967.23,
+  "nNeta": 684,
+  "neta": 1482.39
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3144
+   "n": 3151
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4089
+   "n": 4102
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1895
+   "n": 1903
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 654
+   "n": 657
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 187
+   "n": 188
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 164
+   "n": 165
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795629600000,
-   "n": 74
-  },
   {
    "h": 1795633200000,
    "n": 95
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795892400000,
-   "n": 32
+   "n": 57
+  },
+  {
+   "h": 1795896000000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1795893925906,
-   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
-   "dur": 0.612,
-   "gan": 2,
+   "inicio": 1795896964993,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 4.583,
+   "gan": 1.3,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795893867148,
-   "titulo": "Académico de Viseu FC vs. FC Alverca",
-   "dur": 3.393,
+   "inicio": 1795896681967,
+   "titulo": "SE Palmeiras vs. Estudiantes de La Plata",
+   "dur": 0.932,
+   "gan": 3,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896655832,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
+   "dur": 0.089,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896652139,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
+   "dur": 2.23,
    "gan": 0.75,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795893862894,
-   "titulo": "VfB Stuttgart vs. Eintracht Frankfurt",
-   "dur": 0.359,
-   "gan": 1.88,
-   "neta": 1.36,
+   "inicio": 1795896589037,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
+   "dur": 0.749,
+   "gan": 0.7,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795893762976,
-   "titulo": "VfB Stuttgart vs. Eintracht Frankfurt",
-   "dur": 0.614,
-   "gan": 2.2,
+   "inicio": 1795896376473,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.113,
+   "gan": 1.72,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896376039,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.084,
+   "gan": 1.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896375159,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.817,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896263781,
+   "titulo": "Kisvarda FC vs. Nyiregyhaza Spartacus FC",
+   "dur": 3.496,
+   "gan": 0.56,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795896115974,
+   "titulo": "VfL Osnabrück vs. Hannover 96",
+   "dur": 0.688,
+   "gan": 6,
+   "neta": 1.78,
    "lado": "no"
   },
   {
-   "inicio": 1795893697797,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 9.567,
-   "gan": 0.73,
+   "inicio": 1795895846067,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
+   "dur": 5.986,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795893684459,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 6.405,
-   "gan": 0.54,
+   "inicio": 1795895837526,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
+   "dur": 8.435,
+   "gan": 2.02,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795893681749,
-   "titulo": "Ipswich Town FC vs. Aston Villa FC",
-   "dur": 0.101,
-   "gan": 0.64,
-   "neta": 0.48,
+   "inicio": 1795895634715,
+   "titulo": "Académico de Viseu FC vs. FC Alverca",
+   "dur": 0.356,
+   "gan": 1.02,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1795893677908,
-   "titulo": "Ipswich Town FC vs. Aston Villa FC",
-   "dur": 1.009,
-   "gan": 0.51,
+   "inicio": 1795895634276,
+   "titulo": "Académico de Viseu FC vs. FC Alverca",
+   "dur": 0.407,
+   "gan": 1.61,
    "neta": 0.34,
    "lado": "si"
   },
   {
-   "inicio": 1795893670481,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 0.07,
-   "gan": 0.69,
+   "inicio": 1795895568729,
+   "titulo": "Paris Saint-Germain FC vs. FC Lorient",
+   "dur": 0.757,
+   "gan": 1,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795893670407,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 0.044,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795893665269,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 1.697,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795893624290,
-   "titulo": "GV CD San José vs. Bamin Real Potosí",
-   "dur": 0.334,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795893623038,
-   "titulo": "GV CD San José vs. Bamin Real Potosí",
-   "dur": 0.406,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795893621707,
-   "titulo": "GV CD San José vs. Bamin Real Potosí",
-   "dur": 0.346,
-   "gan": 0.59,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795893563012,
-   "titulo": "Ipswich Town FC vs. Aston Villa FC",
-   "dur": 0.416,
-   "gan": 0.6,
-   "neta": 0.07,
    "lado": "si"
   }
  ]
