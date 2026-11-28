@@ -1,84 +1,84 @@
 {
- "actualizado": 1795903092008,
- "inicio": 1795142865521,
+ "actualizado": 1795906106325,
+ "inicio": 1795145879479,
  "ejecucion": {
-  "inicio": 1795900091667,
-  "fin": 1795903092008,
-  "mensajes": 10661889,
-  "reconexiones": 1,
-  "eventos": 636,
+  "inicio": 1795903105937,
+  "fin": 1795906106325,
+  "mensajes": 9097016,
+  "reconexiones": 0,
+  "eventos": 606,
   "errores": [],
-  "nuevos": 262,
-  "nuevosRentables": 17,
-  "nuevosNeta": 22.72
+  "nuevos": 121,
+  "nuevosRentables": 10,
+  "nuevosNeta": 44.17
  },
- "total": 10528,
- "falsos": 5458,
+ "total": 10581,
+ "falsos": 5446,
  "largos": {
-  "episodios": 16333,
-  "eventos": 137,
+  "episodios": 16297,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 111,
-  "eventos": 32
+  "episodios": 112,
+  "eventos": 33
  },
- "mediana": 0.286,
+ "mediana": 0.289,
  "captura": [
   {
    "s": 0.5,
-   "n": 4303,
-   "gan": 14744.94,
-   "nNeta": 1430,
-   "neta": 3916.85
+   "n": 4345,
+   "gan": 15024.19,
+   "nNeta": 1452,
+   "neta": 4023.4
   },
   {
    "s": 2,
-   "n": 1940,
-   "gan": 6937.81,
-   "nNeta": 558,
-   "neta": 1310.3
+   "n": 1951,
+   "gan": 6961.61,
+   "nNeta": 562,
+   "neta": 1318.83
   },
   {
    "s": 5,
-   "n": 1044,
-   "gan": 3905.44,
-   "nNeta": 252,
-   "neta": 405.79
+   "n": 1048,
+   "gan": 3905.68,
+   "nNeta": 257,
+   "neta": 407.98
   },
   {
    "s": 30,
-   "n": 360,
-   "gan": 1752.18,
-   "nNeta": 67,
-   "neta": 78.02
+   "n": 363,
+   "gan": 1750.53,
+   "nNeta": 71,
+   "neta": 80.09
   }
  ],
- "rentables": 3160,
+ "rentables": 3184,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 163,
-   "descartadas": 466,
-   "neta": 243.71,
-   "dias": 8.76,
-   "semana": 194.66
+   "ops": 162,
+   "descartadas": 469,
+   "neta": 241.98,
+   "dias": 8.73,
+   "semana": 194.06
   },
   {
    "capital": 1000,
-   "ops": 186,
-   "descartadas": 466,
-   "neta": 385.29,
-   "dias": 8.76,
-   "semana": 307.74
+   "ops": 185,
+   "descartadas": 469,
+   "neta": 383.56,
+   "dias": 8.73,
+   "semana": 307.6
   },
   {
    "capital": 2000,
    "ops": 206,
-   "descartadas": 466,
-   "neta": 633.56,
-   "dias": 8.76,
-   "semana": 506.05
+   "descartadas": 469,
+   "neta": 653.83,
+   "dias": 8.73,
+   "semana": 524.35
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 135,
-   "episodios": 6697,
-   "sospechosas": 90,
-   "realistaNeta": 1065.45,
+   "horas": 135.8,
+   "episodios": 6819,
+   "sospechosas": 94,
+   "realistaNeta": 1109.62,
    "capital": {
     "500": 138.94,
     "1000": 206.57,
-    "2000": 349.1
+    "2000": 371.1
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 163,
+  "n": 167,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10365,
-  "n": 2515,
-  "gan": 8251.88,
-  "nNeta": 714,
-  "neta": 1516.68
+  "conDato": 10414,
+  "n": 2532,
+  "gan": 8379.22,
+  "nNeta": 721,
+  "neta": 1559.04
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3240
+   "n": 3224
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4250
+   "n": 4291
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1979
+   "n": 2003
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 684
+   "n": 685
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 194
+   "n": 195
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 166
+   "n": 168
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795636800000,
-   "n": 96
-  },
   {
    "h": 1795640400000,
    "n": 331
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795899600000,
-   "n": 291
+   "n": 292
+  },
+  {
+   "h": 1795903200000,
+   "n": 121
   }
  ],
  "recientes": [
   {
-   "inicio": 1795902552024,
+   "inicio": 1795905793998,
    "titulo": "Spain General Election: PSOE # of seats?",
-   "dur": 539.646,
-   "gan": 0.59,
+   "dur": 311.941,
+   "gan": 0.74,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795902854297,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 1.647,
-   "gan": 8.54,
-   "neta": 7.61,
+   "inicio": 1795905769123,
+   "titulo": "\"The Cat in the Hat\" total domestic gross by November 30?",
+   "dur": 336.816,
+   "gan": 0.52,
+   "neta": 0.48,
    "lado": "si"
   },
   {
-   "inicio": 1795902854198,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.04,
-   "gan": 130.56,
-   "neta": 113.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795902780214,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 1.479,
-   "gan": 1.89,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902779090,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.733,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902778858,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.027,
-   "gan": 0.73,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902778349,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.029,
-   "gan": 0.59,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902777466,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.842,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902767727,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.162,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902764416,
-   "titulo": "SE Palmeiras vs. Estudiantes de La Plata",
-   "dur": 3.401,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795902765892,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.698,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902762954,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 1.939,
-   "gan": 2.04,
-   "neta": 0.3,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795902761169,
+   "inicio": 1795905968532,
    "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 1.079,
-   "gan": 2,
+   "dur": 0.585,
+   "gan": 2.74,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795902747939,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.136,
-   "gan": 0.81,
+   "inicio": 1795905961862,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0.424,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905759495,
+   "titulo": "Spain General Election: PSOE # of seats?",
+   "dur": 34.326,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795903103571,
+   "titulo": "Spain General Election: PSOE # of seats?",
+   "dur": 2655.854,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795904737002,
+   "titulo": "\"The Cat in the Hat\" total domestic gross by November 30?",
+   "dur": 959.287,
+   "gan": 0.52,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905632738,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 1.044,
+   "gan": 1.23,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905437102,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 0.816,
+   "gan": 3,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905387400,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 0.877,
+   "gan": 3.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905380042,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 0.283,
+   "gan": 3.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905379380,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 0.441,
+   "gan": 3.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905371592,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 1.241,
+   "gan": 17.27,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795905346210,
+   "titulo": "Barcelona SC vs. SD Aucas",
+   "dur": 0.711,
+   "gan": 8.63,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795902722792,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 24.459,
-   "gan": 2.28,
-   "neta": 0.03,
+   "inicio": 1795905342019,
+   "titulo": "Vitória SC vs. CF Estrela da Amadora",
+   "dur": 0.541,
+   "gan": 0.66,
+   "neta": 0.23,
    "lado": "no"
   }
  ]
