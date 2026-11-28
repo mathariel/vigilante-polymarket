@@ -1,65 +1,65 @@
 {
- "actualizado": 1795891035179,
- "inicio": 1795139860932,
+ "actualizado": 1795894049529,
+ "inicio": 1795139903055,
  "ejecucion": {
-  "inicio": 1795888034844,
-  "fin": 1795891035179,
-  "mensajes": 11712879,
-  "reconexiones": 0,
-  "eventos": 687,
+  "inicio": 1795891049251,
+  "fin": 1795894049529,
+  "mensajes": 11159229,
+  "reconexiones": 1,
+  "eventos": 663,
   "errores": [],
-  "nuevos": 156,
-  "nuevosRentables": 30,
-  "nuevosNeta": 19.43
+  "nuevos": 97,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.66
  },
- "total": 10058,
- "falsos": 5298,
+ "total": 10148,
+ "falsos": 5327,
  "largos": {
-  "episodios": 16974,
+  "episodios": 16858,
   "eventos": 135,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 79,
+  "episodios": 80,
   "eventos": 32
  },
- "mediana": 0.277,
+ "mediana": 0.281,
  "captura": [
   {
    "s": 0.5,
-   "n": 4072,
-   "gan": 13928.9,
-   "nNeta": 1359,
-   "neta": 3825.82
+   "n": 4119,
+   "gan": 14093.41,
+   "nNeta": 1367,
+   "neta": 3827.58
   },
   {
    "s": 2,
-   "n": 1850,
-   "gan": 6541.34,
-   "nNeta": 534,
-   "neta": 1285.55
+   "n": 1867,
+   "gan": 6571.79,
+   "nNeta": 536,
+   "neta": 1286.11
   },
   {
    "s": 5,
-   "n": 1002,
-   "gan": 3597.16,
+   "n": 1005,
+   "gan": 3616.14,
    "nNeta": 238,
    "neta": 391.49
   },
   {
    "s": 30,
-   "n": 353,
-   "gan": 1601.2,
+   "n": 351,
+   "gan": 1599.25,
    "nNeta": 63,
    "neta": 70.64
   }
  ],
- "rentables": 3046,
+ "rentables": 3059,
  "porCapital": [
   {
    "capital": 500,
    "ops": 159,
-   "descartadas": 438,
+   "descartadas": 441,
    "neta": 234.36,
    "dias": 8.69,
    "semana": 188.7
@@ -67,18 +67,18 @@
   {
    "capital": 1000,
    "ops": 179,
-   "descartadas": 438,
+   "descartadas": 441,
    "neta": 368.02,
    "dias": 8.69,
-   "semana": 296.32
+   "semana": 296.31
   },
   {
    "capital": 2000,
    "ops": 199,
-   "descartadas": 438,
+   "descartadas": 441,
    "neta": 611.45,
    "dias": 8.69,
-   "semana": 492.33
+   "semana": 492.32
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 131.7,
-   "episodios": 6186,
+   "horas": 132.5,
+   "episodios": 6283,
    "sospechosas": 87,
-   "realistaNeta": 1026.68,
+   "realistaNeta": 1027.34,
    "capital": {
     "500": 129.59,
     "1000": 189.3,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9898,
-  "n": 2399,
-  "gan": 7767.23,
-  "nNeta": 679,
-  "neta": 1478.1
+  "conDato": 9988,
+  "n": 2419,
+  "gan": 7805.07,
+  "nNeta": 682,
+  "neta": 1478.76
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3126
+   "n": 3144
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4049
+   "n": 4089
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1866
+   "n": 1895
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 649
+   "n": 654
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 188
+   "n": 187
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 165
+   "n": 164
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795626000000,
-   "n": 19
-  },
   {
    "h": 1795629600000,
    "n": 74
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795888800000,
-   "n": 83
+   "n": 148
+  },
+  {
+   "h": 1795892400000,
+   "n": 32
   }
  ],
  "recientes": [
   {
-   "inicio": 1795890978216,
-   "titulo": "\"You Can See Everything\" total domestic gross by November 30?",
-   "dur": 0.07,
-   "gan": 0.72,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890970601,
-   "titulo": "Grasshopper Club Zurich vs. FC Basel 1893",
-   "dur": 0.242,
-   "gan": 4.09,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890969643,
-   "titulo": "Grasshopper Club Zurich vs. FC Basel 1893",
-   "dur": 0.183,
-   "gan": 27.24,
-   "neta": 23.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890938832,
-   "titulo": "Grasshopper Club Zurich vs. FC Basel 1893",
-   "dur": 0.845,
-   "gan": 1.78,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890937953,
-   "titulo": "Grasshopper Club Zurich vs. FC Basel 1893",
-   "dur": 0.596,
-   "gan": 3.2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890938228,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 0.046,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890890905,
-   "titulo": "Ipswich Town FC vs. Aston Villa FC",
-   "dur": 0.346,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890865453,
-   "titulo": "\"You Can See Everything\" total domestic gross by November 30?",
-   "dur": 0.036,
-   "gan": 0.72,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890820968,
-   "titulo": "FC Hradec Králové vs. Bohemians Praha 1905",
-   "dur": 0.178,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795890793738,
-   "titulo": "Elche CF vs. Club Atlético de Madrid",
-   "dur": 0.09,
-   "gan": 2.34,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890688030,
-   "titulo": "Rosenborg BK vs. Molde FK",
-   "dur": 0.976,
-   "gan": 1.03,
-   "neta": 0.66,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795890513848,
-   "titulo": "Torino FC vs. SS Lazio",
-   "dur": 1.822,
-   "gan": 4.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795890500202,
-   "titulo": "Motherwell FC vs. Hibernian FC",
+   "inicio": 1795893925906,
+   "titulo": "Le Havre AC vs. RC Strasbourg Alsace",
    "dur": 0.612,
-   "gan": 0.6,
-   "neta": 0.1,
+   "gan": 2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795893867148,
+   "titulo": "Académico de Viseu FC vs. FC Alverca",
+   "dur": 3.393,
+   "gan": 0.75,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795890452998,
-   "titulo": "Torino FC vs. SS Lazio",
-   "dur": 8.266,
-   "gan": 2.06,
+   "inicio": 1795893862894,
+   "titulo": "VfB Stuttgart vs. Eintracht Frankfurt",
+   "dur": 0.359,
+   "gan": 1.88,
+   "neta": 1.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893762976,
+   "titulo": "VfB Stuttgart vs. Eintracht Frankfurt",
+   "dur": 0.614,
+   "gan": 2.2,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795890434263,
-   "titulo": "Torino FC vs. SS Lazio",
-   "dur": 0.537,
-   "gan": 2.35,
+   "inicio": 1795893697797,
+   "titulo": "Elche CF vs. Club Atlético de Madrid",
+   "dur": 9.567,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893684459,
+   "titulo": "Elche CF vs. Club Atlético de Madrid",
+   "dur": 6.405,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893681749,
+   "titulo": "Ipswich Town FC vs. Aston Villa FC",
+   "dur": 0.101,
+   "gan": 0.64,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893677908,
+   "titulo": "Ipswich Town FC vs. Aston Villa FC",
+   "dur": 1.009,
+   "gan": 0.51,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893670481,
+   "titulo": "Elche CF vs. Club Atlético de Madrid",
+   "dur": 0.07,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893670407,
+   "titulo": "Elche CF vs. Club Atlético de Madrid",
+   "dur": 0.044,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893665269,
+   "titulo": "Elche CF vs. Club Atlético de Madrid",
+   "dur": 1.697,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1795893624290,
+   "titulo": "GV CD San José vs. Bamin Real Potosí",
+   "dur": 0.334,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893623038,
+   "titulo": "GV CD San José vs. Bamin Real Potosí",
+   "dur": 0.406,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893621707,
+   "titulo": "GV CD San José vs. Bamin Real Potosí",
+   "dur": 0.346,
+   "gan": 0.59,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795893563012,
+   "titulo": "Ipswich Town FC vs. Aston Villa FC",
+   "dur": 0.416,
+   "gan": 0.6,
+   "neta": 0.07,
+   "lado": "si"
   }
  ]
 }
