@@ -1,84 +1,84 @@
 {
- "actualizado": 1795906106325,
- "inicio": 1795145879479,
+ "actualizado": 1795909119182,
+ "inicio": 1795151928612,
  "ejecucion": {
-  "inicio": 1795903105937,
-  "fin": 1795906106325,
-  "mensajes": 9097016,
+  "inicio": 1795906118886,
+  "fin": 1795909119182,
+  "mensajes": 9016661,
   "reconexiones": 0,
-  "eventos": 606,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 121,
-  "nuevosRentables": 10,
-  "nuevosNeta": 44.17
+  "nuevos": 60,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.69
  },
- "total": 10581,
- "falsos": 5446,
+ "total": 10637,
+ "falsos": 5497,
  "largos": {
-  "episodios": 16297,
-  "eventos": 136,
+  "episodios": 16193,
+  "eventos": 135,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 112,
-  "eventos": 33
+  "episodios": 113,
+  "eventos": 34
  },
  "mediana": 0.289,
  "captura": [
   {
    "s": 0.5,
-   "n": 4345,
-   "gan": 15024.19,
-   "nNeta": 1452,
-   "neta": 4023.4
+   "n": 4370,
+   "gan": 15131.45,
+   "nNeta": 1457,
+   "neta": 4027.63
   },
   {
    "s": 2,
-   "n": 1951,
-   "gan": 6961.61,
-   "nNeta": 562,
-   "neta": 1318.83
+   "n": 1962,
+   "gan": 7028.89,
+   "nNeta": 565,
+   "neta": 1321.25
   },
   {
    "s": 5,
-   "n": 1048,
-   "gan": 3905.68,
-   "nNeta": 257,
-   "neta": 407.98
+   "n": 1056,
+   "gan": 3911.62,
+   "nNeta": 259,
+   "neta": 409.44
   },
   {
    "s": 30,
-   "n": 363,
+   "n": 368,
    "gan": 1750.53,
-   "nNeta": 71,
-   "neta": 80.09
+   "nNeta": 73,
+   "neta": 81.55
   }
  ],
- "rentables": 3184,
+ "rentables": 3197,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 162,
-   "descartadas": 469,
-   "neta": 241.98,
+   "ops": 163,
+   "descartadas": 471,
+   "neta": 242.94,
    "dias": 8.73,
-   "semana": 194.06
+   "semana": 194.88
   },
   {
    "capital": 1000,
-   "ops": 185,
-   "descartadas": 469,
-   "neta": 383.56,
+   "ops": 186,
+   "descartadas": 471,
+   "neta": 384.52,
    "dias": 8.73,
-   "semana": 307.6
+   "semana": 308.45
   },
   {
    "capital": 2000,
-   "ops": 206,
-   "descartadas": 469,
-   "neta": 653.83,
+   "ops": 207,
+   "descartadas": 471,
+   "neta": 654.79,
    "dias": 8.73,
-   "semana": 524.35
+   "semana": 525.26
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 135.8,
-   "episodios": 6819,
+   "horas": 136.7,
+   "episodios": 6881,
    "sospechosas": 94,
-   "realistaNeta": 1109.62,
+   "realistaNeta": 1112.04,
    "capital": {
-    "500": 138.94,
-    "1000": 206.57,
-    "2000": 371.1
+    "500": 139.9,
+    "1000": 207.53,
+    "2000": 372.06
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 167,
+  "n": 166,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10414,
-  "n": 2532,
-  "gan": 8379.22,
-  "nNeta": 721,
-  "neta": 1559.04
+  "conDato": 10471,
+  "n": 2547,
+  "gan": 8453.03,
+  "nNeta": 724,
+  "neta": 1561.46
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3224
+   "n": 3245
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4291
+   "n": 4309
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2003
+   "n": 2012
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 685
+   "n": 688
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 195
+   "n": 197
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 168
+   "n": 171
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795640400000,
-   "n": 331
-  },
   {
    "h": 1795644000000,
    "n": 6
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795903200000,
-   "n": 121
+   "n": 142
+  },
+  {
+   "h": 1795906800000,
+   "n": 41
   }
  ],
  "recientes": [
   {
-   "inicio": 1795905793998,
-   "titulo": "Spain General Election: PSOE # of seats?",
-   "dur": 311.941,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905769123,
-   "titulo": "\"The Cat in the Hat\" total domestic gross by November 30?",
-   "dur": 336.816,
-   "gan": 0.52,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905968532,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.585,
-   "gan": 2.74,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905961862,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.424,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905759495,
-   "titulo": "Spain General Election: PSOE # of seats?",
-   "dur": 34.326,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795903103571,
-   "titulo": "Spain General Election: PSOE # of seats?",
-   "dur": 2655.854,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795904737002,
-   "titulo": "\"The Cat in the Hat\" total domestic gross by November 30?",
-   "dur": 959.287,
-   "gan": 0.52,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905632738,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 1.044,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905437102,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 0.816,
-   "gan": 3,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905387400,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 0.877,
-   "gan": 3.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905380042,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 0.283,
-   "gan": 3.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905379380,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 0.441,
-   "gan": 3.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905371592,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 1.241,
-   "gan": 17.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795905346210,
-   "titulo": "Barcelona SC vs. SD Aucas",
-   "dur": 0.711,
-   "gan": 8.63,
+   "inicio": 1795906826925,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 2291.964,
+   "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795905342019,
-   "titulo": "Vitória SC vs. CF Estrela da Amadora",
-   "dur": 0.541,
+   "inicio": 1795907743567,
+   "titulo": "Spain General Election: Turnout",
+   "dur": 1281.668,
    "gan": 0.66,
-   "neta": 0.23,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908868940,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 1.804,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908866217,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 1.804,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908863455,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 1.841,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908847960,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 0.247,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908834043,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 1.794,
+   "gan": 1.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795907196671,
+   "titulo": "Spain General Election: PSOE # of seats?",
+   "dur": 1492.457,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908521902,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 0.855,
+   "gan": 0.53,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908448288,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 2.213,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908309195,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0.266,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795908295333,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0.599,
+   "gan": 2.17,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795908292533,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0.869,
+   "gan": 2.23,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795908291345,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795908290559,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 0.712,
+   "gan": 19.68,
+   "neta": 2.44,
    "lado": "no"
   }
  ]
