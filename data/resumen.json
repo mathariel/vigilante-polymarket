@@ -1,84 +1,84 @@
 {
- "actualizado": 1795900078097,
+ "actualizado": 1795903092008,
  "inicio": 1795142865521,
  "ejecucion": {
-  "inicio": 1795897077807,
-  "fin": 1795900078097,
-  "mensajes": 10548058,
-  "reconexiones": 0,
-  "eventos": 633,
+  "inicio": 1795900091667,
+  "fin": 1795903092008,
+  "mensajes": 10661889,
+  "reconexiones": 1,
+  "eventos": 636,
   "errores": [],
-  "nuevos": 116,
-  "nuevosRentables": 13,
-  "nuevosNeta": 9.37
+  "nuevos": 262,
+  "nuevosRentables": 17,
+  "nuevosNeta": 22.72
  },
- "total": 10294,
- "falsos": 5357,
+ "total": 10528,
+ "falsos": 5458,
  "largos": {
-  "episodios": 16671,
+  "episodios": 16333,
   "eventos": 137,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 102,
+  "episodios": 111,
   "eventos": 32
  },
- "mediana": 0.285,
+ "mediana": 0.286,
  "captura": [
   {
    "s": 0.5,
-   "n": 4208,
-   "gan": 14487.72,
-   "nNeta": 1395,
-   "neta": 3875.19
+   "n": 4303,
+   "gan": 14744.94,
+   "nNeta": 1430,
+   "neta": 3916.85
   },
   {
    "s": 2,
-   "n": 1910,
-   "gan": 6796.55,
-   "nNeta": 547,
-   "neta": 1294.62
+   "n": 1940,
+   "gan": 6937.81,
+   "nNeta": 558,
+   "neta": 1310.3
   },
   {
    "s": 5,
-   "n": 1032,
-   "gan": 3827.66,
-   "nNeta": 247,
-   "neta": 400.5
+   "n": 1044,
+   "gan": 3905.44,
+   "nNeta": 252,
+   "neta": 405.79
   },
   {
    "s": 30,
-   "n": 358,
-   "gan": 1746.86,
-   "nNeta": 64,
-   "neta": 72.85
+   "n": 360,
+   "gan": 1752.18,
+   "nNeta": 67,
+   "neta": 78.02
   }
  ],
- "rentables": 3099,
+ "rentables": 3160,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 162,
-   "descartadas": 453,
-   "neta": 237.82,
+   "ops": 163,
+   "descartadas": 466,
+   "neta": 243.71,
    "dias": 8.76,
-   "semana": 189.96
+   "semana": 194.66
   },
   {
    "capital": 1000,
-   "ops": 182,
-   "descartadas": 453,
-   "neta": 372.7,
+   "ops": 186,
+   "descartadas": 466,
+   "neta": 385.29,
    "dias": 8.76,
-   "semana": 297.69
+   "semana": 307.74
   },
   {
    "capital": 2000,
-   "ops": 202,
-   "descartadas": 453,
-   "neta": 616.13,
+   "ops": 206,
+   "descartadas": 466,
+   "neta": 633.56,
    "dias": 8.76,
-   "semana": 492.13
+   "semana": 506.05
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 134.2,
-   "episodios": 6434,
-   "sospechosas": 88,
-   "realistaNeta": 1040.34,
+   "horas": 135,
+   "episodios": 6697,
+   "sospechosas": 90,
+   "realistaNeta": 1065.45,
    "capital": {
-    "500": 133.05,
-    "1000": 193.98,
-    "2000": 331.67
+    "500": 138.94,
+    "1000": 206.57,
+    "2000": 349.1
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 161,
+  "n": 163,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10133,
-  "n": 2474,
-  "gan": 8083.79,
-  "nNeta": 697,
-  "neta": 1491.76
+  "conDato": 10365,
+  "n": 2515,
+  "gan": 8251.88,
+  "nNeta": 714,
+  "neta": 1516.68
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3163
+   "n": 3240
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4149
+   "n": 4250
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1935
+   "n": 1979
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 674
+   "n": 684
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 194
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 165
+   "n": 166
   }
  ],
  "porEvento": [
@@ -295,6 +295,13 @@
    "gan": 863.38,
    "neta": 0.86,
    "mediana": 0.089
+  },
+  {
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "n": 238,
+   "gan": 1632.66,
+   "neta": 139.51,
+   "mediana": 0.26
   },
   {
    "titulo": "Málaga CF vs. Athletic Club",
@@ -351,13 +358,6 @@
    "gan": 135.16,
    "neta": 5.69,
    "mediana": 0.204
-  },
-  {
-   "titulo": "Harrogate Town AFC vs. Yeovil Town FC",
-   "n": 104,
-   "gan": 148.42,
-   "neta": 37.83,
-   "mediana": 1.572
   }
  ],
  "porHora": [
@@ -647,129 +647,129 @@
   },
   {
    "h": 1795899600000,
-   "n": 28
+   "n": 291
   }
  ],
  "recientes": [
   {
-   "inicio": 1795899891361,
-   "titulo": "\"You Can See Everything\" total domestic gross by November 30?",
-   "dur": 186.448,
-   "gan": 0.63,
-   "neta": 0.54,
+   "inicio": 1795902552024,
+   "titulo": "Spain General Election: PSOE # of seats?",
+   "dur": 539.646,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795900075657,
+   "inicio": 1795902854297,
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.177,
-   "gan": 0.62,
-   "neta": 0,
+   "dur": 1.647,
+   "gan": 8.54,
+   "neta": 7.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795902854198,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 0.04,
+   "gan": 130.56,
+   "neta": 113.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795902780214,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 1.479,
+   "gan": 1.89,
+   "neta": 0.32,
    "lado": "no"
   },
   {
-   "inicio": 1795900070249,
+   "inicio": 1795902779090,
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 5.349,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795900068326,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.044,
+   "dur": 0.733,
    "gan": 0.57,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795900067993,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.131,
-   "gan": 4.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795900066356,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.214,
-   "gan": 995.69,
-   "neta": 10.36,
    "lado": "no"
   },
   {
-   "inicio": 1795900062725,
+   "inicio": 1795902778858,
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 1.728,
-   "gan": 9.93,
-   "neta": 0,
+   "dur": 0.027,
+   "gan": 0.73,
+   "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1795900058887,
-   "titulo": "OGC Nice vs. ES Troyes AC",
-   "dur": 0.156,
-   "gan": 1.13,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795900052402,
-   "titulo": "OGC Nice vs. ES Troyes AC",
-   "dur": 0.717,
-   "gan": 1.01,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795900046589,
+   "inicio": 1795902778349,
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 2.124,
-   "gan": 0.66,
-   "neta": 0,
+   "dur": 0.029,
+   "gan": 0.59,
+   "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1795900040678,
+   "inicio": 1795902777466,
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.391,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795900040044,
-   "titulo": "Real Madrid CF vs. Deportivo Alavés",
-   "dur": 0.338,
+   "dur": 0.842,
    "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795900017924,
-   "titulo": "OGC Nice vs. ES Troyes AC",
-   "dur": 0.639,
-   "gan": 0.75,
-   "neta": 0.57,
+   "inicio": 1795902767727,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 0.162,
+   "gan": 0.56,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795899885670,
-   "titulo": "\"You Can See Everything\" total domestic gross by November 30?",
-   "dur": 5.377,
-   "gan": 1.16,
-   "neta": 1.06,
+   "inicio": 1795902764416,
+   "titulo": "SE Palmeiras vs. Estudiantes de La Plata",
+   "dur": 3.401,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795899879938,
-   "titulo": "\"You Can See Everything\" total domestic gross by November 30?",
-   "dur": 5.395,
-   "gan": 0.63,
-   "neta": 0.54,
+   "inicio": 1795902765892,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 0.698,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795902762954,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 1.939,
+   "gan": 2.04,
+   "neta": 0.3,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795902761169,
+   "titulo": "Philadelphia Union vs. New England Revolution",
+   "dur": 1.079,
+   "gan": 2,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1795902747939,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 0.136,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795902722792,
+   "titulo": "Real Madrid CF vs. Deportivo Alavés",
+   "dur": 24.459,
+   "gan": 2.28,
+   "neta": 0.03,
+   "lado": "no"
   }
  ]
 }
