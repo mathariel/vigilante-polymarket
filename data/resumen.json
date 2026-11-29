@@ -1,84 +1,84 @@
 {
- "actualizado": 1795942299261,
- "inicio": 1795197208707,
+ "actualizado": 1795945314974,
+ "inicio": 1795200227838,
  "ejecucion": {
-  "inicio": 1795939298967,
-  "fin": 1795942299261,
-  "mensajes": 11588901,
+  "inicio": 1795942314601,
+  "fin": 1795945314974,
+  "mensajes": 12266226,
   "reconexiones": 0,
-  "eventos": 629,
+  "eventos": 615,
   "errores": [],
-  "nuevos": 137,
-  "nuevosRentables": 90,
-  "nuevosNeta": 42.72
+  "nuevos": 11,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2
  },
- "total": 11288,
- "falsos": 5514,
+ "total": 11244,
+ "falsos": 5502,
  "largos": {
-  "episodios": 15589,
-  "eventos": 128,
+  "episodios": 15651,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.314,
+ "mediana": 0.315,
  "captura": [
   {
    "s": 0.5,
-   "n": 4813,
-   "gan": 15409.45,
-   "nNeta": 1819,
-   "neta": 3990.02
+   "n": 4801,
+   "gan": 15410.53,
+   "nNeta": 1821,
+   "neta": 3990.41
   },
   {
    "s": 2,
-   "n": 2268,
-   "gan": 7687.49,
-   "nNeta": 822,
-   "neta": 1701.99
+   "n": 2270,
+   "gan": 7706.23,
+   "nNeta": 825,
+   "neta": 1703.51
   },
   {
    "s": 5,
-   "n": 1112,
-   "gan": 4107.26,
+   "n": 1113,
+   "gan": 4125.49,
    "nNeta": 276,
    "neta": 427.77
   },
   {
    "s": 30,
-   "n": 409,
-   "gan": 1882.83,
+   "n": 414,
+   "gan": 1911.49,
    "nNeta": 76,
    "neta": 84.1
   }
  ],
- "rentables": 3719,
+ "rentables": 3720,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 162,
-   "descartadas": 835,
-   "neta": 241.32,
-   "dias": 8.55,
-   "semana": 197.58
+   "ops": 160,
+   "descartadas": 840,
+   "neta": 242.82,
+   "dias": 8.56,
+   "semana": 198.46
   },
   {
    "capital": 1000,
-   "ops": 185,
-   "descartadas": 835,
-   "neta": 378.01,
-   "dias": 8.55,
-   "semana": 309.49
+   "ops": 184,
+   "descartadas": 840,
+   "neta": 377.42,
+   "dias": 8.56,
+   "semana": 308.47
   },
   {
    "capital": 2000,
-   "ops": 206,
-   "descartadas": 835,
-   "neta": 638.52,
-   "dias": 8.55,
-   "semana": 522.77
+   "ops": 205,
+   "descartadas": 840,
+   "neta": 637.93,
+   "dias": 8.56,
+   "semana": 521.39
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 145.8,
-   "episodios": 7902,
+   "horas": 146.7,
+   "episodios": 7916,
    "sospechosas": 102,
-   "realistaNeta": 1494.32,
+   "realistaNeta": 1496.32,
    "capital": {
     "500": 170.16,
     "1000": 258.06,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11123,
-  "n": 2965,
-  "gan": 8941.4,
-  "nNeta": 1087,
-  "neta": 1753.47
+  "conDato": 11079,
+  "n": 2961,
+  "gan": 8952.58,
+  "nNeta": 1091,
+  "neta": 1754.88
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3294
+   "n": 3279
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4529
+   "n": 4509
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2338
+   "n": 2329
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 703
+   "n": 699
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 209
+   "n": 211
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 200
+   "n": 203
   }
  ],
  "porEvento": [
@@ -298,9 +298,9 @@
   },
   {
    "titulo": "3rd largest private company end of November?",
-   "n": 507,
-   "gan": 329.92,
-   "neta": 222.49,
+   "n": 514,
+   "gan": 334.18,
+   "neta": 225.34,
    "mediana": 2.073
   },
   {
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795676400000,
-   "n": 1
-  },
   {
    "h": 1795683600000,
    "n": 7
@@ -647,10 +643,126 @@
   },
   {
    "h": 1795939200000,
-   "n": 145
+   "n": 155
+  },
+  {
+   "h": 1795942800000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1795942130029,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 3184.575,
+   "gan": 2.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795942314553,
+   "titulo": "ADO Den Haag vs. FC Utrecht",
+   "dur": 3000.051,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795942304583,
+   "titulo": "FC Luzern vs. FC Lugano",
+   "dur": 3010.021,
+   "gan": 4.93,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795944710902,
+   "titulo": "JOLTS Job Openings: October 2026",
+   "dur": 0.026,
+   "gan": 0.61,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795944027962,
+   "titulo": "FC Sion vs. Young Boys Bern",
+   "dur": 46.558,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795944024237,
+   "titulo": "FC Sion vs. Young Boys Bern",
+   "dur": 0.435,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795943989405,
+   "titulo": "FC Sion vs. Young Boys Bern",
+   "dur": 34.791,
+   "gan": 22.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795942501322,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 3.171,
+   "gan": 0.71,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942499763,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 1.521,
+   "gan": 0.56,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942499633,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 0.098,
+   "gan": 0.51,
+   "neta": 0.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942460876,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 2.579,
+   "gan": 0.55,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942460373,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 0.199,
+   "gan": 0.58,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942457258,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 3.073,
+   "gan": 0.76,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795942455437,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 1.789,
+   "gan": 0.59,
+   "neta": 0.34,
+   "lado": "si"
+  },
   {
    "inicio": 1795941578285,
    "titulo": "ADO Den Haag vs. FC Utrecht",
@@ -658,118 +770,6 @@
    "gan": 0.52,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1795939258736,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3040.233,
-   "gan": 2.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795939300438,
-   "titulo": "FC Luzern vs. FC Lugano",
-   "dur": 2998.531,
-   "gan": 4.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795941539065,
-   "titulo": "Incheon United FC vs. Gangwon FC",
-   "dur": 3.759,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941501348,
-   "titulo": "Incheon United FC vs. Gangwon FC",
-   "dur": 0.407,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941095672,
-   "titulo": "Highest temperature in Karachi on November 29?",
-   "dur": 0.247,
-   "gan": 3.57,
-   "neta": 3.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941051893,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 15.429,
-   "gan": 0.97,
-   "neta": 0.69,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941049973,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 1.877,
-   "gan": 0.56,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941048816,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.718,
-   "gan": 0.63,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795940885445,
-   "titulo": "Heart of Midlothian FC vs. Celtic FC",
-   "dur": 0.235,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795940883778,
-   "titulo": "Heart of Midlothian FC vs. Celtic FC",
-   "dur": 1.604,
-   "gan": 65.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795940513782,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 6.142,
-   "gan": 0.89,
-   "neta": 0.7,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795940510704,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.065,
-   "gan": 0.76,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795940507628,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.043,
-   "gan": 0.79,
-   "neta": 0.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795940504553,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.041,
-   "gan": 0.63,
-   "neta": 0.45,
-   "lado": "si"
   }
  ]
 }
