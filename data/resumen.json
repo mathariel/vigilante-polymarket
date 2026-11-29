@@ -1,84 +1,84 @@
 {
- "actualizado": 1795960391731,
+ "actualizado": 1795963405279,
  "inicio": 1795209235515,
  "ejecucion": {
-  "inicio": 1795957391441,
-  "fin": 1795960391731,
-  "mensajes": 14515155,
-  "reconexiones": 2,
-  "eventos": 656,
+  "inicio": 1795960404973,
+  "fin": 1795963405279,
+  "mensajes": 15821155,
+  "reconexiones": 0,
+  "eventos": 663,
   "errores": [],
-  "nuevos": 64,
-  "nuevosRentables": 9,
-  "nuevosNeta": 17.62
+  "nuevos": 122,
+  "nuevosRentables": 10,
+  "nuevosNeta": 5.22
  },
- "total": 11264,
- "falsos": 5538,
+ "total": 11361,
+ "falsos": 5556,
  "largos": {
-  "episodios": 15629,
-  "eventos": 127,
+  "episodios": 15517,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
   "episodios": 107,
   "eventos": 33
  },
- "mediana": 0.316,
+ "mediana": 0.318,
  "captura": [
   {
    "s": 0.5,
-   "n": 4814,
-   "gan": 15523.68,
-   "nNeta": 1829,
-   "neta": 4051.7
+   "n": 4867,
+   "gan": 15679.47,
+   "nNeta": 1844,
+   "neta": 4056.23
   },
   {
    "s": 2,
-   "n": 2291,
-   "gan": 7810.6,
-   "nNeta": 835,
-   "neta": 1737.45
+   "n": 2316,
+   "gan": 7898.15,
+   "nNeta": 842,
+   "neta": 1741
   },
   {
    "s": 5,
-   "n": 1133,
-   "gan": 4214.67,
-   "nNeta": 283,
-   "neta": 453.74
+   "n": 1141,
+   "gan": 4248.52,
+   "nNeta": 286,
+   "neta": 455.31
   },
   {
    "s": 30,
-   "n": 433,
-   "gan": 1967.89,
-   "nNeta": 78,
-   "neta": 91.25
+   "n": 434,
+   "gan": 1970.44,
+   "nNeta": 79,
+   "neta": 91.7
   }
  ],
- "rentables": 3749,
+ "rentables": 3771,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 161,
-   "descartadas": 842,
-   "neta": 251.98,
+   "ops": 164,
+   "descartadas": 846,
+   "neta": 253.63,
    "dias": 8.68,
-   "semana": 203.26
+   "semana": 204.44
   },
   {
    "capital": 1000,
-   "ops": 186,
-   "descartadas": 842,
-   "neta": 389.47,
+   "ops": 189,
+   "descartadas": 846,
+   "neta": 391.12,
    "dias": 8.68,
-   "semana": 314.17
+   "semana": 315.27
   },
   {
    "capital": 2000,
-   "ops": 210,
-   "descartadas": 842,
-   "neta": 655.86,
+   "ops": 215,
+   "descartadas": 846,
+   "neta": 659.12,
    "dias": 8.68,
-   "semana": 529.06
+   "semana": 531.28
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 150.8,
-   "episodios": 8059,
-   "sospechosas": 111,
-   "realistaNeta": 1521.85,
+   "horas": 151.7,
+   "episodios": 8182,
+   "sospechosas": 113,
+   "realistaNeta": 1527.07,
    "capital": {
-    "500": 178.03,
-    "1000": 272.39,
-    "2000": 483.35
+    "500": 179.68,
+    "1000": 274.04,
+    "2000": 486.61
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 172,
+  "n": 174,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11092,
-  "n": 2981,
-  "gan": 9057.85,
-  "nNeta": 1098,
-  "neta": 1778.01
+  "conDato": 11187,
+  "n": 3010,
+  "gan": 9162.33,
+  "nNeta": 1107,
+  "neta": 1782.97
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3283
+   "n": 3295
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4504
+   "n": 4548
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2330
+   "n": 2363
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 700
+   "n": 707
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 214
+   "n": 213
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 219
+   "n": 221
   }
  ],
  "porEvento": [
@@ -354,17 +354,13 @@
   },
   {
    "titulo": "Spain General Election: BNG # of seats?",
-   "n": 121,
-   "gan": 120.73,
+   "n": 123,
+   "gan": 122.03,
    "neta": 0.06,
    "mediana": 0.574
   }
  ],
  "porHora": [
-  {
-   "h": 1795698000000,
-   "n": 10
-  },
   {
    "h": 1795701600000,
    "n": 5
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795957200000,
-   "n": 69
+   "n": 71
+  },
+  {
+   "h": 1795960800000,
+   "n": 121
   }
  ],
  "recientes": [
   {
-   "inicio": 1795958644491,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 1746.951,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957576515,
-   "titulo": "FC Volendam vs. FC Eindhoven",
-   "dur": 2814.927,
-   "gan": 7.13,
-   "neta": 6.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957053159,
+   "inicio": 1795960342624,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3338.283,
+   "dur": 3062.351,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795960333854,
-   "titulo": "Feyenoord Rotterdam vs. AFC Ajax",
-   "dur": 0.347,
-   "gan": 0.71,
+   "inicio": 1795963402247,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 0.05,
+   "gan": 0.74,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960333715,
-   "titulo": "Feyenoord Rotterdam vs. AFC Ajax",
-   "dur": 0.092,
-   "gan": 0.51,
+   "inicio": 1795963400305,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 1.107,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960268424,
-   "titulo": "Everton FC vs. Liverpool FC",
-   "dur": 2.726,
-   "gan": 0.72,
-   "neta": 0.2,
+   "inicio": 1795963112408,
+   "titulo": "Sindarov vs. Gukesh: Game 5",
+   "dur": 282.271,
+   "gan": 0.7,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795960253932,
-   "titulo": "St. Truidense VV vs. KRC Genk",
-   "dur": 0.801,
-   "gan": 0.73,
-   "neta": 0.03,
-   "lado": "si"
+   "inicio": 1795963382736,
+   "titulo": "Crystal Palace FC vs. Hull City AFC",
+   "dur": 0.576,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1795960240755,
-   "titulo": "St. Truidense VV vs. KRC Genk",
-   "dur": 13.001,
-   "gan": 1,
+   "inicio": 1795963382583,
+   "titulo": "Crystal Palace FC vs. Hull City AFC",
+   "dur": 0.115,
+   "gan": 0.9,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795963340606,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 0.105,
+   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960240627,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.367,
-   "gan": 0.51,
-   "neta": 0.47,
+   "inicio": 1795963340461,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 0.107,
+   "gan": 0.56,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960240043,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.097,
-   "gan": 0.61,
-   "neta": 0.56,
+   "inicio": 1795963340327,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 0.104,
+   "gan": 0.55,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960237847,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.125,
-   "gan": 0.61,
-   "neta": 0.56,
+   "inicio": 1795963337136,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 2.509,
+   "gan": 0.75,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795960236980,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.552,
-   "gan": 0.88,
-   "neta": 0.83,
+   "inicio": 1795963304716,
+   "titulo": "MFK Skalica vs. MFK Zemplín Michalovce",
+   "dur": 0.555,
+   "gan": 3.26,
+   "neta": 1.72,
    "lado": "si"
   },
   {
-   "inicio": 1795960236802,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.127,
-   "gan": 0.68,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795960236533,
-   "titulo": "Highest temperature in Milan on November 29?",
-   "dur": 0.239,
-   "gan": 0.78,
-   "neta": 0.72,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795960234269,
-   "titulo": "Highest temperature in Milan on November 29?",
+   "inicio": 1795963279308,
+   "titulo": "Fortuna Sittard vs. SC Heerenveen",
    "dur": 0.952,
-   "gan": 10.52,
-   "neta": 10.36,
+   "gan": 6.17,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795963272999,
+   "titulo": "Fortuna Sittard vs. SC Heerenveen",
+   "dur": 4.947,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795963264108,
+   "titulo": "Brighton & Hove Albion FC vs. Newcastle United FC",
+   "dur": 2.299,
+   "gan": 5.93,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1795963245366,
+   "titulo": "SC Freiburg vs. RB Leipzig",
+   "dur": 14.331,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
