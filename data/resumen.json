@@ -1,84 +1,84 @@
 {
- "actualizado": 1795972462854,
- "inicio": 1795215282530,
+ "actualizado": 1795975484450,
+ "inicio": 1795217982562,
  "ejecucion": {
-  "inicio": 1795969462454,
-  "fin": 1795972462854,
-  "mensajes": 14570488,
+  "inicio": 1795972484178,
+  "fin": 1795975484450,
+  "mensajes": 14429337,
   "reconexiones": 0,
-  "eventos": 638,
+  "eventos": 594,
   "errores": [],
-  "nuevos": 74,
-  "nuevosRentables": 8,
-  "nuevosNeta": 7.05
+  "nuevos": 103,
+  "nuevosRentables": 4,
+  "nuevosNeta": 3.82
  },
- "total": 11634,
- "falsos": 5625,
+ "total": 11738,
+ "falsos": 5647,
  "largos": {
-  "episodios": 15175,
+  "episodios": 15051,
   "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 118,
+  "episodios": 120,
   "eventos": 34
  },
- "mediana": 0.324,
+ "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 5024,
-   "gan": 16854.13,
-   "nNeta": 1906,
-   "neta": 4574.84
+   "n": 5054,
+   "gan": 16942.07,
+   "nNeta": 1918,
+   "neta": 4592.64
   },
   {
    "s": 2,
-   "n": 2374,
-   "gan": 8735.76,
-   "nNeta": 859,
-   "neta": 2160.44
+   "n": 2384,
+   "gan": 8774.43,
+   "nNeta": 862,
+   "neta": 2162.53
   },
   {
    "s": 5,
-   "n": 1175,
-   "gan": 4471.48,
-   "nNeta": 290,
-   "neta": 460.29
+   "n": 1180,
+   "gan": 4504.33,
+   "nNeta": 292,
+   "neta": 461.88
   },
   {
    "s": 30,
-   "n": 445,
-   "gan": 2062.64,
-   "nNeta": 79,
-   "neta": 91.7
+   "n": 448,
+   "gan": 2071.63,
+   "nNeta": 80,
+   "neta": 93.23
   }
  ],
- "rentables": 3887,
+ "rentables": 3911,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 166,
-   "descartadas": 860,
-   "neta": 238.23,
-   "dias": 8.72,
-   "semana": 191.15
+   "ops": 167,
+   "descartadas": 863,
+   "neta": 238.55,
+   "dias": 8.76,
+   "semana": 190.68
   },
   {
    "capital": 1000,
-   "ops": 190,
-   "descartadas": 860,
-   "neta": 368.81,
-   "dias": 8.72,
-   "semana": 295.93
+   "ops": 191,
+   "descartadas": 863,
+   "neta": 371.6,
+   "dias": 8.76,
+   "semana": 297.04
   },
   {
    "capital": 2000,
-   "ops": 218,
-   "descartadas": 860,
-   "neta": 650.56,
-   "dias": 8.72,
-   "semana": 522
+   "ops": 219,
+   "descartadas": 863,
+   "neta": 653.35,
+   "dias": 8.76,
+   "semana": 522.25
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 154.2,
-   "episodios": 8518,
-   "sospechosas": 120,
-   "realistaNeta": 1806.89,
+   "horas": 155,
+   "episodios": 8623,
+   "sospechosas": 123,
+   "realistaNeta": 1810.71,
    "capital": {
-    "500": 181.56,
-    "1000": 276.49,
-    "2000": 502.81
+    "500": 181.88,
+    "1000": 279.28,
+    "2000": 505.6
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 181,
+  "n": 184,
   "top": [
    {
     "inicio": 1795967296849,
@@ -250,32 +250,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11453,
-  "n": 3081,
-  "gan": 9864.76,
-  "nNeta": 1130,
-  "neta": 2037.64
+  "conDato": 11554,
+  "n": 3093,
+  "gan": 9910.46,
+  "nNeta": 1134,
+  "neta": 2041.46
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3331
+   "n": 3372
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4667
+   "n": 4709
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2447
+   "n": 2463
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 730
+   "n": 732
   },
   {
    "et": "30 s–5 min",
@@ -285,7 +285,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 232
+   "n": 235
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795712400000,
-   "n": 53
-  },
   {
    "h": 1795716000000,
    "n": 143
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795971600000,
-   "n": 16
+   "n": 119
+  },
+  {
+   "h": 1795975200000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1795970242156,
+   "inicio": 1795975291912,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2220.303,
-   "gan": 2.59,
+   "dur": 192.269,
+   "gan": 1.13,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795969453533,
+   "inicio": 1795974770544,
+   "titulo": "FK Karpaty Lviv vs. FK Polissia",
+   "dur": 713.637,
+   "gan": 1.6,
+   "neta": 1.49,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795972307792,
    "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 3008.926,
-   "gan": 2.61,
+   "dur": 3176.389,
+   "gan": 2.46,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795972309612,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Augsburg",
-   "dur": 1.244,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795972288410,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 1.122,
-   "gan": 2.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972214359,
-   "titulo": "SV Wehen Wiesbaden vs. SV Meppen 1912",
-   "dur": 0.558,
-   "gan": 2.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972210694,
-   "titulo": "Arsenal FC vs. Manchester City FC",
-   "dur": 0.739,
-   "gan": 3.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795972197066,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.627,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795972151381,
-   "titulo": "Ankara Keciorengucu vs. Kayserispor",
-   "dur": 16.034,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972108274,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.239,
+   "inicio": 1795975464727,
+   "titulo": "RC Celta de Vigo vs. Villarreal CF",
+   "dur": 0.331,
    "gan": 2.25,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795972106411,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 1.806,
-   "gan": 2.91,
+   "inicio": 1795972317593,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 2960.529,
+   "gan": 2.59,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1795972053572,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.084,
-   "gan": 0.62,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972053165,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.065,
-   "gan": 0.51,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972053069,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.089,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795972051467,
-   "titulo": "AS Roma vs. AC Monza",
-   "dur": 0.134,
-   "gan": 0.62,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795971880036,
-   "titulo": "Arsenal FC vs. Manchester City FC",
-   "dur": 6.976,
-   "gan": 0.95,
+   "inicio": 1795975120270,
+   "titulo": "UC Sampdoria vs. US Cremonese",
+   "dur": 0.374,
+   "gan": 0.88,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795975082644,
+   "titulo": "UC Sampdoria vs. US Cremonese",
+   "dur": 0.487,
+   "gan": 3.99,
+   "neta": 3.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795975061058,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 9.818,
+   "gan": 1.03,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974927574,
+   "titulo": "Cádiz CF vs. Córdoba CF",
+   "dur": 4.242,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974925819,
+   "titulo": "Cádiz CF vs. Córdoba CF",
+   "dur": 1.474,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974747602,
+   "titulo": "Standard Liege vs. Club Brugge",
+   "dur": 4.204,
+   "gan": 1.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974747856,
+   "titulo": "FC Salzburg vs. LASK Linz",
+   "dur": 0.598,
+   "gan": 0.75,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795974552439,
+   "titulo": "Toulouse FC vs. Stade Rennais FC 1901",
+   "dur": 1.798,
+   "gan": 1.26,
+   "neta": 0.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974543221,
+   "titulo": "Sindarov vs. Gukesh: Game 5",
+   "dur": 1.051,
+   "gan": 0.66,
+   "neta": 0.53,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795974541613,
+   "titulo": "Sindarov vs. Gukesh: Game 5",
+   "dur": 1.456,
+   "gan": 0.64,
+   "neta": 0.51,
    "lado": "no"
   }
  ]
