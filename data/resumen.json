@@ -1,84 +1,84 @@
 {
- "actualizado": 1795963405279,
- "inicio": 1795209235515,
+ "actualizado": 1795966419809,
+ "inicio": 1795212273568,
  "ejecucion": {
-  "inicio": 1795960404973,
-  "fin": 1795963405279,
-  "mensajes": 15821155,
+  "inicio": 1795963419426,
+  "fin": 1795966419809,
+  "mensajes": 16159465,
   "reconexiones": 0,
-  "eventos": 663,
+  "eventos": 669,
   "errores": [],
-  "nuevos": 122,
-  "nuevosRentables": 10,
-  "nuevosNeta": 5.22
+  "nuevos": 135,
+  "nuevosRentables": 11,
+  "nuevosNeta": 259.44
  },
- "total": 11361,
- "falsos": 5556,
+ "total": 11480,
+ "falsos": 5593,
  "largos": {
-  "episodios": 15517,
-  "eventos": 128,
+  "episodios": 15363,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
   "episodios": 107,
   "eventos": 33
  },
- "mediana": 0.318,
+ "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 4867,
-   "gan": 15679.47,
-   "nNeta": 1844,
-   "neta": 4056.23
+   "n": 4937,
+   "gan": 16264.47,
+   "nNeta": 1874,
+   "neta": 4353.76
   },
   {
    "s": 2,
-   "n": 2316,
-   "gan": 7898.15,
-   "nNeta": 842,
-   "neta": 1741
+   "n": 2343,
+   "gan": 8354.96,
+   "nNeta": 849,
+   "neta": 1983.13
   },
   {
    "s": 5,
-   "n": 1141,
-   "gan": 4248.52,
-   "nNeta": 286,
-   "neta": 455.31
+   "n": 1154,
+   "gan": 4361.45,
+   "nNeta": 287,
+   "neta": 459.67
   },
   {
    "s": 30,
-   "n": 434,
-   "gan": 1970.44,
+   "n": 436,
+   "gan": 1973.91,
    "nNeta": 79,
    "neta": 91.7
   }
  ],
- "rentables": 3771,
+ "rentables": 3818,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 164,
-   "descartadas": 846,
-   "neta": 253.63,
-   "dias": 8.68,
-   "semana": 204.44
+   "ops": 166,
+   "descartadas": 847,
+   "neta": 238.23,
+   "dias": 8.69,
+   "semana": 191.88
   },
   {
    "capital": 1000,
-   "ops": 189,
-   "descartadas": 846,
-   "neta": 391.12,
-   "dias": 8.68,
-   "semana": 315.27
+   "ops": 190,
+   "descartadas": 847,
+   "neta": 368.81,
+   "dias": 8.69,
+   "semana": 297.05
   },
   {
    "capital": 2000,
-   "ops": 215,
-   "descartadas": 846,
-   "neta": 659.12,
-   "dias": 8.68,
-   "semana": 531.28
+   "ops": 218,
+   "descartadas": 847,
+   "neta": 650.56,
+   "dias": 8.69,
+   "semana": 523.99
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 151.7,
-   "episodios": 8182,
-   "sospechosas": 113,
-   "realistaNeta": 1527.07,
+   "horas": 152.5,
+   "episodios": 8317,
+   "sospechosas": 118,
+   "realistaNeta": 1786.51,
    "capital": {
-    "500": 179.68,
-    "1000": 274.04,
-    "2000": 486.61
+    "500": 181.56,
+    "1000": 276.49,
+    "2000": 502.81
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 174,
+  "n": 179,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11187,
-  "n": 3010,
-  "gan": 9162.33,
-  "nNeta": 1107,
-  "neta": 1782.97
+  "conDato": 11301,
+  "n": 3041,
+  "gan": 9613.67,
+  "nNeta": 1115,
+  "neta": 2017.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3295
+   "n": 3311
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4548
+   "n": 4597
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2363
+   "n": 2404
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 707
+   "n": 718
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 213
+   "n": 214
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 221
+   "n": 222
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795701600000,
-   "n": 5
-  },
   {
    "h": 1795705200000,
    "n": 3
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795960800000,
-   "n": 121
+   "n": 179
+  },
+  {
+   "h": 1795964400000,
+   "n": 77
   }
  ],
  "recientes": [
   {
-   "inicio": 1795960342624,
+   "inicio": 1795963420415,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3062.351,
+   "dur": 2999.015,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795963402247,
-   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 0.05,
-   "gan": 0.74,
+   "inicio": 1795966406233,
+   "titulo": "Crystal Palace FC vs. Hull City AFC",
+   "dur": 0.3,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795966377556,
+   "titulo": "Brighton & Hove Albion FC vs. Newcastle United FC",
+   "dur": 1.074,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795966199844,
+   "titulo": "RC Deportivo A Coruña vs. FC Barcelona - Halftime Result",
+   "dur": 1.879,
+   "gan": 2.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795966200061,
+   "titulo": "RC Deportivo A Coruña vs. FC Barcelona",
+   "dur": 0.836,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795966140107,
+   "titulo": "Fulham FC vs. AFC Bournemouth",
+   "dur": 5.231,
+   "gan": 3.85,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795963400305,
+   "inicio": 1795966137876,
+   "titulo": "Fulham FC vs. AFC Bournemouth",
+   "dur": 1.337,
+   "gan": 3.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795966137005,
    "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 1.107,
+   "dur": 1.362,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795966120685,
+   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
+   "dur": 0.422,
    "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795963112408,
-   "titulo": "Sindarov vs. Gukesh: Game 5",
-   "dur": 282.271,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795963382736,
-   "titulo": "Crystal Palace FC vs. Hull City AFC",
-   "dur": 0.576,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795963382583,
-   "titulo": "Crystal Palace FC vs. Hull City AFC",
-   "dur": 0.115,
-   "gan": 0.9,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795963340606,
-   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 0.105,
-   "gan": 0.72,
-   "neta": 0,
+   "inicio": 1795966111418,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 1.308,
+   "gan": 1.72,
+   "neta": 1.49,
    "lado": "si"
   },
   {
-   "inicio": 1795963340461,
-   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 0.107,
-   "gan": 0.56,
-   "neta": 0,
+   "inicio": 1795966111103,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 0.309,
+   "gan": 1.03,
+   "neta": 0.85,
    "lado": "si"
   },
   {
-   "inicio": 1795963340327,
-   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 0.104,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795963337136,
-   "titulo": "Sunderland AFC vs. Tottenham Hotspur FC",
-   "dur": 2.509,
+   "inicio": 1795966110270,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 0.757,
    "gan": 0.75,
+   "neta": 0.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795966108295,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 0.307,
+   "gan": 0.85,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795966108159,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 0.135,
+   "gan": 0.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795963304716,
-   "titulo": "MFK Skalica vs. MFK Zemplín Michalovce",
-   "dur": 0.555,
-   "gan": 3.26,
-   "neta": 1.72,
+   "inicio": 1795966085154,
+   "titulo": "Fredrikstad FK vs. Aalesunds FK",
+   "dur": 2.934,
+   "gan": 1.31,
+   "neta": 0.73,
    "lado": "si"
-  },
-  {
-   "inicio": 1795963279308,
-   "titulo": "Fortuna Sittard vs. SC Heerenveen",
-   "dur": 0.952,
-   "gan": 6.17,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795963272999,
-   "titulo": "Fortuna Sittard vs. SC Heerenveen",
-   "dur": 4.947,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795963264108,
-   "titulo": "Brighton & Hove Albion FC vs. Newcastle United FC",
-   "dur": 2.299,
-   "gan": 5.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795963245366,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 14.331,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
