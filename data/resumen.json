@@ -1,84 +1,84 @@
 {
- "actualizado": 1795945314974,
- "inicio": 1795200227838,
+ "actualizado": 1795948330175,
+ "inicio": 1795203248361,
  "ejecucion": {
-  "inicio": 1795942314601,
-  "fin": 1795945314974,
-  "mensajes": 12266226,
-  "reconexiones": 0,
-  "eventos": 615,
+  "inicio": 1795945329818,
+  "fin": 1795948330175,
+  "mensajes": 12326852,
+  "reconexiones": 1,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 5,
-  "nuevosNeta": 2
+  "nuevos": 10,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.3
  },
- "total": 11244,
- "falsos": 5502,
+ "total": 11139,
+ "falsos": 5472,
  "largos": {
-  "episodios": 15651,
+  "episodios": 15803,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 112,
-  "eventos": 33
+  "episodios": 103,
+  "eventos": 32
  },
- "mediana": 0.315,
+ "mediana": 0.312,
  "captura": [
   {
    "s": 0.5,
-   "n": 4801,
-   "gan": 15410.53,
-   "nNeta": 1821,
-   "neta": 3990.41
+   "n": 4743,
+   "gan": 15227.56,
+   "nNeta": 1807,
+   "neta": 3926.88
   },
   {
    "s": 2,
-   "n": 2270,
-   "gan": 7706.23,
-   "nNeta": 825,
-   "neta": 1703.51
+   "n": 2246,
+   "gan": 7668.36,
+   "nNeta": 824,
+   "neta": 1703.48
   },
   {
    "s": 5,
-   "n": 1113,
-   "gan": 4125.49,
+   "n": 1102,
+   "gan": 4109.12,
    "nNeta": 276,
    "neta": 427.77
   },
   {
    "s": 30,
-   "n": 414,
-   "gan": 1911.49,
+   "n": 415,
+   "gan": 1918.02,
    "nNeta": 76,
    "neta": 84.1
   }
  ],
- "rentables": 3720,
+ "rentables": 3700,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 160,
-   "descartadas": 840,
-   "neta": 242.82,
-   "dias": 8.56,
-   "semana": 198.46
+   "ops": 158,
+   "descartadas": 838,
+   "neta": 244.41,
+   "dias": 8.55,
+   "semana": 200.19
   },
   {
    "capital": 1000,
-   "ops": 184,
-   "descartadas": 840,
-   "neta": 377.42,
-   "dias": 8.56,
-   "semana": 308.47
+   "ops": 182,
+   "descartadas": 838,
+   "neta": 375.44,
+   "dias": 8.55,
+   "semana": 307.52
   },
   {
    "capital": 2000,
-   "ops": 205,
-   "descartadas": 840,
-   "neta": 637.93,
-   "dias": 8.56,
-   "semana": 521.39
+   "ops": 203,
+   "descartadas": 838,
+   "neta": 635.95,
+   "dias": 8.55,
+   "semana": 520.89
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 146.7,
-   "episodios": 7916,
+   "horas": 147.5,
+   "episodios": 7929,
    "sospechosas": 102,
-   "realistaNeta": 1496.32,
+   "realistaNeta": 1496.62,
    "capital": {
-    "500": 170.16,
-    "1000": 258.06,
-    "2000": 463.14
+    "500": 170.46,
+    "1000": 258.36,
+    "2000": 463.44
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 165,
+  "n": 163,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11079,
-  "n": 2961,
-  "gan": 8952.58,
-  "nNeta": 1091,
-  "neta": 1754.88
+  "conDato": 10976,
+  "n": 2931,
+  "gan": 8904.05,
+  "nNeta": 1087,
+  "neta": 1752.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3279
+   "n": 3265
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4509
+   "n": 4458
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2329
+   "n": 2300
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 699
+   "n": 687
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 211
+   "n": 208
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 203
+   "n": 207
   }
  ],
  "porEvento": [
@@ -353,18 +353,14 @@
    "mediana": 0.341
   },
   {
-   "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "n": 117,
-   "gan": 612.27,
-   "neta": 225.16,
-   "mediana": 0.485
+   "titulo": "Spain General Election: BNG # of seats?",
+   "n": 120,
+   "gan": 120.15,
+   "neta": 0.06,
+   "mediana": 0.574
   }
  ],
  "porHora": [
-  {
-   "h": 1795683600000,
-   "n": 7
-  },
   {
    "h": 1795687200000,
    "n": 2
@@ -647,10 +643,118 @@
   },
   {
    "h": 1795942800000,
-   "n": 4
+   "n": 12
+  },
+  {
+   "h": 1795946400000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1795946803489,
+   "titulo": "ADO Den Haag vs. FC Utrecht",
+   "dur": 1526.332,
+   "gan": 1.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945324091,
+   "titulo": "FC Luzern vs. FC Lugano",
+   "dur": 3005.73,
+   "gan": 4.93,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945300104,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 3029.717,
+   "gan": 2.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795947726091,
+   "titulo": "Arema FC vs. Persebaya Surabaya",
+   "dur": 0.078,
+   "gan": 0.77,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795947725854,
+   "titulo": "Arema FC vs. Persebaya Surabaya",
+   "dur": 0.163,
+   "gan": 0.63,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795947715953,
+   "titulo": "Arema FC vs. Persebaya Surabaya",
+   "dur": 2.498,
+   "gan": 0.6,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795946715911,
+   "titulo": "FK Termez Surkhon vs. Lokomotiv Tashkent",
+   "dur": 0.42,
+   "gan": 0.62,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795945275223,
+   "titulo": "ADO Den Haag vs. FC Utrecht",
+   "dur": 782.367,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945858513,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 0.02,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945857489,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 0.018,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945855310,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 0.019,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945844554,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 5.913,
+   "gan": 5.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795945796640,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 23.428,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1795942130029,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
@@ -663,110 +767,6 @@
    "inicio": 1795942314553,
    "titulo": "ADO Den Haag vs. FC Utrecht",
    "dur": 3000.051,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795942304583,
-   "titulo": "FC Luzern vs. FC Lugano",
-   "dur": 3010.021,
-   "gan": 4.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795944710902,
-   "titulo": "JOLTS Job Openings: October 2026",
-   "dur": 0.026,
-   "gan": 0.61,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795944027962,
-   "titulo": "FC Sion vs. Young Boys Bern",
-   "dur": 46.558,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795944024237,
-   "titulo": "FC Sion vs. Young Boys Bern",
-   "dur": 0.435,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795943989405,
-   "titulo": "FC Sion vs. Young Boys Bern",
-   "dur": 34.791,
-   "gan": 22.36,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795942501322,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.171,
-   "gan": 0.71,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942499763,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 1.521,
-   "gan": 0.56,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942499633,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.098,
-   "gan": 0.51,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942460876,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 2.579,
-   "gan": 0.55,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942460373,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.199,
-   "gan": 0.58,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942457258,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.073,
-   "gan": 0.76,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795942455437,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 1.789,
-   "gan": 0.59,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795941578285,
-   "titulo": "ADO Den Haag vs. FC Utrecht",
-   "dur": 720.684,
    "gan": 0.52,
    "neta": 0,
    "lado": "no"
