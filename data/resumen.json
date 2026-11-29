@@ -1,43 +1,43 @@
 {
- "actualizado": 1795993573684,
- "inicio": 1795242467960,
+ "actualizado": 1795996590987,
+ "inicio": 1795243270562,
  "ejecucion": {
-  "inicio": 1795990573289,
-  "fin": 1795993573684,
-  "mensajes": 10394470,
+  "inicio": 1795993590595,
+  "fin": 1795996590987,
+  "mensajes": 11185361,
   "reconexiones": 0,
-  "eventos": 558,
+  "eventos": 559,
   "errores": [],
-  "nuevos": 14,
+  "nuevos": 5,
   "nuevosRentables": 2,
-  "nuevosNeta": 2.2
+  "nuevosNeta": 1.28
  },
- "total": 11967,
- "falsos": 5422,
+ "total": 11972,
+ "falsos": 5375,
  "largos": {
-  "episodios": 15060,
+  "episodios": 15105,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 125,
+  "episodios": 126,
   "eventos": 35
  },
- "mediana": 0.327,
+ "mediana": 0.328,
  "captura": [
   {
    "s": 0.5,
-   "n": 5174,
-   "gan": 17681.93,
-   "nNeta": 1953,
-   "neta": 4784.43
+   "n": 5178,
+   "gan": 17685.7,
+   "nNeta": 1955,
+   "neta": 4785.71
   },
   {
    "s": 2,
-   "n": 2428,
-   "gan": 9158.13,
-   "nNeta": 882,
-   "neta": 2227.03
+   "n": 2430,
+   "gan": 9159.93,
+   "nNeta": 883,
+   "neta": 2227.55
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 97.16
   }
  ],
- "rentables": 3985,
+ "rentables": 3987,
  "porCapital": [
   {
    "capital": 500,
    "ops": 171,
-   "descartadas": 881,
+   "descartadas": 883,
    "neta": 249.54,
-   "dias": 8.66,
-   "semana": 201.76
+   "dias": 8.69,
+   "semana": 200.95
   },
   {
    "capital": 1000,
    "ops": 196,
-   "descartadas": 881,
+   "descartadas": 883,
    "neta": 389.53,
-   "dias": 8.66,
-   "semana": 314.94
+   "dias": 8.69,
+   "semana": 313.68
   },
   {
    "capital": 2000,
    "ops": 224,
-   "descartadas": 881,
+   "descartadas": 883,
    "neta": 698.35,
-   "dias": 8.66,
-   "semana": 564.63
+   "dias": 8.69,
+   "semana": 562.36
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 160,
-   "episodios": 9180,
+   "horas": 160.8,
+   "episodios": 9185,
    "sospechosas": 129,
-   "realistaNeta": 1941.25,
+   "realistaNeta": 1942.53,
    "capital": {
     "500": 197.27,
     "1000": 301.61,
@@ -250,27 +250,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11789,
-  "n": 3153,
-  "gan": 10438.6,
-  "nNeta": 1161,
-  "neta": 2164.09
+  "conDato": 11794,
+  "n": 3156,
+  "gan": 10441.6,
+  "nNeta": 1163,
+  "neta": 2165.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3418
+   "n": 3419
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4811
+   "n": 4812
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2534
+   "n": 2537
   },
   {
    "et": "5–30 s",
@@ -647,10 +647,50 @@
   },
   {
    "h": 1795993200000,
-   "n": 4
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1795995016487,
+   "titulo": "SC Internacional vs. Red Bull Bragantino",
+   "dur": 1.592,
+   "gan": 1.2,
+   "neta": 0.76,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795994631596,
+   "titulo": "SC Internacional vs. Red Bull Bragantino",
+   "dur": 2.199,
+   "gan": 1.3,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795994390717,
+   "titulo": "SC Internacional vs. Red Bull Bragantino",
+   "dur": 0.045,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795994258381,
+   "titulo": "SC Internacional vs. Red Bull Bragantino",
+   "dur": 0.83,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795994157473,
+   "titulo": "SC Internacional vs. Red Bull Bragantino",
+   "dur": 2.21,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1795993506006,
    "titulo": "GPU rental prices (A100) end of November?",
@@ -730,46 +770,6 @@
    "gan": 0.6,
    "neta": 0.4,
    "lado": "no"
-  },
-  {
-   "inicio": 1795992650103,
-   "titulo": "SC Corinthians Paulista vs. Grêmio FBPA",
-   "dur": 1.142,
-   "gan": 0.56,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795992097744,
-   "titulo": "CD Ñublense vs. CD Cobresal",
-   "dur": 0.919,
-   "gan": 35.12,
-   "neta": 2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795992039327,
-   "titulo": "CA Mineiro vs. CR Vasco da Gama",
-   "dur": 0.543,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795991973068,
-   "titulo": "CA Mineiro vs. CR Vasco da Gama",
-   "dur": 0.165,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989542603,
-   "titulo": "SC Internacional vs. Red Bull Bragantino",
-   "dur": 0.169,
-   "gan": 1.73,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
