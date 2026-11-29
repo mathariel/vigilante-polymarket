@@ -1,21 +1,21 @@
 {
- "actualizado": 1795948330175,
- "inicio": 1795203248361,
+ "actualizado": 1795951346878,
+ "inicio": 1795209235515,
  "ejecucion": {
-  "inicio": 1795945329818,
-  "fin": 1795948330175,
-  "mensajes": 12326852,
+  "inicio": 1795948346484,
+  "fin": 1795951346878,
+  "mensajes": 11786140,
   "reconexiones": 1,
-  "eventos": 612,
+  "eventos": 623,
   "errores": [],
-  "nuevos": 10,
+  "nuevos": 21,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.3
+  "nuevosNeta": 6.67
  },
- "total": 11139,
- "falsos": 5472,
+ "total": 11162,
+ "falsos": 5478,
  "largos": {
-  "episodios": 15803,
+  "episodios": 15779,
   "eventos": 127,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4743,
-   "gan": 15227.56,
-   "nNeta": 1807,
-   "neta": 3926.88
+   "n": 4757,
+   "gan": 15347.98,
+   "nNeta": 1814,
+   "neta": 4019.49
   },
   {
    "s": 2,
-   "n": 2246,
-   "gan": 7668.36,
-   "nNeta": 824,
-   "neta": 1703.48
+   "n": 2254,
+   "gan": 7706,
+   "nNeta": 828,
+   "neta": 1727.1
   },
   {
    "s": 5,
-   "n": 1102,
-   "gan": 4109.12,
-   "nNeta": 276,
-   "neta": 427.77
+   "n": 1109,
+   "gan": 4139.28,
+   "nNeta": 279,
+   "neta": 444.72
   },
   {
    "s": 30,
-   "n": 415,
-   "gan": 1918.02,
+   "n": 419,
+   "gan": 1928.54,
    "nNeta": 76,
    "neta": 84.1
   }
  ],
- "rentables": 3700,
+ "rentables": 3713,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 158,
+   "ops": 159,
    "descartadas": 838,
-   "neta": 244.41,
-   "dias": 8.55,
-   "semana": 200.19
+   "neta": 251.08,
+   "dias": 8.58,
+   "semana": 204.82
   },
   {
    "capital": 1000,
-   "ops": 182,
+   "ops": 183,
    "descartadas": 838,
-   "neta": 375.44,
-   "dias": 8.55,
-   "semana": 307.52
+   "neta": 382.11,
+   "dias": 8.58,
+   "semana": 311.71
   },
   {
    "capital": 2000,
-   "ops": 203,
+   "ops": 204,
    "descartadas": 838,
-   "neta": 635.95,
-   "dias": 8.55,
-   "semana": 520.89
+   "neta": 642.62,
+   "dias": 8.58,
+   "semana": 524.22
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 147.5,
-   "episodios": 7929,
-   "sospechosas": 102,
-   "realistaNeta": 1496.62,
+   "horas": 148.3,
+   "episodios": 7952,
+   "sospechosas": 110,
+   "realistaNeta": 1503.29,
    "capital": {
-    "500": 170.46,
-    "1000": 258.36,
-    "2000": 463.44
+    "500": 177.13,
+    "1000": 265.03,
+    "2000": 470.11
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 163,
+  "n": 171,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10976,
-  "n": 2931,
-  "gan": 8904.05,
-  "nNeta": 1087,
-  "neta": 1752.78
+  "conDato": 10991,
+  "n": 2937,
+  "gan": 8930.11,
+  "nNeta": 1088,
+  "neta": 1759.45
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3265
+   "n": 3269
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4458
+   "n": 4465
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2300
+   "n": 2305
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 687
+   "n": 690
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 208
+   "n": 209
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 207
+   "n": 210
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795687200000,
-   "n": 2
-  },
   {
    "h": 1795690800000,
    "n": 29
@@ -647,127 +643,131 @@
   },
   {
    "h": 1795946400000,
-   "n": 5
+   "n": 16
+  },
+  {
+   "h": 1795950000000,
+   "n": 12
   }
  ],
  "recientes": [
   {
-   "inicio": 1795946803489,
-   "titulo": "ADO Den Haag vs. FC Utrecht",
-   "dur": 1526.332,
-   "gan": 1.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945324091,
+   "inicio": 1795948348081,
    "titulo": "FC Luzern vs. FC Lugano",
-   "dur": 3005.73,
+   "dur": 2998.407,
    "gan": 4.93,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795945300104,
+   "inicio": 1795948094296,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3029.717,
+   "dur": 3252.192,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795947726091,
-   "titulo": "Arema FC vs. Persebaya Surabaya",
-   "dur": 0.078,
-   "gan": 0.77,
-   "neta": 0.51,
+   "inicio": 1795950992279,
+   "titulo": "OFI Crete vs. APO Levadiakos FC",
+   "dur": 0.311,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795950990295,
+   "titulo": "OFI Crete vs. APO Levadiakos FC",
+   "dur": 1.871,
+   "gan": 8.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795950935156,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 2.757,
+   "gan": 7.38,
+   "neta": 6.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795950935101,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.037,
+   "gan": 7.48,
+   "neta": 6.81,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795950934479,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.61,
+   "gan": 24.59,
+   "neta": 23.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795950919461,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 5.396,
+   "gan": 5.26,
+   "neta": 4.47,
    "lado": "si"
   },
   {
-   "inicio": 1795947725854,
-   "titulo": "Arema FC vs. Persebaya Surabaya",
-   "dur": 0.163,
-   "gan": 0.63,
-   "neta": 0.43,
+   "inicio": 1795950919335,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.104,
+   "gan": 5.38,
+   "neta": 4.58,
    "lado": "si"
   },
   {
-   "inicio": 1795947715953,
-   "titulo": "Arema FC vs. Persebaya Surabaya",
-   "dur": 2.498,
-   "gan": 0.6,
-   "neta": 0.3,
+   "inicio": 1795950919221,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.095,
+   "gan": 7.25,
+   "neta": 5.88,
    "lado": "si"
   },
   {
-   "inicio": 1795946715911,
-   "titulo": "FK Termez Surkhon vs. Lokomotiv Tashkent",
-   "dur": 0.42,
-   "gan": 0.62,
-   "neta": 0.03,
+   "inicio": 1795950909393,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 6.191,
+   "gan": 9.2,
+   "neta": 7.45,
    "lado": "si"
   },
   {
-   "inicio": 1795945275223,
+   "inicio": 1795950909300,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.053,
+   "gan": 9.69,
+   "neta": 7.94,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795950902781,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 5.97,
+   "gan": 4.82,
+   "neta": 4.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795950901673,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 0.589,
+   "gan": 47.46,
+   "neta": 45.97,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795948320950,
    "titulo": "ADO Den Haag vs. FC Utrecht",
-   "dur": 782.367,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945858513,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 0.02,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945857489,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 0.018,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945855310,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 0.019,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945844554,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 5.913,
-   "gan": 5.42,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795945796640,
-   "titulo": "Spain General Election: BNG # of seats?",
-   "dur": 23.428,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795942130029,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3184.575,
-   "gan": 2.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795942314553,
-   "titulo": "ADO Den Haag vs. FC Utrecht",
-   "dur": 3000.051,
-   "gan": 0.52,
+   "dur": 1574.994,
+   "gan": 2.45,
    "neta": 0,
    "lado": "no"
   }
