@@ -1,84 +1,84 @@
 {
- "actualizado": 1795975484450,
+ "actualizado": 1795978499155,
  "inicio": 1795217982562,
  "ejecucion": {
-  "inicio": 1795972484178,
-  "fin": 1795975484450,
-  "mensajes": 14429337,
+  "inicio": 1795975498778,
+  "fin": 1795978499155,
+  "mensajes": 12659201,
   "reconexiones": 0,
-  "eventos": 594,
+  "eventos": 596,
   "errores": [],
-  "nuevos": 103,
-  "nuevosRentables": 4,
-  "nuevosNeta": 3.82
+  "nuevos": 201,
+  "nuevosRentables": 14,
+  "nuevosNeta": 102
  },
- "total": 11738,
- "falsos": 5647,
+ "total": 11931,
+ "falsos": 5698,
  "largos": {
-  "episodios": 15051,
-  "eventos": 126,
+  "episodios": 14809,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
   "episodios": 120,
   "eventos": 34
  },
- "mediana": 0.322,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
-   "n": 5054,
-   "gan": 16942.07,
-   "nNeta": 1918,
-   "neta": 4592.64
+   "n": 5117,
+   "gan": 17508.84,
+   "nNeta": 1942,
+   "neta": 4729.91
   },
   {
    "s": 2,
-   "n": 2384,
-   "gan": 8774.43,
-   "nNeta": 862,
-   "neta": 2162.53
+   "n": 2406,
+   "gan": 9098.78,
+   "nNeta": 869,
+   "neta": 2210.27
   },
   {
    "s": 5,
-   "n": 1180,
-   "gan": 4504.33,
-   "nNeta": 292,
-   "neta": 461.88
+   "n": 1192,
+   "gan": 4711.65,
+   "nNeta": 293,
+   "neta": 462.57
   },
   {
    "s": 30,
-   "n": 448,
-   "gan": 2071.63,
+   "n": 455,
+   "gan": 2263.93,
    "nNeta": 80,
    "neta": 93.23
   }
  ],
- "rentables": 3911,
+ "rentables": 3974,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 167,
-   "descartadas": 863,
-   "neta": 238.55,
-   "dias": 8.76,
-   "semana": 190.68
+   "ops": 169,
+   "descartadas": 869,
+   "neta": 240.88,
+   "dias": 8.78,
+   "semana": 191.94
   },
   {
    "capital": 1000,
-   "ops": 191,
-   "descartadas": 863,
-   "neta": 371.6,
-   "dias": 8.76,
-   "semana": 297.04
+   "ops": 194,
+   "descartadas": 869,
+   "neta": 378.4,
+   "dias": 8.78,
+   "semana": 301.52
   },
   {
    "capital": 2000,
-   "ops": 219,
-   "descartadas": 863,
-   "neta": 653.35,
-   "dias": 8.76,
-   "semana": 522.25
+   "ops": 222,
+   "descartadas": 869,
+   "neta": 687.22,
+   "dias": 8.78,
+   "semana": 547.6
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 155,
-   "episodios": 8623,
-   "sospechosas": 123,
-   "realistaNeta": 1810.71,
+   "horas": 155.8,
+   "episodios": 8825,
+   "sospechosas": 126,
+   "realistaNeta": 1912.71,
    "capital": {
-    "500": 181.88,
-    "1000": 279.28,
-    "2000": 505.6
+    "500": 185.02,
+    "1000": 286.89,
+    "2000": 540.28
    },
    "cumple": true
   }
@@ -144,8 +144,18 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 184,
+  "n": 187,
   "top": [
+   {
+    "inicio": 1795976807121,
+    "titulo": "Arsenal FC vs. Manchester City FC",
+    "lado": "si",
+    "dur": 0.454,
+    "gan": 250.77,
+    "neta": 224.08,
+    "costo": 959.48,
+    "ret": 26.1
+   },
    {
     "inicio": 1795967296849,
     "titulo": "US Sassuolo Calcio vs. SSC Napoli",
@@ -235,57 +245,47 @@
     "neta": 59.23,
     "costo": 290.49,
     "ret": 22
-   },
-   {
-    "inicio": 1795883610359,
-    "titulo": "Altrincham FC vs. Worthing FC",
-    "lado": "si",
-    "dur": 1.989,
-    "gan": 63.9,
-    "neta": 53.71,
-    "costo": 287.1,
-    "ret": 22.3
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11554,
-  "n": 3093,
-  "gan": 9910.46,
-  "nNeta": 1134,
-  "neta": 2041.46
+  "conDato": 11744,
+  "n": 3125,
+  "gan": 10356.18,
+  "nNeta": 1146,
+  "neta": 2142.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3372
+   "n": 3447
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4709
+   "n": 4785
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2463
+   "n": 2493
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 732
+   "n": 737
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 213
+   "n": 215
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 235
+   "n": 240
   }
  ],
  "porEvento": [
@@ -309,6 +309,13 @@
    "gan": 1632.66,
    "neta": 139.51,
    "mediana": 0.26
+  },
+  {
+   "titulo": "Arsenal FC vs. Manchester City FC",
+   "n": 196,
+   "gan": 810.45,
+   "neta": 371.86,
+   "mediana": 0.182
   },
   {
    "titulo": "Málaga CF vs. Athletic Club",
@@ -351,13 +358,6 @@
    "gan": 139.3,
    "neta": 21.49,
    "mediana": 0.341
-  },
-  {
-   "titulo": "Spain General Election: BNG # of seats?",
-   "n": 124,
-   "gan": 122.78,
-   "neta": 0.06,
-   "mediana": 0.574
   }
  ],
  "porHora": [
@@ -647,129 +647,129 @@
   },
   {
    "h": 1795975200000,
-   "n": 2
+   "n": 204
   }
  ],
  "recientes": [
   {
-   "inicio": 1795975291912,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 192.269,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795974770544,
-   "titulo": "FK Karpaty Lviv vs. FK Polissia",
-   "dur": 713.637,
-   "gan": 1.6,
-   "neta": 1.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795972307792,
+   "inicio": 1795975203302,
    "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 3176.389,
+   "dur": 3295.478,
    "gan": 2.46,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795975464727,
-   "titulo": "RC Celta de Vigo vs. Villarreal CF",
-   "dur": 0.331,
-   "gan": 2.25,
+   "inicio": 1795977906428,
+   "titulo": "Coritiba FBC vs. CR Flamengo",
+   "dur": 547.244,
+   "gan": 10.95,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795972317593,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2960.529,
-   "gan": 2.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795975120270,
-   "titulo": "UC Sampdoria vs. US Cremonese",
-   "dur": 0.374,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795975082644,
-   "titulo": "UC Sampdoria vs. US Cremonese",
-   "dur": 0.487,
-   "gan": 3.99,
-   "neta": 3.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795975061058,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 9.818,
-   "gan": 1.03,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795974927574,
-   "titulo": "Cádiz CF vs. Córdoba CF",
-   "dur": 4.242,
-   "gan": 1.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795974925819,
-   "titulo": "Cádiz CF vs. Córdoba CF",
-   "dur": 1.474,
-   "gan": 1.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795974747602,
+   "inicio": 1795978444599,
    "titulo": "Standard Liege vs. Club Brugge",
-   "dur": 4.204,
-   "gan": 1.54,
+   "dur": 0.871,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795978404023,
+   "titulo": "Union Saint-Gilloise vs. KAA Gent",
+   "dur": 1.095,
+   "gan": 5.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795978365414,
+   "titulo": "Spain General Election: Vox # of seats?",
+   "dur": 0.822,
+   "gan": 2.34,
+   "neta": 1.96,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795977825589,
+   "titulo": "EC Vitória vs. Santos FC",
+   "dur": 418.231,
+   "gan": 12.4,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795974747856,
-   "titulo": "FC Salzburg vs. LASK Linz",
-   "dur": 0.598,
-   "gan": 0.75,
-   "neta": 0.66,
+   "inicio": 1795977907711,
+   "titulo": "Elon Musk # tweets November 28 - November 30, 2026?",
+   "dur": 0.069,
+   "gan": 1.5,
+   "neta": 0.88,
    "lado": "si"
   },
   {
-   "inicio": 1795974552439,
-   "titulo": "Toulouse FC vs. Stade Rennais FC 1901",
-   "dur": 1.798,
-   "gan": 1.26,
-   "neta": 0.47,
+   "inicio": 1795977877424,
+   "titulo": "Spain General Election: Vox % of vote?",
+   "dur": 0.602,
+   "gan": 1.66,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795974543221,
-   "titulo": "Sindarov vs. Gukesh: Game 5",
-   "dur": 1.051,
-   "gan": 0.66,
-   "neta": 0.53,
+   "inicio": 1795977871485,
+   "titulo": "RC Celta de Vigo vs. Villarreal CF",
+   "dur": 0.128,
+   "gan": 1.98,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795974541613,
-   "titulo": "Sindarov vs. Gukesh: Game 5",
-   "dur": 1.456,
-   "gan": 0.64,
-   "neta": 0.51,
+   "inicio": 1795977870651,
+   "titulo": "RC Celta de Vigo vs. Villarreal CF",
+   "dur": 0.509,
+   "gan": 1.24,
+   "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1795977741866,
+   "titulo": "Spain General Election: PSOE % of vote?",
+   "dur": 1.338,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795977626339,
+   "titulo": "EC Vitória vs. Santos FC",
+   "dur": 94.488,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795977687384,
+   "titulo": "SS Arezzo vs. Pisa SC",
+   "dur": 0.808,
+   "gan": 2.05,
+   "neta": 1.26,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795977276965,
+   "titulo": "Spain General Election: PSOE % of vote?",
+   "dur": 0.021,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795977276921,
+   "titulo": "Spain General Election: PSOE % of vote?",
+   "dur": 0.016,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
