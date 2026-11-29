@@ -1,21 +1,21 @@
 {
- "actualizado": 1795936267422,
- "inicio": 1795191074270,
+ "actualizado": 1795939284595,
+ "inicio": 1795194149377,
  "ejecucion": {
-  "inicio": 1795933267028,
-  "fin": 1795936267422,
-  "mensajes": 13617860,
-  "reconexiones": 1,
-  "eventos": 632,
+  "inicio": 1795936284197,
+  "fin": 1795939284595,
+  "mensajes": 12083117,
+  "reconexiones": 0,
+  "eventos": 630,
   "errores": [],
-  "nuevos": 149,
-  "nuevosRentables": 94,
-  "nuevosNeta": 45.14
+  "nuevos": 269,
+  "nuevosRentables": 188,
+  "nuevosNeta": 89.96
  },
- "total": 11056,
- "falsos": 5586,
+ "total": 11218,
+ "falsos": 5563,
  "largos": {
-  "episodios": 15735,
+  "episodios": 15604,
   "eventos": 128,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.294,
+ "mediana": 0.308,
  "captura": [
   {
    "s": 0.5,
-   "n": 4577,
-   "gan": 15178.34,
-   "nNeta": 1555,
-   "neta": 3863.49
+   "n": 4741,
+   "gan": 15312.06,
+   "nNeta": 1733,
+   "neta": 3949.79
   },
   {
    "s": 2,
-   "n": 2079,
-   "gan": 7495.76,
-   "nNeta": 628,
-   "neta": 1579.48
+   "n": 2210,
+   "gan": 7635.9,
+   "nNeta": 761,
+   "neta": 1663.41
   },
   {
    "s": 5,
-   "n": 1099,
-   "gan": 4056.62,
-   "nNeta": 265,
-   "neta": 418.97
+   "n": 1107,
+   "gan": 4097.12,
+   "nNeta": 270,
+   "neta": 423.05
   },
   {
    "s": 30,
-   "n": 402,
-   "gan": 1853.52,
+   "n": 406,
+   "gan": 1875.51,
    "nNeta": 76,
    "neta": 84.1
   }
  ],
- "rentables": 3362,
+ "rentables": 3604,
  "porCapital": [
   {
    "capital": 500,
    "ops": 164,
-   "descartadas": 562,
+   "descartadas": 746,
    "neta": 243.55,
    "dias": 8.57,
-   "semana": 198.91
+   "semana": 198.98
   },
   {
    "capital": 1000,
    "ops": 187,
-   "descartadas": 562,
+   "descartadas": 746,
    "neta": 380.24,
    "dias": 8.57,
-   "semana": 310.55
+   "semana": 310.66
   },
   {
    "capital": 2000,
    "ops": 208,
-   "descartadas": 562,
+   "descartadas": 746,
    "neta": 640.75,
    "dias": 8.57,
-   "semana": 523.31
+   "semana": 523.5
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 144.2,
-   "episodios": 7493,
+   "horas": 145,
+   "episodios": 7763,
    "sospechosas": 102,
-   "realistaNeta": 1361.64,
+   "realistaNeta": 1451.6,
    "capital": {
     "500": 170.16,
     "1000": 258.06,
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 166,
+  "n": 165,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10890,
-  "n": 2702,
-  "gan": 8675.23,
-  "nNeta": 816,
-  "neta": 1624.88
+  "conDato": 11053,
+  "n": 2883,
+  "gan": 8825.44,
+  "nNeta": 1000,
+  "neta": 1712.99
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3342
+   "n": 3306
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4467
+   "n": 4513
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2133
+   "n": 2277
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 697
+   "n": 701
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 208
+   "n": 209
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 194
+   "n": 197
   }
  ],
  "porEvento": [
@@ -295,6 +295,13 @@
    "gan": 863.38,
    "neta": 0.86,
    "mediana": 0.089
+  },
+  {
+   "titulo": "3rd largest private company end of November?",
+   "n": 378,
+   "gan": 247.1,
+   "neta": 167.28,
+   "mediana": 2.095
   },
   {
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
@@ -346,13 +353,6 @@
    "mediana": 0.341
   },
   {
-   "titulo": "3rd largest private company end of November?",
-   "n": 122,
-   "gan": 80.25,
-   "neta": 54,
-   "mediana": 2.035
-  },
-  {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
    "n": 117,
    "gan": 612.27,
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795672800000,
-   "n": 4
-  },
   {
    "h": 1795676400000,
    "n": 1
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795935600000,
-   "n": 44
+   "n": 308
+  },
+  {
+   "h": 1795939200000,
+   "n": 6
   }
  ],
  "recientes": [
   {
-   "inicio": 1795933326665,
+   "inicio": 1795939171427,
+   "titulo": "FC Südtirol vs. Mantova 1911",
+   "dur": 112.774,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795937267461,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2940.366,
+   "dur": 2016.74,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795936206216,
+   "inicio": 1795937049258,
+   "titulo": "FC Luzern vs. FC Lugano",
+   "dur": 2234.943,
+   "gan": 15.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795939245369,
    "titulo": "3rd largest private company end of November?",
-   "dur": 2.514,
+   "dur": 0.066,
+   "gan": 0.55,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795939222008,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 1.602,
+   "gan": 0.72,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795939220564,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 0.413,
+   "gan": 0.55,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795939220226,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 0.017,
    "gan": 0.5,
-   "neta": 0.33,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1795936111812,
+   "inicio": 1795939203035,
    "titulo": "3rd largest private company end of November?",
-   "dur": 0.603,
-   "gan": 0.51,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936110228,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 1.524,
-   "gan": 0.57,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936109865,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.326,
-   "gan": 0.6,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936109395,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.403,
+   "dur": 3.036,
    "gan": 0.61,
-   "neta": 0.35,
+   "neta": 0.43,
    "lado": "si"
   },
   {
-   "inicio": 1795936107339,
+   "inicio": 1795939200590,
    "titulo": "3rd largest private company end of November?",
-   "dur": 1.608,
-   "gan": 0.53,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936106926,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 0.119,
-   "gan": 0.51,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936088122,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.204,
-   "gan": 0.82,
-   "neta": 0.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936084996,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 3.046,
-   "gan": 0.69,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795936081906,
-   "titulo": "3rd largest private company end of November?",
-   "dur": 2.548,
-   "gan": 0.6,
+   "dur": 2.389,
+   "gan": 0.64,
    "neta": 0.38,
    "lado": "si"
   },
   {
-   "inicio": 1795936081419,
+   "inicio": 1795939181428,
    "titulo": "3rd largest private company end of November?",
-   "dur": 0.068,
-   "gan": 0.55,
-   "neta": 0.36,
+   "dur": 3.041,
+   "gan": 0.93,
+   "neta": 0.76,
    "lado": "si"
   },
   {
-   "inicio": 1795936081032,
+   "inicio": 1795939176687,
    "titulo": "3rd largest private company end of November?",
-   "dur": 0.347,
-   "gan": 0.57,
-   "neta": 0.3,
+   "dur": 3.05,
+   "gan": 0.77,
+   "neta": 0.58,
    "lado": "si"
   },
   {
-   "inicio": 1795936008934,
+   "inicio": 1795939173613,
    "titulo": "3rd largest private company end of November?",
-   "dur": 3.056,
-   "gan": 1.04,
-   "neta": 0.85,
+   "dur": 3.035,
+   "gan": 0.6,
+   "neta": 0.41,
    "lado": "si"
   },
   {
-   "inicio": 1795936005796,
+   "inicio": 1795939172477,
    "titulo": "3rd largest private company end of November?",
-   "dur": 3.119,
-   "gan": 0.82,
-   "neta": 0.64,
+   "dur": 1.101,
+   "gan": 0.67,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795939170534,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 1.775,
+   "gan": 0.64,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795939167979,
+   "titulo": "3rd largest private company end of November?",
+   "dur": 2.503,
+   "gan": 0.66,
+   "neta": 0.41,
    "lado": "si"
   }
  ]
