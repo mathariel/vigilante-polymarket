@@ -1,21 +1,21 @@
 {
- "actualizado": 1795912134047,
+ "actualizado": 1795915156140,
  "inicio": 1795154867037,
  "ejecucion": {
-  "inicio": 1795909133663,
-  "fin": 1795912134047,
-  "mensajes": 9247132,
+  "inicio": 1795912155874,
+  "fin": 1795915156140,
+  "mensajes": 9684341,
   "reconexiones": 0,
-  "eventos": 604,
+  "eventos": 608,
   "errores": [],
-  "nuevos": 27,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 93,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.02
  },
- "total": 10664,
- "falsos": 5504,
+ "total": 10748,
+ "falsos": 5529,
  "largos": {
-  "episodios": 16165,
+  "episodios": 16061,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.289,
+ "mediana": 0.29,
  "captura": [
   {
    "s": 0.5,
-   "n": 4382,
-   "gan": 15194.36,
+   "n": 4423,
+   "gan": 15463.89,
    "nNeta": 1458,
-   "neta": 4027.83
+   "neta": 4076.44
   },
   {
    "s": 2,
-   "n": 1968,
-   "gan": 7040.45,
-   "nNeta": 565,
-   "neta": 1321.25
+   "n": 1985,
+   "gan": 7074.58,
+   "nNeta": 562,
+   "neta": 1320.48
   },
   {
    "s": 5,
-   "n": 1062,
-   "gan": 3923.18,
-   "nNeta": 259,
-   "neta": 409.44
+   "n": 1074,
+   "gan": 3948.44,
+   "nNeta": 258,
+   "neta": 408.9
   },
   {
    "s": 30,
-   "n": 373,
-   "gan": 1760.8,
-   "nNeta": 73,
-   "neta": 81.55
+   "n": 377,
+   "gan": 1772.74,
+   "nNeta": 72,
+   "neta": 81.25
   }
  ],
- "rentables": 3204,
+ "rentables": 3216,
  "porCapital": [
   {
    "capital": 500,
    "ops": 163,
-   "descartadas": 471,
+   "descartadas": 466,
    "neta": 242.94,
-   "dias": 8.75,
-   "semana": 194.39
+   "dias": 8.76,
+   "semana": 194.04
   },
   {
    "capital": 1000,
    "ops": 186,
-   "descartadas": 471,
+   "descartadas": 466,
    "neta": 384.52,
-   "dias": 8.75,
-   "semana": 307.66
+   "dias": 8.76,
+   "semana": 307.12
   },
   {
    "capital": 2000,
    "ops": 207,
-   "descartadas": 471,
+   "descartadas": 466,
    "neta": 654.79,
-   "dias": 8.75,
-   "semana": 523.92
+   "dias": 8.76,
+   "semana": 522.99
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 137.5,
-   "episodios": 6909,
-   "sospechosas": 94,
-   "realistaNeta": 1112.04,
+   "horas": 138.3,
+   "episodios": 7003,
+   "sospechosas": 96,
+   "realistaNeta": 1112.06,
    "capital": {
     "500": 139.9,
     "1000": 207.53,
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 166,
+  "n": 168,
   "top": [
    {
     "inicio": 1795574360666,
@@ -227,6 +227,16 @@
     "ret": 22.3
    },
    {
+    "inicio": 1795914704422,
+    "titulo": "CSD Colo-Colo vs. CD La Serena",
+    "lado": "no",
+    "dur": 0.268,
+    "gan": 60.89,
+    "neta": 54.37,
+    "costo": 553.11,
+    "ret": 11
+   },
+   {
     "inicio": 1795774157967,
     "titulo": "Jong FC Utrecht vs. Almere City FC",
     "lado": "no",
@@ -235,57 +245,47 @@
     "neta": 48.84,
     "costo": 399.46,
     "ret": 13.7
-   },
-   {
-    "inicio": 1795273848619,
-    "titulo": "1. FC Union Berlin vs. RB Leipzig - Halftime Result",
-    "lado": "si",
-    "dur": 0.098,
-    "gan": 50.19,
-    "neta": 43.65,
-    "costo": 222.81,
-    "ret": 22.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10498,
-  "n": 2556,
-  "gan": 8513.86,
-  "nNeta": 724,
-  "neta": 1561.46
+  "conDato": 10580,
+  "n": 2576,
+  "gan": 8553.83,
+  "nNeta": 719,
+  "neta": 1560.14
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3255
+   "n": 3269
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4316
+   "n": 4359
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2016
+   "n": 2031
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 689
+   "n": 697
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 200
+   "n": 201
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 173
+   "n": 176
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795647600000,
-   "n": 7
-  },
   {
    "h": 1795651200000,
    "n": 41
@@ -647,127 +643,131 @@
   },
   {
    "h": 1795910400000,
-   "n": 17
+   "n": 44
+  },
+  {
+   "h": 1795914000000,
+   "n": 67
   }
  ],
  "recientes": [
   {
-   "inicio": 1795911879006,
+   "inicio": 1795913952264,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 254.661,
+   "dur": 1203.612,
    "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795911524074,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 354.927,
-   "gan": 2.84,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911723398,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 0.76,
-   "gan": 0.53,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911639330,
-   "titulo": "CA Nacional Potosí vs. CD Oriente Petrolero",
-   "dur": 71.378,
-   "gan": 0.91,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911301421,
-   "titulo": "Spain General Election: Turnout",
-   "dur": 377.744,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795911674635,
-   "titulo": "Highest temperature in London on November 29?",
-   "dur": 0.265,
-   "gan": 0.53,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795911648752,
-   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
-   "dur": 0.051,
-   "gan": 1.2,
-   "neta": 0.54,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911533162,
+   "inicio": 1795915062601,
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "dur": 1.774,
-   "gan": 30.4,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911527326,
-   "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "dur": 1.631,
-   "gan": 17.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911526928,
-   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
-   "dur": 0.032,
+   "dur": 12.475,
    "gan": 1.44,
-   "neta": 0.78,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795909102736,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2421.331,
-   "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795911375380,
-   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
-   "dur": 0.071,
-   "gan": 1.43,
-   "neta": 0.77,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795911365759,
-   "titulo": "CSD Colo-Colo vs. CD La Serena",
-   "dur": 0.05,
-   "gan": 0.7,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795911010616,
-   "titulo": "Botafogo FR vs. EC Bahia",
-   "dur": 0.363,
-   "gan": 1.06,
+   "inicio": 1795915072037,
+   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
+   "dur": 0.034,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795910938947,
-   "titulo": "Botafogo FR vs. EC Bahia",
-   "dur": 1.067,
-   "gan": 0.55,
+   "inicio": 1795915052270,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.119,
+   "gan": 1.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795915041572,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.173,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795915025616,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.895,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795915024622,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.389,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795915020025,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 3.586,
+   "gan": 1.28,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914990236,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 29.146,
+   "gan": 2.18,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914968497,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.671,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914953755,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 8.199,
+   "gan": 1.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914947597,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 3.959,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914945531,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 1.886,
+   "gan": 1.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914927090,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 8.499,
+   "gan": 1.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795914925778,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.159,
+   "gan": 1.78,
    "neta": 0,
    "lado": "no"
   }
