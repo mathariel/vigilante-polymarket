@@ -1,84 +1,84 @@
 {
- "actualizado": 1795969444371,
+ "actualizado": 1795972462854,
  "inicio": 1795215282530,
  "ejecucion": {
-  "inicio": 1795966444082,
-  "fin": 1795969444372,
-  "mensajes": 15041172,
-  "reconexiones": 2,
-  "eventos": 663,
+  "inicio": 1795969462454,
+  "fin": 1795972462854,
+  "mensajes": 14570488,
+  "reconexiones": 0,
+  "eventos": 638,
   "errores": [],
-  "nuevos": 124,
-  "nuevosRentables": 7,
-  "nuevosNeta": 13.33
+  "nuevos": 74,
+  "nuevosRentables": 8,
+  "nuevosNeta": 7.05
  },
- "total": 11558,
- "falsos": 5611,
+ "total": 11634,
+ "falsos": 5625,
  "largos": {
-  "episodios": 15269,
-  "eventos": 127,
+  "episodios": 15175,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 110,
+  "episodios": 118,
   "eventos": 34
  },
- "mediana": 0.322,
+ "mediana": 0.324,
  "captura": [
   {
    "s": 0.5,
-   "n": 4976,
-   "gan": 16685.79,
-   "nNeta": 1892,
-   "neta": 4563.08
+   "n": 5024,
+   "gan": 16854.13,
+   "nNeta": 1906,
+   "neta": 4574.84
   },
   {
    "s": 2,
-   "n": 2354,
-   "gan": 8651.32,
-   "nNeta": 854,
-   "neta": 2159.19
+   "n": 2374,
+   "gan": 8735.76,
+   "nNeta": 859,
+   "neta": 2160.44
   },
   {
    "s": 5,
-   "n": 1163,
-   "gan": 4409.34,
-   "nNeta": 288,
-   "neta": 459.88
+   "n": 1175,
+   "gan": 4471.48,
+   "nNeta": 290,
+   "neta": 460.29
   },
   {
    "s": 30,
-   "n": 441,
-   "gan": 2011.9,
+   "n": 445,
+   "gan": 2062.64,
    "nNeta": 79,
    "neta": 91.7
   }
  ],
- "rentables": 3860,
+ "rentables": 3887,
  "porCapital": [
   {
    "capital": 500,
    "ops": 166,
-   "descartadas": 852,
+   "descartadas": 860,
    "neta": 238.23,
-   "dias": 8.69,
-   "semana": 191.92
+   "dias": 8.72,
+   "semana": 191.15
   },
   {
    "capital": 1000,
    "ops": 190,
-   "descartadas": 852,
+   "descartadas": 860,
    "neta": 368.81,
-   "dias": 8.69,
-   "semana": 297.12
+   "dias": 8.72,
+   "semana": 295.93
   },
   {
    "capital": 2000,
    "ops": 218,
-   "descartadas": 852,
+   "descartadas": 860,
    "neta": 650.56,
-   "dias": 8.69,
-   "semana": 524.1
+   "dias": 8.72,
+   "semana": 522
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 153.3,
-   "episodios": 8442,
+   "horas": 154.2,
+   "episodios": 8518,
    "sospechosas": 120,
-   "realistaNeta": 1799.84,
+   "realistaNeta": 1806.89,
    "capital": {
     "500": 181.56,
     "1000": 276.49,
@@ -250,32 +250,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11377,
-  "n": 3054,
-  "gan": 9758.11,
-  "nNeta": 1122,
-  "neta": 2030.59
+  "conDato": 11453,
+  "n": 3081,
+  "gan": 9864.76,
+  "nNeta": 1130,
+  "neta": 2037.64
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3319
+   "n": 3331
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4639
+   "n": 4667
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2423
+   "n": 2447
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 722
+   "n": 730
   },
   {
    "et": "30 s–5 min",
@@ -285,7 +285,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 228
+   "n": 232
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795708800000,
-   "n": 3
-  },
   {
    "h": 1795712400000,
    "n": 53
@@ -647,127 +643,131 @@
   },
   {
    "h": 1795968000000,
-   "n": 23
+   "n": 83
+  },
+  {
+   "h": 1795971600000,
+   "n": 16
   }
  ],
  "recientes": [
   {
-   "inicio": 1795968977318,
-   "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 466.766,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795968911372,
-   "titulo": "FK Lokomotiv Moskva vs. FK Dinamo Makhachkala",
-   "dur": 532.712,
-   "gan": 0.86,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795966405275,
+   "inicio": 1795970242156,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 3038.809,
+   "dur": 2220.303,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795969415705,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 1.187,
-   "gan": 0.73,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795969377779,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.316,
-   "gan": 5.57,
-   "neta": 0.67,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795969376568,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.258,
-   "gan": 0.82,
+   "inicio": 1795969453533,
+   "titulo": "Santos FC vs. Botafogo FR",
+   "dur": 3008.926,
+   "gan": 2.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795969376255,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.082,
-   "gan": 0.92,
+   "inicio": 1795972309612,
+   "titulo": "TSG 1899 Hoffenheim vs. FC Augsburg",
+   "dur": 1.244,
+   "gan": 1.08,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795969372134,
-   "titulo": "UC Sampdoria vs. US Cremonese",
-   "dur": 0.09,
-   "gan": 0.85,
-   "neta": 0.55,
    "lado": "no"
   },
   {
-   "inicio": 1795969181009,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.138,
-   "gan": 0.65,
+   "inicio": 1795972288410,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 1.122,
+   "gan": 2.27,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795969180873,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.036,
-   "gan": 0.88,
+   "inicio": 1795972214359,
+   "titulo": "SV Wehen Wiesbaden vs. SV Meppen 1912",
+   "dur": 0.558,
+   "gan": 2.11,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795969180741,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.129,
-   "gan": 0.82,
+   "inicio": 1795972210694,
+   "titulo": "Arsenal FC vs. Manchester City FC",
+   "dur": 0.739,
+   "gan": 3.05,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1795969180552,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.127,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795969179356,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.857,
+   "inicio": 1795972197066,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.627,
    "gan": 0.75,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1795969179289,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.06,
-   "gan": 0.5,
+   "inicio": 1795972151381,
+   "titulo": "Ankara Keciorengucu vs. Kayserispor",
+   "dur": 16.034,
+   "gan": 0.7,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795968953109,
-   "titulo": "SC Freiburg vs. RB Leipzig",
-   "dur": 0.082,
-   "gan": 0.91,
+   "inicio": 1795972108274,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.239,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795972106411,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 1.806,
+   "gan": 2.91,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795972053572,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.084,
+   "gan": 0.62,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795972053165,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.065,
+   "gan": 0.51,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795972053069,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.089,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795972051467,
+   "titulo": "AS Roma vs. AC Monza",
+   "dur": 0.134,
+   "gan": 0.62,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795971880036,
+   "titulo": "Arsenal FC vs. Manchester City FC",
+   "dur": 6.976,
+   "gan": 0.95,
    "neta": 0,
    "lado": "no"
   }
