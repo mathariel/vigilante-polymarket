@@ -1,84 +1,84 @@
 {
- "actualizado": 1795924209622,
- "inicio": 1795167017743,
+ "actualizado": 1795927226499,
+ "inicio": 1795170027342,
  "ejecucion": {
-  "inicio": 1795921209253,
-  "fin": 1795924209622,
-  "mensajes": 9879948,
-  "reconexiones": 1,
-  "eventos": 615,
+  "inicio": 1795924226211,
+  "fin": 1795927226499,
+  "mensajes": 10892210,
+  "reconexiones": 0,
+  "eventos": 621,
   "errores": [],
-  "nuevos": 18,
+  "nuevos": 40,
   "nuevosRentables": 1,
-  "nuevosNeta": 1.02
+  "nuevosNeta": 2
  },
- "total": 10892,
- "falsos": 5577,
+ "total": 10860,
+ "falsos": 5564,
  "largos": {
-  "episodios": 15885,
-  "eventos": 134,
+  "episodios": 15937,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.289,
+ "mediana": 0.287,
  "captura": [
   {
    "s": 0.5,
-   "n": 4473,
-   "gan": 15393.02,
-   "nNeta": 1466,
-   "neta": 3979.5
+   "n": 4452,
+   "gan": 15054.4,
+   "nNeta": 1453,
+   "neta": 3791.37
   },
   {
    "s": 2,
-   "n": 2010,
-   "gan": 7399.05,
-   "nNeta": 568,
-   "neta": 1515.07
+   "n": 2007,
+   "gan": 7392.16,
+   "nNeta": 565,
+   "neta": 1511.07
   },
   {
    "s": 5,
    "n": 1086,
-   "gan": 4021.06,
-   "nNeta": 259,
-   "neta": 418.95
+   "gan": 4038.56,
+   "nNeta": 258,
+   "neta": 415.25
   },
   {
    "s": 30,
    "n": 386,
-   "gan": 1800.84,
+   "gan": 1820.49,
    "nNeta": 71,
    "neta": 81.11
   }
  ],
- "rentables": 3245,
+ "rentables": 3219,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 165,
-   "descartadas": 470,
-   "neta": 260.06,
-   "dias": 8.73,
-   "semana": 208.56
+   "ops": 163,
+   "descartadas": 467,
+   "neta": 237.42,
+   "dias": 8.62,
+   "semana": 192.72
   },
   {
    "capital": 1000,
-   "ops": 188,
-   "descartadas": 470,
-   "neta": 421.91,
-   "dias": 8.73,
-   "semana": 338.36
+   "ops": 186,
+   "descartadas": 467,
+   "neta": 374.11,
+   "dias": 8.62,
+   "semana": 303.67
   },
   {
    "capital": 2000,
-   "ops": 209,
-   "descartadas": 470,
-   "neta": 732.73,
-   "dias": 8.73,
-   "semana": 587.62
+   "ops": 207,
+   "descartadas": 467,
+   "neta": 634.61,
+   "dias": 8.62,
+   "semana": 515.13
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 140.8,
-   "episodios": 7185,
+   "horas": 141.7,
+   "episodios": 7226,
    "sospechosas": 99,
-   "realistaNeta": 1267.45,
+   "realistaNeta": 1269.45,
    "capital": {
     "500": 157.14,
     "1000": 245.03,
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 170,
+  "n": 166,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,27 +250,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10722,
-  "n": 2603,
-  "gan": 8831.55,
-  "nNeta": 725,
-  "neta": 1712.94
+  "conDato": 10694,
+  "n": 2597,
+  "gan": 8551.62,
+  "nNeta": 720,
+  "neta": 1539.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3320
+   "n": 3305
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4410
+   "n": 4406
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2061
+   "n": 2047
   },
   {
    "et": "5–30 s",
@@ -280,12 +280,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 204
+   "n": 203
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 182
+   "n": 183
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795658400000,
-   "n": 16
-  },
   {
    "h": 1795662000000,
    "n": 26
@@ -647,127 +643,131 @@
   },
   {
    "h": 1795921200000,
-   "n": 18
+   "n": 19
+  },
+  {
+   "h": 1795924800000,
+   "n": 40
   }
  ],
  "recientes": [
   {
-   "inicio": 1795923069006,
+   "inicio": 1795927004346,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 1140.25,
+   "dur": 221.867,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795923990746,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.084,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795923984511,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.667,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795923982625,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.089,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795923978443,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 2.428,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795923915735,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.879,
-   "gan": 0.51,
+   "inicio": 1795926551737,
+   "titulo": "Spain General Election: PSOE % of vote?",
+   "dur": 674.476,
+   "gan": 1.37,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795923914522,
+   "inicio": 1795927132715,
    "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.16,
-   "gan": 1.55,
+   "dur": 1.096,
+   "gan": 1.6,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1795923911834,
+   "inicio": 1795927131015,
    "titulo": "CF América vs. CF Monterrey",
-   "dur": 2.378,
-   "gan": 1.5,
+   "dur": 0.135,
+   "gan": 0.66,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1795923904553,
+   "inicio": 1795927130878,
    "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.172,
+   "dur": 0.034,
+   "gan": 1.48,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795927128531,
+   "titulo": "CF América vs. CF Monterrey",
+   "dur": 0.385,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795927025877,
+   "titulo": "CF América vs. CF Monterrey",
+   "dur": 0.472,
    "gan": 0.56,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1795922549229,
+   "inicio": 1795926015798,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 519.777,
+   "dur": 988.491,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795922784985,
+   "inicio": 1795926471087,
    "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.023,
-   "gan": 0.55,
+   "dur": 0.664,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795926271462,
+   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
+   "dur": 12.524,
+   "gan": 1.26,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795922783861,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.71,
-   "gan": 0.6,
+   "inicio": 1795926251544,
+   "titulo": "Spain General Election: PSOE % of vote?",
+   "dur": 0.148,
+   "gan": 1.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795922783829,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.032,
-   "gan": 0.67,
+   "inicio": 1795926139277,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.154,
+   "gan": 1.21,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795921752740,
+   "inicio": 1795926131337,
+   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
+   "dur": 2.149,
+   "gan": 1.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795925232181,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 796.481,
-   "gan": 2.84,
+   "dur": 783.61,
+   "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795921330340,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 422.4,
-   "gan": 2.84,
+   "inicio": 1795925896858,
+   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
+   "dur": 0.84,
+   "gan": 1.26,
    "neta": 0,
    "lado": "no"
   }
