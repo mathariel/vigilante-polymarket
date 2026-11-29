@@ -1,21 +1,21 @@
 {
- "actualizado": 1795918175306,
- "inicio": 1795157939462,
+ "actualizado": 1795921191801,
+ "inicio": 1795164006554,
  "ejecucion": {
-  "inicio": 1795915175000,
-  "fin": 1795918175306,
-  "mensajes": 9621603,
+  "inicio": 1795918191501,
+  "fin": 1795921191801,
+  "mensajes": 8981072,
   "reconexiones": 0,
-  "eventos": 606,
+  "eventos": 617,
   "errores": [],
-  "nuevos": 95,
-  "nuevosRentables": 5,
-  "nuevosNeta": 10.67
+  "nuevos": 66,
+  "nuevosRentables": 3,
+  "nuevosNeta": 143.7
  },
- "total": 10835,
- "falsos": 5573,
+ "total": 10891,
+ "falsos": 5580,
  "largos": {
-  "episodios": 15935,
+  "episodios": 15877,
   "eventos": 134,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.288,
+ "mediana": 0.287,
  "captura": [
   {
    "s": 0.5,
-   "n": 4444,
-   "gan": 15590.13,
-   "nNeta": 1465,
-   "neta": 4135.47
+   "n": 4467,
+   "gan": 15375.38,
+   "nNeta": 1466,
+   "neta": 3979.2
   },
   {
    "s": 2,
-   "n": 1995,
-   "gan": 7175.13,
-   "nNeta": 566,
-   "neta": 1373.52
+   "n": 2008,
+   "gan": 7387.16,
+   "nNeta": 567,
+   "neta": 1514.05
   },
   {
    "s": 5,
-   "n": 1077,
-   "gan": 3985.68,
-   "nNeta": 258,
-   "neta": 413.65
+   "n": 1085,
+   "gan": 4015.42,
+   "nNeta": 259,
+   "neta": 418.95
   },
   {
    "s": 30,
-   "n": 379,
-   "gan": 1781.14,
+   "n": 383,
+   "gan": 1792.81,
    "nNeta": 71,
    "neta": 81.11
   }
  ],
- "rentables": 3234,
+ "rentables": 3247,
  "porCapital": [
   {
    "capital": 500,
    "ops": 165,
-   "descartadas": 467,
-   "neta": 248.52,
+   "descartadas": 469,
+   "neta": 260.06,
    "dias": 8.73,
-   "semana": 199.3
+   "semana": 208.55
   },
   {
    "capital": 1000,
    "ops": 188,
-   "descartadas": 467,
-   "neta": 390.1,
+   "descartadas": 469,
+   "neta": 421.91,
    "dias": 8.73,
-   "semana": 312.83
+   "semana": 338.34
   },
   {
    "capital": 2000,
    "ops": 209,
-   "descartadas": 467,
-   "neta": 660.37,
+   "descartadas": 469,
+   "neta": 732.73,
    "dias": 8.73,
-   "semana": 529.58
+   "semana": 587.6
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 139.2,
-   "episodios": 7099,
-   "sospechosas": 98,
-   "realistaNeta": 1122.73,
+   "horas": 140,
+   "episodios": 7166,
+   "sospechosas": 99,
+   "realistaNeta": 1266.43,
    "capital": {
-    "500": 145.48,
-    "1000": 213.11,
-    "2000": 377.64
+    "500": 157.14,
+    "1000": 245.03,
+    "2000": 450.11
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 169,
+  "n": 170,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10666,
-  "n": 2583,
-  "gan": 8602.61,
-  "nNeta": 722,
-  "neta": 1570.53
+  "conDato": 10721,
+  "n": 2600,
+  "gan": 8818.26,
+  "nNeta": 724,
+  "neta": 1711.92
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3303
+   "n": 3326
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4399
+   "n": 4409
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2041
+   "n": 2056
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 698
+   "n": 702
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 200
+   "n": 203
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 179
+   "n": 180
   }
  ],
  "porEvento": [
@@ -353,11 +353,11 @@
    "mediana": 0.574
   },
   {
-   "titulo": "SK Slavia Praha vs. Villarreal CF",
-   "n": 108,
-   "gan": 135.16,
-   "neta": 5.69,
-   "mediana": 0.204
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "n": 114,
+   "gan": 601.09,
+   "neta": 222.24,
+   "mediana": 0.494
   }
  ],
  "porHora": [
@@ -647,129 +647,129 @@
   },
   {
    "h": 1795917600000,
-   "n": 31
+   "n": 98
   }
  ],
  "recientes": [
   {
-   "inicio": 1795917745686,
+   "inicio": 1795921017312,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 429.318,
+   "dur": 174.192,
    "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795918093287,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.638,
-   "gan": 0.5,
-   "neta": 0,
+   "inicio": 1795921158408,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.062,
+   "gan": 0.76,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795921143674,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 1.235,
+   "gan": 1,
+   "neta": 0.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795921141628,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.029,
+   "gan": 0.58,
+   "neta": 0.17,
    "lado": "si"
   },
   {
-   "inicio": 1795918002547,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 2.351,
-   "gan": 0.82,
-   "neta": 0,
+   "inicio": 1795921140641,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.007,
+   "gan": 0.53,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1795918002371,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.102,
-   "gan": 0.68,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795918001073,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.196,
+   "inicio": 1795921138946,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.023,
    "gan": 0.91,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795918000668,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.339,
-   "gan": 3.54,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795917998473,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 1.297,
-   "gan": 1.18,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795917998242,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.031,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795917976255,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 2.143,
-   "gan": 85.59,
-   "neta": 67.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795917973644,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.746,
-   "gan": 0.65,
-   "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795917861900,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.589,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795917861823,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.019,
+   "inicio": 1795921137247,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.153,
    "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795917811893,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 2.546,
-   "gan": 0.67,
+   "inicio": 1795921134720,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.025,
+   "gan": 0.95,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795921057042,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 2.334,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795920139611,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 877.693,
+   "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795917811688,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.026,
-   "gan": 0.9,
-   "neta": 0.36,
-   "lado": "no"
+   "inicio": 1795920707526,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.658,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1795917811588,
-   "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-   "dur": 0.089,
-   "gan": 0.67,
-   "neta": 0.11,
-   "lado": "no"
+   "inicio": 1795920707188,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.216,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795920672462,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 23.229,
+   "gan": 2.02,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795920632149,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 0.419,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795920620843,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 2.231,
+   "gan": 1.09,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
