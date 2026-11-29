@@ -1,84 +1,84 @@
 {
- "actualizado": 1795909119182,
- "inicio": 1795151928612,
+ "actualizado": 1795912134047,
+ "inicio": 1795154867037,
  "ejecucion": {
-  "inicio": 1795906118886,
-  "fin": 1795909119182,
-  "mensajes": 9016661,
+  "inicio": 1795909133663,
+  "fin": 1795912134047,
+  "mensajes": 9247132,
   "reconexiones": 0,
-  "eventos": 612,
+  "eventos": 604,
   "errores": [],
-  "nuevos": 60,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.69
+  "nuevos": 27,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10637,
- "falsos": 5497,
+ "total": 10664,
+ "falsos": 5504,
  "largos": {
-  "episodios": 16193,
+  "episodios": 16165,
   "eventos": 135,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 113,
-  "eventos": 34
+  "episodios": 112,
+  "eventos": 33
  },
  "mediana": 0.289,
  "captura": [
   {
    "s": 0.5,
-   "n": 4370,
-   "gan": 15131.45,
-   "nNeta": 1457,
-   "neta": 4027.63
+   "n": 4382,
+   "gan": 15194.36,
+   "nNeta": 1458,
+   "neta": 4027.83
   },
   {
    "s": 2,
-   "n": 1962,
-   "gan": 7028.89,
+   "n": 1968,
+   "gan": 7040.45,
    "nNeta": 565,
    "neta": 1321.25
   },
   {
    "s": 5,
-   "n": 1056,
-   "gan": 3911.62,
+   "n": 1062,
+   "gan": 3923.18,
    "nNeta": 259,
    "neta": 409.44
   },
   {
    "s": 30,
-   "n": 368,
-   "gan": 1750.53,
+   "n": 373,
+   "gan": 1760.8,
    "nNeta": 73,
    "neta": 81.55
   }
  ],
- "rentables": 3197,
+ "rentables": 3204,
  "porCapital": [
   {
    "capital": 500,
    "ops": 163,
    "descartadas": 471,
    "neta": 242.94,
-   "dias": 8.73,
-   "semana": 194.88
+   "dias": 8.75,
+   "semana": 194.39
   },
   {
    "capital": 1000,
    "ops": 186,
    "descartadas": 471,
    "neta": 384.52,
-   "dias": 8.73,
-   "semana": 308.45
+   "dias": 8.75,
+   "semana": 307.66
   },
   {
    "capital": 2000,
    "ops": 207,
    "descartadas": 471,
    "neta": 654.79,
-   "dias": 8.73,
-   "semana": 525.26
+   "dias": 8.75,
+   "semana": 523.92
   }
  ],
  "maxBloqueoH": 24,
@@ -129,8 +129,8 @@
   {
    "lunes": "2026-11-23",
    "dias": 6,
-   "horas": 136.7,
-   "episodios": 6881,
+   "horas": 137.5,
+   "episodios": 6909,
    "sospechosas": 94,
    "realistaNeta": 1112.04,
    "capital": {
@@ -250,9 +250,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10471,
-  "n": 2547,
-  "gan": 8453.03,
+  "conDato": 10498,
+  "n": 2556,
+  "gan": 8513.86,
   "nNeta": 724,
   "neta": 1561.46
  },
@@ -260,32 +260,32 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3245
+   "n": 3255
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4309
+   "n": 4316
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2012
+   "n": 2016
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 688
+   "n": 689
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 197
+   "n": 200
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 171
+   "n": 173
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795644000000,
-   "n": 6
-  },
   {
    "h": 1795647600000,
    "n": 7
@@ -647,128 +643,132 @@
   },
   {
    "h": 1795906800000,
-   "n": 41
+   "n": 52
+  },
+  {
+   "h": 1795910400000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1795906826925,
+   "inicio": 1795911879006,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2291.964,
+   "dur": 254.661,
    "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795907743567,
+   "inicio": 1795911524074,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 354.927,
+   "gan": 2.84,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795911723398,
+   "titulo": "Fortaleza EC vs. Criciúma EC",
+   "dur": 0.76,
+   "gan": 0.53,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795911639330,
+   "titulo": "CA Nacional Potosí vs. CD Oriente Petrolero",
+   "dur": 71.378,
+   "gan": 0.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795911301421,
    "titulo": "Spain General Election: Turnout",
-   "dur": 1281.668,
-   "gan": 0.66,
+   "dur": 377.744,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795908868940,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 1.804,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908866217,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 1.804,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908863455,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 1.841,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908847960,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 0.247,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908834043,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 1.794,
-   "gan": 1.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795907196671,
-   "titulo": "Spain General Election: PSOE # of seats?",
-   "dur": 1492.457,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908521902,
-   "titulo": "Fortaleza EC vs. Criciúma EC",
-   "dur": 0.855,
+   "inicio": 1795911674635,
+   "titulo": "Highest temperature in London on November 29?",
+   "dur": 0.265,
    "gan": 0.53,
-   "neta": 0.08,
+   "neta": 0.4,
    "lado": "si"
   },
   {
-   "inicio": 1795908448288,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 2.213,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1795911648752,
+   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
+   "dur": 0.051,
+   "gan": 1.2,
+   "neta": 0.54,
+   "lado": "no"
   },
   {
-   "inicio": 1795908309195,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.266,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795908295333,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.599,
-   "gan": 2.17,
+   "inicio": 1795911533162,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 1.774,
+   "gan": 30.4,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795908292533,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.869,
-   "gan": 2.23,
+   "inicio": 1795911527326,
+   "titulo": "Atlas FC vs. Deportivo Toluca FC",
+   "dur": 1.631,
+   "gan": 17.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795908291345,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0,
-   "gan": 0.53,
+   "inicio": 1795911526928,
+   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
+   "dur": 0.032,
+   "gan": 1.44,
+   "neta": 0.78,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795909102736,
+   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
+   "dur": 2421.331,
+   "gan": 2.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795908290559,
-   "titulo": "Philadelphia Union vs. New England Revolution",
-   "dur": 0.712,
-   "gan": 19.68,
-   "neta": 2.44,
+   "inicio": 1795911375380,
+   "titulo": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad",
+   "dur": 0.071,
+   "gan": 1.43,
+   "neta": 0.77,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795911365759,
+   "titulo": "CSD Colo-Colo vs. CD La Serena",
+   "dur": 0.05,
+   "gan": 0.7,
+   "neta": 0.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795911010616,
+   "titulo": "Botafogo FR vs. EC Bahia",
+   "dur": 0.363,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795910938947,
+   "titulo": "Botafogo FR vs. EC Bahia",
+   "dur": 1.067,
+   "gan": 0.55,
+   "neta": 0,
    "lado": "no"
   }
  ]
