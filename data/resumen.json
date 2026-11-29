@@ -1,22 +1,22 @@
 {
- "actualizado": 1795978499155,
+ "actualizado": 1795981513276,
  "inicio": 1795217982562,
  "ejecucion": {
-  "inicio": 1795975498778,
-  "fin": 1795978499155,
-  "mensajes": 12659201,
+  "inicio": 1795978512971,
+  "fin": 1795981513276,
+  "mensajes": 12113412,
   "reconexiones": 0,
-  "eventos": 596,
+  "eventos": 576,
   "errores": [],
-  "nuevos": 201,
-  "nuevosRentables": 14,
-  "nuevosNeta": 102
+  "nuevos": 51,
+  "nuevosRentables": 3,
+  "nuevosNeta": 2.22
  },
- "total": 11931,
- "falsos": 5698,
+ "total": 11921,
+ "falsos": 5701,
  "largos": {
-  "episodios": 14809,
-  "eventos": 129,
+  "episodios": 14818,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 5117,
-   "gan": 17508.84,
-   "nNeta": 1942,
-   "neta": 4729.91
+   "n": 5116,
+   "gan": 17549.12,
+   "nNeta": 1945,
+   "neta": 4743.3
   },
   {
    "s": 2,
-   "n": 2406,
-   "gan": 9098.78,
+   "n": 2401,
+   "gan": 9109.94,
    "nNeta": 869,
-   "neta": 2210.27
+   "neta": 2211.01
   },
   {
    "s": 5,
-   "n": 1192,
-   "gan": 4711.65,
+   "n": 1189,
+   "gan": 4712.78,
    "nNeta": 293,
    "neta": 462.57
   },
   {
    "s": 30,
-   "n": 455,
-   "gan": 2263.93,
+   "n": 453,
+   "gan": 2263.39,
    "nNeta": 80,
    "neta": 93.23
   }
  ],
- "rentables": 3974,
+ "rentables": 3982,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 169,
+   "ops": 171,
    "descartadas": 869,
-   "neta": 240.88,
+   "neta": 242.25,
    "dias": 8.78,
-   "semana": 191.94
+   "semana": 193.05
   },
   {
    "capital": 1000,
-   "ops": 194,
+   "ops": 196,
    "descartadas": 869,
-   "neta": 378.4,
+   "neta": 379.77,
    "dias": 8.78,
-   "semana": 301.52
+   "semana": 302.64
   },
   {
    "capital": 2000,
-   "ops": 222,
+   "ops": 224,
    "descartadas": 869,
-   "neta": 687.22,
+   "neta": 688.59,
    "dias": 8.78,
-   "semana": 547.6
+   "semana": 548.74
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 155.8,
-   "episodios": 8825,
-   "sospechosas": 126,
-   "realistaNeta": 1912.71,
+   "horas": 156.7,
+   "episodios": 8876,
+   "sospechosas": 127,
+   "realistaNeta": 1914.93,
    "capital": {
-    "500": 185.02,
-    "1000": 286.89,
-    "2000": 540.28
+    "500": 186.39,
+    "1000": 288.26,
+    "2000": 541.65
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 187,
+  "n": 186,
   "top": [
    {
     "inicio": 1795976807121,
@@ -250,37 +250,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11744,
-  "n": 3125,
-  "gan": 10356.18,
-  "nNeta": 1146,
-  "neta": 2142.6
+  "conDato": 11735,
+  "n": 3123,
+  "gan": 10370.95,
+  "nNeta": 1148,
+  "neta": 2144.71
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3447
+   "n": 3440
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4785
+   "n": 4786
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2493
+   "n": 2492
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 737
+   "n": 736
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 215
+   "n": 213
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795716000000,
-   "n": 143
-  },
   {
    "h": 1795719600000,
    "n": 125
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795975200000,
-   "n": 204
+   "n": 210
+  },
+  {
+   "h": 1795978800000,
+   "n": 45
   }
  ],
  "recientes": [
   {
-   "inicio": 1795975203302,
-   "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 3295.478,
-   "gan": 2.46,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795977906428,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 547.244,
-   "gan": 10.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795978444599,
-   "titulo": "Standard Liege vs. Club Brugge",
-   "dur": 0.871,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795978404023,
-   "titulo": "Union Saint-Gilloise vs. KAA Gent",
-   "dur": 1.095,
-   "gan": 5.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795978365414,
-   "titulo": "Spain General Election: Vox # of seats?",
-   "dur": 0.822,
-   "gan": 2.34,
-   "neta": 1.96,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795977825589,
+   "inicio": 1795981448515,
    "titulo": "EC Vitória vs. Santos FC",
-   "dur": 418.231,
-   "gan": 12.4,
+   "dur": 1.031,
+   "gan": 1.17,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795977907711,
-   "titulo": "Elon Musk # tweets November 28 - November 30, 2026?",
-   "dur": 0.069,
-   "gan": 1.5,
-   "neta": 0.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795977877424,
-   "titulo": "Spain General Election: Vox % of vote?",
-   "dur": 0.602,
-   "gan": 1.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795977871485,
-   "titulo": "RC Celta de Vigo vs. Villarreal CF",
-   "dur": 0.128,
-   "gan": 1.98,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795977870651,
-   "titulo": "RC Celta de Vigo vs. Villarreal CF",
-   "dur": 0.509,
-   "gan": 1.24,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795977741866,
-   "titulo": "Spain General Election: PSOE % of vote?",
-   "dur": 1.338,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795977626339,
+   "inicio": 1795981448074,
    "titulo": "EC Vitória vs. Santos FC",
-   "dur": 94.488,
+   "dur": 0.041,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981211439,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.258,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795981208624,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 2.81,
+   "gan": 10.27,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795981175297,
+   "titulo": "NEC vs. FC Twente",
+   "dur": 0.097,
+   "gan": 1.52,
+   "neta": 0.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795981162088,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 2.752,
+   "gan": 5.48,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981155521,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.092,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981154065,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 1.46,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981153372,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.07,
+   "gan": 0.56,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981152340,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.919,
+   "gan": 0.5,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981152030,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.042,
+   "gan": 0.51,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981151965,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.029,
+   "gan": 0.51,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981151861,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.059,
+   "gan": 0.52,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795981151050,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.15,
    "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795977687384,
-   "titulo": "SS Arezzo vs. Pisa SC",
-   "dur": 0.808,
-   "gan": 2.05,
-   "neta": 1.26,
+   "inicio": 1795981150872,
+   "titulo": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+   "dur": 0.173,
+   "gan": 0.69,
+   "neta": 0.26,
    "lado": "no"
-  },
-  {
-   "inicio": 1795977276965,
-   "titulo": "Spain General Election: PSOE % of vote?",
-   "dur": 0.021,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795977276921,
-   "titulo": "Spain General Election: PSOE % of vote?",
-   "dur": 0.016,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
