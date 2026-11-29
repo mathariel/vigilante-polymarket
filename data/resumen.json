@@ -1,84 +1,84 @@
 {
- "actualizado": 1795957376326,
+ "actualizado": 1795960391731,
  "inicio": 1795209235515,
  "ejecucion": {
-  "inicio": 1795954375926,
-  "fin": 1795957376326,
-  "mensajes": 12402778,
-  "reconexiones": 0,
-  "eventos": 636,
+  "inicio": 1795957391441,
+  "fin": 1795960391731,
+  "mensajes": 14515155,
+  "reconexiones": 2,
+  "eventos": 656,
   "errores": [],
-  "nuevos": 22,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.94
+  "nuevos": 64,
+  "nuevosRentables": 9,
+  "nuevosNeta": 17.62
  },
- "total": 11199,
- "falsos": 5488,
+ "total": 11264,
+ "falsos": 5538,
  "largos": {
-  "episodios": 15740,
+  "episodios": 15629,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 103,
-  "eventos": 32
+  "episodios": 107,
+  "eventos": 33
  },
- "mediana": 0.314,
+ "mediana": 0.316,
  "captura": [
   {
    "s": 0.5,
-   "n": 4784,
-   "gan": 15426.82,
-   "nNeta": 1816,
-   "neta": 4021.16
+   "n": 4814,
+   "gan": 15523.68,
+   "nNeta": 1829,
+   "neta": 4051.7
   },
   {
    "s": 2,
-   "n": 2272,
-   "gan": 7755.22,
-   "nNeta": 829,
-   "neta": 1728.04
+   "n": 2291,
+   "gan": 7810.6,
+   "nNeta": 835,
+   "neta": 1737.45
   },
   {
    "s": 5,
-   "n": 1123,
-   "gan": 4185.29,
-   "nNeta": 280,
-   "neta": 445.66
+   "n": 1133,
+   "gan": 4214.67,
+   "nNeta": 283,
+   "neta": 453.74
   },
   {
    "s": 30,
-   "n": 428,
-   "gan": 1947.84,
-   "nNeta": 77,
-   "neta": 85.04
+   "n": 433,
+   "gan": 1967.89,
+   "nNeta": 78,
+   "neta": 91.25
   }
  ],
- "rentables": 3718,
+ "rentables": 3749,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 160,
-   "descartadas": 838,
-   "neta": 251.47,
-   "dias": 8.64,
-   "semana": 203.67
+   "ops": 161,
+   "descartadas": 842,
+   "neta": 251.98,
+   "dias": 8.68,
+   "semana": 203.26
   },
   {
    "capital": 1000,
-   "ops": 184,
-   "descartadas": 838,
-   "neta": 383.05,
-   "dias": 8.64,
-   "semana": 310.24
+   "ops": 186,
+   "descartadas": 842,
+   "neta": 389.47,
+   "dias": 8.68,
+   "semana": 314.17
   },
   {
    "capital": 2000,
-   "ops": 205,
-   "descartadas": 838,
-   "neta": 643.56,
-   "dias": 8.64,
-   "semana": 521.23
+   "ops": 210,
+   "descartadas": 842,
+   "neta": 655.86,
+   "dias": 8.68,
+   "semana": 529.06
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 150,
-   "episodios": 7994,
-   "sospechosas": 110,
-   "realistaNeta": 1504.23,
+   "horas": 150.8,
+   "episodios": 8059,
+   "sospechosas": 111,
+   "realistaNeta": 1521.85,
    "capital": {
-    "500": 177.51,
-    "1000": 265.97,
-    "2000": 471.05
+    "500": 178.03,
+    "1000": 272.39,
+    "2000": 483.35
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 171,
+  "n": 172,
   "top": [
    {
     "inicio": 1795574360666,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11028,
-  "n": 2958,
-  "gan": 8982.45,
-  "nNeta": 1089,
-  "neta": 1760.39
+  "conDato": 11092,
+  "n": 2981,
+  "gan": 9057.85,
+  "nNeta": 1098,
+  "neta": 1778.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3275
+   "n": 3283
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4474
+   "n": 4504
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2313
+   "n": 2330
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 695
+   "n": 700
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 213
+   "n": 214
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 215
+   "n": 219
   }
  ],
  "porEvento": [
@@ -354,8 +354,8 @@
   },
   {
    "titulo": "Spain General Election: BNG # of seats?",
-   "n": 120,
-   "gan": 120.15,
+   "n": 121,
+   "gan": 120.73,
    "neta": 0.06,
    "mediana": 0.574
   }
@@ -643,132 +643,132 @@
   },
   {
    "h": 1795953600000,
-   "n": 27
+   "n": 28
   },
   {
    "h": 1795957200000,
-   "n": 5
+   "n": 69
   }
  ],
  "recientes": [
   {
-   "inicio": 1795954379064,
+   "inicio": 1795958644491,
+   "titulo": "Spain General Election: BNG # of seats?",
+   "dur": 1746.951,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795957576515,
+   "titulo": "FC Volendam vs. FC Eindhoven",
+   "dur": 2814.927,
+   "gan": 7.13,
+   "neta": 6.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795957053159,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 2996.865,
+   "dur": 3338.283,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795957329048,
-   "titulo": "Lyngby BK vs. Viborg FF",
-   "dur": 0.973,
-   "gan": 2.32,
-   "neta": 0.73,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957315639,
-   "titulo": "Malmo FF vs. IF Brommapojkarna",
-   "dur": 1.336,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957259720,
-   "titulo": "Malmo FF vs. IF Brommapojkarna",
-   "dur": 12.106,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957255976,
-   "titulo": "Malmo FF vs. IF Brommapojkarna",
-   "dur": 2.963,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957252963,
-   "titulo": "Malmo FF vs. IF Brommapojkarna",
-   "dur": 2.569,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795957165739,
-   "titulo": "SpVgg Greuther Fürth vs. DSC Arminia Bielefeld",
-   "dur": 7.18,
-   "gan": 0.76,
+   "inicio": 1795960333854,
+   "titulo": "Feyenoord Rotterdam vs. AFC Ajax",
+   "dur": 0.347,
+   "gan": 0.71,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795957013785,
-   "titulo": "FC Arda Kardzhali vs. FC CSKA 1948",
-   "dur": 0.147,
-   "gan": 1.58,
+   "inicio": 1795960333715,
+   "titulo": "Feyenoord Rotterdam vs. AFC Ajax",
+   "dur": 0.092,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795956864263,
-   "titulo": "FC Viktoria Cologne vs. Fortuna Cologne",
-   "dur": 0.079,
-   "gan": 0.57,
-   "neta": 0.08,
+   "inicio": 1795960268424,
+   "titulo": "Everton FC vs. Liverpool FC",
+   "dur": 2.726,
+   "gan": 0.72,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795960253932,
+   "titulo": "St. Truidense VV vs. KRC Genk",
+   "dur": 0.801,
+   "gan": 0.73,
+   "neta": 0.03,
    "lado": "si"
   },
   {
-   "inicio": 1795956644252,
-   "titulo": "Ayutthaya United FC vs. Rayong FC",
-   "dur": 0.898,
+   "inicio": 1795960240755,
+   "titulo": "St. Truidense VV vs. KRC Genk",
+   "dur": 13.001,
    "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1795956644193,
-   "titulo": "Ayutthaya United FC vs. Rayong FC",
-   "dur": 0.049,
-   "gan": 0.5,
-   "neta": 0.19,
+   "inicio": 1795960240627,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.367,
+   "gan": 0.51,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1795956644153,
-   "titulo": "Ayutthaya United FC vs. Rayong FC",
-   "dur": 0.037,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795954562605,
-   "titulo": "FC Volendam vs. FC Eindhoven",
-   "dur": 2050.861,
-   "gan": 1.2,
-   "neta": 0.96,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795956526254,
-   "titulo": "Lowest Mississippi level at Baton Rouge by November 30?",
-   "dur": 0.194,
-   "gan": 1.53,
-   "neta": 1.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795956414695,
-   "titulo": "ADO Den Haag vs. FC Utrecht",
-   "dur": 0.264,
+   "inicio": 1795960240043,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.097,
    "gan": 0.61,
-   "neta": 0,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795960237847,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.125,
+   "gan": 0.61,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795960236980,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.552,
+   "gan": 0.88,
+   "neta": 0.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795960236802,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.127,
+   "gan": 0.68,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795960236533,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.239,
+   "gan": 0.78,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795960234269,
+   "titulo": "Highest temperature in Milan on November 29?",
+   "dur": 0.952,
+   "gan": 10.52,
+   "neta": 10.36,
    "lado": "si"
   }
  ]
