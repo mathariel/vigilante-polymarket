@@ -1,84 +1,84 @@
 {
- "actualizado": 1795984527254,
- "inicio": 1795221314091,
+ "actualizado": 1795987541553,
+ "inicio": 1795230347809,
  "ejecucion": {
-  "inicio": 1795981526896,
-  "fin": 1795984527254,
-  "mensajes": 12735245,
-  "reconexiones": 0,
-  "eventos": 571,
+  "inicio": 1795984541255,
+  "fin": 1795987541553,
+  "mensajes": 11727073,
+  "reconexiones": 2,
+  "eventos": 562,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 5,
-  "nuevosNeta": 12.09
+  "nuevos": 88,
+  "nuevosRentables": 7,
+  "nuevosNeta": 3.1
  },
- "total": 11941,
- "falsos": 5701,
+ "total": 11996,
+ "falsos": 5676,
  "largos": {
-  "episodios": 14799,
-  "eventos": 127,
+  "episodios": 14771,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 121,
-  "eventos": 34
+  "episodios": 123,
+  "eventos": 35
  },
- "mediana": 0.319,
+ "mediana": 0.318,
  "captura": [
   {
    "s": 0.5,
-   "n": 5124,
-   "gan": 17568.48,
-   "nNeta": 1940,
-   "neta": 4752.74
+   "n": 5137,
+   "gan": 17593.22,
+   "nNeta": 1947,
+   "neta": 4754.73
   },
   {
    "s": 2,
-   "n": 2400,
-   "gan": 9118.03,
-   "nNeta": 866,
-   "neta": 2216.35
+   "n": 2406,
+   "gan": 9126.29,
+   "nNeta": 872,
+   "neta": 2217.71
   },
   {
    "s": 5,
-   "n": 1186,
-   "gan": 4712.84,
+   "n": 1185,
+   "gan": 4713.06,
    "nNeta": 292,
    "neta": 465.37
   },
   {
    "s": 30,
-   "n": 450,
-   "gan": 2266.87,
+   "n": 448,
+   "gan": 2265.17,
    "nNeta": 81,
    "neta": 97.16
   }
  ],
- "rentables": 3980,
+ "rentables": 3999,
  "porCapital": [
   {
    "capital": 500,
    "ops": 173,
-   "descartadas": 867,
+   "descartadas": 873,
    "neta": 247.35,
    "dias": 8.73,
-   "semana": 198.36
+   "semana": 198.28
   },
   {
    "capital": 1000,
    "ops": 198,
-   "descartadas": 867,
+   "descartadas": 873,
    "neta": 387.34,
    "dias": 8.73,
-   "semana": 310.63
+   "semana": 310.5
   },
   {
    "capital": 2000,
    "ops": 226,
-   "descartadas": 867,
+   "descartadas": 873,
    "neta": 696.16,
    "dias": 8.73,
-   "semana": 558.28
+   "semana": 558.05
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 157.5,
-   "episodios": 8941,
-   "sospechosas": 127,
-   "realistaNeta": 1927.02,
+   "horas": 158.3,
+   "episodios": 9029,
+   "sospechosas": 128,
+   "realistaNeta": 1930.12,
    "capital": {
     "500": 192.18,
     "1000": 296.52,
@@ -250,32 +250,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11758,
-  "n": 3125,
-  "gan": 10390.13,
-  "nNeta": 1148,
-  "neta": 2154.47
+  "conDato": 11813,
+  "n": 3135,
+  "gan": 10414.18,
+  "nNeta": 1155,
+  "neta": 2157.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3445
+   "n": 3471
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4797
+   "n": 4811
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2499
+   "n": 2515
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 736
+   "n": 737
   },
   {
    "et": "30 s–5 min",
@@ -285,7 +285,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 237
+   "n": 235
   }
  ],
  "porEvento": [
@@ -339,13 +339,6 @@
    "mediana": 0.183
   },
   {
-   "titulo": "FC Juárez vs. Atlas FC",
-   "n": 129,
-   "gan": 157.01,
-   "neta": 31.54,
-   "mediana": 0.109
-  },
-  {
    "titulo": "Paris Saint-Germain FC vs. AS Roma",
    "n": 127,
    "gan": 486.48,
@@ -358,13 +351,16 @@
    "gan": 139.3,
    "neta": 21.49,
    "mediana": 0.341
+  },
+  {
+   "titulo": "Spain General Election: BNG # of seats?",
+   "n": 124,
+   "gan": 122.78,
+   "neta": 0.06,
+   "mediana": 0.574
   }
  ],
  "porHora": [
-  {
-   "h": 1795723200000,
-   "n": 54
-  },
   {
    "h": 1795726800000,
    "n": 137
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795982400000,
-   "n": 48
+   "n": 103
+  },
+  {
+   "h": 1795986000000,
+   "n": 33
   }
  ],
  "recientes": [
   {
-   "inicio": 1795984475485,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.077,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795984385849,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 1.145,
-   "gan": 2.59,
-   "neta": 0,
+   "inicio": 1795987537673,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 3.585,
+   "gan": 1.7,
+   "neta": 0.25,
    "lado": "si"
   },
   {
-   "inicio": 1795984364613,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 1.447,
-   "gan": 1.12,
-   "neta": 0,
+   "inicio": 1795987535899,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 0.052,
+   "gan": 0.51,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1795984363888,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.664,
-   "gan": 0.69,
-   "neta": 0,
+   "inicio": 1795987535455,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 0.436,
+   "gan": 3.11,
+   "neta": 0.56,
    "lado": "si"
   },
   {
-   "inicio": 1795984363383,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.3,
-   "gan": 0.74,
-   "neta": 0,
+   "inicio": 1795987534257,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 0.487,
+   "gan": 0.94,
+   "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1795984362242,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 1.031,
-   "gan": 0.69,
-   "neta": 0,
+   "inicio": 1795987531023,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 1.438,
+   "gan": 4.72,
+   "neta": 1.9,
    "lado": "si"
   },
   {
-   "inicio": 1795984362014,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.143,
-   "gan": 0.75,
-   "neta": 0,
+   "inicio": 1795987388901,
+   "titulo": "Highest temperature in Ankara on November 30?",
+   "dur": 0.092,
+   "gan": 22.69,
+   "neta": 22.04,
    "lado": "si"
   },
   {
-   "inicio": 1795984358616,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 3.375,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795984354285,
+   "inicio": 1795986662485,
    "titulo": "Como 1907 vs. Juventus FC",
-   "dur": 0.032,
-   "gan": 0.53,
-   "neta": 0.03,
-   "lado": "si"
+   "dur": 1.109,
+   "gan": 1.01,
+   "neta": 0.01,
+   "lado": "no"
   },
   {
-   "inicio": 1795984350378,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.184,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795984349969,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.226,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795984288602,
-   "titulo": "Club Aurora vs. Club The Strongest",
-   "dur": 0.266,
-   "gan": 7.6,
-   "neta": 4.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795984250544,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 1.323,
-   "gan": 1.35,
+   "inicio": 1795986631901,
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "dur": 0.716,
+   "gan": 2,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795984230479,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 3.773,
-   "gan": 1.43,
-   "neta": 0,
+   "inicio": 1795986446209,
+   "titulo": "Como 1907 vs. Juventus FC",
+   "dur": 0.088,
+   "gan": 0.54,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1795984197126,
-   "titulo": "Coritiba FBC vs. CR Flamengo",
-   "dur": 0.166,
-   "gan": 2.13,
-   "neta": 1.04,
+   "inicio": 1795986442990,
+   "titulo": "Como 1907 vs. Juventus FC",
+   "dur": 2.439,
+   "gan": 0.74,
+   "neta": 0.22,
    "lado": "no"
+  },
+  {
+   "inicio": 1795986442369,
+   "titulo": "Como 1907 vs. Juventus FC",
+   "dur": 0.124,
+   "gan": 0.58,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795986178432,
+   "titulo": "Coritiba FBC vs. CR Flamengo",
+   "dur": 1.548,
+   "gan": 5.23,
+   "neta": 3.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795986120541,
+   "titulo": "FC Porto vs. Sporting CP",
+   "dur": 0.028,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795986120437,
+   "titulo": "FC Porto vs. Sporting CP",
+   "dur": 0.04,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795986120038,
+   "titulo": "FC Porto vs. Sporting CP",
+   "dur": 0.073,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
