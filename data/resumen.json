@@ -1,43 +1,43 @@
 {
- "actualizado": 1795990556809,
- "inicio": 1795230347809,
+ "actualizado": 1795993573684,
+ "inicio": 1795242467960,
  "ejecucion": {
-  "inicio": 1795987556419,
-  "fin": 1795990556809,
-  "mensajes": 10784223,
-  "reconexiones": 1,
-  "eventos": 562,
+  "inicio": 1795990573289,
+  "fin": 1795993573684,
+  "mensajes": 10394470,
+  "reconexiones": 0,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 137,
-  "nuevosRentables": 15,
-  "nuevosNeta": 8.93
+  "nuevos": 14,
+  "nuevosRentables": 2,
+  "nuevosNeta": 2.2
  },
- "total": 11992,
- "falsos": 5649,
+ "total": 11967,
+ "falsos": 5422,
  "largos": {
-  "episodios": 14805,
+  "episodios": 15060,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 124,
+  "episodios": 125,
   "eventos": 35
  },
- "mediana": 0.326,
+ "mediana": 0.327,
  "captura": [
   {
    "s": 0.5,
    "n": 5174,
-   "gan": 17673.46,
-   "nNeta": 1955,
-   "neta": 4785.2
+   "gan": 17681.93,
+   "nNeta": 1953,
+   "neta": 4784.43
   },
   {
    "s": 2,
-   "n": 2424,
-   "gan": 9154.49,
-   "nNeta": 880,
-   "neta": 2224.83
+   "n": 2428,
+   "gan": 9158.13,
+   "nNeta": 882,
+   "neta": 2227.03
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 97.16
   }
  ],
- "rentables": 4002,
+ "rentables": 3985,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 172,
-   "descartadas": 879,
-   "neta": 249.9,
-   "dias": 8.65,
-   "semana": 202.26
+   "ops": 171,
+   "descartadas": 881,
+   "neta": 249.54,
+   "dias": 8.66,
+   "semana": 201.76
   },
   {
    "capital": 1000,
-   "ops": 197,
-   "descartadas": 879,
-   "neta": 389.89,
-   "dias": 8.65,
-   "semana": 315.56
+   "ops": 196,
+   "descartadas": 881,
+   "neta": 389.53,
+   "dias": 8.66,
+   "semana": 314.94
   },
   {
    "capital": 2000,
-   "ops": 225,
-   "descartadas": 879,
-   "neta": 698.71,
-   "dias": 8.65,
-   "semana": 565.51
+   "ops": 224,
+   "descartadas": 881,
+   "neta": 698.35,
+   "dias": 8.66,
+   "semana": 564.63
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 159.2,
-   "episodios": 9166,
+   "horas": 160,
+   "episodios": 9180,
    "sospechosas": 129,
-   "realistaNeta": 1939.05,
+   "realistaNeta": 1941.25,
    "capital": {
     "500": 197.27,
     "1000": 301.61,
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 181,
+  "n": 178,
   "top": [
    {
     "inicio": 1795976807121,
@@ -250,27 +250,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11811,
-  "n": 3151,
-  "gan": 10436.34,
-  "nNeta": 1160,
-  "neta": 2162.25
+  "conDato": 11789,
+  "n": 3153,
+  "gan": 10438.6,
+  "nNeta": 1161,
+  "neta": 2164.09
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3429
+   "n": 3418
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4827
+   "n": 4811
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2532
+   "n": 2534
   },
   {
    "et": "5–30 s",
@@ -361,14 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795726800000,
-   "n": 137
-  },
-  {
-   "h": 1795734000000,
-   "n": 13
-  },
   {
    "h": 1795737600000,
    "n": 35
@@ -648,9 +640,129 @@
   {
    "h": 1795986000000,
    "n": 170
+  },
+  {
+   "h": 1795989600000,
+   "n": 10
+  },
+  {
+   "h": 1795993200000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1795993506006,
+   "titulo": "GPU rental prices (A100) end of November?",
+   "dur": 4.129,
+   "gan": 1.97,
+   "neta": 1.97,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795993503508,
+   "titulo": "Highest temperature in Wellington on November 30?",
+   "dur": 0.063,
+   "gan": 1.78,
+   "neta": 1.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795993476474,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 3.322,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795993295926,
+   "titulo": "Deportivo Tachira vs. Carabobo FC",
+   "dur": 0.09,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795993074742,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 1.013,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795993071205,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 2.328,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795993070961,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 0.115,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795993070761,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 0.065,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795993059689,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 0.054,
+   "gan": 0.72,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795992730591,
+   "titulo": "Mirassol FC vs. CA Paranaense",
+   "dur": 3.335,
+   "gan": 0.6,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795992650103,
+   "titulo": "SC Corinthians Paulista vs. Grêmio FBPA",
+   "dur": 1.142,
+   "gan": 0.56,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795992097744,
+   "titulo": "CD Ñublense vs. CD Cobresal",
+   "dur": 0.919,
+   "gan": 35.12,
+   "neta": 2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795992039327,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 0.543,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795991973068,
+   "titulo": "CA Mineiro vs. CR Vasco da Gama",
+   "dur": 0.165,
+   "gan": 1.19,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1795989542603,
    "titulo": "SC Internacional vs. Red Bull Bragantino",
@@ -658,118 +770,6 @@
    "gan": 1.73,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1795989480105,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.115,
-   "gan": 1.03,
-   "neta": 0.81,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989479944,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.138,
-   "gan": 0.69,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989476516,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.339,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989455125,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 16.438,
-   "gan": 1.57,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989454222,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.757,
-   "gan": 2.36,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795989352894,
-   "titulo": "CA Rosario Central vs. CA Barracas Central",
-   "dur": 0.732,
-   "gan": 1.74,
-   "neta": 1.34,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989242983,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.475,
-   "gan": 0.52,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989242790,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.158,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989242682,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.082,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989231207,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.104,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989215221,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.741,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989210106,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 2.685,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989210070,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.034,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795989209141,
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "dur": 0.867,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
