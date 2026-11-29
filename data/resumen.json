@@ -1,84 +1,84 @@
 {
- "actualizado": 1795927226499,
- "inicio": 1795170027342,
+ "actualizado": 1795930239624,
+ "inicio": 1795182106928,
  "ejecucion": {
-  "inicio": 1795924226211,
-  "fin": 1795927226499,
-  "mensajes": 10892210,
-  "reconexiones": 0,
-  "eventos": 621,
+  "inicio": 1795927239322,
+  "fin": 1795930239624,
+  "mensajes": 12418329,
+  "reconexiones": 1,
+  "eventos": 617,
   "errores": [],
-  "nuevos": 40,
-  "nuevosRentables": 1,
-  "nuevosNeta": 2
+  "nuevos": 88,
+  "nuevosRentables": 3,
+  "nuevosNeta": 35.73
  },
- "total": 10860,
- "falsos": 5564,
+ "total": 10931,
+ "falsos": 5571,
  "largos": {
-  "episodios": 15937,
-  "eventos": 131,
+  "episodios": 15865,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
   "episodios": 112,
   "eventos": 33
  },
- "mediana": 0.287,
+ "mediana": 0.288,
  "captura": [
   {
    "s": 0.5,
-   "n": 4452,
-   "gan": 15054.4,
-   "nNeta": 1453,
-   "neta": 3791.37
+   "n": 4482,
+   "gan": 15109.46,
+   "nNeta": 1456,
+   "neta": 3821.26
   },
   {
    "s": 2,
-   "n": 2007,
-   "gan": 7392.16,
-   "nNeta": 565,
-   "neta": 1511.07
+   "n": 2018,
+   "gan": 7436.73,
+   "nNeta": 566,
+   "neta": 1540.16
   },
   {
    "s": 5,
-   "n": 1086,
-   "gan": 4038.56,
+   "n": 1092,
+   "gan": 4043.92,
    "nNeta": 258,
    "neta": 415.25
   },
   {
    "s": 30,
-   "n": 386,
-   "gan": 1820.49,
+   "n": 393,
+   "gan": 1836.88,
    "nNeta": 71,
    "neta": 81.11
   }
  ],
- "rentables": 3219,
+ "rentables": 3229,
  "porCapital": [
   {
    "capital": 500,
    "ops": 163,
-   "descartadas": 467,
-   "neta": 237.42,
-   "dias": 8.62,
-   "semana": 192.72
+   "descartadas": 469,
+   "neta": 233.28,
+   "dias": 8.57,
+   "semana": 190.47
   },
   {
    "capital": 1000,
    "ops": 186,
-   "descartadas": 467,
-   "neta": 374.11,
-   "dias": 8.62,
-   "semana": 303.67
+   "descartadas": 469,
+   "neta": 369.97,
+   "dias": 8.57,
+   "semana": 302.07
   },
   {
    "capital": 2000,
    "ops": 207,
-   "descartadas": 467,
-   "neta": 634.61,
-   "dias": 8.62,
-   "semana": 515.13
+   "descartadas": 469,
+   "neta": 630.48,
+   "dias": 8.57,
+   "semana": 514.77
   }
  ],
  "maxBloqueoH": 24,
@@ -128,15 +128,15 @@
   },
   {
    "lunes": "2026-11-23",
-   "dias": 6,
-   "horas": 141.7,
-   "episodios": 7226,
+   "dias": 7,
+   "horas": 142.5,
+   "episodios": 7316,
    "sospechosas": 99,
-   "realistaNeta": 1269.45,
+   "realistaNeta": 1305.18,
    "capital": {
-    "500": 157.14,
-    "1000": 245.03,
-    "2000": 450.11
+    "500": 159.18,
+    "1000": 247.08,
+    "2000": 452.16
    },
    "cumple": true
   }
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10694,
-  "n": 2597,
-  "gan": 8551.62,
-  "nNeta": 720,
-  "neta": 1539.66
+  "conDato": 10765,
+  "n": 2610,
+  "gan": 8598.64,
+  "nNeta": 722,
+  "neta": 1569.21
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3305
+   "n": 3330
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4406
+   "n": 4435
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2047
+   "n": 2058
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 700
+   "n": 699
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 203
+   "n": 205
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 183
+   "n": 188
   }
  ],
  "porEvento": [
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795662000000,
-   "n": 26
-  },
   {
    "h": 1795665600000,
    "n": 31
@@ -647,129 +643,133 @@
   },
   {
    "h": 1795924800000,
-   "n": 40
+   "n": 86
+  },
+  {
+   "h": 1795928400000,
+   "n": 44
   }
  ],
  "recientes": [
   {
-   "inicio": 1795927004346,
+   "inicio": 1795929892560,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 221.867,
+   "dur": 346.764,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795926551737,
-   "titulo": "Spain General Election: PSOE % of vote?",
-   "dur": 674.476,
-   "gan": 1.37,
+   "inicio": 1795930066786,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.017,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795927132715,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 1.096,
-   "gan": 1.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795927131015,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.135,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795927130878,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.034,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795927128531,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.385,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795927025877,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.472,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1795926015798,
+   "inicio": 1795929181257,
    "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 988.491,
+   "dur": 711.301,
    "gan": 2.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1795926471087,
-   "titulo": "CF América vs. CF Monterrey",
-   "dur": 0.664,
+   "inicio": 1795929516156,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.157,
    "gan": 0.71,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1795929511902,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.309,
+   "gan": 0.55,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1795926271462,
-   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
-   "dur": 12.524,
-   "gan": 1.26,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795926251544,
-   "titulo": "Spain General Election: PSOE % of vote?",
-   "dur": 0.148,
-   "gan": 1.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1795926139277,
+   "inicio": 1795929511820,
    "titulo": "Portland Timbers vs. FC Dallas",
-   "dur": 0.154,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "no"
+   "dur": 0.031,
+   "gan": 0.55,
+   "neta": 0.09,
+   "lado": "si"
   },
   {
-   "inicio": 1795926131337,
-   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
-   "dur": 2.149,
-   "gan": 1.68,
+   "inicio": 1795929509831,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.566,
+   "gan": 0.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1795925232181,
-   "titulo": "Maccabi Netanya FC vs. Hapoel Be`er Sheva FC",
-   "dur": 783.61,
-   "gan": 2.59,
+   "inicio": 1795929509720,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.083,
+   "gan": 0.63,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1795925896858,
-   "titulo": "Shōnan Bellmāre vs. Kataller Toyama",
-   "dur": 0.84,
-   "gan": 1.26,
+   "inicio": 1795929509172,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.546,
+   "gan": 0.6,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929508496,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.58,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929508135,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.182,
+   "gan": 0.6,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929491405,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.077,
+   "gan": 6.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929487928,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.034,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929487863,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.055,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1795929487775,
+   "titulo": "Portland Timbers vs. FC Dallas",
+   "dur": 0.005,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
