@@ -1,84 +1,84 @@
 {
- "actualizado": 1796044855575,
+ "actualizado": 1796047871361,
  "inicio": 1795281557065,
  "ejecucion": {
-  "inicio": 1796041855189,
-  "fin": 1796044855575,
-  "mensajes": 10529090,
+  "inicio": 1796044870982,
+  "fin": 1796047871361,
+  "mensajes": 10777791,
   "reconexiones": 0,
   "eventos": 586,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 3,
-  "nuevosNeta": 2.79
+  "nuevos": 5,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.25
  },
- "total": 11584,
- "falsos": 4687,
+ "total": 11539,
+ "falsos": 4694,
  "largos": {
-  "episodios": 16231,
+  "episodios": 16236,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 171,
+  "episodios": 208,
   "eventos": 39
  },
- "mediana": 0.322,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
-   "n": 4991,
-   "gan": 16941.01,
-   "nNeta": 1914,
-   "neta": 4729.23
+   "n": 4959,
+   "gan": 16874.75,
+   "nNeta": 1905,
+   "neta": 4717.57
   },
   {
    "s": 2,
-   "n": 2381,
-   "gan": 8897.46,
-   "nNeta": 886,
-   "neta": 2217.94
+   "n": 2363,
+   "gan": 8866.17,
+   "nNeta": 881,
+   "neta": 2214.46
   },
   {
    "s": 5,
-   "n": 1196,
-   "gan": 4698.68,
-   "nNeta": 308,
-   "neta": 495.97
+   "n": 1188,
+   "gan": 4665.64,
+   "nNeta": 307,
+   "neta": 495.41
   },
   {
    "s": 30,
    "n": 456,
-   "gan": 2240.19,
+   "gan": 2235.99,
    "nNeta": 89,
    "neta": 103.27
   }
  ],
- "rentables": 3909,
+ "rentables": 3895,
  "porCapital": [
   {
    "capital": 500,
    "ops": 166,
-   "descartadas": 880,
-   "neta": 238.35,
-   "dias": 8.81,
-   "semana": 189.49
+   "descartadas": 876,
+   "neta": 236.53,
+   "dias": 8.82,
+   "semana": 187.62
   },
   {
    "capital": 1000,
-   "ops": 195,
-   "descartadas": 880,
-   "neta": 366.01,
-   "dias": 8.81,
-   "semana": 290.97
+   "ops": 193,
+   "descartadas": 876,
+   "neta": 362.52,
+   "dias": 8.82,
+   "semana": 287.55
   },
   {
    "capital": 2000,
-   "ops": 228,
-   "descartadas": 880,
-   "neta": 638.75,
-   "dias": 8.81,
-   "semana": 507.8
+   "ops": 226,
+   "descartadas": 876,
+   "neta": 635.26,
+   "dias": 8.82,
+   "semana": 503.89
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 7.5,
-   "episodios": 130,
-   "sospechosas": 4,
-   "realistaNeta": 23.47,
+   "horas": 8.3,
+   "episodios": 135,
+   "sospechosas": 5,
+   "realistaNeta": 23.72,
    "capital": {
     "500": 2.34,
     "1000": 13.12,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 169,
+  "n": 170,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11415,
-  "n": 3087,
-  "gan": 10032.82,
-  "nNeta": 1163,
-  "neta": 2103.68
+  "conDato": 11369,
+  "n": 3066,
+  "gan": 9989.21,
+  "nNeta": 1157,
+  "neta": 2095.44
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3332
+   "n": 3327
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4627
+   "n": 4609
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2415
+   "n": 2401
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 740
+   "n": 732
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 220
+   "n": 219
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 236
+   "n": 237
   }
  ],
  "porEvento": [
@@ -375,14 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795784400000,
-   "n": 12
-  },
-  {
-   "h": 1795788000000,
-   "n": 57
-  },
   {
    "h": 1795791600000,
    "n": 17
@@ -662,9 +654,57 @@
   {
    "h": 1796040000000,
    "n": 70
+  },
+  {
+   "h": 1796043600000,
+   "n": 2
+  },
+  {
+   "h": 1796047200000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796047679042,
+   "titulo": "Gukesh vs. Sindarov: Game 6",
+   "dur": 14.219,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796047674678,
+   "titulo": "Gukesh vs. Sindarov: Game 6",
+   "dur": 3.505,
+   "gan": 9.75,
+   "neta": 7.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796047499081,
+   "titulo": "Gukesh vs. Sindarov: Game 6",
+   "dur": 3.108,
+   "gan": 16.1,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796045199051,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 1725.943,
+   "gan": 4.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796045005249,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 0.352,
+   "gan": 0.57,
+   "neta": 0.33,
+   "lado": "si"
+  },
   {
    "inicio": 1796041941072,
    "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
@@ -744,46 +784,6 @@
    "gan": 0.74,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1796042468488,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 0.831,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796042364833,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 2.144,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796042355921,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 0.015,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796042353844,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 0.984,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796042350338,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 3.443,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
