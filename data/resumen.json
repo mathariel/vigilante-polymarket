@@ -1,84 +1,84 @@
 {
- "actualizado": 1796014689688,
- "inicio": 1795263595599,
+ "actualizado": 1796017705290,
+ "inicio": 1795272557306,
  "ejecucion": {
-  "inicio": 1796011689273,
-  "fin": 1796014689688,
-  "mensajes": 12312495,
+  "inicio": 1796014704872,
+  "fin": 1796017705290,
+  "mensajes": 12029208,
   "reconexiones": 0,
-  "eventos": 551,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 87,
-  "nuevosRentables": 2,
-  "nuevosNeta": 5.73
+  "nuevos": 5,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.01
  },
- "total": 11876,
- "falsos": 4820,
+ "total": 11855,
+ "falsos": 4808,
  "largos": {
-  "episodios": 15781,
+  "episodios": 15813,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 133,
-  "eventos": 36
+  "episodios": 139,
+  "eventos": 37
  },
  "mediana": 0.326,
  "captura": [
   {
    "s": 0.5,
-   "n": 5123,
-   "gan": 17416.39,
+   "n": 5113,
+   "gan": 17399.48,
    "nNeta": 1946,
-   "neta": 4801.05
+   "neta": 4801.02
   },
   {
    "s": 2,
-   "n": 2415,
-   "gan": 9069.12,
-   "nNeta": 888,
-   "neta": 2235.77
+   "n": 2414,
+   "gan": 9068.21,
+   "nNeta": 889,
+   "neta": 2235.78
   },
   {
    "s": 5,
    "n": 1191,
-   "gan": 4721,
-   "nNeta": 304,
-   "neta": 478.05
+   "gan": 4722.68,
+   "nNeta": 305,
+   "neta": 478.06
   },
   {
    "s": 30,
-   "n": 452,
-   "gan": 2273.51,
+   "n": 451,
+   "gan": 2272.91,
    "nNeta": 88,
    "neta": 102.57
   }
  ],
- "rentables": 3974,
+ "rentables": 3971,
  "porCapital": [
   {
    "capital": 500,
    "ops": 166,
-   "descartadas": 887,
+   "descartadas": 888,
    "neta": 257.51,
-   "dias": 8.59,
-   "semana": 209.9
+   "dias": 8.61,
+   "semana": 209.29
   },
   {
    "capital": 1000,
    "ops": 193,
-   "descartadas": 887,
+   "descartadas": 888,
    "neta": 397.66,
-   "dias": 8.59,
-   "semana": 324.14
+   "dias": 8.61,
+   "semana": 323.19
   },
   {
    "capital": 2000,
    "ops": 222,
-   "descartadas": 887,
+   "descartadas": 888,
    "neta": 701.23,
-   "dias": 8.59,
-   "semana": 571.59
+   "dias": 8.61,
+   "semana": 569.93
   }
  ],
  "maxBloqueoH": 24,
@@ -129,7 +129,7 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 165.8,
+   "horas": 166.7,
    "episodios": 9370,
    "sospechosas": 130,
    "realistaNeta": 1963.04,
@@ -139,6 +139,20 @@
     "2000": 562.83
    },
    "cumple": true
+  },
+  {
+   "lunes": "2026-11-30",
+   "dias": 1,
+   "horas": 0,
+   "episodios": 5,
+   "sospechosas": 0,
+   "realistaNeta": 0.01,
+   "capital": {
+    "500": 0,
+    "1000": 0,
+    "2000": 0
+   },
+   "cumple": false
   }
  ],
  "criterioSemanal": 10,
@@ -250,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11703,
-  "n": 3138,
-  "gan": 10293,
-  "nNeta": 1166,
-  "neta": 2174.09
+  "conDato": 11682,
+  "n": 3135,
+  "gan": 10291.01,
+  "nNeta": 1167,
+  "neta": 2174.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3403
+   "n": 3397
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4761
+   "n": 4750
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2507
+   "n": 2503
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 739
+   "n": 740
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 219
+   "n": 218
   },
   {
    "et": "> 5 min",
@@ -361,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795755600000,
-   "n": 9
-  },
   {
    "h": 1795759200000,
    "n": 2
@@ -648,9 +658,53 @@
   {
    "h": 1796011200000,
    "n": 88
+  },
+  {
+   "h": 1796014800000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796016869442,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 21.321,
+   "gan": 1.48,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796016380792,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 1.039,
+   "gan": 1.07,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796016346839,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 0.468,
+   "gan": 2.11,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796015875646,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 0.135,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796015873662,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 0.033,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796014334049,
    "titulo": "CF Cruz Azul vs. Club León FC",
@@ -729,46 +783,6 @@
    "dur": 0.09,
    "gan": 0.63,
    "neta": 0.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014331042,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.161,
-   "gan": 0.6,
-   "neta": 0.54,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014328753,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.548,
-   "gan": 2.75,
-   "neta": 0.66,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014328575,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.036,
-   "gan": 1.37,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014294898,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 1.119,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014294189,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.229,
-   "gan": 1.2,
-   "neta": 0,
    "lado": "no"
   }
  ]
