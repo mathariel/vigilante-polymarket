@@ -1,84 +1,84 @@
 {
- "actualizado": 1796056923286,
+ "actualizado": 1796059940400,
  "inicio": 1795284581155,
  "ejecucion": {
-  "inicio": 1796053922855,
-  "fin": 1796056923286,
-  "mensajes": 11629867,
+  "inicio": 1796056940014,
+  "fin": 1796059940400,
+  "mensajes": 10177281,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 574,
   "errores": [],
-  "nuevos": 33,
-  "nuevosRentables": 4,
-  "nuevosNeta": 4.02
+  "nuevos": 44,
+  "nuevosRentables": 3,
+  "nuevosNeta": 2.78
  },
- "total": 11556,
- "falsos": 4687,
+ "total": 11578,
+ "falsos": 4684,
  "largos": {
-  "episodios": 16232,
+  "episodios": 16216,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 212,
+  "episodios": 213,
   "eventos": 40
  },
- "mediana": 0.324,
+ "mediana": 0.323,
  "captura": [
   {
    "s": 0.5,
-   "n": 4981,
-   "gan": 16929.06,
-   "nNeta": 1912,
-   "neta": 4716.99
+   "n": 4986,
+   "gan": 16775.74,
+   "nNeta": 1914,
+   "neta": 4621.36
   },
   {
    "s": 2,
-   "n": 2381,
-   "gan": 8904.28,
-   "nNeta": 886,
-   "neta": 2219.02
+   "n": 2385,
+   "gan": 8887.45,
+   "nNeta": 887,
+   "neta": 2219.53
   },
   {
    "s": 5,
-   "n": 1201,
-   "gan": 4703.97,
-   "nNeta": 309,
-   "neta": 497.59
+   "n": 1206,
+   "gan": 4709.42,
+   "nNeta": 310,
+   "neta": 498.43
   },
   {
    "s": 30,
-   "n": 462,
-   "gan": 2257.1,
+   "n": 461,
+   "gan": 2254.26,
    "nNeta": 89,
    "neta": 103.27
   }
  ],
- "rentables": 3897,
+ "rentables": 3901,
  "porCapital": [
   {
    "capital": 500,
    "ops": 163,
-   "descartadas": 884,
+   "descartadas": 886,
    "neta": 235.51,
-   "dias": 8.92,
-   "semana": 184.73
+   "dias": 8.95,
+   "semana": 184.16
   },
   {
    "capital": 1000,
    "ops": 192,
-   "descartadas": 884,
+   "descartadas": 886,
    "neta": 362.18,
-   "dias": 8.92,
-   "semana": 284.09
+   "dias": 8.95,
+   "semana": 283.22
   },
   {
    "capital": 2000,
    "ops": 225,
-   "descartadas": 884,
+   "descartadas": 886,
    "neta": 634.92,
-   "dias": 8.92,
-   "semana": 498.02
+   "dias": 8.95,
+   "semana": 496.49
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 10.8,
-   "episodios": 192,
+   "horas": 11.7,
+   "episodios": 236,
    "sospechosas": 6,
-   "realistaNeta": 36.87,
+   "realistaNeta": 39.65,
    "capital": {
     "500": 2.34,
     "1000": 13.12,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 171,
+  "n": 166,
   "top": [
    {
     "inicio": 1795976807121,
@@ -211,16 +211,6 @@
     "ret": 11.3
    },
    {
-    "inicio": 1795286367624,
-    "titulo": "PFK CSKA Moskva vs. RFK Akhmat Groznyi",
-    "lado": "si",
-    "dur": 1.023,
-    "gan": 100.07,
-    "neta": 93.63,
-    "costo": 973,
-    "ret": 10.3
-   },
-   {
     "inicio": 1795917976255,
     "titulo": "Independiente Santa Fe vs. Atlético Nacional",
     "lado": "si",
@@ -259,42 +249,52 @@
     "neta": 53.71,
     "costo": 287.1,
     "ret": 22.3
+   },
+   {
+    "inicio": 1795914704422,
+    "titulo": "CSD Colo-Colo vs. CD La Serena",
+    "lado": "no",
+    "dur": 0.268,
+    "gan": 60.89,
+    "neta": 54.37,
+    "costo": 553.11,
+    "ret": 11
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11385,
-  "n": 3087,
-  "gan": 10053.73,
-  "nNeta": 1164,
-  "neta": 2108.25
+  "conDato": 11412,
+  "n": 3091,
+  "gan": 10038.19,
+  "nNeta": 1166,
+  "neta": 2110.55
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3319
+   "n": 3322
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4617
+   "n": 4633
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2405
+   "n": 2403
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 739
+   "n": 745
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 225
+   "n": 224
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795798800000,
-   "n": 32
-  },
   {
    "h": 1795802400000,
    "n": 65
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796054400000,
-   "n": 32
+   "n": 39
+  },
+  {
+   "h": 1796058000000,
+   "n": 37
   }
  ],
  "recientes": [
   {
-   "inicio": 1796056859235,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 57.833,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056802475,
+   "inicio": 1796059453535,
    "titulo": "Gukesh vs. Sindarov: Game 6",
-   "dur": 3.381,
-   "gan": 0.68,
-   "neta": 0,
+   "dur": 3.302,
+   "gan": 2,
+   "neta": 1.11,
    "lado": "no"
   },
   {
-   "inicio": 1796056801755,
+   "inicio": 1796059441403,
    "titulo": "Gukesh vs. Sindarov: Game 6",
-   "dur": 0.018,
-   "gan": 0.6,
-   "neta": 0.12,
+   "dur": 1.066,
+   "gan": 1.83,
+   "neta": 1.07,
    "lado": "no"
   },
   {
-   "inicio": 1796056801407,
-   "titulo": "Gukesh vs. Sindarov: Game 6",
-   "dur": 0.311,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056751728,
-   "titulo": "Gukesh vs. Sindarov: Game 6",
-   "dur": 25.627,
-   "gan": 3.65,
-   "neta": 1.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056594813,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 7.791,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056482260,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 112.288,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056452390,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 29.708,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056451761,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.398,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056450647,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.403,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056443033,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 7.485,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056433538,
-   "titulo": "Gukesh vs. Sindarov: Game 6",
-   "dur": 11.596,
-   "gan": 2.52,
-   "neta": 1.28,
+   "inicio": 1796059380820,
+   "titulo": "USD x Iranian rials End of November?",
+   "dur": 7.837,
+   "gan": 1.49,
+   "neta": 1.15,
    "lado": "si"
   },
   {
-   "inicio": 1796056433376,
+   "inicio": 1796059084188,
    "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.082,
-   "gan": 1.06,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056433068,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.08,
-   "gan": 1.06,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796056389383,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.003,
+   "dur": 0.056,
    "gan": 0.52,
-   "neta": 0.03,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059065545,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.048,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059059936,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 5.19,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059059468,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.086,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059058407,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.955,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059055527,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 1.953,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059054343,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.088,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059051381,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.693,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059049391,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.229,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059049134,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.163,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059047338,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.433,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796059012159,
+   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
+   "dur": 0.419,
+   "gan": 0.76,
+   "neta": 0,
    "lado": "no"
   }
  ]
