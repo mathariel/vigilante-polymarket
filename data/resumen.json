@@ -1,55 +1,55 @@
 {
- "actualizado": 1796062961300,
- "inicio": 1795284581155,
+ "actualizado": 1796065976932,
+ "inicio": 1795287706857,
  "ejecucion": {
-  "inicio": 1796059960894,
-  "fin": 1796062961300,
-  "mensajes": 12272373,
+  "inicio": 1796062976606,
+  "fin": 1796065976932,
+  "mensajes": 11960688,
   "reconexiones": 0,
-  "eventos": 580,
+  "eventos": 591,
   "errores": [],
-  "nuevos": 58,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.7
+  "nuevos": 47,
+  "nuevosRentables": 7,
+  "nuevosNeta": 4.67
  },
- "total": 11598,
- "falsos": 4684,
+ "total": 11595,
+ "falsos": 4654,
  "largos": {
-  "episodios": 16197,
-  "eventos": 123,
+  "episodios": 16233,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 217,
+  "episodios": 218,
   "eventos": 40
  },
- "mediana": 0.323,
+ "mediana": 0.325,
  "captura": [
   {
    "s": 0.5,
-   "n": 4994,
-   "gan": 16777.38,
-   "nNeta": 1913,
-   "neta": 4616.31
+   "n": 5003,
+   "gan": 16796.34,
+   "nNeta": 1920,
+   "neta": 4625.64
   },
   {
    "s": 2,
-   "n": 2390,
-   "gan": 8892.66,
-   "nNeta": 889,
-   "neta": 2216.56
+   "n": 2392,
+   "gan": 8894.95,
+   "nNeta": 893,
+   "neta": 2219.73
   },
   {
    "s": 5,
-   "n": 1207,
-   "gan": 4698.61,
+   "n": 1206,
+   "gan": 4692.66,
    "nNeta": 310,
-   "neta": 494.56
+   "neta": 494.87
   },
   {
    "s": 30,
    "n": 462,
-   "gan": 2254.9,
+   "gan": 2249.06,
    "nNeta": 89,
    "neta": 103.27
   }
@@ -58,27 +58,27 @@
  "porCapital": [
   {
    "capital": 500,
-   "ops": 168,
-   "descartadas": 887,
-   "neta": 235.83,
-   "dias": 8.97,
-   "semana": 184.02
+   "ops": 170,
+   "descartadas": 890,
+   "neta": 236.68,
+   "dias": 8.98,
+   "semana": 184.43
   },
   {
    "capital": 1000,
-   "ops": 192,
-   "descartadas": 887,
-   "neta": 358.73,
-   "dias": 8.97,
-   "semana": 279.92
+   "ops": 194,
+   "descartadas": 890,
+   "neta": 359.58,
+   "dias": 8.98,
+   "semana": 280.2
   },
   {
    "capital": 2000,
-   "ops": 225,
-   "descartadas": 887,
-   "neta": 631.47,
-   "dias": 8.97,
-   "semana": 492.74
+   "ops": 227,
+   "descartadas": 890,
+   "neta": 632.32,
+   "dias": 8.98,
+   "semana": 492.73
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 12.5,
-   "episodios": 294,
+   "horas": 13.3,
+   "episodios": 341,
    "sospechosas": 7,
-   "realistaNeta": 41.35,
+   "realistaNeta": 46.02,
    "capital": {
-    "500": 3.47,
-    "1000": 14.25,
-    "2000": 24.11
+    "500": 4.32,
+    "1000": 15.1,
+    "2000": 24.96
    },
    "cumple": false
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11432,
-  "n": 3097,
-  "gan": 10042.36,
-  "nNeta": 1167,
-  "neta": 2107.27
+  "conDato": 11429,
+  "n": 3103,
+  "gan": 10038.25,
+  "nNeta": 1172,
+  "neta": 2111.15
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3328
+   "n": 3323
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4641
+   "n": 4631
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2408
+   "n": 2421
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 745
+   "n": 744
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 225
+   "n": 224
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 237
+   "n": 238
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795806000000,
-   "n": 41
-  },
   {
    "h": 1795809600000,
    "n": 110
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796061600000,
-   "n": 7
+   "n": 19
+  },
+  {
+   "h": 1796065200000,
+   "n": 35
   }
  ],
  "recientes": [
   {
-   "inicio": 1796062826919,
-   "titulo": "Test Match: New Zealand vs India",
-   "dur": 133.977,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796062701264,
+   "inicio": 1796065782719,
    "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 1.157,
-   "gan": 2.85,
+   "dur": 2.417,
+   "gan": 0.65,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796062638467,
+   "inicio": 1796065783564,
    "titulo": "Odense BK vs. FC Nordsjælland",
-   "dur": 0.897,
-   "gan": 1.36,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796062519847,
-   "titulo": "Odense BK vs. FC Nordsjælland",
-   "dur": 2.044,
-   "gan": 3.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796062274166,
-   "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 0.708,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796061716639,
-   "titulo": "FK Fakel Voronezh vs. FK Spartak Moskva",
-   "dur": 0.158,
-   "gan": 0.75,
-   "neta": 0.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796061617014,
-   "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 0.281,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796061347064,
-   "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 0.206,
+   "dur": 0.221,
    "gan": 0.55,
+   "neta": 0.38,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796065779319,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 2.227,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796065765791,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 4.018,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796065743640,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 0.756,
+   "gan": 0.52,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796065697844,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 1.57,
+   "gan": 1.39,
+   "neta": 0.71,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796065679872,
+   "titulo": "Korona Kielce vs. KS Cracovia Krakow",
+   "dur": 1.051,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796065673419,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 1.839,
+   "gan": 0.63,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796061309158,
+   "inicio": 1796065671096,
    "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 0.711,
-   "gan": 0.5,
+   "dur": 0.221,
+   "gan": 1.14,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796061308889,
-   "titulo": "US Lecce vs. Atalanta BC",
-   "dur": 0.14,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796061161499,
-   "titulo": "FK Shakhtar Donetsk vs. FSK Bukovyna Chernivtsi",
-   "dur": 0.134,
-   "gan": 0.57,
-   "neta": 0.34,
    "lado": "no"
   },
   {
-   "inicio": 1796061135390,
-   "titulo": "Highest temperature in Miami on November 30?",
-   "dur": 0.446,
-   "gan": 4.26,
-   "neta": 4.18,
-   "lado": "si"
+   "inicio": 1796065666518,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 0.817,
+   "gan": 0.56,
+   "neta": 0.07,
+   "lado": "no"
   },
   {
-   "inicio": 1796061095096,
-   "titulo": "Highest temperature in Miami on November 30?",
-   "dur": 3.233,
+   "inicio": 1796065620951,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 3.403,
+   "gan": 4.82,
+   "neta": 1.45,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796065619650,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 0.09,
+   "gan": 1.2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796065611756,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 5.277,
+   "gan": 3.79,
+   "neta": 1.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796065599513,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 0.066,
    "gan": 0.57,
-   "neta": 0.5,
-   "lado": "si"
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796061088940,
-   "titulo": "Highest temperature in Miami on November 30?",
-   "dur": 2.516,
-   "gan": 0.72,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796061088664,
-   "titulo": "Highest temperature in Miami on November 30?",
-   "dur": 0.178,
-   "gan": 0.83,
-   "neta": 0.77,
-   "lado": "si"
+   "inicio": 1796065599432,
+   "titulo": "US Lecce vs. Atalanta BC",
+   "dur": 0.049,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
