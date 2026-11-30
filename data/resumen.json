@@ -1,84 +1,84 @@
 {
- "actualizado": 1796029778177,
- "inicio": 1795275542000,
+ "actualizado": 1796032794508,
+ "inicio": 1795275638984,
  "ejecucion": {
-  "inicio": 1796026777905,
-  "fin": 1796029778177,
-  "mensajes": 11638626,
+  "inicio": 1796029794172,
+  "fin": 1796032794508,
+  "mensajes": 10908007,
   "reconexiones": 0,
-  "eventos": 564,
+  "eventos": 569,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 5,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11733,
- "falsos": 4768,
+ "total": 11734,
+ "falsos": 4765,
  "largos": {
-  "episodios": 15986,
+  "episodios": 15995,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 154,
+  "episodios": 155,
   "eventos": 37
  },
  "mediana": 0.323,
  "captura": [
   {
    "s": 0.5,
-   "n": 5059,
-   "gan": 17163.54,
-   "nNeta": 1936,
-   "neta": 4710.66
+   "n": 5057,
+   "gan": 17148.65,
+   "nNeta": 1935,
+   "neta": 4707.38
   },
   {
    "s": 2,
-   "n": 2392,
-   "gan": 8902.44,
+   "n": 2393,
+   "gan": 8903.72,
    "nNeta": 888,
    "neta": 2150.8
   },
   {
    "s": 5,
-   "n": 1191,
-   "gan": 4727.12,
+   "n": 1192,
+   "gan": 4728.4,
    "nNeta": 306,
    "neta": 478.15
   },
   {
    "s": 30,
-   "n": 452,
-   "gan": 2275.91,
+   "n": 453,
+   "gan": 2277.19,
    "nNeta": 88,
    "neta": 102.57
   }
  ],
- "rentables": 3950,
+ "rentables": 3952,
  "porCapital": [
   {
    "capital": 500,
    "ops": 168,
    "descartadas": 888,
    "neta": 237.36,
-   "dias": 8.72,
-   "semana": 190.5
+   "dias": 8.75,
+   "semana": 189.79
   },
   {
    "capital": 1000,
    "ops": 194,
    "descartadas": 888,
    "neta": 357.67,
-   "dias": 8.72,
-   "semana": 287.06
+   "dias": 8.75,
+   "semana": 285.99
   },
   {
    "capital": 2000,
    "ops": 223,
    "descartadas": 888,
    "neta": 621.21,
-   "dias": 8.72,
-   "semana": 498.56
+   "dias": 8.75,
+   "semana": 496.7
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 3.3,
-   "episodios": 21,
+   "horas": 4.2,
+   "episodios": 26,
    "sospechosas": 1,
    "realistaNeta": 1.21,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11562,
+  "conDato": 11563,
   "n": 3106,
-  "gan": 10105.35,
+  "gan": 10106.03,
   "nNeta": 1166,
   "neta": 2089.89
  },
@@ -274,7 +274,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3370
+   "n": 3372
   },
   {
    "et": "0.1–1 s",
@@ -284,7 +284,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2464
+   "n": 2462
   },
   {
    "et": "5–30 s",
@@ -294,7 +294,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 218
+   "n": 219
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795770000000,
-   "n": 72
-  },
   {
    "h": 1795773600000,
    "n": 158
@@ -662,9 +658,53 @@
   {
    "h": 1796025600000,
    "n": 1
+  },
+  {
+   "h": 1796029200000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796032470136,
+   "titulo": "FC Dunav Ruse vs. PFC CSKA Sofia",
+   "dur": 0.013,
+   "gan": 0.67,
+   "neta": 0.38,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796032109022,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 293.242,
+   "gan": 1.28,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796031568276,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.044,
+   "gan": 1.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796031488114,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 0.097,
+   "gan": 0.56,
+   "neta": 0.46,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796031487581,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 0.372,
+   "gan": 0.94,
+   "neta": 0.78,
+   "lado": "no"
+  },
   {
    "inicio": 1796027211615,
    "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
@@ -744,46 +784,6 @@
    "gan": 1.67,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796021854197,
-   "titulo": "Elon Musk # tweets November 28 - November 30, 2026?",
-   "dur": 2.541,
-   "gan": 0.6,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796021601719,
-   "titulo": "Göztepe SK vs. Trabzonspor",
-   "dur": 1.184,
-   "gan": 2.17,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796021423396,
-   "titulo": "Göztepe SK vs. Trabzonspor",
-   "dur": 122.107,
-   "gan": 11.1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796019408756,
-   "titulo": "Highest temperature in Guangzhou on November 30?",
-   "dur": 0.074,
-   "gan": 2.34,
-   "neta": 2.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796018285948,
-   "titulo": "Highest temperature in Beijing on November 30?",
-   "dur": 0.904,
-   "gan": 0.68,
-   "neta": 0.62,
-   "lado": "si"
   }
  ]
 }
