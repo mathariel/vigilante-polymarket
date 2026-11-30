@@ -1,84 +1,84 @@
 {
- "actualizado": 1796002628583,
+ "actualizado": 1796005642566,
  "inicio": 1795251807769,
  "ejecucion": {
-  "inicio": 1795999628284,
-  "fin": 1796002628583,
-  "mensajes": 11461299,
+  "inicio": 1796002642181,
+  "fin": 1796005642566,
+  "mensajes": 10855843,
   "reconexiones": 0,
-  "eventos": 560,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 27,
-  "nuevosRentables": 1,
-  "nuevosNeta": 1
+  "nuevos": 14,
+  "nuevosRentables": 5,
+  "nuevosNeta": 0.67
  },
- "total": 11996,
- "falsos": 5141,
+ "total": 11981,
+ "falsos": 4906,
  "largos": {
-  "episodios": 15325,
+  "episodios": 15578,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 128,
+  "episodios": 129,
   "eventos": 35
  },
- "mediana": 0.328,
+ "mediana": 0.33,
  "captura": [
   {
    "s": 0.5,
-   "n": 5190,
-   "gan": 17715.15,
-   "nNeta": 1965,
-   "neta": 4801.55
+   "n": 5189,
+   "gan": 17707.89,
+   "nNeta": 1962,
+   "neta": 4797.76
   },
   {
    "s": 2,
-   "n": 2438,
-   "gan": 9170.79,
-   "nNeta": 888,
-   "neta": 2231.92
+   "n": 2441,
+   "gan": 9168.84,
+   "nNeta": 890,
+   "neta": 2230.85
   },
   {
    "s": 5,
-   "n": 1198,
-   "gan": 4736.09,
-   "nNeta": 299,
-   "neta": 473.3
+   "n": 1201,
+   "gan": 4737.68,
+   "nNeta": 301,
+   "neta": 473.34
   },
   {
    "s": 30,
-   "n": 451,
-   "gan": 2267.09,
+   "n": 452,
+   "gan": 2267.6,
    "nNeta": 85,
    "neta": 99.7
   }
  ],
- "rentables": 4019,
+ "rentables": 4004,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 176,
-   "descartadas": 884,
-   "neta": 252.39,
-   "dias": 8.68,
-   "semana": 203.6
+   "ops": 173,
+   "descartadas": 888,
+   "neta": 252.13,
+   "dias": 8.69,
+   "semana": 203.15
   },
   {
    "capital": 1000,
-   "ops": 201,
-   "descartadas": 884,
-   "neta": 392.38,
-   "dias": 8.68,
-   "semana": 316.53
+   "ops": 198,
+   "descartadas": 888,
+   "neta": 392.13,
+   "dias": 8.69,
+   "semana": 315.96
   },
   {
    "capital": 2000,
-   "ops": 229,
-   "descartadas": 884,
-   "neta": 701.2,
-   "dias": 8.68,
-   "semana": 565.66
+   "ops": 226,
+   "descartadas": 888,
+   "neta": 699.39,
+   "dias": 8.69,
+   "semana": 563.53
   }
  ],
  "maxBloqueoH": 24,
@@ -129,10 +129,10 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 162.5,
-   "episodios": 9241,
+   "horas": 163.3,
+   "episodios": 9255,
    "sospechosas": 129,
-   "realistaNeta": 1948.18,
+   "realistaNeta": 1948.85,
    "capital": {
     "500": 200.12,
     "1000": 304.46,
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 178,
+  "n": 174,
   "top": [
    {
     "inicio": 1795976807121,
@@ -250,37 +250,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11818,
-  "n": 3165,
-  "gan": 10452.55,
-  "nNeta": 1169,
-  "neta": 2170.74
+  "conDato": 11807,
+  "n": 3167,
+  "gan": 10450.93,
+  "nNeta": 1170,
+  "neta": 2169.17
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3429
+   "n": 3414
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4812
+   "n": 4811
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2543
+   "n": 2541
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 747
+   "n": 749
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 216
+   "n": 217
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795744800000,
-   "n": 23
-  },
   {
    "h": 1795748400000,
    "n": 5
@@ -647,127 +643,131 @@
   },
   {
    "h": 1796000400000,
-   "n": 27
+   "n": 33
+  },
+  {
+   "h": 1796004000000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796005224215,
+   "titulo": "Elon Musk # tweets November 24 - December 1, 2026?",
+   "dur": 0.189,
+   "gan": 8.4,
+   "neta": 7.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005151511,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 0.041,
+   "gan": 0.59,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005025175,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 5.363,
+   "gan": 0.54,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005021894,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 2.94,
+   "gan": 0.52,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005007690,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 5.464,
+   "gan": 0.54,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005003481,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 3.825,
+   "gan": 0.52,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796005001619,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 0.253,
+   "gan": 0.57,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796004585990,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 0.24,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796003720772,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 196.094,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796003598901,
+   "titulo": "Alphabet’s Market Cap end of November 2026?",
+   "dur": 0.315,
+   "gan": 0.58,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796003297518,
+   "titulo": "CD Guadalajara vs. CF Pachuca",
+   "dur": 1.6,
+   "gan": 1.69,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796003296622,
+   "titulo": "CD Guadalajara vs. CF Pachuca",
+   "dur": 0.223,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796003292995,
+   "titulo": "CD Guadalajara vs. CF Pachuca",
+   "dur": 0.815,
+   "gan": 1.28,
+   "neta": 0.7,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796002872356,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 1.126,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796002482175,
    "titulo": "Test Match: New Zealand vs India",
    "dur": 1.135,
    "gan": 2.37,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796002457395,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 0.513,
-   "gan": 2.48,
-   "neta": 1.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796001877897,
-   "titulo": "Test Match: New Zealand vs India",
-   "dur": 3.507,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001765229,
-   "titulo": "Independiente Medellín vs. Once Caldas",
-   "dur": 0.001,
-   "gan": 0.64,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001764867,
-   "titulo": "Independiente Medellín vs. Once Caldas",
-   "dur": 0.07,
-   "gan": 0.54,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001685620,
-   "titulo": "CA Boca Juniors vs. Gimnasia y Esgrima de La Plata",
-   "dur": 1.612,
-   "gan": 0.89,
-   "neta": 0.75,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001643602,
-   "titulo": "Independiente Medellín vs. Once Caldas",
-   "dur": 0.931,
-   "gan": 0.64,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796001449437,
-   "titulo": "Test Match: New Zealand vs India",
-   "dur": 0.342,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001419689,
-   "titulo": "Highest temperature in Tokyo on December 1?",
-   "dur": 0.059,
-   "gan": 0.51,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796001419523,
-   "titulo": "Highest temperature in Tokyo on December 1?",
-   "dur": 0.145,
-   "gan": 1.14,
-   "neta": 0.81,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796001377797,
-   "titulo": "Everton de Viña del Mar vs. O'Higgins FC",
-   "dur": 0.025,
-   "gan": 0.94,
-   "neta": 0.31,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001377434,
-   "titulo": "Everton de Viña del Mar vs. O'Higgins FC",
-   "dur": 0.092,
-   "gan": 1.29,
-   "neta": 0.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001375201,
-   "titulo": "Everton de Viña del Mar vs. O'Higgins FC",
-   "dur": 0.294,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796001292593,
-   "titulo": "Everton de Viña del Mar vs. O'Higgins FC",
-   "dur": 0.106,
-   "gan": 1.34,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796001292569,
-   "titulo": "Everton de Viña del Mar vs. O'Higgins FC",
-   "dur": 0.012,
-   "gan": 0.89,
    "neta": 0,
    "lado": "si"
   }
