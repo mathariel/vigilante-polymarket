@@ -1,84 +1,84 @@
 {
- "actualizado": 1796011674209,
+ "actualizado": 1796014689688,
  "inicio": 1795263595599,
  "ejecucion": {
-  "inicio": 1796008673811,
-  "fin": 1796011674209,
-  "mensajes": 11483739,
+  "inicio": 1796011689273,
+  "fin": 1796014689688,
+  "mensajes": 12312495,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 87,
+  "nuevosRentables": 2,
+  "nuevosNeta": 5.73
  },
- "total": 11955,
- "falsos": 4891,
+ "total": 11876,
+ "falsos": 4820,
  "largos": {
-  "episodios": 15627,
-  "eventos": 125,
+  "episodios": 15781,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 131,
-  "eventos": 35
+  "episodios": 133,
+  "eventos": 36
  },
- "mediana": 0.33,
+ "mediana": 0.326,
  "captura": [
   {
    "s": 0.5,
-   "n": 5184,
-   "gan": 17676.14,
-   "nNeta": 1959,
-   "neta": 4813.79
+   "n": 5123,
+   "gan": 17416.39,
+   "nNeta": 1946,
+   "neta": 4801.05
   },
   {
    "s": 2,
-   "n": 2443,
-   "gan": 9125.2,
-   "nNeta": 891,
-   "neta": 2236
+   "n": 2415,
+   "gan": 9069.12,
+   "nNeta": 888,
+   "neta": 2235.77
   },
   {
    "s": 5,
-   "n": 1203,
-   "gan": 4752.33,
+   "n": 1191,
+   "gan": 4721,
    "nNeta": 304,
-   "neta": 477.34
+   "neta": 478.05
   },
   {
    "s": 30,
    "n": 452,
-   "gan": 2273.43,
-   "nNeta": 87,
-   "neta": 101.82
+   "gan": 2273.51,
+   "nNeta": 88,
+   "neta": 102.57
   }
  ],
- "rentables": 3988,
+ "rentables": 3974,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 167,
-   "descartadas": 892,
-   "neta": 251.42,
-   "dias": 8.63,
-   "semana": 203.84
+   "ops": 166,
+   "descartadas": 887,
+   "neta": 257.51,
+   "dias": 8.59,
+   "semana": 209.9
   },
   {
    "capital": 1000,
-   "ops": 194,
-   "descartadas": 892,
-   "neta": 391.8,
-   "dias": 8.63,
-   "semana": 317.66
+   "ops": 193,
+   "descartadas": 887,
+   "neta": 397.66,
+   "dias": 8.59,
+   "semana": 324.14
   },
   {
    "capital": 2000,
-   "ops": 223,
-   "descartadas": 892,
-   "neta": 696.33,
-   "dias": 8.63,
-   "semana": 564.56
+   "ops": 222,
+   "descartadas": 887,
+   "neta": 701.23,
+   "dias": 8.59,
+   "semana": 571.59
   }
  ],
  "maxBloqueoH": 24,
@@ -129,14 +129,14 @@
   {
    "lunes": "2026-11-23",
    "dias": 7,
-   "horas": 165,
-   "episodios": 9283,
-   "sospechosas": 129,
-   "realistaNeta": 1957.31,
+   "horas": 165.8,
+   "episodios": 9370,
+   "sospechosas": 130,
+   "realistaNeta": 1963.04,
    "capital": {
-    "500": 200.12,
-    "1000": 304.46,
-    "2000": 557.85
+    "500": 204.99,
+    "1000": 309.44,
+    "2000": 562.83
    },
    "cumple": true
   }
@@ -144,7 +144,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 174,
+  "n": 173,
   "top": [
    {
     "inicio": 1795976807121,
@@ -250,42 +250,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11781,
-  "n": 3170,
-  "gan": 10408.37,
-  "nNeta": 1171,
-  "neta": 2174.32
+  "conDato": 11703,
+  "n": 3138,
+  "gan": 10293,
+  "nNeta": 1166,
+  "neta": 2174.09
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3406
+   "n": 3403
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4791
+   "n": 4761
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2541
+   "n": 2507
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 751
+   "n": 739
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 220
+   "n": 219
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 232
+   "n": 233
   }
  ],
  "porEvento": [
@@ -647,127 +647,127 @@
   },
   {
    "h": 1796011200000,
-   "n": 1
+   "n": 88
   }
  ],
  "recientes": [
   {
-   "inicio": 1796011452468,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 100.47,
-   "gan": 1.47,
-   "neta": 0,
+   "inicio": 1796014334049,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 355.227,
+   "gan": 0.93,
+   "neta": 0.75,
    "lado": "no"
   },
   {
-   "inicio": 1796010292394,
+   "inicio": 1796014585982,
+   "titulo": "Highest temperature in Hong Kong on November 30?",
+   "dur": 1.185,
+   "gan": 8.26,
+   "neta": 7.98,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796014333585,
    "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 3.379,
+   "dur": 0.1,
+   "gan": 1.21,
+   "neta": 1.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014333514,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.062,
+   "gan": 0.78,
+   "neta": 0.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014332122,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.218,
+   "gan": 1.33,
+   "neta": 0.71,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014332114,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.008,
+   "gan": 7.68,
+   "neta": 6.77,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014332029,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.015,
+   "gan": 1.33,
+   "neta": 0.7,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014331431,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.596,
    "gan": 0.79,
-   "neta": 0,
-   "lado": "si"
+   "neta": 0.73,
+   "lado": "no"
   },
   {
-   "inicio": 1796009313417,
+   "inicio": 1796014331354,
    "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 1.993,
-   "gan": 1.71,
+   "dur": 0.031,
+   "gan": 0.64,
+   "neta": 0.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014331215,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.09,
+   "gan": 0.63,
+   "neta": 0.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014331042,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.161,
+   "gan": 0.6,
+   "neta": 0.54,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014328753,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.548,
+   "gan": 2.75,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796014328575,
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "dur": 0.036,
+   "gan": 1.37,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796009313295,
+   "inicio": 1796014294898,
    "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.016,
-   "gan": 1.71,
+   "dur": 1.119,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796009082414,
+   "inicio": 1796014294189,
    "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 3.879,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796009035140,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.493,
-   "gan": 2.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796008225463,
-   "titulo": "Alphabet’s Market Cap end of November 2026?",
-   "dur": 305.322,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796007906568,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 1.097,
-   "gan": 24.02,
-   "neta": 17.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796007830504,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 51.076,
-   "gan": 6.24,
-   "neta": 0.98,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796007792709,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 35.524,
-   "gan": 2.63,
-   "neta": 1.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796006719534,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 0.059,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796006714567,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 4.827,
-   "gan": 5.65,
-   "neta": 2.82,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796006408360,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 5.007,
-   "gan": 1.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796006374544,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 24.355,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796006324455,
-   "titulo": "CD Guadalajara vs. CF Pachuca",
-   "dur": 3.326,
-   "gan": 1.45,
+   "dur": 0.229,
+   "gan": 1.2,
    "neta": 0,
    "lado": "no"
   }
