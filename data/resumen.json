@@ -1,50 +1,50 @@
 {
- "actualizado": 1796072009835,
+ "actualizado": 1796075054115,
  "inicio": 1795290725648,
  "ejecucion": {
-  "inicio": 1796069009483,
-  "fin": 1796072009835,
-  "mensajes": 12163979,
+  "inicio": 1796072053826,
+  "fin": 1796075054115,
+  "mensajes": 12982706,
   "reconexiones": 0,
-  "eventos": 593,
+  "eventos": 596,
   "errores": [],
-  "nuevos": 22,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.6
+  "nuevos": 59,
+  "nuevosRentables": 8,
+  "nuevosNeta": 12.98
  },
- "total": 11606,
- "falsos": 4649,
+ "total": 11630,
+ "falsos": 4641,
  "largos": {
-  "episodios": 16224,
+  "episodios": 16212,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 227,
+  "episodios": 228,
   "eventos": 44
  },
- "mediana": 0.326,
+ "mediana": 0.327,
  "captura": [
   {
    "s": 0.5,
-   "n": 5012,
-   "gan": 16806.44,
-   "nNeta": 1922,
-   "neta": 4624.88
+   "n": 5028,
+   "gan": 16872.94,
+   "nNeta": 1932,
+   "neta": 4644.08
   },
   {
    "s": 2,
-   "n": 2393,
-   "gan": 8905.59,
-   "nNeta": 892,
-   "neta": 2218.56
+   "n": 2398,
+   "gan": 8910.14,
+   "nNeta": 895,
+   "neta": 2223.11
   },
   {
    "s": 5,
-   "n": 1209,
-   "gan": 4687.18,
+   "n": 1210,
+   "gan": 4681.42,
    "nNeta": 311,
-   "neta": 495.25
+   "neta": 497.4
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 103.27
   }
  ],
- "rentables": 3907,
+ "rentables": 3922,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 170,
-   "descartadas": 890,
-   "neta": 235.02,
-   "dias": 9.02,
-   "semana": 182.4
+   "ops": 173,
+   "descartadas": 891,
+   "neta": 238.55,
+   "dias": 9.05,
+   "semana": 184.48
   },
   {
    "capital": 1000,
-   "ops": 194,
-   "descartadas": 890,
-   "neta": 357.7,
-   "dias": 9.02,
-   "semana": 277.61
+   "ops": 198,
+   "descartadas": 891,
+   "neta": 364.33,
+   "dias": 9.05,
+   "semana": 281.76
   },
   {
    "capital": 2000,
-   "ops": 227,
-   "descartadas": 890,
-   "neta": 630.44,
-   "dias": 9.02,
-   "semana": 489.28
+   "ops": 231,
+   "descartadas": 891,
+   "neta": 638.43,
+   "dias": 9.05,
+   "semana": 493.74
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 15,
-   "episodios": 408,
+   "horas": 15.8,
+   "episodios": 467,
    "sospechosas": 7,
-   "realistaNeta": 46.68,
+   "realistaNeta": 59.66,
    "capital": {
-    "500": 4.87,
-    "1000": 15.65,
-    "2000": 25.51
+    "500": 9.61,
+    "1000": 23.48,
+    "2000": 34.71
    },
    "cumple": false
   }
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11442,
-  "n": 3104,
-  "gan": 10045.52,
-  "nNeta": 1172,
-  "neta": 2107.76
+  "conDato": 11466,
+  "n": 3111,
+  "gan": 10073.3,
+  "nNeta": 1177,
+  "neta": 2118.99
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3331
+   "n": 3329
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4630
+   "n": 4647
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2422
+   "n": 2431
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 744
+   "n": 745
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795813200000,
-   "n": 173
-  },
   {
    "h": 1795816800000,
    "n": 8
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796068800000,
-   "n": 22
+   "n": 25
+  },
+  {
+   "h": 1796072400000,
+   "n": 56
   }
  ],
  "recientes": [
   {
-   "inicio": 1796071994105,
+   "inicio": 1796074971846,
+   "titulo": "JOLTS Job Openings: October 2026",
+   "dur": 2.845,
+   "gan": 0.8,
+   "neta": 0.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796074962794,
+   "titulo": "JOLTS Job Openings: October 2026",
+   "dur": 0.207,
+   "gan": 0.92,
+   "neta": 0.79,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796074902360,
+   "titulo": "JOLTS Job Openings: October 2026",
+   "dur": 0.199,
+   "gan": 0.83,
+   "neta": 0.7,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796074811986,
+   "titulo": "Test Match: New Zealand vs India",
+   "dur": 2.429,
+   "gan": 10.49,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796074680402,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.332,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796074294429,
    "titulo": "Sport Lisboa e Benfica vs. FC Famalicão",
-   "dur": 0.821,
-   "gan": 0.51,
-   "neta": 0.29,
+   "dur": 3.149,
+   "gan": 0.79,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071992925,
+   "inicio": 1796074292627,
    "titulo": "Sport Lisboa e Benfica vs. FC Famalicão",
-   "dur": 0.786,
-   "gan": 4.34,
-   "neta": 2.67,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071954870,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.1,
-   "gan": 0.71,
+   "dur": 1.459,
+   "gan": 1.01,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071954748,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.047,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071947543,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 3.308,
-   "gan": 1.72,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071583045,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.287,
-   "gan": 1.32,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071572684,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.17,
-   "gan": 1.34,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071564020,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 1.615,
+   "inicio": 1796074088969,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.241,
    "gan": 1.1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071560301,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.048,
-   "gan": 0.58,
+   "inicio": 1796074088696,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.241,
+   "gan": 2.05,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071559316,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.921,
-   "gan": 0.51,
+   "inicio": 1796074088441,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.22,
+   "gan": 1.85,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071536236,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.25,
-   "gan": 0.56,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071531675,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 1.537,
-   "gan": 0.83,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071527948,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.28,
-   "gan": 0.56,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796071523077,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 0.574,
-   "gan": 1.23,
+   "inicio": 1796074087596,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.52,
+   "gan": 4.4,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796071502607,
-   "titulo": "US Catanzaro 1929 vs. US Avellino 1912",
-   "dur": 6.342,
-   "gan": 0.58,
-   "neta": 0.14,
+   "inicio": 1796074083939,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 0.766,
+   "gan": 1.8,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796074075441,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 6.916,
+   "gan": 2.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796074032289,
+   "titulo": "Casa Pia AC vs. SC Braga",
+   "dur": 1.702,
+   "gan": 13.46,
+   "neta": 3.75,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796073958739,
+   "titulo": "Real Oviedo vs. Celta Fortuna",
+   "dur": 0.641,
+   "gan": 2.73,
+   "neta": 2.38,
+   "lado": "no"
   }
  ]
 }
