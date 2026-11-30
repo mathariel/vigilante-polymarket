@@ -1,48 +1,48 @@
 {
- "actualizado": 1796017705290,
- "inicio": 1795272557306,
+ "actualizado": 1796020720809,
+ "inicio": 1795272635832,
  "ejecucion": {
-  "inicio": 1796014704872,
-  "fin": 1796017705290,
-  "mensajes": 12029208,
+  "inicio": 1796017720413,
+  "fin": 1796020720809,
+  "mensajes": 11331496,
   "reconexiones": 0,
-  "eventos": 556,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 3,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.01
+  "nuevosNeta": 0.92
  },
- "total": 11855,
- "falsos": 4808,
+ "total": 11793,
+ "falsos": 4789,
  "largos": {
-  "episodios": 15813,
+  "episodios": 15897,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 139,
+  "episodios": 140,
   "eventos": 37
  },
- "mediana": 0.326,
+ "mediana": 0.324,
  "captura": [
   {
    "s": 0.5,
-   "n": 5113,
-   "gan": 17399.48,
-   "nNeta": 1946,
-   "neta": 4801.02
+   "n": 5083,
+   "gan": 17250.28,
+   "nNeta": 1940,
+   "neta": 4715.65
   },
   {
    "s": 2,
-   "n": 2414,
-   "gan": 9068.21,
-   "nNeta": 889,
-   "neta": 2235.78
+   "n": 2397,
+   "gan": 8939.94,
+   "nNeta": 887,
+   "neta": 2151.09
   },
   {
    "s": 5,
-   "n": 1191,
-   "gan": 4722.68,
+   "n": 1188,
+   "gan": 4718.46,
    "nNeta": 305,
    "neta": 478.06
   },
@@ -54,31 +54,31 @@
    "neta": 102.57
   }
  ],
- "rentables": 3971,
+ "rentables": 3959,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 166,
+   "ops": 168,
    "descartadas": 888,
-   "neta": 257.51,
-   "dias": 8.61,
-   "semana": 209.29
+   "neta": 237.36,
+   "dias": 8.64,
+   "semana": 192.37
   },
   {
    "capital": 1000,
-   "ops": 193,
+   "ops": 194,
    "descartadas": 888,
-   "neta": 397.66,
-   "dias": 8.61,
-   "semana": 323.19
+   "neta": 357.67,
+   "dias": 8.64,
+   "semana": 289.88
   },
   {
    "capital": 2000,
-   "ops": 222,
+   "ops": 223,
    "descartadas": 888,
-   "neta": 701.23,
-   "dias": 8.61,
-   "semana": 569.93
+   "neta": 621.21,
+   "dias": 8.64,
+   "semana": 503.47
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 0,
-   "episodios": 5,
-   "sospechosas": 0,
-   "realistaNeta": 0.01,
+   "horas": 0.8,
+   "episodios": 8,
+   "sospechosas": 1,
+   "realistaNeta": 0.93,
    "capital": {
     "500": 0,
-    "1000": 0,
-    "2000": 0
+    "1000": 0.92,
+    "2000": 0.92
    },
    "cumple": false
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 173,
+  "n": 171,
   "top": [
    {
     "inicio": 1795976807121,
@@ -189,16 +189,6 @@
     "neta": 172.21,
     "costo": 1185.34,
     "ret": 17.2
-   },
-   {
-    "inicio": 1795274262924,
-    "titulo": "Como 1907 vs. Cagliari Calcio",
-    "lado": "si",
-    "dur": 0.183,
-    "gan": 193.26,
-    "neta": 177.34,
-    "costo": 754.36,
-    "ret": 25.6
    },
    {
     "inicio": 1795556812964,
@@ -259,37 +249,47 @@
     "neta": 59.23,
     "costo": 290.49,
     "ret": 22
+   },
+   {
+    "inicio": 1795883610359,
+    "titulo": "Altrincham FC vs. Worthing FC",
+    "lado": "si",
+    "dur": 1.989,
+    "gan": 63.9,
+    "neta": 53.71,
+    "costo": 287.1,
+    "ret": 22.3
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11682,
-  "n": 3135,
-  "gan": 10291.01,
-  "nNeta": 1167,
-  "neta": 2174.1
+  "conDato": 11622,
+  "n": 3117,
+  "gan": 10161.98,
+  "nNeta": 1166,
+  "neta": 2090.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3397
+   "n": 3387
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4750
+   "n": 4722
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2503
+   "n": 2482
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 740
+   "n": 737
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795759200000,
-   "n": 2
-  },
   {
    "h": 1795762800000,
    "n": 1
@@ -661,10 +657,38 @@
   },
   {
    "h": 1796014800000,
-   "n": 5
+   "n": 7
+  },
+  {
+   "h": 1796018400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796019408756,
+   "titulo": "Highest temperature in Guangzhou on November 30?",
+   "dur": 0.074,
+   "gan": 2.34,
+   "neta": 2.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796018285948,
+   "titulo": "Highest temperature in Beijing on November 30?",
+   "dur": 0.904,
+   "gan": 0.68,
+   "neta": 0.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796018285676,
+   "titulo": "Highest temperature in Beijing on November 30?",
+   "dur": 0.034,
+   "gan": 0.83,
+   "neta": 0.72,
+   "lado": "si"
+  },
   {
    "inicio": 1796016869442,
    "titulo": "Test Match: New Zealand vs India",
@@ -759,30 +783,6 @@
    "dur": 0.015,
    "gan": 1.33,
    "neta": 0.7,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014331431,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.596,
-   "gan": 0.79,
-   "neta": 0.73,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014331354,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.031,
-   "gan": 0.64,
-   "neta": 0.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796014331215,
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "dur": 0.09,
-   "gan": 0.63,
-   "neta": 0.57,
    "lado": "no"
   }
  ]
