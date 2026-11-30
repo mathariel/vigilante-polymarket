@@ -1,43 +1,43 @@
 {
- "actualizado": 1796026757009,
- "inicio": 1795272635832,
+ "actualizado": 1796029778177,
+ "inicio": 1795275542000,
  "ejecucion": {
-  "inicio": 1796023756663,
-  "fin": 1796026757009,
-  "mensajes": 12349091,
+  "inicio": 1796026777905,
+  "fin": 1796029778177,
+  "mensajes": 11638626,
   "reconexiones": 0,
-  "eventos": 556,
+  "eventos": 564,
   "errores": [],
-  "nuevos": 4,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11746,
- "falsos": 4774,
+ "total": 11733,
+ "falsos": 4768,
  "largos": {
-  "episodios": 15959,
+  "episodios": 15986,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 153,
+  "episodios": 154,
   "eventos": 37
  },
  "mediana": 0.323,
  "captura": [
   {
    "s": 0.5,
-   "n": 5064,
-   "gan": 17181.51,
-   "nNeta": 1939,
-   "neta": 4711.43
+   "n": 5059,
+   "gan": 17163.54,
+   "nNeta": 1936,
+   "neta": 4710.66
   },
   {
    "s": 2,
    "n": 2392,
-   "gan": 8903.27,
-   "nNeta": 889,
-   "neta": 2151.37
+   "gan": 8902.44,
+   "nNeta": 888,
+   "neta": 2150.8
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 102.57
   }
  ],
- "rentables": 3956,
+ "rentables": 3950,
  "porCapital": [
   {
    "capital": 500,
    "ops": 168,
-   "descartadas": 890,
+   "descartadas": 888,
    "neta": 237.36,
-   "dias": 8.69,
-   "semana": 191.22
+   "dias": 8.72,
+   "semana": 190.5
   },
   {
    "capital": 1000,
    "ops": 194,
-   "descartadas": 890,
+   "descartadas": 888,
    "neta": 357.67,
-   "dias": 8.69,
-   "semana": 288.14
+   "dias": 8.72,
+   "semana": 287.06
   },
   {
    "capital": 2000,
    "ops": 223,
-   "descartadas": 890,
+   "descartadas": 888,
    "neta": 621.21,
-   "dias": 8.69,
-   "semana": 500.45
+   "dias": 8.72,
+   "semana": 498.56
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 2.5,
-   "episodios": 20,
+   "horas": 3.3,
+   "episodios": 21,
    "sospechosas": 1,
    "realistaNeta": 1.21,
    "capital": {
@@ -264,27 +264,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11575,
-  "n": 3107,
-  "gan": 10112.93,
-  "nNeta": 1168,
-  "neta": 2090.61
+  "conDato": 11562,
+  "n": 3106,
+  "gan": 10105.35,
+  "nNeta": 1166,
+  "neta": 2089.89
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3374
+   "n": 3370
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4701
+   "n": 4694
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2466
+   "n": 2464
   },
   {
    "et": "5–30 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795766400000,
-   "n": 7
-  },
   {
    "h": 1795770000000,
    "n": 72
@@ -662,9 +658,21 @@
   {
    "h": 1796022000000,
    "n": 8
+  },
+  {
+   "h": 1796025600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796027211615,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 2.347,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796024889746,
    "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
@@ -775,14 +783,6 @@
    "dur": 0.904,
    "gan": 0.68,
    "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796018285676,
-   "titulo": "Highest temperature in Beijing on November 30?",
-   "dur": 0.034,
-   "gan": 0.83,
-   "neta": 0.72,
    "lado": "si"
   }
  ]
