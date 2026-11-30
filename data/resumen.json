@@ -1,84 +1,84 @@
 {
- "actualizado": 1796038824903,
- "inicio": 1795277946078,
+ "actualizado": 1796041839371,
+ "inicio": 1795278326128,
  "ejecucion": {
-  "inicio": 1796035824496,
-  "fin": 1796038824903,
-  "mensajes": 10812668,
+  "inicio": 1796038838997,
+  "fin": 1796041839371,
+  "mensajes": 10763100,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 564,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 63,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.5
  },
- "total": 11635,
- "falsos": 4720,
+ "total": 11620,
+ "falsos": 4696,
  "largos": {
-  "episodios": 16150,
+  "episodios": 16191,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 158,
-  "eventos": 38
+  "episodios": 160,
+  "eventos": 39
  },
- "mediana": 0.324,
+ "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 5022,
-   "gan": 17065.84,
-   "nNeta": 1933,
-   "neta": 4719.59
+   "n": 5009,
+   "gan": 16945.18,
+   "nNeta": 1921,
+   "neta": 4686.98
   },
   {
    "s": 2,
-   "n": 2385,
-   "gan": 8893.35,
-   "nNeta": 890,
-   "neta": 2163.61
+   "n": 2379,
+   "gan": 8838.82,
+   "nNeta": 886,
+   "neta": 2162.59
   },
   {
    "s": 5,
-   "n": 1196,
-   "gan": 4743.49,
-   "nNeta": 309,
-   "neta": 495.43
+   "n": 1195,
+   "gan": 4697.62,
+   "nNeta": 308,
+   "neta": 495.97
   },
   {
    "s": 30,
    "n": 455,
-   "gan": 2273.76,
+   "gan": 2239.17,
    "nNeta": 89,
    "neta": 103.27
   }
  ],
- "rentables": 3947,
+ "rentables": 3922,
  "porCapital": [
   {
    "capital": 500,
    "ops": 167,
-   "descartadas": 887,
+   "descartadas": 881,
    "neta": 237.83,
-   "dias": 8.8,
-   "semana": 189.23
+   "dias": 8.79,
+   "semana": 189.31
   },
   {
    "capital": 1000,
    "ops": 196,
-   "descartadas": 887,
+   "descartadas": 881,
    "neta": 366.42,
-   "dias": 8.8,
-   "semana": 291.54
+   "dias": 8.79,
+   "semana": 291.66
   },
   {
    "capital": 2000,
-   "ops": 226,
-   "descartadas": 887,
-   "neta": 634.98,
-   "dias": 8.8,
-   "semana": 505.22
+   "ops": 227,
+   "descartadas": 881,
+   "neta": 636.48,
+   "dias": 8.79,
+   "semana": 506.62
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 5.8,
-   "episodios": 48,
-   "sospechosas": 1,
-   "realistaNeta": 19.18,
+   "horas": 6.7,
+   "episodios": 111,
+   "sospechosas": 3,
+   "realistaNeta": 20.68,
    "capital": {
     "500": 2.34,
     "1000": 13.12,
-    "2000": 18.8
+    "2000": 20.3
    },
    "cumple": false
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 171,
+  "n": 169,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11464,
-  "n": 3093,
-  "gan": 10091.03,
-  "nNeta": 1168,
-  "neta": 2102.7
+  "conDato": 11451,
+  "n": 3087,
+  "gan": 10034.39,
+  "nNeta": 1163,
+  "neta": 2101.76
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3345
+   "n": 3342
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4644
+   "n": 4643
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2436
+   "n": 2426
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 741
+   "n": 740
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795780800000,
-   "n": 8
-  },
   {
    "h": 1795784400000,
    "n": 12
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796036400000,
-   "n": 5
+   "n": 17
+  },
+  {
+   "h": 1796040000000,
+   "n": 51
   }
  ],
  "recientes": [
   {
-   "inicio": 1796038811316,
-   "titulo": "Lillestrøm SK vs. Hamarkameratene",
-   "dur": 13.184,
-   "gan": 1.33,
+   "inicio": 1796041815462,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 1.002,
+   "gan": 0.68,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796038802585,
-   "titulo": "Lillestrøm SK vs. Hamarkameratene",
-   "dur": 0.606,
-   "gan": 2.88,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796038254899,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 0.66,
-   "gan": 7.19,
-   "neta": 3.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796037661308,
-   "titulo": "Highest temperature in Munich on November 30?",
-   "dur": 0.165,
-   "gan": 2.04,
-   "neta": 1.77,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796036833311,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.956,
-   "gan": 0.8,
-   "neta": 0.33,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796036217870,
-   "titulo": "Highest temperature in Cape Town on November 30?",
-   "dur": 0.039,
-   "gan": 1.19,
-   "neta": 1.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796035597815,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 74.487,
-   "gan": 0.57,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035597703,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.093,
-   "gan": 0.51,
-   "neta": 0.43,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035596541,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.821,
-   "gan": 0.57,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035593501,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 2.574,
-   "gan": 0.57,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035588055,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 5.182,
-   "gan": 6.69,
-   "neta": 5.8,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035559253,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 28.543,
-   "gan": 11.93,
-   "neta": 10.77,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035558783,
-   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.096,
-   "gan": 11.47,
-   "neta": 10.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796035410588,
-   "titulo": "Persiku Kudus vs. PSMS Medan",
-   "dur": 0.103,
-   "gan": 0.55,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796035354471,
-   "titulo": "Persiku Kudus vs. PSMS Medan",
-   "dur": 0.225,
+   "inicio": 1796041377122,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 434.278,
    "gan": 0.74,
-   "neta": 0.14,
-   "lado": "si"
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041530195,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 2.247,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041529339,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.02,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041528402,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.682,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041527502,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.628,
+   "gan": 1.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041526458,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.878,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041526256,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.097,
+   "gan": 1.24,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041526063,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.106,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041525041,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.499,
+   "gan": 1.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041524562,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.166,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041524130,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.202,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041523730,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.305,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041523535,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.069,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796041522716,
+   "titulo": "FK Kudrivka vs. FK Kharkiv",
+   "dur": 0.071,
+   "gan": 1.67,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
