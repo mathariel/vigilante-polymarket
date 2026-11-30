@@ -1,84 +1,84 @@
 {
- "actualizado": 1796032794508,
+ "actualizado": 1796035808630,
  "inicio": 1795275638984,
  "ejecucion": {
-  "inicio": 1796029794172,
-  "fin": 1796032794508,
-  "mensajes": 10908007,
+  "inicio": 1796032808265,
+  "fin": 1796035808630,
+  "mensajes": 10924362,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 16,
+  "nuevosRentables": 5,
+  "nuevosNeta": 17.97
  },
- "total": 11734,
- "falsos": 4765,
+ "total": 11676,
+ "falsos": 4734,
  "largos": {
-  "episodios": 15995,
+  "episodios": 16091,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 155,
+  "episodios": 156,
   "eventos": 37
  },
- "mediana": 0.323,
+ "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 5057,
-   "gan": 17148.65,
-   "nNeta": 1935,
-   "neta": 4707.38
+   "n": 5033,
+   "gan": 17077.06,
+   "nNeta": 1932,
+   "neta": 4717.12
   },
   {
    "s": 2,
-   "n": 2393,
-   "gan": 8903.72,
-   "nNeta": 888,
-   "neta": 2150.8
+   "n": 2391,
+   "gan": 8900.21,
+   "nNeta": 891,
+   "neta": 2164.02
   },
   {
    "s": 5,
-   "n": 1192,
-   "gan": 4728.4,
-   "nNeta": 306,
-   "neta": 478.15
+   "n": 1196,
+   "gan": 4743.52,
+   "nNeta": 309,
+   "neta": 495.43
   },
   {
    "s": 30,
-   "n": 453,
-   "gan": 2277.19,
-   "nNeta": 88,
-   "neta": 102.57
+   "n": 455,
+   "gan": 2273.76,
+   "nNeta": 89,
+   "neta": 103.27
   }
  ],
- "rentables": 3952,
+ "rentables": 3945,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 168,
+   "ops": 167,
    "descartadas": 888,
-   "neta": 237.36,
-   "dias": 8.75,
-   "semana": 189.79
+   "neta": 237.83,
+   "dias": 8.77,
+   "semana": 189.84
   },
   {
    "capital": 1000,
-   "ops": 194,
+   "ops": 196,
    "descartadas": 888,
-   "neta": 357.67,
-   "dias": 8.75,
-   "semana": 285.99
+   "neta": 366.42,
+   "dias": 8.77,
+   "semana": 292.48
   },
   {
    "capital": 2000,
-   "ops": 223,
+   "ops": 226,
    "descartadas": 888,
-   "neta": 621.21,
-   "dias": 8.75,
-   "semana": 496.7
+   "neta": 634.98,
+   "dias": 8.77,
+   "semana": 506.84
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 1,
-   "horas": 4.2,
-   "episodios": 26,
+   "horas": 5,
+   "episodios": 42,
    "sospechosas": 1,
-   "realistaNeta": 1.21,
+   "realistaNeta": 19.18,
    "capital": {
-    "500": 0,
-    "1000": 0.92,
-    "2000": 0.92
+    "500": 2.34,
+    "1000": 13.12,
+    "2000": 18.8
    },
    "cumple": false
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11563,
-  "n": 3106,
-  "gan": 10106.03,
-  "nNeta": 1166,
-  "neta": 2089.89
+  "conDato": 11505,
+  "n": 3101,
+  "gan": 10099.62,
+  "nNeta": 1169,
+  "neta": 2103.11
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3372
+   "n": 3358
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4694
+   "n": 4660
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2462
+   "n": 2448
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 739
+   "n": 741
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 219
+   "n": 220
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 234
+   "n": 235
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795773600000,
-   "n": 158
-  },
   {
    "h": 1795777200000,
    "n": 28
@@ -662,127 +658,131 @@
   {
    "h": 1796029200000,
    "n": 5
+  },
+  {
+   "h": 1796032800000,
+   "n": 16
   }
  ],
  "recientes": [
   {
-   "inicio": 1796032470136,
-   "titulo": "FC Dunav Ruse vs. PFC CSKA Sofia",
-   "dur": 0.013,
-   "gan": 0.67,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796032109022,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 293.242,
-   "gan": 1.28,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796031568276,
-   "titulo": "FK Kudrivka vs. FK Kharkiv",
-   "dur": 0.044,
-   "gan": 1.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796031488114,
+   "inicio": 1796035597815,
    "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.097,
-   "gan": 0.56,
-   "neta": 0.46,
+   "dur": 74.487,
+   "gan": 0.57,
+   "neta": 0.49,
    "lado": "no"
   },
   {
-   "inicio": 1796031487581,
+   "inicio": 1796035597703,
    "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 0.372,
-   "gan": 0.94,
-   "neta": 0.78,
+   "dur": 0.093,
+   "gan": 0.51,
+   "neta": 0.43,
    "lado": "no"
   },
   {
-   "inicio": 1796027211615,
+   "inicio": 1796035596541,
    "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
-   "dur": 2.347,
-   "gan": 0.89,
-   "neta": 0,
+   "dur": 0.821,
+   "gan": 0.57,
+   "neta": 0.49,
    "lado": "no"
   },
   {
-   "inicio": 1796024889746,
+   "inicio": 1796035593501,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 2.574,
+   "gan": 0.57,
+   "neta": 0.49,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796035588055,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 5.182,
+   "gan": 6.69,
+   "neta": 5.8,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796035559253,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 28.543,
+   "gan": 11.93,
+   "neta": 10.77,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796035558783,
+   "titulo": "FK Septemvri Sofia vs. PFC Levski Sofia",
+   "dur": 0.096,
+   "gan": 11.47,
+   "neta": 10.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796035410588,
+   "titulo": "Persiku Kudus vs. PSMS Medan",
+   "dur": 0.103,
+   "gan": 0.55,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796035354471,
+   "titulo": "Persiku Kudus vs. PSMS Medan",
+   "dur": 0.225,
+   "gan": 0.74,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796035246174,
    "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
-   "dur": 1073.326,
+   "dur": 96.989,
+   "gan": 1.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796034796787,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 445.785,
+   "gan": 1.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796034743323,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 0.71,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796034737584,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 0.045,
    "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796025130480,
-   "titulo": "Helmond Sport vs. Jong FC Utrecht",
-   "dur": 1.21,
-   "gan": 0.55,
-   "neta": 0,
+   "inicio": 1796034678089,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 0.174,
+   "gan": 4.17,
+   "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1796023896753,
-   "titulo": "USD x Iranian rials End of November?",
-   "dur": 0.026,
-   "gan": 1.21,
-   "neta": 1.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796023806026,
-   "titulo": "Highest temperature in Lucknow on November 30?",
-   "dur": 0.171,
-   "gan": 3.54,
-   "neta": 3.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796023688834,
-   "titulo": "Elon Musk # tweets November 28 - November 30, 2026?",
-   "dur": 6.374,
-   "gan": 0.54,
+   "inicio": 1796034675675,
+   "titulo": "FK Zemun vs. FK Radnicki 1923 Kragujevac",
+   "dur": 2.346,
+   "gan": 4.47,
    "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796022714503,
-   "titulo": "Mushuc Runa SC vs. CD Tecnico Universitario",
-   "dur": 22.748,
-   "gan": 2.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796022704118,
-   "titulo": "Mushuc Runa SC vs. CD Tecnico Universitario",
-   "dur": 8.559,
-   "gan": 2.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796022694679,
-   "titulo": "Mushuc Runa SC vs. CD Tecnico Universitario",
-   "dur": 0.219,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796021946547,
-   "titulo": "Casa Pia AC vs. SC Braga",
-   "dur": 0.231,
-   "gan": 1.67,
-   "neta": 0,
    "lado": "no"
   }
  ]
