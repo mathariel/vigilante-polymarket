@@ -1,21 +1,21 @@
 {
- "actualizado": 1796105218995,
+ "actualizado": 1796108233898,
  "inicio": 1795296751688,
  "ejecucion": {
-  "inicio": 1796102218664,
-  "fin": 1796105218995,
-  "mensajes": 10725233,
+  "inicio": 1796105233517,
+  "fin": 1796108233898,
+  "mensajes": 11559174,
   "reconexiones": 0,
-  "eventos": 555,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 3.98
  },
- "total": 11510,
- "falsos": 4603,
+ "total": 11506,
+ "falsos": 4600,
  "largos": {
-  "episodios": 16401,
+  "episodios": 16409,
   "eventos": 126,
   "dias": 7
  },
@@ -27,15 +27,15 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4975,
-   "gan": 16806.06,
-   "nNeta": 1918,
-   "neta": 4607.54
+   "n": 4971,
+   "gan": 16755.55,
+   "nNeta": 1919,
+   "neta": 4611.52
   },
   {
    "s": 2,
-   "n": 2390,
-   "gan": 8979.23,
+   "n": 2388,
+   "gan": 8977.44,
    "nNeta": 898,
    "neta": 2253.27
   },
@@ -54,31 +54,31 @@
    "neta": 103.27
   }
  ],
- "rentables": 3890,
+ "rentables": 3892,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 170,
+   "ops": 171,
    "descartadas": 890,
-   "neta": 236.54,
-   "dias": 9.35,
-   "semana": 177
+   "neta": 240.52,
+   "dias": 9.39,
+   "semana": 179.31
   },
   {
    "capital": 1000,
-   "ops": 195,
+   "ops": 196,
    "descartadas": 890,
-   "neta": 362.33,
-   "dias": 9.35,
-   "semana": 271.12
+   "neta": 366.31,
+   "dias": 9.39,
+   "semana": 273.08
   },
   {
    "capital": 2000,
-   "ops": 228,
+   "ops": 229,
    "descartadas": 890,
-   "neta": 636.51,
-   "dias": 9.35,
-   "semana": 476.28
+   "neta": 640.49,
+   "dias": 9.39,
+   "semana": 477.48
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 24.2,
-   "episodios": 509,
-   "sospechosas": 8,
-   "realistaNeta": 90.72,
+   "horas": 25,
+   "episodios": 511,
+   "sospechosas": 9,
+   "realistaNeta": 94.7,
    "capital": {
-    "500": 10.35,
-    "1000": 24.22,
-    "2000": 35.53
+    "500": 14.33,
+    "1000": 28.2,
+    "2000": 39.51
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 162,
+  "n": 163,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,11 +264,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11348,
-  "n": 3089,
-  "gan": 10122.57,
-  "nNeta": 1173,
-  "neta": 2146.26
+  "conDato": 11343,
+  "n": 3087,
+  "gan": 10123.88,
+  "nNeta": 1174,
+  "neta": 2150.24
  },
  "duraciones": [
   {
@@ -284,7 +284,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2398
+   "n": 2394
   },
   {
    "et": "5–30 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795842000000,
-   "n": 11
-  },
   {
    "h": 1795845600000,
    "n": 33
@@ -662,9 +658,29 @@
   {
    "h": 1796101200000,
    "n": 5
+  },
+  {
+   "h": 1796104800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796108148152,
+   "titulo": "Highest temperature in Jeddah on December 1?",
+   "dur": 0.047,
+   "gan": 0.63,
+   "neta": 0.6,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796107054111,
+   "titulo": "Highest temperature in Tokyo on December 1?",
+   "dur": 0.958,
+   "gan": 6.7,
+   "neta": 6.24,
+   "lado": "si"
+  },
   {
    "inicio": 1796102658825,
    "titulo": "Highest temperature in Hong Kong on December 1?",
@@ -768,22 +784,6 @@
    "gan": 1.83,
    "neta": 1.48,
    "lado": "no"
-  },
-  {
-   "inicio": 1796083113404,
-   "titulo": "Highest temperature in Wellington on December 1?",
-   "dur": 0.677,
-   "gan": 0.56,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796080753162,
-   "titulo": "Elon Musk Net Worth on November 30?",
-   "dur": 10.403,
-   "gan": 0.51,
-   "neta": 0.41,
-   "lado": "si"
   }
  ]
 }
