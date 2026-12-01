@@ -1,48 +1,48 @@
 {
- "actualizado": 1796120294292,
+ "actualizado": 1796123309558,
  "inicio": 1795299681880,
  "ejecucion": {
-  "inicio": 1796117293909,
-  "fin": 1796120294292,
-  "mensajes": 11779260,
+  "inicio": 1796120309150,
+  "fin": 1796123309558,
+  "mensajes": 12652642,
   "reconexiones": 0,
-  "eventos": 574,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.81
+  "nuevos": 16,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11494,
+ "total": 11507,
  "falsos": 4581,
  "largos": {
-  "episodios": 16449,
-  "eventos": 127,
+  "episodios": 16438,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
   "episodios": 234,
   "eventos": 46
  },
- "mediana": 0.327,
+ "mediana": 0.328,
  "captura": [
   {
    "s": 0.5,
-   "n": 4971,
-   "gan": 16754.93,
-   "nNeta": 1924,
-   "neta": 4617.94
+   "n": 4978,
+   "gan": 16763.53,
+   "nNeta": 1925,
+   "neta": 4618.26
   },
   {
    "s": 2,
-   "n": 2393,
-   "gan": 8991.04,
+   "n": 2394,
+   "gan": 8990.58,
    "nNeta": 898,
    "neta": 2253.89
   },
   {
    "s": 5,
-   "n": 1215,
-   "gan": 4694.77,
+   "n": 1217,
+   "gan": 4696.24,
    "nNeta": 315,
    "neta": 498.99
   },
@@ -54,31 +54,31 @@
    "neta": 103.48
   }
  ],
- "rentables": 3903,
+ "rentables": 3908,
  "porCapital": [
   {
    "capital": 500,
    "ops": 179,
    "descartadas": 889,
    "neta": 247.28,
-   "dias": 9.46,
-   "semana": 182.89
+   "dias": 9.49,
+   "semana": 182.33
   },
   {
    "capital": 1000,
    "ops": 204,
    "descartadas": 889,
    "neta": 373.07,
-   "dias": 9.46,
-   "semana": 275.92
+   "dias": 9.49,
+   "semana": 275.07
   },
   {
    "capital": 2000,
    "ops": 237,
    "descartadas": 889,
    "neta": 647.25,
-   "dias": 9.46,
-   "semana": 478.71
+   "dias": 9.49,
+   "semana": 477.24
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 28.3,
-   "episodios": 550,
-   "sospechosas": 11,
+   "horas": 29.2,
+   "episodios": 566,
+   "sospechosas": 12,
    "realistaNeta": 101.9,
    "capital": {
     "500": 21.09,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 162,
+  "n": 163,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11332,
-  "n": 3099,
-  "gan": 10144.31,
+  "conDato": 11344,
+  "n": 3101,
+  "gan": 10149.28,
   "nNeta": 1181,
   "neta": 2157.2
  },
@@ -274,22 +274,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3307
+   "n": 3310
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4571
+   "n": 4578
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2389
+   "n": 2390
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 745
+   "n": 747
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795860000000,
-   "n": 35
-  },
   {
    "h": 1795863600000,
    "n": 22
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796119200000,
-   "n": 7
+   "n": 22
+  },
+  {
+   "h": 1796122800000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1796120286548,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 0.723,
-   "gan": 0.9,
-   "neta": 0.42,
+   "inicio": 1796122896476,
+   "titulo": "Highest temperature in Buenos Aires on December 1?",
+   "dur": 0.187,
+   "gan": 1.33,
+   "neta": 1.31,
    "lado": "si"
   },
   {
-   "inicio": 1796120001720,
+   "inicio": 1796122778573,
+   "titulo": "Highest temperature in Cape Town on December 1?",
+   "dur": 0.03,
+   "gan": 2.36,
+   "neta": 2.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796121190198,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.664,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120610389,
    "titulo": "Kashiwa Reysol vs. Cong An Ha Noi FC",
-   "dur": 0.597,
+   "dur": 0.246,
+   "gan": 1.6,
+   "neta": 0.44,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120533608,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.922,
+   "gan": 2.23,
+   "neta": 1.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120494517,
+   "titulo": "Kashiwa Reysol vs. Cong An Ha Noi FC",
+   "dur": 1.48,
+   "gan": 1.4,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120467330,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.966,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120410801,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 1.158,
    "gan": 0.5,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796119627196,
-   "titulo": "Highest temperature in Amsterdam on December 1?",
-   "dur": 0.035,
+   "inicio": 1796120407698,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.804,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120397511,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.395,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120395789,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.991,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120389782,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.017,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120389700,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.037,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120382290,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 7.371,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796120344286,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 5.034,
    "gan": 0.51,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796119481439,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 6.222,
-   "gan": 0.9,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796119476247,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 4.81,
-   "gan": 2.02,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796119369838,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 17.563,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796119366297,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 3.416,
-   "gan": 2.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796118855667,
-   "titulo": "Highest temperature in Jeddah on December 1?",
-   "dur": 0.635,
-   "gan": 0.84,
-   "neta": 0.81,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796118855153,
-   "titulo": "Highest temperature in Jeddah on December 1?",
-   "dur": 0.381,
-   "gan": 15.79,
-   "neta": 15.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796118198673,
-   "titulo": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
-   "dur": 503.761,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796117333490,
-   "titulo": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
-   "dur": 186.462,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796117322544,
-   "titulo": "Highest temperature in Buenos Aires on December 2?",
-   "dur": 0.042,
-   "gan": 1.07,
-   "neta": 0.78,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796116849922,
-   "titulo": "Highest temperature in Shanghai on December 3?",
-   "dur": 73.339,
-   "gan": 0.56,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796116869128,
-   "titulo": "Highest temperature in Ankara on December 1?",
-   "dur": 0.028,
-   "gan": 1.73,
-   "neta": 1.66,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796116817746,
-   "titulo": "Highest temperature in Lucknow on December 1?",
-   "dur": 6.019,
-   "gan": 0.52,
-   "neta": 0.42,
-   "lado": "si"
   }
  ]
 }
