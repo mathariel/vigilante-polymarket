@@ -1,22 +1,22 @@
 {
- "actualizado": 1796114263752,
+ "actualizado": 1796117279110,
  "inicio": 1795299681880,
  "ejecucion": {
-  "inicio": 1796111263347,
-  "fin": 1796114263752,
-  "mensajes": 10970364,
+  "inicio": 1796114278719,
+  "fin": 1796117279110,
+  "mensajes": 11161445,
   "reconexiones": 0,
-  "eventos": 555,
+  "eventos": 573,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 16,
+  "nuevosRentables": 8,
+  "nuevosNeta": 6.39
  },
- "total": 11479,
- "falsos": 4586,
+ "total": 11490,
+ "falsos": 4581,
  "largos": {
-  "episodios": 16453,
-  "eventos": 126,
+  "episodios": 16451,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4963,
-   "gan": 16752.02,
-   "nNeta": 1916,
-   "neta": 4610.78
+   "n": 4966,
+   "gan": 16751.47,
+   "nNeta": 1922,
+   "neta": 4616.1
   },
   {
    "s": 2,
-   "n": 2387,
-   "gan": 8983.51,
-   "nNeta": 897,
-   "neta": 2253.04
+   "n": 2388,
+   "gan": 8983.59,
+   "nNeta": 898,
+   "neta": 2253.89
   },
   {
    "s": 5,
-   "n": 1210,
-   "gan": 4690.95,
-   "nNeta": 313,
-   "neta": 498.13
+   "n": 1212,
+   "gan": 4692.03,
+   "nNeta": 315,
+   "neta": 498.99
   },
   {
    "s": 30,
-   "n": 467,
-   "gan": 2258.53,
-   "nNeta": 88,
-   "neta": 103.04
+   "n": 468,
+   "gan": 2259.09,
+   "nNeta": 89,
+   "neta": 103.48
   }
  ],
- "rentables": 3885,
+ "rentables": 3899,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 171,
+   "ops": 178,
    "descartadas": 889,
-   "neta": 240.52,
-   "dias": 9.42,
-   "semana": 178.81
+   "neta": 246.47,
+   "dias": 9.43,
+   "semana": 182.92
   },
   {
    "capital": 1000,
-   "ops": 196,
+   "ops": 203,
    "descartadas": 889,
-   "neta": 366.31,
-   "dias": 9.42,
-   "semana": 272.31
+   "neta": 372.26,
+   "dias": 9.43,
+   "semana": 276.27
   },
   {
    "capital": 2000,
-   "ops": 229,
+   "ops": 236,
    "descartadas": 889,
-   "neta": 640.49,
-   "dias": 9.42,
-   "semana": 476.14
+   "neta": 646.44,
+   "dias": 9.43,
+   "semana": 479.75
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 26.7,
-   "episodios": 522,
-   "sospechosas": 9,
-   "realistaNeta": 94.7,
+   "horas": 27.5,
+   "episodios": 538,
+   "sospechosas": 10,
+   "realistaNeta": 101.09,
    "capital": {
-    "500": 14.33,
-    "1000": 28.2,
-    "2000": 39.51
+    "500": 20.28,
+    "1000": 34.15,
+    "2000": 45.46
    },
    "cumple": true
   }
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11318,
-  "n": 3086,
-  "gan": 10129.95,
-  "nNeta": 1173,
-  "neta": 2150.01
+  "conDato": 11329,
+  "n": 3093,
+  "gan": 10136.02,
+  "nNeta": 1180,
+  "neta": 2156.39
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3302
+   "n": 3305
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4565
+   "n": 4572
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2390
+   "n": 2389
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 743
+   "n": 744
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 228
+   "n": 229
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795852800000,
-   "n": 94
-  },
   {
    "h": 1795856400000,
    "n": 44
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796112000000,
-   "n": 9
+   "n": 17
+  },
+  {
+   "h": 1796115600000,
+   "n": 8
   }
  ],
  "recientes": [
   {
-   "inicio": 1796113553891,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 709.459,
-   "gan": 2,
-   "neta": 0,
+   "inicio": 1796116849922,
+   "titulo": "Highest temperature in Shanghai on December 3?",
+   "dur": 73.339,
+   "gan": 0.56,
+   "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1796113601086,
-   "titulo": "Highest temperature in Karachi on December 1?",
-   "dur": 0.048,
-   "gan": 4.39,
-   "neta": 4.27,
+   "inicio": 1796116869128,
+   "titulo": "Highest temperature in Ankara on December 1?",
+   "dur": 0.028,
+   "gan": 1.73,
+   "neta": 1.66,
    "lado": "si"
   },
   {
-   "inicio": 1796113260279,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 263.267,
-   "gan": 2,
-   "neta": 0,
+   "inicio": 1796116817746,
+   "titulo": "Highest temperature in Lucknow on December 1?",
+   "dur": 6.019,
+   "gan": 0.52,
+   "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1796113446188,
+   "inicio": 1796115789420,
+   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
+   "dur": 1.448,
+   "gan": 0.94,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115788143,
+   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
+   "dur": 1.167,
+   "gan": 0.94,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115787964,
+   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
+   "dur": 0.108,
+   "gan": 0.94,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115787757,
+   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
+   "dur": 0.178,
+   "gan": 2.94,
+   "neta": 2.86,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115693979,
+   "titulo": "Highest temperature in Lucknow on December 1?",
+   "dur": 0.033,
+   "gan": 1.9,
+   "neta": 1.76,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115070500,
    "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.072,
-   "gan": 0.89,
-   "neta": 0.82,
+   "dur": 0.646,
+   "gan": 0.56,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1796113224256,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 24.422,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796113185172,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 1.447,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796113163208,
+   "inicio": 1796115069321,
    "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.044,
-   "gan": 0.64,
+   "dur": 0.713,
+   "gan": 0.61,
+   "neta": 0.55,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115069240,
+   "titulo": "Highest temperature in Munich on December 1?",
+   "dur": 0.041,
+   "gan": 0.56,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115068271,
+   "titulo": "Highest temperature in Munich on December 1?",
+   "dur": 0.668,
+   "gan": 1.06,
+   "neta": 0.95,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115067145,
+   "titulo": "Highest temperature in Munich on December 1?",
+   "dur": 0.677,
+   "gan": 0.75,
+   "neta": 0.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796115066427,
+   "titulo": "Highest temperature in Munich on December 1?",
+   "dur": 0.292,
+   "gan": 0.62,
    "neta": 0.53,
    "lado": "si"
   },
   {
-   "inicio": 1796113133628,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 22.701,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796113118108,
-   "titulo": "Holstein Kiel vs. 1. FC Köln",
-   "dur": 6.531,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796110675717,
-   "titulo": "Highest temperature in Chongqing on December 1?",
-   "dur": 0.26,
-   "gan": 1.12,
-   "neta": 1.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796109769063,
-   "titulo": "Highest temperature in Beijing on December 1?",
-   "dur": 0.029,
-   "gan": 0.96,
-   "neta": 0.87,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796108148152,
-   "titulo": "Highest temperature in Jeddah on December 1?",
-   "dur": 0.047,
-   "gan": 0.63,
-   "neta": 0.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796107054111,
-   "titulo": "Highest temperature in Tokyo on December 1?",
-   "dur": 0.958,
-   "gan": 6.7,
-   "neta": 6.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796102658825,
-   "titulo": "Highest temperature in Hong Kong on December 1?",
-   "dur": 0.021,
-   "gan": 0.71,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796102175049,
-   "titulo": "Highest temperature in Qingdao on December 1?",
-   "dur": 0.293,
-   "gan": 0.62,
-   "neta": 0.59,
+   "inicio": 1796115065950,
+   "titulo": "Highest temperature in Munich on December 1?",
+   "dur": 0.302,
+   "gan": 1.16,
+   "neta": 1.03,
    "lado": "si"
   }
  ]
