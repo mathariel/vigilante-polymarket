@@ -1,21 +1,21 @@
 {
- "actualizado": 1796162529993,
- "inicio": 1795308796373,
+ "actualizado": 1796165551729,
+ "inicio": 1795311783749,
  "ejecucion": {
-  "inicio": 1796159529725,
-  "fin": 1796162529993,
-  "mensajes": 13901824,
+  "inicio": 1796162551354,
+  "fin": 1796165551730,
+  "mensajes": 10575620,
   "reconexiones": 0,
-  "eventos": 576,
+  "eventos": 552,
   "errores": [],
-  "nuevos": 101,
-  "nuevosRentables": 9,
-  "nuevosNeta": 3.81
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11757,
- "falsos": 4732,
+ "total": 11740,
+ "falsos": 4764,
  "largos": {
-  "episodios": 16055,
+  "episodios": 16044,
   "eventos": 131,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 5092,
-   "gan": 17210.7,
-   "nNeta": 1988,
-   "neta": 4761.7
+   "n": 5084,
+   "gan": 17164.6,
+   "nNeta": 1987,
+   "neta": 4760.7
   },
   {
    "s": 2,
-   "n": 2435,
-   "gan": 9145.69,
-   "nNeta": 914,
-   "neta": 2265.72
+   "n": 2434,
+   "gan": 9146.05,
+   "nNeta": 913,
+   "neta": 2264.72
   },
   {
    "s": 5,
    "n": 1239,
-   "gan": 4749.04,
+   "gan": 4751.02,
    "nNeta": 322,
    "neta": 502.59
   },
   {
    "s": 30,
-   "n": 473,
-   "gan": 2263.77,
+   "n": 474,
+   "gan": 2266.75,
    "nNeta": 89,
    "neta": 103.48
   }
  ],
- "rentables": 4054,
+ "rentables": 4050,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 191,
+   "ops": 190,
    "descartadas": 900,
-   "neta": 253.37,
-   "dias": 9.84,
-   "semana": 180.23
+   "neta": 252.37,
+   "dias": 9.87,
+   "semana": 178.96
   },
   {
    "capital": 1000,
-   "ops": 216,
+   "ops": 215,
    "descartadas": 900,
-   "neta": 379.97,
-   "dias": 9.84,
-   "semana": 270.27
+   "neta": 378.97,
+   "dias": 9.87,
+   "semana": 268.74
   },
   {
    "capital": 2000,
-   "ops": 249,
+   "ops": 248,
    "descartadas": 900,
-   "neta": 654.15,
-   "dias": 9.84,
-   "semana": 465.3
+   "neta": 653.15,
+   "dias": 9.87,
+   "semana": 463.17
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 40,
-   "episodios": 928,
+   "horas": 40.8,
+   "episodios": 929,
    "sospechosas": 25,
    "realistaNeta": 112.74,
    "capital": {
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11585,
-  "n": 3151,
-  "gan": 10291.59,
-  "nNeta": 1204,
-  "neta": 2164.79
+  "conDato": 11568,
+  "n": 3150,
+  "gan": 10291.95,
+  "nNeta": 1203,
+  "neta": 2163.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3357
+   "n": 3355
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4714
+   "n": 4703
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2433
+   "n": 2429
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 766
+   "n": 765
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 241
+   "n": 242
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795899600000,
-   "n": 292
-  },
   {
    "h": 1795903200000,
    "n": 142
@@ -662,9 +658,21 @@
   {
    "h": 1796158800000,
    "n": 116
+  },
+  {
+   "h": 1796162400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796164474571,
+   "titulo": "CA Bucaramanga vs. AD Cali",
+   "dur": 1076.786,
+   "gan": 2.98,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796162044616,
    "titulo": "CE Europa vs. Rayo Vallecano de Madrid",
@@ -773,14 +781,6 @@
    "inicio": 1796161910833,
    "titulo": "FC Internazionale Milano vs. Genoa CFC",
    "dur": 0.006,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796161910774,
-   "titulo": "FC Internazionale Milano vs. Genoa CFC",
-   "dur": 0.024,
    "gan": 0.58,
    "neta": 0,
    "lado": "no"
