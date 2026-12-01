@@ -1,21 +1,21 @@
 {
- "actualizado": 1796108233898,
+ "actualizado": 1796111248688,
  "inicio": 1795296751688,
  "ejecucion": {
-  "inicio": 1796105233517,
-  "fin": 1796108233898,
-  "mensajes": 11559174,
+  "inicio": 1796108248322,
+  "fin": 1796111248688,
+  "mensajes": 10641522,
   "reconexiones": 0,
-  "eventos": 554,
+  "eventos": 539,
   "errores": [],
   "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 3.98
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11506,
- "falsos": 4600,
+ "total": 11471,
+ "falsos": 4585,
  "largos": {
-  "episodios": 16409,
+  "episodios": 16460,
   "eventos": 126,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4971,
-   "gan": 16755.55,
-   "nNeta": 1919,
-   "neta": 4611.52
+   "n": 4958,
+   "gan": 16740.4,
+   "nNeta": 1916,
+   "neta": 4610.78
   },
   {
    "s": 2,
-   "n": 2388,
-   "gan": 8977.44,
-   "nNeta": 898,
-   "neta": 2253.27
+   "n": 2383,
+   "gan": 8973.89,
+   "nNeta": 897,
+   "neta": 2253.04
   },
   {
    "s": 5,
-   "n": 1209,
-   "gan": 4683.56,
-   "nNeta": 314,
-   "neta": 498.36
+   "n": 1206,
+   "gan": 4681.33,
+   "nNeta": 313,
+   "neta": 498.13
   },
   {
    "s": 30,
-   "n": 467,
-   "gan": 2254.7,
-   "nNeta": 89,
-   "neta": 103.27
+   "n": 465,
+   "gan": 2253.28,
+   "nNeta": 88,
+   "neta": 103.04
   }
  ],
- "rentables": 3892,
+ "rentables": 3882,
  "porCapital": [
   {
    "capital": 500,
    "ops": 171,
-   "descartadas": 890,
+   "descartadas": 889,
    "neta": 240.52,
    "dias": 9.39,
-   "semana": 179.31
+   "semana": 179.38
   },
   {
    "capital": 1000,
    "ops": 196,
-   "descartadas": 890,
+   "descartadas": 889,
    "neta": 366.31,
    "dias": 9.39,
-   "semana": 273.08
+   "semana": 273.19
   },
   {
    "capital": 2000,
    "ops": 229,
-   "descartadas": 890,
+   "descartadas": 889,
    "neta": 640.49,
    "dias": 9.39,
-   "semana": 477.48
+   "semana": 477.68
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 25,
-   "episodios": 511,
+   "horas": 25.8,
+   "episodios": 513,
    "sospechosas": 9,
    "realistaNeta": 94.7,
    "capital": {
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 163,
+  "n": 161,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11343,
-  "n": 3087,
-  "gan": 10123.88,
-  "nNeta": 1174,
-  "neta": 2150.24
+  "conDato": 11310,
+  "n": 3082,
+  "gan": 10120.33,
+  "nNeta": 1173,
+  "neta": 2150.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3305
+   "n": 3299
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4586
+   "n": 4565
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2394
+   "n": 2389
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 742
+   "n": 741
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 240
+   "n": 238
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795845600000,
-   "n": 33
-  },
   {
    "h": 1795849200000,
    "n": 39
@@ -662,9 +658,29 @@
   {
    "h": 1796104800000,
    "n": 2
+  },
+  {
+   "h": 1796108400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796110675717,
+   "titulo": "Highest temperature in Chongqing on December 1?",
+   "dur": 0.26,
+   "gan": 1.12,
+   "neta": 1.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796109769063,
+   "titulo": "Highest temperature in Beijing on December 1?",
+   "dur": 0.029,
+   "gan": 0.96,
+   "neta": 0.87,
+   "lado": "si"
+  },
   {
    "inicio": 1796108148152,
    "titulo": "Highest temperature in Jeddah on December 1?",
@@ -768,22 +784,6 @@
    "gan": 0.55,
    "neta": 0.45,
    "lado": "si"
-  },
-  {
-   "inicio": 1796086135372,
-   "titulo": "Test Match: New Zealand vs India",
-   "dur": 3.346,
-   "gan": 1.09,
-   "neta": 0.71,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796086109074,
-   "titulo": "Test Match: New Zealand vs India",
-   "dur": 0.199,
-   "gan": 1.83,
-   "neta": 1.48,
-   "lado": "no"
   }
  ]
 }
