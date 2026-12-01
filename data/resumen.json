@@ -1,22 +1,22 @@
 {
- "actualizado": 1796126326447,
- "inicio": 1795302612725,
+ "actualizado": 1796129341566,
+ "inicio": 1795302676532,
  "ejecucion": {
-  "inicio": 1796123326120,
-  "fin": 1796126326447,
-  "mensajes": 12315311,
+  "inicio": 1796126341196,
+  "fin": 1796129341566,
+  "mensajes": 12012144,
   "reconexiones": 0,
-  "eventos": 583,
+  "eventos": 588,
   "errores": [],
-  "nuevos": 7,
+  "nuevos": 2,
   "nuevosRentables": 1,
-  "nuevosNeta": 1.02
+  "nuevosNeta": 0.52
  },
- "total": 11498,
- "falsos": 4582,
+ "total": 11493,
+ "falsos": 4575,
  "largos": {
-  "episodios": 16448,
-  "eventos": 126,
+  "episodios": 16463,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4975,
-   "gan": 16757.91,
+   "n": 4973,
+   "gan": 16755.23,
    "nNeta": 1923,
-   "neta": 4619.05
+   "neta": 4619.56
   },
   {
    "s": 2,
-   "n": 2393,
-   "gan": 8989.08,
+   "n": 2392,
+   "gan": 8987.07,
    "nNeta": 898,
-   "neta": 2254.84
+   "neta": 2255.35
   },
   {
    "s": 5,
-   "n": 1219,
-   "gan": 4700.28,
-   "nNeta": 316,
-   "neta": 500.01
+   "n": 1220,
+   "gan": 4701.08,
+   "nNeta": 317,
+   "neta": 500.53
   },
   {
    "s": 30,
@@ -61,24 +61,24 @@
    "ops": 180,
    "descartadas": 888,
    "neta": 247.86,
-   "dias": 9.53,
-   "semana": 182.14
+   "dias": 9.56,
+   "semana": 181.51
   },
   {
    "capital": 1000,
    "ops": 205,
    "descartadas": 888,
    "neta": 374.09,
-   "dias": 9.53,
-   "semana": 274.88
+   "dias": 9.56,
+   "semana": 273.95
   },
   {
    "capital": 2000,
    "ops": 238,
    "descartadas": 888,
    "neta": 648.27,
-   "dias": 9.53,
-   "semana": 476.36
+   "dias": 9.56,
+   "semana": 474.73
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 30,
-   "episodios": 573,
+   "horas": 30.8,
+   "episodios": 575,
    "sospechosas": 12,
-   "realistaNeta": 102.92,
+   "realistaNeta": 103.44,
    "capital": {
     "500": 21.67,
     "1000": 35.98,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11335,
-  "n": 3099,
-  "gan": 10145.12,
+  "conDato": 11330,
+  "n": 3098,
+  "gan": 10143.11,
   "nNeta": 1181,
-  "neta": 2158.15
+  "neta": 2158.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3306
+   "n": 3305
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4575
+   "n": 4572
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2386
+   "n": 2384
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 748
+   "n": 749
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795863600000,
-   "n": 22
-  },
   {
    "h": 1795867200000,
    "n": 25
@@ -662,9 +658,29 @@
   {
    "h": 1796122800000,
    "n": 8
+  },
+  {
+   "h": 1796126400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796129332267,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 3?",
+   "dur": 8.933,
+   "gan": 0.8,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796128450061,
+   "titulo": "Beijing Guoan vs. Ratchaburi FC",
+   "dur": 0.735,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796125121904,
    "titulo": "Highest temperature in Tokyo on December 2?",
@@ -767,22 +783,6 @@
    "dur": 1.48,
    "gan": 1.4,
    "neta": 0.55,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796120467330,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 0.966,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796120410801,
-   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
-   "dur": 1.158,
-   "gan": 0.5,
-   "neta": 0,
    "lado": "no"
   }
  ]
