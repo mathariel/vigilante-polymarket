@@ -1,21 +1,21 @@
 {
- "actualizado": 1796159505527,
+ "actualizado": 1796162529993,
  "inicio": 1795308796373,
  "ejecucion": {
-  "inicio": 1796156505127,
-  "fin": 1796159505527,
-  "mensajes": 14806778,
+  "inicio": 1796159529725,
+  "fin": 1796162529993,
+  "mensajes": 13901824,
   "reconexiones": 0,
-  "eventos": 604,
+  "eventos": 576,
   "errores": [],
-  "nuevos": 54,
-  "nuevosRentables": 5,
-  "nuevosNeta": 0.93
+  "nuevos": 101,
+  "nuevosRentables": 9,
+  "nuevosNeta": 3.81
  },
- "total": 11696,
- "falsos": 4716,
+ "total": 11757,
+ "falsos": 4732,
  "largos": {
-  "episodios": 16130,
+  "episodios": 16055,
   "eventos": 131,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.328,
+ "mediana": 0.33,
  "captura": [
   {
    "s": 0.5,
-   "n": 5056,
-   "gan": 17109.93,
-   "nNeta": 1966,
-   "neta": 4722.88
+   "n": 5092,
+   "gan": 17210.7,
+   "nNeta": 1988,
+   "neta": 4761.7
   },
   {
    "s": 2,
-   "n": 2420,
-   "gan": 9109.95,
-   "nNeta": 910,
-   "neta": 2262.97
+   "n": 2435,
+   "gan": 9145.69,
+   "nNeta": 914,
+   "neta": 2265.72
   },
   {
    "s": 5,
-   "n": 1232,
-   "gan": 4732.56,
-   "nNeta": 320,
-   "neta": 500.97
+   "n": 1239,
+   "gan": 4749.04,
+   "nNeta": 322,
+   "neta": 502.59
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 103.48
   }
  ],
- "rentables": 4015,
+ "rentables": 4054,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 186,
-   "descartadas": 898,
-   "neta": 251.21,
-   "dias": 9.82,
-   "semana": 178.99
+   "ops": 191,
+   "descartadas": 900,
+   "neta": 253.37,
+   "dias": 9.84,
+   "semana": 180.23
   },
   {
    "capital": 1000,
-   "ops": 211,
-   "descartadas": 898,
-   "neta": 377.81,
-   "dias": 9.82,
-   "semana": 269.18
+   "ops": 216,
+   "descartadas": 900,
+   "neta": 379.97,
+   "dias": 9.84,
+   "semana": 270.27
   },
   {
    "capital": 2000,
-   "ops": 244,
-   "descartadas": 898,
-   "neta": 651.99,
-   "dias": 9.82,
-   "semana": 464.54
+   "ops": 249,
+   "descartadas": 900,
+   "neta": 654.15,
+   "dias": 9.84,
+   "semana": 465.3
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 39.2,
-   "episodios": 827,
-   "sospechosas": 20,
-   "realistaNeta": 108.93,
+   "horas": 40,
+   "episodios": 928,
+   "sospechosas": 25,
+   "realistaNeta": 112.74,
    "capital": {
-    "500": 25.02,
-    "1000": 39.7,
-    "2000": 51.01
+    "500": 27.18,
+    "1000": 41.86,
+    "2000": 53.17
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 170,
+  "n": 172,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11526,
-  "n": 3133,
-  "gan": 10255.24,
-  "nNeta": 1197,
-  "neta": 2161.28
+  "conDato": 11585,
+  "n": 3151,
+  "gan": 10291.59,
+  "nNeta": 1204,
+  "neta": 2164.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3353
+   "n": 3357
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4678
+   "n": 4714
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2420
+   "n": 2433
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 759
+   "n": 766
   },
   {
    "et": "30 s–5 min",
@@ -661,128 +661,128 @@
   },
   {
    "h": 1796158800000,
-   "n": 15
+   "n": 116
   }
  ],
  "recientes": [
   {
-   "inicio": 1796159498361,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 2.498,
-   "gan": 0.99,
-   "neta": 0,
+   "inicio": 1796162044616,
+   "titulo": "CE Europa vs. Rayo Vallecano de Madrid",
+   "dur": 7.496,
+   "gan": 2.04,
+   "neta": 0.76,
    "lado": "si"
   },
   {
-   "inicio": 1796159498203,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.04,
-   "gan": 1.25,
-   "neta": 0.06,
+   "inicio": 1796162030912,
+   "titulo": "CE Europa vs. Rayo Vallecano de Madrid",
+   "dur": 0.901,
+   "gan": 4.1,
+   "neta": 1.22,
    "lado": "si"
   },
   {
-   "inicio": 1796159497498,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.024,
-   "gan": 0.62,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159473870,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.215,
+   "inicio": 1796162029895,
+   "titulo": "CE Europa vs. Rayo Vallecano de Madrid",
+   "dur": 0.976,
    "gan": 0.53,
-   "neta": 0,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1796159471591,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.504,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159470814,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.244,
-   "gan": 0.59,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159470557,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.176,
-   "gan": 0.51,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159457457,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 13.034,
-   "gan": 4.31,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159456701,
-   "titulo": "FC Internazionale Milano vs. Genoa CFC",
-   "dur": 0.046,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796159416680,
-   "titulo": "Oxford United FC vs. Sheffield Wednesday FC",
-   "dur": 1.066,
-   "gan": 3.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159240711,
-   "titulo": "Coventry City FC vs. Ipswich Town FC",
-   "dur": 1.324,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796159092531,
-   "titulo": "Coventry City FC vs. Ipswich Town FC",
-   "dur": 3.304,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796158992521,
-   "titulo": "Scotland vs. Sweden",
-   "dur": 0.695,
-   "gan": 0.65,
+   "inicio": 1796162026362,
+   "titulo": "Reading FC vs. Doncaster Rovers FC",
+   "dur": 0.17,
+   "gan": 0.56,
    "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796162012262,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 2.737,
+   "gan": 0.77,
+   "neta": 0.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796161978130,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 1.985,
+   "gan": 0.69,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796161943960,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 12.315,
+   "gan": 0.65,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796158944906,
-   "titulo": "Oxford United FC vs. Sheffield Wednesday FC",
-   "dur": 0.73,
-   "gan": 1.77,
-   "neta": 0.08,
+   "inicio": 1796161938077,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 2.433,
+   "gan": 0.58,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796158882870,
-   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 0.286,
-   "gan": 29.89,
-   "neta": 23.3,
+   "inicio": 1796161925796,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 3.317,
+   "gan": 1.48,
+   "neta": 0.36,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161912477,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.109,
+   "gan": 0.75,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161911943,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.424,
+   "gan": 1.4,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161911895,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.04,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161910918,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.854,
+   "gan": 1.1,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161910833,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.006,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796161910774,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.024,
+   "gan": 0.58,
+   "neta": 0,
    "lado": "no"
   }
  ]
