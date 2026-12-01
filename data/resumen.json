@@ -1,50 +1,50 @@
 {
- "actualizado": 1796156487463,
+ "actualizado": 1796159505527,
  "inicio": 1795308796373,
  "ejecucion": {
-  "inicio": 1796153487028,
-  "fin": 1796156487463,
-  "mensajes": 14986843,
+  "inicio": 1796156505127,
+  "fin": 1796159505527,
+  "mensajes": 14806778,
   "reconexiones": 0,
-  "eventos": 598,
+  "eventos": 604,
   "errores": [],
-  "nuevos": 16,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.88
+  "nuevos": 54,
+  "nuevosRentables": 5,
+  "nuevosNeta": 0.93
  },
- "total": 11645,
- "falsos": 4672,
+ "total": 11696,
+ "falsos": 4716,
  "largos": {
-  "episodios": 16223,
-  "eventos": 130,
+  "episodios": 16130,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.327,
+ "mediana": 0.328,
  "captura": [
   {
    "s": 0.5,
-   "n": 5032,
-   "gan": 17025.85,
-   "nNeta": 1952,
-   "neta": 4683.27
+   "n": 5056,
+   "gan": 17109.93,
+   "nNeta": 1966,
+   "neta": 4722.88
   },
   {
    "s": 2,
-   "n": 2413,
-   "gan": 9089.24,
-   "nNeta": 905,
-   "neta": 2254.11
+   "n": 2420,
+   "gan": 9109.95,
+   "nNeta": 910,
+   "neta": 2262.97
   },
   {
    "s": 5,
-   "n": 1230,
-   "gan": 4725.4,
-   "nNeta": 318,
-   "neta": 500.63
+   "n": 1232,
+   "gan": 4732.56,
+   "nNeta": 320,
+   "neta": 500.97
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 103.48
   }
  ],
- "rentables": 3988,
+ "rentables": 4015,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 185,
-   "descartadas": 894,
-   "neta": 250.91,
-   "dias": 9.8,
-   "semana": 179.23
+   "ops": 186,
+   "descartadas": 898,
+   "neta": 251.21,
+   "dias": 9.82,
+   "semana": 178.99
   },
   {
    "capital": 1000,
-   "ops": 210,
-   "descartadas": 894,
-   "neta": 377.51,
-   "dias": 9.8,
-   "semana": 269.66
+   "ops": 211,
+   "descartadas": 898,
+   "neta": 377.81,
+   "dias": 9.82,
+   "semana": 269.18
   },
   {
    "capital": 2000,
-   "ops": 243,
-   "descartadas": 894,
-   "neta": 651.69,
-   "dias": 9.8,
-   "semana": 465.51
+   "ops": 244,
+   "descartadas": 898,
+   "neta": 651.99,
+   "dias": 9.82,
+   "semana": 464.54
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 38.3,
-   "episodios": 773,
-   "sospechosas": 16,
-   "realistaNeta": 108,
+   "horas": 39.2,
+   "episodios": 827,
+   "sospechosas": 20,
+   "realistaNeta": 108.93,
    "capital": {
-    "500": 24.72,
-    "1000": 39.4,
-    "2000": 50.71
+    "500": 25.02,
+    "1000": 39.7,
+    "2000": 51.01
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 166,
+  "n": 170,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11479,
-  "n": 3124,
-  "gan": 10241.11,
-  "nNeta": 1192,
-  "neta": 2160.35
+  "conDato": 11526,
+  "n": 3133,
+  "gan": 10255.24,
+  "nNeta": 1197,
+  "neta": 2161.28
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3344
+   "n": 3353
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4649
+   "n": 4678
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2409
+   "n": 2420
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 757
+   "n": 759
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795896000000,
-   "n": 98
-  },
   {
    "h": 1795899600000,
    "n": 292
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796155200000,
-   "n": 5
+   "n": 44
+  },
+  {
+   "h": 1796158800000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1796156210355,
-   "titulo": "Lowest temperature in Hong Kong on December 2?",
-   "dur": 0.624,
-   "gan": 0.51,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796156209740,
-   "titulo": "Lowest temperature in Hong Kong on December 2?",
-   "dur": 0.581,
-   "gan": 7.08,
-   "neta": 6.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796155621824,
-   "titulo": "Gillingham FC vs. Swindon Town FC",
-   "dur": 0.349,
-   "gan": 1.98,
-   "neta": 0.89,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796155621680,
-   "titulo": "Gillingham FC vs. Swindon Town FC",
-   "dur": 0.077,
-   "gan": 0.9,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796155310616,
-   "titulo": "SD Huesca vs. Girona FC",
-   "dur": 0.193,
-   "gan": 23.88,
-   "neta": 13.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796154974660,
-   "titulo": "FC Bayern München vs. Hertha BSC",
-   "dur": 0.227,
-   "gan": 1.01,
-   "neta": 0.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796154680630,
+   "inicio": 1796159498361,
    "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
-   "dur": 6.892,
-   "gan": 5.12,
+   "dur": 2.498,
+   "gan": 0.99,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796154316602,
-   "titulo": "SD Huesca vs. Girona FC",
-   "dur": 0.073,
-   "gan": 0.56,
+   "inicio": 1796159498203,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.04,
+   "gan": 1.25,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159497498,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.024,
+   "gan": 0.62,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159473870,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.215,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796153852846,
-   "titulo": "Willem II Tilburg vs. SBV Excelsior - Halftime Result",
-   "dur": 1.102,
-   "gan": 6.5,
+   "inicio": 1796159471591,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.504,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796153816745,
-   "titulo": "Reus FC Reddis vs. Real Racing Club",
-   "dur": 0.818,
-   "gan": 3.3,
-   "neta": 2.81,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796153799592,
-   "titulo": "RKC Waalwijk vs. SC Cambuur-Leeuwarden",
-   "dur": 0.961,
-   "gan": 1.4,
-   "neta": 1.16,
+   "inicio": 1796159470814,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.244,
+   "gan": 0.59,
+   "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1796153567560,
-   "titulo": "Wales vs. Norway",
-   "dur": 1.175,
-   "gan": 9.39,
+   "inicio": 1796159470557,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.176,
+   "gan": 0.51,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159457457,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 13.034,
+   "gan": 4.31,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159456701,
+   "titulo": "FC Internazionale Milano vs. Genoa CFC",
+   "dur": 0.046,
+   "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796153560514,
-   "titulo": "CDT Real Oruro vs. Club ABB",
-   "dur": 0.063,
-   "gan": 1.07,
-   "neta": 0.23,
+   "inicio": 1796159416680,
+   "titulo": "Oxford United FC vs. Sheffield Wednesday FC",
+   "dur": 1.066,
+   "gan": 3.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159240711,
+   "titulo": "Coventry City FC vs. Ipswich Town FC",
+   "dur": 1.324,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796159092531,
+   "titulo": "Coventry City FC vs. Ipswich Town FC",
+   "dur": 3.304,
+   "gan": 1.05,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796153560044,
-   "titulo": "CDT Real Oruro vs. Club ABB",
-   "dur": 0.264,
-   "gan": 0.55,
-   "neta": 0.04,
+   "inicio": 1796158992521,
+   "titulo": "Scotland vs. Sweden",
+   "dur": 0.695,
+   "gan": 0.65,
+   "neta": 0.39,
    "lado": "no"
   },
   {
-   "inicio": 1796153559817,
-   "titulo": "CDT Real Oruro vs. Club ABB",
-   "dur": 0.017,
-   "gan": 0.67,
-   "neta": 0.37,
+   "inicio": 1796158944906,
+   "titulo": "Oxford United FC vs. Sheffield Wednesday FC",
+   "dur": 0.73,
+   "gan": 1.77,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796158882870,
+   "titulo": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+   "dur": 0.286,
+   "gan": 29.89,
+   "neta": 23.3,
    "lado": "no"
   }
  ]
