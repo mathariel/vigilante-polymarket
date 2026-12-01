@@ -1,21 +1,21 @@
 {
- "actualizado": 1796117279110,
+ "actualizado": 1796120294292,
  "inicio": 1795299681880,
  "ejecucion": {
-  "inicio": 1796114278719,
-  "fin": 1796117279110,
-  "mensajes": 11161445,
+  "inicio": 1796117293909,
+  "fin": 1796120294292,
+  "mensajes": 11779260,
   "reconexiones": 0,
-  "eventos": 573,
+  "eventos": 574,
   "errores": [],
-  "nuevos": 16,
-  "nuevosRentables": 8,
-  "nuevosNeta": 6.39
+  "nuevos": 12,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.81
  },
- "total": 11490,
+ "total": 11494,
  "falsos": 4581,
  "largos": {
-  "episodios": 16451,
+  "episodios": 16449,
   "eventos": 127,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4966,
-   "gan": 16751.47,
-   "nNeta": 1922,
-   "neta": 4616.1
+   "n": 4971,
+   "gan": 16754.93,
+   "nNeta": 1924,
+   "neta": 4617.94
   },
   {
    "s": 2,
-   "n": 2388,
-   "gan": 8983.59,
+   "n": 2393,
+   "gan": 8991.04,
    "nNeta": 898,
    "neta": 2253.89
   },
   {
    "s": 5,
-   "n": 1212,
-   "gan": 4692.03,
+   "n": 1215,
+   "gan": 4694.77,
    "nNeta": 315,
    "neta": 498.99
   },
   {
    "s": 30,
-   "n": 468,
-   "gan": 2259.09,
+   "n": 470,
+   "gan": 2260.79,
    "nNeta": 89,
    "neta": 103.48
   }
  ],
- "rentables": 3899,
+ "rentables": 3903,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 178,
+   "ops": 179,
    "descartadas": 889,
-   "neta": 246.47,
-   "dias": 9.43,
-   "semana": 182.92
+   "neta": 247.28,
+   "dias": 9.46,
+   "semana": 182.89
   },
   {
    "capital": 1000,
-   "ops": 203,
+   "ops": 204,
    "descartadas": 889,
-   "neta": 372.26,
-   "dias": 9.43,
-   "semana": 276.27
+   "neta": 373.07,
+   "dias": 9.46,
+   "semana": 275.92
   },
   {
    "capital": 2000,
-   "ops": 236,
+   "ops": 237,
    "descartadas": 889,
-   "neta": 646.44,
-   "dias": 9.43,
-   "semana": 479.75
+   "neta": 647.25,
+   "dias": 9.46,
+   "semana": 478.71
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 27.5,
-   "episodios": 538,
-   "sospechosas": 10,
-   "realistaNeta": 101.09,
+   "horas": 28.3,
+   "episodios": 550,
+   "sospechosas": 11,
+   "realistaNeta": 101.9,
    "capital": {
-    "500": 20.28,
-    "1000": 34.15,
-    "2000": 45.46
+    "500": 21.09,
+    "1000": 34.96,
+    "2000": 46.27
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 161,
+  "n": 162,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,22 +264,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11329,
-  "n": 3093,
-  "gan": 10136.02,
-  "nNeta": 1180,
-  "neta": 2156.39
+  "conDato": 11332,
+  "n": 3099,
+  "gan": 10144.31,
+  "nNeta": 1181,
+  "neta": 2157.2
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3305
+   "n": 3307
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4572
+   "n": 4571
   },
   {
    "et": "1–5 s",
@@ -289,17 +289,17 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 744
+   "n": 745
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 229
+   "n": 230
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 239
+   "n": 240
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795856400000,
-   "n": 44
-  },
   {
    "h": 1795860000000,
    "n": 35
@@ -661,10 +657,110 @@
   },
   {
    "h": 1796115600000,
-   "n": 8
+   "n": 13
+  },
+  {
+   "h": 1796119200000,
+   "n": 7
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796120286548,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 0.723,
+   "gan": 0.9,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796120001720,
+   "titulo": "Kashiwa Reysol vs. Cong An Ha Noi FC",
+   "dur": 0.597,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796119627196,
+   "titulo": "Highest temperature in Amsterdam on December 1?",
+   "dur": 0.035,
+   "gan": 0.51,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796119481439,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 6.222,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796119476247,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 4.81,
+   "gan": 2.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796119369838,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 17.563,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796119366297,
+   "titulo": "FC Pohang Steelers vs. Shanghai Port FC",
+   "dur": 3.416,
+   "gan": 2.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796118855667,
+   "titulo": "Highest temperature in Jeddah on December 1?",
+   "dur": 0.635,
+   "gan": 0.84,
+   "neta": 0.81,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796118855153,
+   "titulo": "Highest temperature in Jeddah on December 1?",
+   "dur": 0.381,
+   "gan": 15.79,
+   "neta": 15.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796118198673,
+   "titulo": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
+   "dur": 503.761,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796117333490,
+   "titulo": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
+   "dur": 186.462,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796117322544,
+   "titulo": "Highest temperature in Buenos Aires on December 2?",
+   "dur": 0.042,
+   "gan": 1.07,
+   "neta": 0.78,
+   "lado": "si"
+  },
   {
    "inicio": 1796116849922,
    "titulo": "Highest temperature in Shanghai on December 3?",
@@ -687,102 +783,6 @@
    "dur": 6.019,
    "gan": 0.52,
    "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115789420,
-   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
-   "dur": 1.448,
-   "gan": 0.94,
-   "neta": 0.91,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115788143,
-   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
-   "dur": 1.167,
-   "gan": 0.94,
-   "neta": 0.91,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115787964,
-   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
-   "dur": 0.108,
-   "gan": 0.94,
-   "neta": 0.91,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115787757,
-   "titulo": "Highest temperature in Kuala Lumpur on December 1?",
-   "dur": 0.178,
-   "gan": 2.94,
-   "neta": 2.86,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115693979,
-   "titulo": "Highest temperature in Lucknow on December 1?",
-   "dur": 0.033,
-   "gan": 1.9,
-   "neta": 1.76,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115070500,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.646,
-   "gan": 0.56,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115069321,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.713,
-   "gan": 0.61,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115069240,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.041,
-   "gan": 0.56,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115068271,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.668,
-   "gan": 1.06,
-   "neta": 0.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115067145,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.677,
-   "gan": 0.75,
-   "neta": 0.67,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115066427,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.292,
-   "gan": 0.62,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796115065950,
-   "titulo": "Highest temperature in Munich on December 1?",
-   "dur": 0.302,
-   "gan": 1.16,
-   "neta": 1.03,
    "lado": "si"
   }
  ]
