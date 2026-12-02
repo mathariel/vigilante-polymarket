@@ -1,84 +1,84 @@
 {
- "actualizado": 1796225886823,
- "inicio": 1795357076928,
+ "actualizado": 1796228903744,
+ "inicio": 1795360105116,
  "ejecucion": {
-  "inicio": 1796222886451,
-  "fin": 1796225886823,
-  "mensajes": 10230743,
+  "inicio": 1796225903441,
+  "fin": 1796228903744,
+  "mensajes": 10332155,
   "reconexiones": 0,
-  "eventos": 558,
+  "eventos": 553,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 3,
   "nuevosRentables": 1,
-  "nuevosNeta": 9.63
+  "nuevosNeta": 0.74
  },
- "total": 11452,
- "falsos": 4892,
+ "total": 11319,
+ "falsos": 4864,
  "largos": {
-  "episodios": 16272,
-  "eventos": 137,
+  "episodios": 16439,
+  "eventos": 138,
   "dias": 7
  },
  "enEspera": {
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.334,
+ "mediana": 0.335,
  "captura": [
   {
    "s": 0.5,
-   "n": 4985,
-   "gan": 16423.63,
-   "nNeta": 1989,
-   "neta": 4682.85
+   "n": 4934,
+   "gan": 16260.38,
+   "nNeta": 1972,
+   "neta": 4665.71
   },
   {
    "s": 2,
-   "n": 2396,
-   "gan": 8691.62,
-   "nNeta": 915,
-   "neta": 2215.9
+   "n": 2373,
+   "gan": 8645.9,
+   "nNeta": 911,
+   "neta": 2212.54
   },
   {
    "s": 5,
-   "n": 1222,
-   "gan": 4419.99,
-   "nNeta": 330,
-   "neta": 479.61
+   "n": 1207,
+   "gan": 4388.32,
+   "nNeta": 327,
+   "neta": 475.99
   },
   {
    "s": 30,
-   "n": 472,
-   "gan": 2175.57,
-   "nNeta": 87,
-   "neta": 78.92
+   "n": 467,
+   "gan": 2168.91,
+   "nNeta": 85,
+   "neta": 75.33
   }
  ],
- "rentables": 4011,
+ "rentables": 3971,
  "porCapital": [
   {
    "capital": 500,
    "ops": 188,
-   "descartadas": 908,
-   "neta": 257.27,
-   "dias": 10.01,
-   "semana": 179.86
+   "descartadas": 906,
+   "neta": 256.49,
+   "dias": 10,
+   "semana": 179.62
   },
   {
    "capital": 1000,
-   "ops": 213,
-   "descartadas": 908,
-   "neta": 381.42,
-   "dias": 10.01,
-   "semana": 266.65
+   "ops": 211,
+   "descartadas": 906,
+   "neta": 378.01,
+   "dias": 10,
+   "semana": 264.71
   },
   {
    "capital": 2000,
-   "ops": 246,
-   "descartadas": 908,
-   "neta": 646.12,
-   "dias": 10.01,
-   "semana": 451.71
+   "ops": 244,
+   "descartadas": 906,
+   "neta": 642.71,
+   "dias": 10,
+   "semana": 450.08
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 57.5,
-   "episodios": 1110,
-   "sospechosas": 36,
-   "realistaNeta": 135.25,
+   "horas": 58.3,
+   "episodios": 1113,
+   "sospechosas": 37,
+   "realistaNeta": 135.99,
    "capital": {
     "500": 41.26,
     "1000": 55.94,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11276,
-  "n": 3094,
-  "gan": 9754.64,
-  "nNeta": 1202,
-  "neta": 2123.1
+  "conDato": 11143,
+  "n": 3067,
+  "gan": 9692.24,
+  "nNeta": 1198,
+  "neta": 2120.11
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3279
+   "n": 3253
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4552
+   "n": 4483
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2385
+   "n": 2362
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 750
+   "n": 740
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 229
+   "n": 224
   },
   {
    "et": "> 5 min",
@@ -661,10 +661,34 @@
   },
   {
    "h": 1796223600000,
-   "n": 6
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796226751032,
+   "titulo": "Highest temperature in Amsterdam on December 2?",
+   "dur": 0.04,
+   "gan": 2.45,
+   "neta": 2.41,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796226698603,
+   "titulo": "Sindarov vs. Gukesh: Game 7",
+   "dur": 1.164,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796226623945,
+   "titulo": "Sindarov vs. Gukesh: Game 7",
+   "dur": 3.36,
+   "gan": 1.38,
+   "neta": 0.74,
+   "lado": "no"
+  },
   {
    "inicio": 1796225232051,
    "titulo": "Elon Musk # tweets November 30 - December 2, 2026?",
@@ -760,30 +784,6 @@
    "gan": 0.66,
    "neta": 0.19,
    "lado": "si"
-  },
-  {
-   "inicio": 1796220457542,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.038,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796220418351,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 5.243,
-   "gan": 0.82,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796220391879,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 1.053,
-   "gan": 4.1,
-   "neta": 0.92,
-   "lado": "no"
   }
  ]
 }
