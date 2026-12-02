@@ -1,41 +1,41 @@
 {
- "actualizado": 1796186660833,
- "inicio": 1795317787669,
+ "actualizado": 1796189677940,
+ "inicio": 1795338970132,
  "ejecucion": {
-  "inicio": 1796183660440,
-  "fin": 1796186660833,
-  "mensajes": 10449620,
+  "inicio": 1796186677501,
+  "fin": 1796189677940,
+  "mensajes": 10602092,
   "reconexiones": 0,
-  "eventos": 522,
+  "eventos": 536,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 10,
   "nuevosRentables": 1,
-  "nuevosNeta": 1
+  "nuevosNeta": 0.92
  },
- "total": 11627,
- "falsos": 4931,
+ "total": 11615,
+ "falsos": 4932,
  "largos": {
-  "episodios": 16014,
-  "eventos": 136,
+  "episodios": 16029,
+  "eventos": 137,
   "dias": 7
  },
  "enEspera": {
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.335,
+ "mediana": 0.338,
  "captura": [
   {
    "s": 0.5,
-   "n": 5060,
-   "gan": 17048.73,
-   "nNeta": 1994,
-   "neta": 4760.5
+   "n": 5063,
+   "gan": 17079.68,
+   "nNeta": 1997,
+   "neta": 4766.65
   },
   {
    "s": 2,
-   "n": 2430,
-   "gan": 9128.86,
+   "n": 2428,
+   "gan": 9124.03,
    "nNeta": 920,
    "neta": 2269.23
   },
@@ -54,31 +54,31 @@
    "neta": 104.4
   }
  ],
- "rentables": 4042,
+ "rentables": 4035,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 189,
+   "ops": 190,
    "descartadas": 908,
-   "neta": 253.16,
-   "dias": 9.81,
-   "semana": 180.7
+   "neta": 254.08,
+   "dias": 9.82,
+   "semana": 181.2
   },
   {
    "capital": 1000,
-   "ops": 214,
+   "ops": 215,
    "descartadas": 908,
-   "neta": 379.76,
-   "dias": 9.81,
-   "semana": 271.06
+   "neta": 380.68,
+   "dias": 9.82,
+   "semana": 271.48
   },
   {
    "capital": 2000,
-   "ops": 247,
+   "ops": 248,
    "descartadas": 908,
-   "neta": 653.94,
-   "dias": 9.81,
-   "semana": 466.76
+   "neta": 654.86,
+   "dias": 9.82,
+   "semana": 467.01
   }
  ],
  "maxBloqueoH": 24,
@@ -142,15 +142,15 @@
   },
   {
    "lunes": "2026-11-30",
-   "dias": 2,
-   "horas": 46.7,
-   "episodios": 970,
-   "sospechosas": 27,
-   "realistaNeta": 120.68,
+   "dias": 3,
+   "horas": 47.5,
+   "episodios": 980,
+   "sospechosas": 32,
+   "realistaNeta": 121.6,
    "capital": {
-    "500": 29.14,
-    "1000": 43.82,
-    "2000": 55.13
+    "500": 30.06,
+    "1000": 44.74,
+    "2000": 56.05
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 171,
+  "n": 176,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,27 +264,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11456,
+  "conDato": 11439,
   "n": 3141,
-  "gan": 10264.21,
-  "nNeta": 1210,
-  "neta": 2169.92
+  "gan": 10265.58,
+  "nNeta": 1211,
+  "neta": 2170.84
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3317
+   "n": 3303
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4641
+   "n": 4644
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2417
+   "n": 2416
   },
   {
    "et": "5–30 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795924800000,
-   "n": 86
-  },
   {
    "h": 1795928400000,
    "n": 64
@@ -662,9 +658,93 @@
   {
    "h": 1796184000000,
    "n": 3
+  },
+  {
+   "h": 1796187600000,
+   "n": 10
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796188399542,
+   "titulo": "Grêmio FBPA vs. Mirassol FC",
+   "dur": 1.882,
+   "gan": 5.16,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796188380886,
+   "titulo": "Grêmio FBPA vs. Mirassol FC",
+   "dur": 0.684,
+   "gan": 25.07,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796187930154,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.847,
+   "gan": 0.96,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187929270,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.612,
+   "gan": 0.71,
+   "neta": 0.69,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187928803,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.105,
+   "gan": 0.77,
+   "neta": 0.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187829522,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.094,
+   "gan": 0.51,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187683329,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.703,
+   "gan": 0.56,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187682845,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.424,
+   "gan": 0.59,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187681776,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.677,
+   "gan": 0.91,
+   "neta": 0.89,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796187629036,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.067,
+   "gan": 1.64,
+   "neta": 1.59,
+   "lado": "si"
+  },
   {
    "inicio": 1796186085027,
    "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
@@ -703,86 +783,6 @@
    "dur": 0.844,
    "gan": 12.41,
    "neta": 12.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796181596836,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 2.563,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796180874470,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 1.047,
-   "gan": 2.01,
-   "neta": 0.23,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796180788341,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.62,
-   "gan": 2.63,
-   "neta": 1.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796179698948,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.622,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796179698322,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.447,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796179691691,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.15,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796179690594,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.173,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796179683659,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.948,
-   "gan": 2.08,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796179636706,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.044,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796178151418,
-   "titulo": "Bamin Real Potosí vs. FC Universitario",
-   "dur": 0.791,
-   "gan": 1.81,
-   "neta": 1.62,
    "lado": "si"
   }
  ]
