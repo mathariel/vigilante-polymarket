@@ -1,50 +1,50 @@
 {
- "actualizado": 1796180629216,
+ "actualizado": 1796183644970,
  "inicio": 1795311783749,
  "ejecucion": {
-  "inicio": 1796177628807,
-  "fin": 1796180629216,
-  "mensajes": 9344944,
+  "inicio": 1796180644646,
+  "fin": 1796183644970,
+  "mensajes": 10034986,
   "reconexiones": 0,
-  "eventos": 527,
+  "eventos": 524,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 5,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.96
  },
- "total": 11746,
- "falsos": 4764,
+ "total": 11738,
+ "falsos": 4834,
  "largos": {
-  "episodios": 16055,
-  "eventos": 132,
+  "episodios": 15996,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.333,
+ "mediana": 0.334,
  "captura": [
   {
    "s": 0.5,
-   "n": 5098,
-   "gan": 17125.2,
-   "nNeta": 2002,
-   "neta": 4768.52
+   "n": 5099,
+   "gan": 17137.9,
+   "nNeta": 2004,
+   "neta": 4784.71
   },
   {
    "s": 2,
-   "n": 2446,
-   "gan": 9154.43,
-   "nNeta": 926,
-   "neta": 2270.7
+   "n": 2445,
+   "gan": 9153.71,
+   "nNeta": 925,
+   "neta": 2270.2
   },
   {
    "s": 5,
-   "n": 1248,
-   "gan": 4757.55,
-   "nNeta": 333,
-   "neta": 507.65
+   "n": 1247,
+   "gan": 4757,
+   "nNeta": 332,
+   "neta": 507.15
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 104.4
   }
  ],
- "rentables": 4068,
+ "rentables": 4066,
  "porCapital": [
   {
    "capital": 500,
    "ops": 190,
    "descartadas": 912,
-   "neta": 252.37,
-   "dias": 10.02,
-   "semana": 176.32
+   "neta": 252.83,
+   "dias": 10.01,
+   "semana": 176.8
   },
   {
    "capital": 1000,
    "ops": 215,
    "descartadas": 912,
-   "neta": 378.97,
-   "dias": 10.02,
-   "semana": 264.77
+   "neta": 379.43,
+   "dias": 10.01,
+   "semana": 265.32
   },
   {
    "capital": 2000,
    "ops": 248,
    "descartadas": 912,
-   "neta": 653.15,
-   "dias": 10.02,
-   "semana": 456.32
+   "neta": 653.61,
+   "dias": 10.01,
+   "semana": 457.04
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 45,
-   "episodios": 962,
-   "sospechosas": 25,
-   "realistaNeta": 118.72,
+   "horas": 45.8,
+   "episodios": 967,
+   "sospechosas": 26,
+   "realistaNeta": 119.68,
    "capital": {
-    "500": 27.18,
-    "1000": 41.86,
-    "2000": 53.17
+    "500": 28.14,
+    "1000": 42.82,
+    "2000": 54.13
    },
    "cumple": true
   }
@@ -264,22 +264,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11574,
-  "n": 3159,
-  "gan": 10290.78,
+  "conDato": 11566,
+  "n": 3158,
+  "gan": 10290.04,
   "nNeta": 1215,
-  "neta": 2169.6
+  "neta": 2170.06
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3349
+   "n": 3348
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4704
+   "n": 4698
   },
   {
    "et": "1–5 s",
@@ -289,7 +289,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 772
+   "n": 771
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795917600000,
-   "n": 99
-  },
   {
    "h": 1795921200000,
    "n": 19
@@ -662,9 +658,53 @@
   {
    "h": 1796176800000,
    "n": 10
+  },
+  {
+   "h": 1796180400000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796183230113,
+   "titulo": "Highest temperature in Shanghai on December 2?",
+   "dur": 0.567,
+   "gan": 1.66,
+   "neta": 1.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796183036314,
+   "titulo": "Lowest temperature in Hong Kong on December 3?",
+   "dur": 0.844,
+   "gan": 12.41,
+   "neta": 12.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796181596836,
+   "titulo": "América de Cali vs. Millonarios FC",
+   "dur": 2.563,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796180874470,
+   "titulo": "América de Cali vs. Millonarios FC",
+   "dur": 1.047,
+   "gan": 2.01,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796180788341,
+   "titulo": "América de Cali vs. Millonarios FC",
+   "dur": 0.62,
+   "gan": 2.63,
+   "neta": 1.75,
+   "lado": "si"
+  },
   {
    "inicio": 1796179698948,
    "titulo": "América de Cali vs. Millonarios FC",
@@ -744,46 +784,6 @@
    "gan": 1,
    "neta": 0.27,
    "lado": "no"
-  },
-  {
-   "inicio": 1796175817341,
-   "titulo": "Bamin Real Potosí vs. FC Universitario",
-   "dur": 0.235,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796175815994,
-   "titulo": "Bamin Real Potosí vs. FC Universitario",
-   "dur": 1.297,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796175585366,
-   "titulo": "Bamin Real Potosí vs. FC Universitario",
-   "dur": 1.022,
-   "gan": 1.07,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796173963289,
-   "titulo": "Highest temperature in Miami on December 3?",
-   "dur": 19.003,
-   "gan": 0.62,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796173939612,
-   "titulo": "Highest temperature in Miami on December 3?",
-   "dur": 20.176,
-   "gan": 0.62,
-   "neta": 0.46,
-   "lado": "si"
   }
  ]
 }
