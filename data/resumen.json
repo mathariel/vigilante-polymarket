@@ -1,84 +1,84 @@
 {
- "actualizado": 1796237954544,
+ "actualizado": 1796240974001,
  "inicio": 1795366128439,
  "ejecucion": {
-  "inicio": 1796234954171,
-  "fin": 1796237954544,
-  "mensajes": 13055677,
-  "reconexiones": 1,
-  "eventos": 566,
+  "inicio": 1796237973583,
+  "fin": 1796240974001,
+  "mensajes": 13475282,
+  "reconexiones": 3,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 42,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.04
+  "nuevos": 41,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11297,
- "falsos": 4863,
+ "total": 11201,
+ "falsos": 4910,
  "largos": {
-  "episodios": 16469,
-  "eventos": 137,
+  "episodios": 16451,
+  "eventos": 138,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 242,
-  "eventos": 48
+  "episodios": 313,
+  "eventos": 50
  },
- "mediana": 0.341,
+ "mediana": 0.34,
  "captura": [
   {
    "s": 0.5,
-   "n": 4952,
-   "gan": 16407.45,
-   "nNeta": 1979,
-   "neta": 4644.74
+   "n": 4898,
+   "gan": 16166.75,
+   "nNeta": 1954,
+   "neta": 4614.47
   },
   {
    "s": 2,
-   "n": 2386,
-   "gan": 8798.47,
-   "nNeta": 911,
-   "neta": 2213.69
+   "n": 2373,
+   "gan": 8640.12,
+   "nNeta": 905,
+   "neta": 2209.83
   },
   {
    "s": 5,
-   "n": 1214,
-   "gan": 4527.6,
-   "nNeta": 326,
-   "neta": 475.36
+   "n": 1206,
+   "gan": 4395.58,
+   "nNeta": 323,
+   "neta": 474.31
   },
   {
    "s": 30,
-   "n": 469,
-   "gan": 2174.59,
-   "nNeta": 85,
-   "neta": 75.33
+   "n": 468,
+   "gan": 2173.06,
+   "nNeta": 84,
+   "neta": 74.87
   }
  ],
- "rentables": 3973,
+ "rentables": 3942,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 184,
-   "descartadas": 910,
-   "neta": 253.16,
-   "dias": 10.07,
-   "semana": 176.06
+   "ops": 181,
+   "descartadas": 905,
+   "neta": 250.3,
+   "dias": 9.99,
+   "semana": 175.3
   },
   {
    "capital": 1000,
-   "ops": 207,
-   "descartadas": 910,
-   "neta": 374.24,
-   "dias": 10.07,
-   "semana": 260.26
+   "ops": 203,
+   "descartadas": 905,
+   "neta": 369.79,
+   "dias": 9.99,
+   "semana": 258.98
   },
   {
    "capital": 2000,
-   "ops": 240,
-   "descartadas": 910,
-   "neta": 638.94,
-   "dias": 10.07,
-   "semana": 444.34
+   "ops": 236,
+   "descartadas": 905,
+   "neta": 634.49,
+   "dias": 9.99,
+   "semana": 444.37
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 60.8,
-   "episodios": 1194,
-   "sospechosas": 45,
+   "horas": 61.7,
+   "episodios": 1235,
+   "sospechosas": 47,
    "realistaNeta": 136.83,
    "capital": {
     "500": 41.26,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 182,
+  "n": 183,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11115,
-  "n": 3079,
-  "gan": 9865.38,
-  "nNeta": 1198,
-  "neta": 2117.17
+  "conDato": 11018,
+  "n": 3056,
+  "gan": 9694.3,
+  "nNeta": 1189,
+  "neta": 2112.05
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3238
+   "n": 3228
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4464
+   "n": 4405
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2367
+   "n": 2348
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 745
+   "n": 738
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 243
+   "n": 242
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795975200000,
-   "n": 210
-  },
   {
    "h": 1795978800000,
    "n": 62
@@ -662,127 +658,131 @@
   {
    "h": 1796234400000,
    "n": 43
+  },
+  {
+   "h": 1796238000000,
+   "n": 41
   }
  ],
  "recientes": [
   {
-   "inicio": 1796237922400,
-   "titulo": "PS Kalamáta vs. PAOK",
-   "dur": 0.936,
-   "gan": 1.09,
-   "neta": 0.89,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237851959,
-   "titulo": "CD Mirandés vs. CD Leganés",
-   "dur": 29.045,
-   "gan": 2.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796237481799,
-   "titulo": "Club Portugalete vs. RC Deportivo A Coruña",
-   "dur": 1.637,
-   "gan": 0.61,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796237465182,
-   "titulo": "Club Portugalete vs. RC Deportivo A Coruña",
-   "dur": 0.335,
-   "gan": 1.21,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237464999,
-   "titulo": "Club Portugalete vs. RC Deportivo A Coruña",
-   "dur": 0.162,
-   "gan": 0.82,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237464918,
-   "titulo": "Club Portugalete vs. RC Deportivo A Coruña",
-   "dur": 0.072,
-   "gan": 0.61,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237439449,
-   "titulo": "1. FC Kaiserslautern vs. SC Freiburg",
-   "dur": 4.116,
-   "gan": 0.61,
+   "inicio": 1796240840252,
+   "titulo": "Chelsea FC vs. Crystal Palace FC",
+   "dur": 17.006,
+   "gan": 1.1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796237385234,
-   "titulo": "PS Kalamáta vs. PAOK",
-   "dur": 0.749,
-   "gan": 10.61,
+   "inicio": 1796240837159,
+   "titulo": "Chelsea FC vs. Crystal Palace FC",
+   "dur": 2.173,
+   "gan": 0.65,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796237228203,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.019,
-   "gan": 0.5,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237228175,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.001,
-   "gan": 0.6,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237228089,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.02,
-   "gan": 3.3,
-   "neta": 1.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237225906,
-   "titulo": "PS Kalamáta vs. PAOK",
-   "dur": 0.186,
-   "gan": 1.97,
-   "neta": 0.94,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237224299,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.204,
-   "gan": 0.8,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796237221173,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.822,
-   "gan": 1.8,
+   "inicio": 1796240840604,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 1.74,
+   "gan": 5.46,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796237218866,
-   "titulo": "AEK vs. AGS Astéras Trípolis",
-   "dur": 0.543,
-   "gan": 5,
-   "neta": 1.31,
+   "inicio": 1796240840403,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.043,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240840218,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.131,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240840175,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.041,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240839988,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.139,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240839886,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.028,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240839789,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.056,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240839669,
+   "titulo": "Manchester City FC vs. Leeds United FC",
+   "dur": 0.053,
+   "gan": 5.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240583053,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.415,
+   "gan": 9.66,
+   "neta": 3.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240579277,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 3.582,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240578180,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.987,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240577575,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.158,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796240559996,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 1.249,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   }
  ]
