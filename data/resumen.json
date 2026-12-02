@@ -1,50 +1,50 @@
 {
- "actualizado": 1796243995531,
- "inicio": 1795375144116,
+ "actualizado": 1796247022540,
+ "inicio": 1795408346982,
  "ejecucion": {
-  "inicio": 1796240995137,
-  "fin": 1796243995531,
-  "mensajes": 14735385,
-  "reconexiones": 5,
-  "eventos": 585,
+  "inicio": 1796244022277,
+  "fin": 1796247022540,
+  "mensajes": 13770155,
+  "reconexiones": 1,
+  "eventos": 587,
   "errores": [],
-  "nuevos": 132,
-  "nuevosRentables": 7,
-  "nuevosNeta": 18.64
+  "nuevos": 107,
+  "nuevosRentables": 9,
+  "nuevosNeta": 62.48
  },
- "total": 10737,
- "falsos": 5699,
+ "total": 10844,
+ "falsos": 5805,
  "largos": {
-  "episodios": 15616,
-  "eventos": 132,
+  "episodios": 15397,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 831,
-  "eventos": 51
+  "episodios": 841,
+  "eventos": 52
  },
- "mediana": 0.354,
+ "mediana": 0.353,
  "captura": [
   {
    "s": 0.5,
-   "n": 4776,
-   "gan": 16237.74,
-   "nNeta": 1909,
-   "neta": 4724.23
+   "n": 4821,
+   "gan": 16423.49,
+   "nNeta": 1932,
+   "neta": 4816.99
   },
   {
    "s": 2,
-   "n": 2343,
-   "gan": 8582.85,
-   "nNeta": 891,
-   "neta": 2215.57
+   "n": 2362,
+   "gan": 8694.14,
+   "nNeta": 900,
+   "neta": 2278.05
   },
   {
    "s": 5,
-   "n": 1203,
-   "gan": 4372.79,
-   "nNeta": 321,
-   "neta": 475.66
+   "n": 1214,
+   "gan": 4400.36,
+   "nNeta": 325,
+   "neta": 483.75
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 77.38
   }
  ],
- "rentables": 3788,
+ "rentables": 3843,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 887,
+   "descartadas": 893,
    "neta": 252.45,
-   "dias": 9.56,
-   "semana": 184.82
+   "dias": 9.6,
+   "semana": 184.14
   },
   {
    "capital": 1000,
    "ops": 202,
-   "descartadas": 887,
+   "descartadas": 893,
    "neta": 374.27,
-   "dias": 9.56,
-   "semana": 273.99
+   "dias": 9.6,
+   "semana": 272.99
   },
   {
    "capital": 2000,
    "ops": 235,
-   "descartadas": 887,
+   "descartadas": 893,
    "neta": 644.32,
-   "dias": 9.56,
-   "semana": 471.69
+   "dias": 9.6,
+   "semana": 469.97
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 62.5,
-   "episodios": 1367,
-   "sospechosas": 50,
-   "realistaNeta": 155.47,
+   "horas": 63.3,
+   "episodios": 1474,
+   "sospechosas": 51,
+   "realistaNeta": 217.95,
    "capital": {
     "500": 47.48,
     "1000": 64.83,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 180,
+  "n": 181,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10557,
-  "n": 3014,
-  "gan": 9605.91,
-  "nNeta": 1171,
-  "neta": 2118.51
+  "conDato": 10663,
+  "n": 3034,
+  "gan": 9718.01,
+  "nNeta": 1180,
+  "neta": 2180.99
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3030
+   "n": 3066
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4207
+   "n": 4248
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2283
+   "n": 2302
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 735
+   "n": 746
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795982400000,
-   "n": 103
-  },
   {
    "h": 1795986000000,
    "n": 170
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796241600000,
-   "n": 126
+   "n": 167
+  },
+  {
+   "h": 1796245200000,
+   "n": 66
   }
  ],
  "recientes": [
   {
-   "inicio": 1796243934937,
+   "inicio": 1796246889580,
+   "titulo": "Aston Villa FC vs. Everton FC",
+   "dur": 0.097,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796246883737,
+   "titulo": "Aston Villa FC vs. Everton FC",
+   "dur": 5.762,
+   "gan": 1.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796246724114,
    "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 19.045,
-   "gan": 0.66,
-   "neta": 0,
+   "dur": 2.213,
+   "gan": 70.2,
+   "neta": 53.21,
    "lado": "si"
   },
   {
-   "inicio": 1796243878185,
+   "inicio": 1796246695987,
    "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.409,
-   "gan": 9,
-   "neta": 0,
+   "dur": 1.45,
+   "gan": 0.91,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1796243858927,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 9.384,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796246691804,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 4.129,
+   "gan": 23.67,
+   "neta": 12.24,
+   "lado": "si"
   },
   {
-   "inicio": 1796243826864,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 0.265,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243826241,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 0.538,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243825145,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 0.755,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243825084,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 0.056,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243825021,
-   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
-   "dur": 0.031,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243821867,
-   "titulo": "VfL Bochum vs. FC Augsburg",
-   "dur": 1.074,
-   "gan": 52,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243819799,
-   "titulo": "VfL Bochum vs. FC Augsburg",
-   "dur": 1.27,
-   "gan": 44.17,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243714868,
+   "inicio": 1796246680118,
    "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 1.636,
-   "gan": 0.54,
-   "neta": 0,
+   "dur": 0.18,
+   "gan": 1.08,
+   "neta": 0.92,
    "lado": "si"
   },
   {
-   "inicio": 1796243706970,
+   "inicio": 1796246674425,
    "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 0.67,
-   "gan": 0.56,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243551715,
-   "titulo": "Rangers FC vs. Dundee United FC",
-   "dur": 0.266,
-   "gan": 2.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796243469729,
-   "titulo": "Rangers FC vs. Dundee United FC",
-   "dur": 0.588,
-   "gan": 2.2,
-   "neta": 0.19,
+   "dur": 2.796,
+   "gan": 0.67,
+   "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796243469587,
-   "titulo": "Rangers FC vs. Dundee United FC",
-   "dur": 0.109,
-   "gan": 0.68,
-   "neta": 0.39,
+   "inicio": 1796246674309,
+   "titulo": "Chelsea FC vs. Crystal Palace FC",
+   "dur": 0.047,
+   "gan": 0.55,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246671568,
+   "titulo": "Chelsea FC vs. Crystal Palace FC",
+   "dur": 2.674,
+   "gan": 0.89,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246671557,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.791,
+   "gan": 1.98,
+   "neta": 0.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246671411,
+   "titulo": "Chelsea FC vs. Crystal Palace FC",
+   "dur": 0.048,
+   "gan": 1.54,
+   "neta": 1.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246670802,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.207,
+   "gan": 0.51,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246670738,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.006,
+   "gan": 0.51,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246670705,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.008,
+   "gan": 0.51,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796246670604,
+   "titulo": "Liverpool FC vs. Sunderland AFC",
+   "dur": 0.098,
+   "gan": 0.71,
+   "neta": 0.3,
    "lado": "si"
   }
  ]
