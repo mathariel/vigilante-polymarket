@@ -1,84 +1,84 @@
 {
- "actualizado": 1796183644970,
- "inicio": 1795311783749,
+ "actualizado": 1796186660833,
+ "inicio": 1795317787669,
  "ejecucion": {
-  "inicio": 1796180644646,
-  "fin": 1796183644970,
-  "mensajes": 10034986,
+  "inicio": 1796183660440,
+  "fin": 1796186660833,
+  "mensajes": 10449620,
   "reconexiones": 0,
-  "eventos": 524,
+  "eventos": 522,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 3,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.96
+  "nuevosNeta": 1
  },
- "total": 11738,
- "falsos": 4834,
+ "total": 11627,
+ "falsos": 4931,
  "largos": {
-  "episodios": 15996,
-  "eventos": 134,
+  "episodios": 16014,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
   "episodios": 236,
   "eventos": 47
  },
- "mediana": 0.334,
+ "mediana": 0.335,
  "captura": [
   {
    "s": 0.5,
-   "n": 5099,
-   "gan": 17137.9,
-   "nNeta": 2004,
-   "neta": 4784.71
+   "n": 5060,
+   "gan": 17048.73,
+   "nNeta": 1994,
+   "neta": 4760.5
   },
   {
    "s": 2,
-   "n": 2445,
-   "gan": 9153.71,
-   "nNeta": 925,
-   "neta": 2270.2
+   "n": 2430,
+   "gan": 9128.86,
+   "nNeta": 920,
+   "neta": 2269.23
   },
   {
    "s": 5,
-   "n": 1247,
-   "gan": 4757,
+   "n": 1238,
+   "gan": 4740.65,
    "nNeta": 332,
    "neta": 507.15
   },
   {
    "s": 30,
-   "n": 476,
-   "gan": 2269.64,
+   "n": 472,
+   "gan": 2259.86,
    "nNeta": 91,
    "neta": 104.4
   }
  ],
- "rentables": 4066,
+ "rentables": 4042,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 190,
-   "descartadas": 912,
-   "neta": 252.83,
-   "dias": 10.01,
-   "semana": 176.8
+   "ops": 189,
+   "descartadas": 908,
+   "neta": 253.16,
+   "dias": 9.81,
+   "semana": 180.7
   },
   {
    "capital": 1000,
-   "ops": 215,
-   "descartadas": 912,
-   "neta": 379.43,
-   "dias": 10.01,
-   "semana": 265.32
+   "ops": 214,
+   "descartadas": 908,
+   "neta": 379.76,
+   "dias": 9.81,
+   "semana": 271.06
   },
   {
    "capital": 2000,
-   "ops": 248,
-   "descartadas": 912,
-   "neta": 653.61,
-   "dias": 10.01,
-   "semana": 457.04
+   "ops": 247,
+   "descartadas": 908,
+   "neta": 653.94,
+   "dias": 9.81,
+   "semana": 466.76
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 2,
-   "horas": 45.8,
-   "episodios": 967,
-   "sospechosas": 26,
-   "realistaNeta": 119.68,
+   "horas": 46.7,
+   "episodios": 970,
+   "sospechosas": 27,
+   "realistaNeta": 120.68,
    "capital": {
-    "500": 28.14,
-    "1000": 42.82,
-    "2000": 54.13
+    "500": 29.14,
+    "1000": 43.82,
+    "2000": 55.13
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 172,
+  "n": 171,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11566,
-  "n": 3158,
-  "gan": 10290.04,
-  "nNeta": 1215,
-  "neta": 2170.06
+  "conDato": 11456,
+  "n": 3141,
+  "gan": 10264.21,
+  "nNeta": 1210,
+  "neta": 2169.92
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3348
+   "n": 3317
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4698
+   "n": 4641
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2431
+   "n": 2417
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 771
+   "n": 766
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 233
+   "n": 229
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795921200000,
-   "n": 19
-  },
   {
    "h": 1795924800000,
    "n": 86
@@ -662,9 +658,37 @@
   {
    "h": 1796180400000,
    "n": 5
+  },
+  {
+   "h": 1796184000000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796186085027,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 2?",
+   "dur": 0.358,
+   "gan": 7.09,
+   "neta": 6.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796185693908,
+   "titulo": "Highest temperature in Manila on December 2?",
+   "dur": 0.908,
+   "gan": 1.57,
+   "neta": 1.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796184939472,
+   "titulo": "Highest temperature in Singapore on December 2?",
+   "dur": 0.035,
+   "gan": 0.52,
+   "neta": 0.48,
+   "lado": "si"
+  },
   {
    "inicio": 1796183230113,
    "titulo": "Highest temperature in Shanghai on December 2?",
@@ -760,30 +784,6 @@
    "gan": 1.81,
    "neta": 1.62,
    "lado": "si"
-  },
-  {
-   "inicio": 1796177860638,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 0.216,
-   "gan": 1.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796177738768,
-   "titulo": "América de Cali vs. Millonarios FC",
-   "dur": 3.043,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796177359311,
-   "titulo": "Bamin Real Potosí vs. FC Universitario",
-   "dur": 0.046,
-   "gan": 1,
-   "neta": 0.27,
-   "lado": "no"
   }
  ]
 }
