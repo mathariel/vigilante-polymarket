@@ -1,21 +1,21 @@
 {
- "actualizado": 1796219854656,
+ "actualizado": 1796222871218,
  "inicio": 1795357076928,
  "ejecucion": {
-  "inicio": 1796216854380,
-  "fin": 1796219854657,
-  "mensajes": 9937931,
-  "reconexiones": 0,
-  "eventos": 551,
+  "inicio": 1796219870822,
+  "fin": 1796222871218,
+  "mensajes": 10045965,
+  "reconexiones": 1,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.5
+  "nuevos": 22,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.47
  },
- "total": 11456,
- "falsos": 4920,
+ "total": 11472,
+ "falsos": 4896,
  "largos": {
-  "episodios": 16233,
+  "episodios": 16244,
   "eventos": 137,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4982,
-   "gan": 16428.73,
-   "nNeta": 1986,
-   "neta": 4680.08
+   "n": 4992,
+   "gan": 16440.56,
+   "nNeta": 1994,
+   "neta": 4680.83
   },
   {
    "s": 2,
-   "n": 2393,
-   "gan": 8699.61,
-   "nNeta": 913,
-   "neta": 2220.74
+   "n": 2397,
+   "gan": 8712.91,
+   "nNeta": 917,
+   "neta": 2222.21
   },
   {
    "s": 5,
-   "n": 1219,
-   "gan": 4431.34,
-   "nNeta": 330,
-   "neta": 485.39
+   "n": 1222,
+   "gan": 4441.66,
+   "nNeta": 332,
+   "neta": 485.92
   },
   {
    "s": 30,
-   "n": 471,
-   "gan": 2174.46,
+   "n": 472,
+   "gan": 2180.09,
    "nNeta": 88,
    "neta": 83.51
   }
  ],
- "rentables": 4013,
+ "rentables": 4023,
  "porCapital": [
   {
    "capital": 500,
    "ops": 187,
-   "descartadas": 905,
+   "descartadas": 909,
    "neta": 252.27,
-   "dias": 9.98,
-   "semana": 176.88
+   "dias": 10.02,
+   "semana": 176.26
   },
   {
    "capital": 1000,
    "ops": 213,
-   "descartadas": 905,
+   "descartadas": 909,
    "neta": 376.38,
-   "dias": 9.98,
-   "semana": 263.9
+   "dias": 10.02,
+   "semana": 262.98
   },
   {
    "capital": 2000,
    "ops": 246,
-   "descartadas": 905,
+   "descartadas": 909,
    "neta": 641.08,
-   "dias": 9.98,
-   "semana": 449.5
+   "dias": 10.02,
+   "semana": 447.93
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 55.8,
-   "episodios": 1080,
+   "horas": 56.7,
+   "episodios": 1102,
    "sospechosas": 36,
-   "realistaNeta": 124.15,
+   "realistaNeta": 125.62,
    "capital": {
     "500": 31.63,
     "1000": 46.31,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11280,
-  "n": 3091,
-  "gan": 9753.89,
-  "nNeta": 1199,
-  "neta": 2118.31
+  "conDato": 11296,
+  "n": 3095,
+  "gan": 9767.19,
+  "nNeta": 1203,
+  "neta": 2119.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3278
+   "n": 3283
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4559
+   "n": 4563
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2386
+   "n": 2390
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 748
+   "n": 750
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 227
+   "n": 228
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795957200000,
-   "n": 71
-  },
   {
    "h": 1795960800000,
    "n": 179
@@ -662,126 +658,130 @@
   {
    "h": 1796216400000,
    "n": 31
+  },
+  {
+   "h": 1796220000000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1796218061771,
+   "inicio": 1796222064062,
+   "titulo": "FK Dynamo Kyiv vs. FK Livyi Bereh",
+   "dur": 31.979,
+   "gan": 5.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796222042176,
+   "titulo": "FK Dynamo Kyiv vs. FK Livyi Bereh",
+   "dur": 18.319,
+   "gan": 2.58,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796220459619,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.776,
-   "gan": 0.83,
-   "neta": 0.36,
+   "dur": 0.562,
+   "gan": 1.6,
+   "neta": 0.51,
    "lado": "si"
   },
   {
-   "inicio": 1796218061534,
+   "inicio": 1796220458256,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.223,
-   "gan": 0.51,
-   "neta": 0.1,
+   "dur": 1.034,
+   "gan": 0.66,
+   "neta": 0.19,
    "lado": "si"
   },
   {
-   "inicio": 1796218061455,
+   "inicio": 1796220457542,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.069,
-   "gan": 0.51,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218060497,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.955,
-   "gan": 0.51,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218058444,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 2.05,
-   "gan": 2.04,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218029795,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.016,
-   "gan": 0.54,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218029772,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.021,
-   "gan": 0.7,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218028418,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 1.354,
-   "gan": 14.47,
-   "neta": 9.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218025492,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 1.019,
-   "gan": 0.56,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218024435,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.648,
-   "gan": 0.96,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796218019393,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 1.212,
-   "gan": 0.55,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796217856956,
-   "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 1.409,
-   "gan": 3.55,
+   "dur": 0.038,
+   "gan": 0.89,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796217802634,
+   "inicio": 1796220418351,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.928,
+   "dur": 5.243,
+   "gan": 0.82,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796220391879,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 1.053,
+   "gan": 4.1,
+   "neta": 0.92,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796220264543,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 1.037,
+   "gan": 3.53,
+   "neta": 1.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796220230720,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 0.04,
    "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796217799508,
+   "inicio": 1796220230629,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.253,
-   "gan": 3,
+   "dur": 0.046,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796216600118,
+   "inicio": 1796220197897,
+   "titulo": "Sindarov vs. Gukesh: Game 7",
+   "dur": 2.168,
+   "gan": 0.8,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796220172842,
    "titulo": "Port FC vs. Kashima Antlers",
-   "dur": 0.204,
-   "gan": 0.86,
+   "dur": 3.292,
+   "gan": 2.76,
+   "neta": 0.61,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796220156018,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 0.092,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796220143420,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 1.032,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796220142559,
+   "titulo": "Port FC vs. Kashima Antlers",
+   "dur": 0.612,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   }
