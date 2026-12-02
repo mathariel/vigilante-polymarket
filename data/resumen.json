@@ -1,84 +1,84 @@
 {
- "actualizado": 1796247022540,
- "inicio": 1795408346982,
+ "actualizado": 1796250040777,
+ "inicio": 1795411307370,
  "ejecucion": {
-  "inicio": 1796244022277,
-  "fin": 1796247022540,
-  "mensajes": 13770155,
+  "inicio": 1796247040448,
+  "fin": 1796250040777,
+  "mensajes": 11278925,
   "reconexiones": 1,
-  "eventos": 587,
+  "eventos": 582,
   "errores": [],
-  "nuevos": 107,
-  "nuevosRentables": 9,
-  "nuevosNeta": 62.48
+  "nuevos": 63,
+  "nuevosRentables": 5,
+  "nuevosNeta": 21.12
  },
- "total": 10844,
- "falsos": 5805,
+ "total": 10907,
+ "falsos": 5837,
  "largos": {
-  "episodios": 15397,
+  "episodios": 15295,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 841,
-  "eventos": 52
+  "episodios": 852,
+  "eventos": 53
  },
- "mediana": 0.353,
+ "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4821,
-   "gan": 16423.49,
-   "nNeta": 1932,
-   "neta": 4816.99
+   "n": 4855,
+   "gan": 16601.27,
+   "nNeta": 1945,
+   "neta": 4916.83
   },
   {
    "s": 2,
-   "n": 2362,
-   "gan": 8694.14,
-   "nNeta": 900,
-   "neta": 2278.05
+   "n": 2374,
+   "gan": 8756.86,
+   "nNeta": 904,
+   "neta": 2298.14
   },
   {
    "s": 5,
-   "n": 1214,
-   "gan": 4400.36,
-   "nNeta": 325,
-   "neta": 483.75
+   "n": 1220,
+   "gan": 4423.96,
+   "nNeta": 327,
+   "neta": 484.22
   },
   {
    "s": 30,
-   "n": 468,
-   "gan": 2196.14,
+   "n": 469,
+   "gan": 2203.1,
    "nNeta": 85,
    "neta": 77.38
   }
  ],
- "rentables": 3843,
+ "rentables": 3869,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 893,
+   "descartadas": 896,
    "neta": 252.45,
-   "dias": 9.6,
-   "semana": 184.14
+   "dias": 9.63,
+   "semana": 183.47
   },
   {
    "capital": 1000,
    "ops": 202,
-   "descartadas": 893,
+   "descartadas": 896,
    "neta": 374.27,
-   "dias": 9.6,
-   "semana": 272.99
+   "dias": 9.63,
+   "semana": 272
   },
   {
    "capital": 2000,
    "ops": 235,
-   "descartadas": 893,
+   "descartadas": 896,
    "neta": 644.32,
-   "dias": 9.6,
-   "semana": 469.97
+   "dias": 9.63,
+   "semana": 468.26
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 63.3,
-   "episodios": 1474,
-   "sospechosas": 51,
-   "realistaNeta": 217.95,
+   "horas": 64.2,
+   "episodios": 1537,
+   "sospechosas": 54,
+   "realistaNeta": 239.07,
    "capital": {
     "500": 47.48,
     "1000": 64.83,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 181,
+  "n": 184,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10663,
-  "n": 3034,
-  "gan": 9718.01,
-  "nNeta": 1180,
-  "neta": 2180.99
+  "conDato": 10723,
+  "n": 3049,
+  "gan": 9786.74,
+  "nNeta": 1185,
+  "neta": 2202.11
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3066
+   "n": 3079
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4248
+   "n": 4277
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2302
+   "n": 2317
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 746
+   "n": 751
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 228
+   "n": 229
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795986000000,
-   "n": 170
-  },
   {
    "h": 1795989600000,
    "n": 10
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796245200000,
-   "n": 66
+   "n": 119
+  },
+  {
+   "h": 1796248800000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1796246889580,
-   "titulo": "Aston Villa FC vs. Everton FC",
-   "dur": 0.097,
-   "gan": 1.25,
+   "inicio": 1796249967459,
+   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
+   "dur": 0.016,
+   "gan": 0.56,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796249955448,
+   "titulo": "Deportes Recoleta vs. San Luis de Quillota",
+   "dur": 0.916,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796249955338,
+   "titulo": "Deportes Recoleta vs. San Luis de Quillota",
+   "dur": 0.051,
+   "gan": 0.7,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796249129470,
+   "titulo": "Aston Villa FC vs. Everton FC",
+   "dur": 1.339,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796249108266,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 0.648,
+   "gan": 1.27,
+   "neta": 0.03,
    "lado": "no"
   },
   {
-   "inicio": 1796246883737,
-   "titulo": "Aston Villa FC vs. Everton FC",
-   "dur": 5.762,
-   "gan": 1.5,
-   "neta": 0,
+   "inicio": 1796249086729,
+   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
+   "dur": 3.571,
+   "gan": 3.04,
+   "neta": 0.01,
    "lado": "no"
   },
   {
-   "inicio": 1796246724114,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 2.213,
-   "gan": 70.2,
-   "neta": 53.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246695987,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 1.45,
-   "gan": 0.91,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246691804,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 4.129,
-   "gan": 23.67,
-   "neta": 12.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246680118,
-   "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 0.18,
-   "gan": 1.08,
-   "neta": 0.92,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246674425,
-   "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 2.796,
-   "gan": 0.67,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246674309,
-   "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 0.047,
+   "inicio": 1796249048625,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 0.993,
    "gan": 0.55,
-   "neta": 0.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248885572,
+   "titulo": "Brentford FC vs. Arsenal FC",
+   "dur": 33.847,
+   "gan": 3.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796246671568,
-   "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 2.674,
-   "gan": 0.89,
-   "neta": 0.63,
+   "inicio": 1796248918248,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 0.694,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248867367,
+   "titulo": "FC Barcelona vs. Club Atlético de Madrid",
+   "dur": 1.121,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248675218,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 0.012,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248673047,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 2.151,
+   "gan": 1.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248581473,
+   "titulo": "Arosa SC vs. RC Celta de Vigo",
+   "dur": 1.401,
+   "gan": 0.63,
+   "neta": 0.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796248557810,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 0.771,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796246671557,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.791,
-   "gan": 1.98,
-   "neta": 0.83,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246671411,
-   "titulo": "Chelsea FC vs. Crystal Palace FC",
-   "dur": 0.048,
-   "gan": 1.54,
-   "neta": 1.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246670802,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.207,
+   "inicio": 1796248531834,
+   "titulo": "Newcastle United FC vs. Manchester United FC",
+   "dur": 1.53,
    "gan": 0.51,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246670738,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.006,
-   "gan": 0.51,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246670705,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.008,
-   "gan": 0.51,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796246670604,
-   "titulo": "Liverpool FC vs. Sunderland AFC",
-   "dur": 0.098,
-   "gan": 0.71,
-   "neta": 0.3,
+   "neta": 0,
    "lado": "si"
   }
  ]
