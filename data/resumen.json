@@ -1,22 +1,22 @@
 {
- "actualizado": 1796210794693,
+ "actualizado": 1796213813290,
  "inicio": 1795354062775,
  "ejecucion": {
-  "inicio": 1796207794289,
-  "fin": 1796210794693,
-  "mensajes": 10451532,
+  "inicio": 1796210812940,
+  "fin": 1796213813290,
+  "mensajes": 10346061,
   "reconexiones": 0,
-  "eventos": 538,
+  "eventos": 525,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 16,
+  "nuevosRentables": 4,
+  "nuevosNeta": 0.87
  },
- "total": 11486,
- "falsos": 4952,
+ "total": 11450,
+ "falsos": 4936,
  "largos": {
-  "episodios": 16158,
-  "eventos": 135,
+  "episodios": 16214,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4994,
-   "gan": 16607.09,
-   "nNeta": 1978,
-   "neta": 4722.26
+   "n": 4977,
+   "gan": 16466.74,
+   "nNeta": 1983,
+   "neta": 4693.38
   },
   {
    "s": 2,
-   "n": 2401,
-   "gan": 8847.87,
-   "nNeta": 913,
-   "neta": 2263.12
+   "n": 2394,
+   "gan": 8751.95,
+   "nNeta": 915,
+   "neta": 2240.57
   },
   {
    "s": 5,
-   "n": 1223,
-   "gan": 4492.23,
+   "n": 1219,
+   "gan": 4479.74,
    "nNeta": 330,
-   "neta": 506.24
+   "neta": 502.44
   },
   {
    "s": 30,
-   "n": 473,
-   "gan": 2206.15,
-   "nNeta": 90,
-   "neta": 103.85
+   "n": 472,
+   "gan": 2200.5,
+   "nNeta": 89,
+   "neta": 100.67
   }
  ],
- "rentables": 4012,
+ "rentables": 4016,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 186,
-   "descartadas": 901,
-   "neta": 250.47,
-   "dias": 9.89,
-   "semana": 177.24
+   "ops": 185,
+   "descartadas": 905,
+   "neta": 259.97,
+   "dias": 9.91,
+   "semana": 183.56
   },
   {
    "capital": 1000,
-   "ops": 209,
-   "descartadas": 901,
-   "neta": 376.51,
-   "dias": 9.89,
-   "semana": 266.42
+   "ops": 210,
+   "descartadas": 905,
+   "neta": 389.44,
+   "dias": 9.91,
+   "semana": 274.98
   },
   {
    "capital": 2000,
-   "ops": 242,
-   "descartadas": 901,
-   "neta": 650.69,
-   "dias": 9.89,
-   "semana": 460.43
+   "ops": 248,
+   "descartadas": 905,
+   "neta": 660.96,
+   "dias": 9.91,
+   "semana": 466.71
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 53.3,
-   "episodios": 1031,
-   "sospechosas": 33,
-   "realistaNeta": 122.67,
+   "horas": 54.2,
+   "episodios": 1047,
+   "sospechosas": 35,
+   "realistaNeta": 123.54,
    "capital": {
     "500": 31.13,
     "1000": 45.81,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11311,
-  "n": 3100,
-  "gan": 9905.88,
-  "nNeta": 1200,
-  "neta": 2161.79
+  "conDato": 11275,
+  "n": 3091,
+  "gan": 9805.02,
+  "nNeta": 1201,
+  "neta": 2138.14
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3282
+   "n": 3276
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4581
+   "n": 4558
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2386
+   "n": 2383
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 750
+   "n": 747
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 245
+   "n": 244
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795950000000,
-   "n": 22
-  },
   {
    "h": 1795953600000,
    "n": 28
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796209200000,
-   "n": 20
+   "n": 34
+  },
+  {
+   "h": 1796212800000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1796210371405,
+   "inicio": 1796213490917,
+   "titulo": "PFK Mash AL Mubarek vs. FK Neftchi Fargona",
+   "dur": 0.109,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796213349161,
+   "titulo": "PFK Mash AL Mubarek vs. FK Neftchi Fargona",
+   "dur": 0.901,
+   "gan": 1.04,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796212564111,
+   "titulo": "Highest temperature in Cape Town on December 2?",
+   "dur": 0.011,
+   "gan": 1.45,
+   "neta": 1.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796212564048,
+   "titulo": "Highest temperature in Cape Town on December 2?",
+   "dur": 0.036,
+   "gan": 9.26,
+   "neta": 9.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796212303071,
    "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 2.264,
-   "gan": 0.83,
+   "dur": 2.049,
+   "gan": 1.27,
+   "neta": 1.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796212204661,
+   "titulo": "FC Seoul vs. Melbourne Victory FC",
+   "dur": 1.106,
+   "gan": 0.53,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796212161642,
+   "titulo": "FC Seoul vs. Melbourne Victory FC",
+   "dur": 1.277,
+   "gan": 2.07,
+   "neta": 0.29,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796212159584,
+   "titulo": "FC Seoul vs. Melbourne Victory FC",
+   "dur": 1.5,
+   "gan": 1.74,
+   "neta": 0.27,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796211938200,
+   "titulo": "FC Seoul vs. Melbourne Victory FC",
+   "dur": 3.332,
+   "gan": 2.02,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796211151696,
+   "titulo": "FC Seoul vs. Melbourne Victory FC",
+   "dur": 1.13,
+   "gan": 1.5,
+   "neta": 1.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796210949071,
+   "titulo": "FK Dynamo Kyiv vs. FK Livyi Bereh",
+   "dur": 8.986,
+   "gan": 1.32,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796210931194,
+   "titulo": "FK Dynamo Kyiv vs. FK Livyi Bereh",
+   "dur": 10.487,
+   "gan": 0.99,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796210893099,
+   "titulo": "FK Dynamo Kyiv vs. FK Livyi Bereh",
+   "dur": 1.96,
+   "gan": 0.65,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796210369361,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 1.435,
-   "gan": 0.83,
+   "inicio": 1796210861983,
+   "titulo": "Jeonbuk FC vs. Gamba Osaka",
+   "dur": 2.837,
+   "gan": 0.87,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796210369127,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.084,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210368390,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.632,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210365039,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 2.72,
-   "gan": 1.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210361794,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 2.947,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210358840,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 2.855,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210355691,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 2.993,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210354335,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 1.301,
-   "gan": 1.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210327224,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.046,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210327122,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.046,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210327020,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.047,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210326918,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.044,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210326812,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.048,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796210326699,
-   "titulo": "FC Seoul vs. Melbourne Victory FC",
-   "dur": 0.047,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796210860516,
+   "titulo": "Jeonbuk FC vs. Gamba Osaka",
+   "dur": 1.408,
+   "gan": 4.93,
+   "neta": 0.15,
+   "lado": "no"
   }
  ]
 }
