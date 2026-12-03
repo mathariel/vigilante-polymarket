@@ -1,84 +1,84 @@
 {
- "actualizado": 1796271152991,
- "inicio": 1795432442494,
+ "actualizado": 1796274171170,
+ "inicio": 1795447585041,
  "ejecucion": {
-  "inicio": 1796268152629,
-  "fin": 1796271152991,
-  "mensajes": 9818278,
+  "inicio": 1796271170771,
+  "fin": 1796274171170,
+  "mensajes": 10040160,
   "reconexiones": 0,
-  "eventos": 543,
+  "eventos": 520,
   "errores": [],
-  "nuevos": 69,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.89
+  "nuevos": 17,
+  "nuevosRentables": 4,
+  "nuevosNeta": 2.14
  },
- "total": 11120,
- "falsos": 5787,
+ "total": 11009,
+ "falsos": 5772,
  "largos": {
-  "episodios": 15069,
-  "eventos": 129,
+  "episodios": 15201,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 945,
-  "eventos": 52
+  "episodios": 942,
+  "eventos": 50
  },
- "mediana": 0.35,
+ "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4921,
-   "gan": 16854.31,
-   "nNeta": 1983,
-   "neta": 5102.63
+   "n": 4889,
+   "gan": 16766.76,
+   "nNeta": 1971,
+   "neta": 5082.07
   },
   {
    "s": 2,
-   "n": 2373,
-   "gan": 8824.63,
-   "nNeta": 919,
-   "neta": 2416.36
+   "n": 2365,
+   "gan": 8790.78,
+   "nNeta": 918,
+   "neta": 2405.79
   },
   {
    "s": 5,
    "n": 1203,
-   "gan": 4346.1,
-   "nNeta": 334,
-   "neta": 487.59
+   "gan": 4346.9,
+   "nNeta": 337,
+   "neta": 489.58
   },
   {
    "s": 30,
-   "n": 447,
-   "gan": 2117.76,
-   "nNeta": 86,
-   "neta": 78.73
+   "n": 448,
+   "gan": 2119.85,
+   "nNeta": 87,
+   "neta": 80.54
   }
  ],
- "rentables": 3964,
+ "rentables": 3924,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 182,
+   "ops": 181,
    "descartadas": 908,
-   "neta": 252.26,
-   "dias": 9.49,
-   "semana": 186.11
+   "neta": 243.36,
+   "dias": 9.41,
+   "semana": 181
   },
   {
    "capital": 1000,
-   "ops": 204,
+   "ops": 201,
    "descartadas": 908,
-   "neta": 367.76,
-   "dias": 9.49,
-   "semana": 271.32
+   "neta": 356.18,
+   "dias": 9.41,
+   "semana": 264.9
   },
   {
    "capital": 2000,
-   "ops": 236,
+   "ops": 233,
    "descartadas": 908,
-   "neta": 639.15,
-   "dias": 9.49,
-   "semana": 471.54
+   "neta": 627.57,
+   "dias": 9.41,
+   "semana": 466.74
   }
  ],
  "maxBloqueoH": 24,
@@ -142,11 +142,11 @@
   },
   {
    "lunes": "2026-11-30",
-   "dias": 3,
-   "horas": 70,
-   "episodios": 1845,
-   "sospechosas": 62,
-   "realistaNeta": 376.19,
+   "dias": 4,
+   "horas": 70.8,
+   "episodios": 1862,
+   "sospechosas": 63,
+   "realistaNeta": 378.33,
    "capital": {
     "500": 52.74,
     "1000": 75.82,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 191,
+  "n": 192,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10929,
-  "n": 3060,
-  "gan": 9864.44,
-  "nNeta": 1203,
-  "neta": 2309.49
+  "conDato": 10817,
+  "n": 3047,
+  "gan": 9820.76,
+  "nNeta": 1200,
+  "neta": 2298.83
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3142
+   "n": 3103
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4390
+   "n": 4336
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2367
+   "n": 2349
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 756
+   "n": 755
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 225
+   "n": 226
   }
  ],
  "porEvento": [
@@ -661,129 +661,129 @@
   },
   {
    "h": 1796270400000,
-   "n": 1
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1796271023574,
+   "inicio": 1796273866435,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 129.057,
-   "gan": 0.86,
-   "neta": 0.7,
+   "dur": 0.355,
+   "gan": 7.77,
+   "neta": 7.12,
    "lado": "si"
   },
   {
-   "inicio": 1796270165411,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 5.152,
-   "gan": 0.82,
-   "neta": 0.57,
+   "inicio": 1796273857256,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 9.195,
+   "gan": 0.54,
+   "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1796268896808,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 16.46,
-   "gan": 1.24,
+   "inicio": 1796273856718,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.51,
+   "gan": 0.54,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273851535,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.091,
+   "gan": 0.54,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273850677,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.059,
+   "gan": 0.5,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273848344,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 2.093,
+   "gan": 0.54,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273842853,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.526,
+   "gan": 0.54,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273462048,
+   "titulo": "Highest temperature in Munich on December 3?",
+   "dur": 0.032,
+   "gan": 0.68,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796273461716,
+   "titulo": "Highest temperature in Munich on December 3?",
+   "dur": 0.265,
+   "gan": 9.81,
+   "neta": 9.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796272787400,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 1.423,
+   "gan": 0.99,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796268892411,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 2.065,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796268891857,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 0.003,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796268890992,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 0.567,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796268886884,
-   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
-   "dur": 3.185,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796268803322,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.653,
-   "gan": 1.63,
-   "neta": 1.31,
    "lado": "no"
   },
   {
-   "inicio": 1796268787239,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.101,
+   "inicio": 1796272564853,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.033,
    "gan": 0.55,
-   "neta": 0.33,
-   "lado": "no"
+   "neta": 0.21,
+   "lado": "si"
   },
   {
-   "inicio": 1796268777440,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.814,
+   "inicio": 1796272564569,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.213,
+   "gan": 1.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796272564385,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.005,
+   "gan": 0.51,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796272551846,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 5.726,
    "gan": 1.33,
-   "neta": 0.72,
-   "lado": "no"
+   "neta": 0.04,
+   "lado": "si"
   },
   {
-   "inicio": 1796268777302,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.125,
-   "gan": 4.24,
-   "neta": 2.96,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796268569451,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.05,
-   "gan": 0.66,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796268542428,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 1.038,
-   "gan": 0.57,
+   "inicio": 1796272550917,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 0.799,
+   "gan": 0.55,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796268521490,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.577,
-   "gan": 1.45,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796268518590,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 2.876,
-   "gan": 1.29,
-   "neta": 0,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
