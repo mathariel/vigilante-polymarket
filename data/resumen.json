@@ -1,36 +1,36 @@
 {
- "actualizado": 1796283232117,
- "inicio": 1795465692694,
+ "actualizado": 1796286251175,
+ "inicio": 1795468664129,
  "ejecucion": {
-  "inicio": 1796280231748,
-  "fin": 1796283232117,
-  "mensajes": 11981385,
+  "inicio": 1796283250768,
+  "fin": 1796286251175,
+  "mensajes": 11669549,
   "reconexiones": 1,
-  "eventos": 520,
+  "eventos": 526,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10829,
- "falsos": 5724,
+ "total": 10808,
+ "falsos": 5717,
  "largos": {
-  "episodios": 15445,
-  "eventos": 127,
+  "episodios": 15476,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 942,
+  "episodios": 944,
   "eventos": 49
  },
- "mediana": 0.353,
+ "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4804,
-   "gan": 16569.52,
-   "nNeta": 1943,
-   "neta": 5055.12
+   "n": 4800,
+   "gan": 16519.6,
+   "nNeta": 1940,
+   "neta": 5023.2
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 80.54
   }
  ],
- "rentables": 3874,
+ "rentables": 3865,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
    "descartadas": 900,
    "neta": 241.44,
-   "dias": 9.41,
-   "semana": 179.61
+   "dias": 9.42,
+   "semana": 179.43
   },
   {
    "capital": 1000,
    "ops": 198,
    "descartadas": 900,
    "neta": 354.26,
-   "dias": 9.41,
-   "semana": 263.53
+   "dias": 9.42,
+   "semana": 263.27
   },
   {
    "capital": 2000,
    "ops": 230,
    "descartadas": 900,
    "neta": 625.65,
-   "dias": 9.41,
-   "semana": 465.41
+   "dias": 9.42,
+   "semana": 464.95
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 73.3,
-   "episodios": 1869,
+   "horas": 74.2,
+   "episodios": 1870,
    "sospechosas": 65,
    "realistaNeta": 379.24,
    "capital": {
@@ -264,7 +264,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10638,
+  "conDato": 10617,
   "n": 2999,
   "gan": 9689.5,
   "nNeta": 1189,
@@ -274,12 +274,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3067
+   "n": 3060
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4254
+   "n": 4240
   },
   {
    "et": "1–5 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796018400000,
-   "n": 5
-  },
   {
    "h": 1796022000000,
    "n": 8
@@ -662,9 +658,21 @@
   {
    "h": 1796277600000,
    "n": 3
+  },
+  {
+   "h": 1796284800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796285918572,
+   "titulo": "Highest temperature in Busan on December 5?",
+   "dur": 0.037,
+   "gan": 0.7,
+   "neta": 0.44,
+   "lado": "si"
+  },
   {
    "inicio": 1796279434765,
    "titulo": "Highest temperature in Beijing on December 3?",
@@ -775,14 +783,6 @@
    "dur": 0.526,
    "gan": 0.54,
    "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796273462048,
-   "titulo": "Highest temperature in Munich on December 3?",
-   "dur": 0.032,
-   "gan": 0.68,
-   "neta": 0.54,
    "lado": "si"
   }
  ]
