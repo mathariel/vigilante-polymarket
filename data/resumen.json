@@ -1,84 +1,84 @@
 {
- "actualizado": 1796328520679,
+ "actualizado": 1796331537363,
  "inicio": 1795495744435,
  "ejecucion": {
-  "inicio": 1796325520295,
-  "fin": 1796328520679,
-  "mensajes": 10391662,
-  "reconexiones": 2,
-  "eventos": 546,
+  "inicio": 1796328536974,
+  "fin": 1796331537363,
+  "mensajes": 11156127,
+  "reconexiones": 0,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 6,
-  "nuevosNeta": 3.18
+  "nuevos": 63,
+  "nuevosRentables": 9,
+  "nuevosNeta": 10.17
  },
- "total": 10675,
- "falsos": 5685,
+ "total": 10736,
+ "falsos": 5712,
  "largos": {
-  "episodios": 15688,
-  "eventos": 130,
+  "episodios": 15600,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 962,
+  "episodios": 964,
   "eventos": 50
  },
  "mediana": 0.363,
  "captura": [
   {
    "s": 0.5,
-   "n": 4784,
-   "gan": 16734.03,
-   "nNeta": 1961,
-   "neta": 5154.34
+   "n": 4812,
+   "gan": 16837.44,
+   "nNeta": 1975,
+   "neta": 5178.01
   },
   {
    "s": 2,
-   "n": 2300,
-   "gan": 8800.01,
-   "nNeta": 906,
-   "neta": 2483.27
+   "n": 2315,
+   "gan": 8844.06,
+   "nNeta": 914,
+   "neta": 2492.74
   },
   {
    "s": 5,
-   "n": 1165,
-   "gan": 4294.94,
-   "nNeta": 327,
-   "neta": 497.24
+   "n": 1169,
+   "gan": 4302.37,
+   "nNeta": 330,
+   "neta": 501.26
   },
   {
    "s": 30,
    "n": 433,
-   "gan": 2105.29,
-   "nNeta": 84,
-   "neta": 82.46
+   "gan": 2102.98,
+   "nNeta": 86,
+   "neta": 83.38
   }
  ],
- "rentables": 3867,
+ "rentables": 3900,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 177,
-   "descartadas": 890,
-   "neta": 245.55,
+   "ops": 178,
+   "descartadas": 898,
+   "neta": 247.84,
    "dias": 9.64,
-   "semana": 178.33
+   "semana": 180.02
   },
   {
    "capital": 1000,
-   "ops": 198,
-   "descartadas": 890,
-   "neta": 363.25,
+   "ops": 199,
+   "descartadas": 898,
+   "neta": 365.54,
    "dias": 9.64,
-   "semana": 263.81
+   "semana": 265.51
   },
   {
    "capital": 2000,
-   "ops": 233,
-   "descartadas": 890,
-   "neta": 651.9,
+   "ops": 234,
+   "descartadas": 898,
+   "neta": 654.19,
    "dias": 9.64,
-   "semana": 473.44
+   "semana": 475.16
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 85.8,
-   "episodios": 2149,
-   "sospechosas": 70,
-   "realistaNeta": 430.82,
+   "horas": 86.7,
+   "episodios": 2212,
+   "sospechosas": 71,
+   "realistaNeta": 440.99,
    "capital": {
-    "500": 62.88,
-    "1000": 93.13,
-    "2000": 138.51
+    "500": 65.17,
+    "1000": 95.42,
+    "2000": 140.8
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 193,
+  "n": 194,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10482,
-  "n": 2949,
-  "gan": 9716.26,
-  "nNeta": 1182,
-  "neta": 2317.78
+  "conDato": 10542,
+  "n": 2968,
+  "gan": 9768.46,
+  "nNeta": 1191,
+  "neta": 2327.95
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2995
+   "n": 3005
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4189
+   "n": 4215
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2306
+   "n": 2326
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 732
+   "n": 736
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 216
+   "n": 217
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 217
+   "n": 216
   }
  ],
  "porEvento": [
@@ -661,127 +661,127 @@
   },
   {
    "h": 1796328000000,
-   "n": 3
+   "n": 66
   }
  ],
  "recientes": [
   {
-   "inicio": 1796328152482,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 122.877,
-   "gan": 0.6,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796328120169,
-   "titulo": "Highest temperature in Madrid on December 5?",
-   "dur": 0.031,
-   "gan": 0.87,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796328094264,
-   "titulo": "Highest temperature in Madrid on December 5?",
-   "dur": 25.837,
-   "gan": 0.57,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796327486004,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 370.61,
-   "gan": 0.57,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326390815,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 13.852,
-   "gan": 0.73,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326390689,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 0.06,
-   "gan": 0.73,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326390545,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 0.062,
-   "gan": 0.73,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326390407,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 0.074,
-   "gan": 0.73,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326067494,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 7.566,
-   "gan": 0.81,
-   "neta": 0.71,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796326066328,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 1.166,
-   "gan": 0.56,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796325652092,
-   "titulo": "Real Ávila CF vs. Getafe CF",
-   "dur": 1.811,
-   "gan": 0.78,
-   "neta": 0,
+   "inicio": 1796330802529,
+   "titulo": "Fed Decision in December?",
+   "dur": 6.901,
+   "gan": 8.7,
+   "neta": 5.42,
    "lado": "no"
   },
   {
-   "inicio": 1796325569408,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 0.477,
-   "gan": 1.47,
-   "neta": 1.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796325433950,
-   "titulo": "CD Atlético Paso vs. Sevilla FC",
-   "dur": 1.921,
-   "gan": 4.57,
-   "neta": 3.5,
+   "inicio": 1796330800510,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.305,
+   "gan": 5.39,
+   "neta": 1.86,
    "lado": "no"
   },
   {
-   "inicio": 1796325430791,
-   "titulo": "Real Ávila CF vs. Getafe CF",
-   "dur": 0.075,
-   "gan": 9.67,
+   "inicio": 1796330646826,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 2.127,
+   "gan": 1.65,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330628862,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 3.355,
+   "gan": 7.95,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796325228519,
-   "titulo": "Real Ávila CF vs. Getafe CF",
-   "dur": 3.376,
-   "gan": 16.93,
+   "inicio": 1796330619651,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.15,
+   "gan": 2.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330617655,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 1.067,
+   "gan": 3,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330614006,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 2.809,
+   "gan": 4.24,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330612409,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.084,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330597366,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.082,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330594721,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 2.531,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330594099,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC - Halftime Result",
+   "dur": 1.312,
+   "gan": 3.26,
+   "neta": 2.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796330593215,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 1.439,
+   "gan": 2.94,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330593146,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": -0.001,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330587952,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.828,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796330583848,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 3.79,
+   "gan": 0.9,
    "neta": 0,
    "lado": "si"
   }
