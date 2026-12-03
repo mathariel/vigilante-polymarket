@@ -1,84 +1,84 @@
 {
- "actualizado": 1796268135857,
- "inicio": 1795429467506,
+ "actualizado": 1796271152991,
+ "inicio": 1795432442494,
  "ejecucion": {
-  "inicio": 1796265135476,
-  "fin": 1796268135857,
-  "mensajes": 9016770,
-  "reconexiones": 2,
-  "eventos": 541,
+  "inicio": 1796268152629,
+  "fin": 1796271152991,
+  "mensajes": 9818278,
+  "reconexiones": 0,
+  "eventos": 543,
   "errores": [],
-  "nuevos": 63,
+  "nuevos": 69,
   "nuevosRentables": 5,
-  "nuevosNeta": 2.47
+  "nuevosNeta": 1.89
  },
- "total": 11123,
- "falsos": 5799,
+ "total": 11120,
+ "falsos": 5787,
  "largos": {
-  "episodios": 15058,
-  "eventos": 133,
+  "episodios": 15069,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 937,
-  "eventos": 53
+  "episodios": 945,
+  "eventos": 52
  },
- "mediana": 0.351,
+ "mediana": 0.35,
  "captura": [
   {
    "s": 0.5,
-   "n": 4934,
-   "gan": 16942.21,
-   "nNeta": 1986,
-   "neta": 5116.52
+   "n": 4921,
+   "gan": 16854.31,
+   "nNeta": 1983,
+   "neta": 5102.63
   },
   {
    "s": 2,
-   "n": 2388,
-   "gan": 8920.51,
-   "nNeta": 917,
-   "neta": 2428.73
+   "n": 2373,
+   "gan": 8824.63,
+   "nNeta": 919,
+   "neta": 2416.36
   },
   {
    "s": 5,
-   "n": 1220,
-   "gan": 4423.09,
-   "nNeta": 332,
-   "neta": 485.74
+   "n": 1203,
+   "gan": 4346.1,
+   "nNeta": 334,
+   "neta": 487.59
   },
   {
    "s": 30,
-   "n": 462,
-   "gan": 2188.82,
-   "nNeta": 85,
-   "neta": 77.02
+   "n": 447,
+   "gan": 2117.76,
+   "nNeta": 86,
+   "neta": 78.73
   }
  ],
- "rentables": 3971,
+ "rentables": 3964,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 184,
-   "descartadas": 905,
-   "neta": 257.72,
-   "dias": 9.67,
-   "semana": 186.51
+   "ops": 182,
+   "descartadas": 908,
+   "neta": 252.26,
+   "dias": 9.49,
+   "semana": 186.11
   },
   {
    "capital": 1000,
-   "ops": 206,
-   "descartadas": 905,
-   "neta": 385.26,
-   "dias": 9.67,
-   "semana": 278.82
+   "ops": 204,
+   "descartadas": 908,
+   "neta": 367.76,
+   "dias": 9.49,
+   "semana": 271.32
   },
   {
    "capital": 2000,
-   "ops": 239,
-   "descartadas": 905,
-   "neta": 666.77,
-   "dias": 9.67,
-   "semana": 482.55
+   "ops": 236,
+   "descartadas": 908,
+   "neta": 639.15,
+   "dias": 9.49,
+   "semana": 471.54
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 69.2,
-   "episodios": 1776,
-   "sospechosas": 61,
-   "realistaNeta": 374.3,
+   "horas": 70,
+   "episodios": 1845,
+   "sospechosas": 62,
+   "realistaNeta": 376.19,
    "capital": {
     "500": 52.74,
     "1000": 75.82,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10932,
-  "n": 3076,
-  "gan": 9969.65,
-  "nNeta": 1202,
-  "neta": 2335.72
+  "conDato": 10929,
+  "n": 3060,
+  "gan": 9864.44,
+  "nNeta": 1203,
+  "neta": 2309.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3140
+   "n": 3142
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4384
+   "n": 4390
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2361
+   "n": 2367
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 758
+   "n": 756
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 227
+   "n": 222
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 235
+   "n": 225
   }
  ],
  "porEvento": [
@@ -360,25 +360,21 @@
    "mediana": 0.574
   },
   {
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "n": 121,
+   "gan": 190.7,
+   "neta": 55.98,
+   "mediana": 0.197
+  },
+  {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
    "n": 117,
    "gan": 612.27,
    "neta": 225.16,
    "mediana": 0.485
-  },
-  {
-   "titulo": "SK Slavia Praha vs. Villarreal CF",
-   "n": 108,
-   "gan": 135.16,
-   "neta": 5.69,
-   "mediana": 0.204
   }
  ],
  "porHora": [
-  {
-   "h": 1796007600000,
-   "n": 9
-  },
   {
    "h": 1796011200000,
    "n": 88
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796266800000,
-   "n": 17
+   "n": 85
+  },
+  {
+   "h": 1796270400000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1796268103831,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 1.838,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796268094438,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 1.226,
-   "gan": 2.03,
-   "neta": 0,
+   "inicio": 1796271023574,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 129.057,
+   "gan": 0.86,
+   "neta": 0.7,
    "lado": "si"
   },
   {
-   "inicio": 1796268093202,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.348,
-   "gan": 1.79,
-   "neta": 0.09,
+   "inicio": 1796270165411,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 5.152,
+   "gan": 0.82,
+   "neta": 0.57,
    "lado": "si"
   },
   {
-   "inicio": 1796268093052,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": -0.001,
-   "gan": 0.71,
+   "inicio": 1796268896808,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 16.46,
+   "gan": 1.24,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796268092102,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.496,
-   "gan": 3.88,
-   "neta": 2.3,
+   "inicio": 1796268892411,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 2.065,
+   "gan": 0.66,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796268002749,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.032,
+   "inicio": 1796268891857,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 0.003,
    "gan": 0.51,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796268890992,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 0.567,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796268886884,
+   "titulo": "Deportivo Toluca FC vs. CF Cruz Azul",
+   "dur": 3.185,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796268803322,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.653,
+   "gan": 1.63,
+   "neta": 1.31,
    "lado": "no"
   },
   {
-   "inicio": 1796268002232,
+   "inicio": 1796268787239,
    "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.135,
+   "dur": 0.101,
+   "gan": 0.55,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796268777440,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.814,
+   "gan": 1.33,
+   "neta": 0.72,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796268777302,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.125,
+   "gan": 4.24,
+   "neta": 2.96,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796268569451,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.05,
+   "gan": 0.66,
+   "neta": 0.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796268542428,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 1.038,
    "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796268001700,
+   "inicio": 1796268521490,
    "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.189,
-   "gan": 0.57,
+   "dur": 0.577,
+   "gan": 1.45,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796268000990,
+   "inicio": 1796268518590,
    "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.358,
-   "gan": 0.57,
+   "dur": 2.876,
+   "gan": 1.29,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796267952298,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 1.101,
-   "gan": 1.44,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796267846704,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.861,
-   "gan": 5.21,
-   "neta": 2.63,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796267845466,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.645,
-   "gan": 0.94,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796267845146,
-   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
-   "dur": 0.318,
-   "gan": 1.81,
-   "neta": 0.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796267390306,
-   "titulo": "Highest temperature in Moscow on December 3?",
-   "dur": 3.204,
-   "gan": 1.58,
-   "neta": 1.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796267389396,
-   "titulo": "Highest temperature in Moscow on December 3?",
-   "dur": 0.487,
-   "gan": 1.55,
-   "neta": 1.53,
-   "lado": "si"
   }
  ]
 }
