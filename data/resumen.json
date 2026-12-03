@@ -1,21 +1,21 @@
 {
- "actualizado": 1796295320238,
- "inicio": 1795471605890,
+ "actualizado": 1796298335976,
+ "inicio": 1795474350954,
  "ejecucion": {
-  "inicio": 1796292319966,
-  "fin": 1796295320238,
-  "mensajes": 12564604,
-  "reconexiones": 0,
-  "eventos": 548,
+  "inicio": 1796295335685,
+  "fin": 1796298335976,
+  "mensajes": 11761119,
+  "reconexiones": 1,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.62
+  "nuevos": 17,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.51
  },
- "total": 10725,
+ "total": 10724,
  "falsos": 5713,
  "largos": {
-  "episodios": 15569,
+  "episodios": 15576,
   "eventos": 129,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 957,
   "eventos": 49
  },
- "mediana": 0.359,
+ "mediana": 0.361,
  "captura": [
   {
    "s": 0.5,
-   "n": 4781,
-   "gan": 16489.55,
-   "nNeta": 1932,
-   "neta": 5016.41
+   "n": 4792,
+   "gan": 16513.42,
+   "nNeta": 1937,
+   "neta": 5017.23
   },
   {
    "s": 2,
-   "n": 2319,
-   "gan": 8673.99,
-   "nNeta": 908,
-   "neta": 2400.7
+   "n": 2325,
+   "gan": 8696.01,
+   "nNeta": 911,
+   "neta": 2401.21
   },
   {
    "s": 5,
-   "n": 1182,
-   "gan": 4298.44,
+   "n": 1183,
+   "gan": 4300.84,
    "nNeta": 333,
    "neta": 488.69
   },
@@ -54,31 +54,31 @@
    "neta": 80.38
   }
  ],
- "rentables": 3815,
+ "rentables": 3821,
  "porCapital": [
   {
    "capital": 500,
    "ops": 175,
-   "descartadas": 900,
+   "descartadas": 903,
    "neta": 238.67,
-   "dias": 9.49,
-   "semana": 176
+   "dias": 9.53,
+   "semana": 175.37
   },
   {
    "capital": 1000,
    "ops": 195,
-   "descartadas": 900,
+   "descartadas": 903,
    "neta": 351.49,
-   "dias": 9.49,
-   "semana": 259.18
+   "dias": 9.53,
+   "semana": 258.26
   },
   {
    "capital": 2000,
    "ops": 227,
-   "descartadas": 900,
+   "descartadas": 903,
    "neta": 622.88,
-   "dias": 9.49,
-   "semana": 459.3
+   "dias": 9.53,
+   "semana": 457.67
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 76.7,
-   "episodios": 1874,
+   "horas": 77.5,
+   "episodios": 1891,
    "sospechosas": 65,
-   "realistaNeta": 379.86,
+   "realistaNeta": 380.37,
    "capital": {
     "500": 52.74,
     "1000": 75.82,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10535,
-  "n": 2986,
-  "gan": 9675.35,
-  "nNeta": 1186,
-  "neta": 2288.16
+  "conDato": 10534,
+  "n": 2992,
+  "gan": 9696.06,
+  "nNeta": 1189,
+  "neta": 2288.67
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3029
+   "n": 3028
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4202
+   "n": 4193
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2294
+   "n": 2301
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 738
+   "n": 739
   },
   {
    "et": "30 s–5 min",
@@ -367,18 +367,14 @@
    "mediana": 0.485
   },
   {
-   "titulo": "Spain General Election: BNG # of seats?",
-   "n": 112,
-   "gan": 115.83,
-   "neta": 0.06,
-   "mediana": 0.58
+   "titulo": "SK Slavia Praha vs. Villarreal CF",
+   "n": 108,
+   "gan": 135.16,
+   "neta": 5.69,
+   "mediana": 0.204
   }
  ],
  "porHora": [
-  {
-   "h": 1796025600000,
-   "n": 1
-  },
   {
    "h": 1796029200000,
    "n": 5
@@ -662,128 +658,132 @@
   {
    "h": 1796292000000,
    "n": 4
+  },
+  {
+   "h": 1796295600000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1796294242821,
-   "titulo": "Machida Zelvia vs. BG Tampines Rovers - Halftime Result",
-   "dur": 0.33,
-   "gan": 1.57,
+   "inicio": 1796298256283,
+   "titulo": "Shanghai Shenhua FC vs. PKR Svay Rieng",
+   "dur": 0.797,
+   "gan": 0.58,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796298240144,
+   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
+   "dur": 0.566,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796297501497,
+   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
+   "dur": 1.119,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796293980605,
-   "titulo": "Bitcoin price on December 3?",
-   "dur": 0.362,
-   "gan": 2.11,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796293887447,
-   "titulo": "Democratic 2028 presidential odds on December 4?",
-   "dur": 1.794,
-   "gan": 0.9,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796292507941,
+   "inicio": 1796297402711,
    "titulo": "Adelaide United FC vs. BG Pathum United",
-   "dur": 0.005,
-   "gan": 0.76,
+   "dur": 2.918,
+   "gan": 1.39,
+   "neta": 0.36,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796297401273,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 0.001,
+   "gan": 0.5,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796297377454,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 2.453,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796285918572,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.037,
-   "gan": 0.7,
-   "neta": 0.44,
-   "lado": "si"
+   "inicio": 1796297376699,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 0.713,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796279434765,
-   "titulo": "Highest temperature in Beijing on December 3?",
-   "dur": 0.027,
-   "gan": 0.59,
-   "neta": 0.56,
-   "lado": "si"
+   "inicio": 1796297376665,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": -0.011,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796279387566,
-   "titulo": "Highest temperature in Beijing on December 3?",
-   "dur": 0.014,
-   "gan": 2.58,
-   "neta": 2.44,
-   "lado": "si"
+   "inicio": 1796297349135,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 0.043,
+   "gan": 0.78,
+   "neta": 0.04,
+   "lado": "no"
   },
   {
-   "inicio": 1796279387214,
-   "titulo": "Highest temperature in Beijing on December 3?",
-   "dur": 0.026,
-   "gan": 7.76,
-   "neta": 7.38,
-   "lado": "si"
+   "inicio": 1796297345136,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 3.046,
+   "gan": 0.56,
+   "neta": 0.04,
+   "lado": "no"
   },
   {
-   "inicio": 1796277510704,
-   "titulo": "Highest temperature in Busan on December 3?",
-   "dur": 0.088,
-   "gan": 0.74,
-   "neta": 0.72,
-   "lado": "si"
+   "inicio": 1796297344117,
+   "titulo": "Adelaide United FC vs. BG Pathum United",
+   "dur": 0.056,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796277510575,
-   "titulo": "Highest temperature in Busan on December 3?",
-   "dur": 0.037,
-   "gan": 0.67,
-   "neta": 0.66,
-   "lado": "si"
+   "inicio": 1796296985065,
+   "titulo": "Kitchee vs. Kuching City FC",
+   "dur": 21.079,
+   "gan": 2.4,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796277510192,
-   "titulo": "Highest temperature in Busan on December 3?",
-   "dur": 0.033,
-   "gan": 0.69,
-   "neta": 0.66,
-   "lado": "si"
+   "inicio": 1796296998162,
+   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
+   "dur": 0.062,
+   "gan": 4.35,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796274534508,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 17.824,
-   "gan": 2.08,
-   "neta": 0.91,
-   "lado": "si"
+   "inicio": 1796296762091,
+   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
+   "dur": 0.056,
+   "gan": 4.84,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796273866435,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.355,
-   "gan": 7.77,
-   "neta": 7.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796273857256,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 9.195,
-   "gan": 0.54,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796273856718,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 0.51,
-   "gan": 0.54,
-   "neta": 0.14,
-   "lado": "si"
+   "inicio": 1796296706698,
+   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
+   "dur": 4.685,
+   "gan": 16.47,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
