@@ -1,84 +1,84 @@
 {
- "actualizado": 1796307391900,
- "inicio": 1795477750056,
+ "actualizado": 1796310416343,
+ "inicio": 1795480735482,
  "ejecucion": {
-  "inicio": 1796304391614,
-  "fin": 1796307391900,
-  "mensajes": 10929012,
-  "reconexiones": 0,
-  "eventos": 554,
+  "inicio": 1796307415966,
+  "fin": 1796310416343,
+  "mensajes": 11470353,
+  "reconexiones": 2,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 56,
+  "nuevosRentables": 3,
+  "nuevosNeta": 3.04
  },
- "total": 10616,
- "falsos": 5685,
+ "total": 10628,
+ "falsos": 5698,
  "largos": {
-  "episodios": 15726,
-  "eventos": 127,
+  "episodios": 15706,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
   "episodios": 958,
   "eventos": 49
  },
- "mediana": 0.365,
+ "mediana": 0.363,
  "captura": [
   {
    "s": 0.5,
-   "n": 4764,
-   "gan": 16478.24,
-   "nNeta": 1926,
-   "neta": 5010.28
+   "n": 4760,
+   "gan": 16481.27,
+   "nNeta": 1923,
+   "neta": 5018.48
   },
   {
    "s": 2,
-   "n": 2316,
-   "gan": 8688.51,
-   "nNeta": 910,
-   "neta": 2401.07
+   "n": 2304,
+   "gan": 8664.91,
+   "nNeta": 900,
+   "neta": 2397.83
   },
   {
    "s": 5,
-   "n": 1181,
-   "gan": 4299.19,
-   "nNeta": 333,
-   "neta": 488.69
+   "n": 1172,
+   "gan": 4288.89,
+   "nNeta": 326,
+   "neta": 487.71
   },
   {
    "s": 30,
-   "n": 443,
-   "gan": 2116.07,
+   "n": 442,
+   "gan": 2115.1,
    "nNeta": 86,
    "neta": 80.38
   }
  ],
- "rentables": 3804,
+ "rentables": 3807,
  "porCapital": [
   {
    "capital": 500,
    "ops": 175,
-   "descartadas": 900,
-   "neta": 238.72,
+   "descartadas": 888,
+   "neta": 241.21,
    "dias": 9.57,
-   "semana": 174.65
+   "semana": 176.45
   },
   {
    "capital": 1000,
    "ops": 195,
-   "descartadas": 900,
-   "neta": 351.39,
+   "descartadas": 888,
+   "neta": 353.88,
    "dias": 9.57,
-   "semana": 257.09
+   "semana": 258.87
   },
   {
    "capital": 2000,
    "ops": 227,
-   "descartadas": 900,
-   "neta": 622.78,
+   "descartadas": 888,
+   "neta": 625.27,
    "dias": 9.57,
-   "semana": 455.64
+   "semana": 457.4
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 80,
-   "episodios": 1904,
-   "sospechosas": 66,
-   "realistaNeta": 381.06,
+   "horas": 80.8,
+   "episodios": 1961,
+   "sospechosas": 69,
+   "realistaNeta": 384.1,
    "capital": {
-    "500": 53.43,
-    "1000": 76.51,
-    "2000": 104.63
+    "500": 56.34,
+    "1000": 79.42,
+    "2000": 107.54
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 190,
+  "n": 193,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10426,
-  "n": 2978,
-  "gan": 9678.9,
-  "nNeta": 1186,
-  "neta": 2287.31
+  "conDato": 10435,
+  "n": 2964,
+  "gan": 9653.93,
+  "nNeta": 1174,
+  "neta": 2283.44
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2976
+   "n": 2986
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4153
+   "n": 4165
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2287
+   "n": 2286
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 738
+   "n": 730
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 219
+   "n": 218
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796040000000,
-   "n": 70
-  },
   {
    "h": 1796043600000,
    "n": 2
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796306400000,
+   "n": 57
+  },
+  {
+   "h": 1796310000000,
    "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1796305475601,
+   "inicio": 1796310369152,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.091,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796310108599,
+   "titulo": "Lille OSC vs. AJ Auxerre",
+   "dur": 196.878,
+   "gan": 1.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796309403015,
+   "titulo": "Al Shabab Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 5.918,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796307332348,
    "titulo": "FC Emmen vs. FC Utrecht",
-   "dur": 1916.016,
+   "dur": 2074.032,
    "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796306970474,
-   "titulo": "Gukesh vs. Sindarov: Game 8",
-   "dur": 0.195,
-   "gan": 0.53,
-   "neta": 0.13,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796306943015,
-   "titulo": "Al Wahda FC (UAE) vs. Al Wasl FC",
-   "dur": 1.176,
-   "gan": 1.3,
-   "neta": 0.5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796302909933,
-   "titulo": "Kitchee vs. Kuching City FC",
-   "dur": 0.419,
-   "gan": 5.34,
-   "neta": 2.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796302888785,
-   "titulo": "FC Emmen vs. FC Utrecht",
-   "dur": 0.681,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796301497291,
-   "titulo": "Highest temperature in Denver on December 3?",
-   "dur": 0.043,
-   "gan": 5.33,
-   "neta": 5.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796300169754,
-   "titulo": "Navbahor vs. FK Kokand 1912",
-   "dur": 1.079,
-   "gan": 0.67,
+   "inicio": 1796309338342,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.617,
+   "gan": 1.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796299615928,
-   "titulo": "Highest temperature in Sao Paulo on December 3?",
-   "dur": 1.987,
-   "gan": 0.71,
-   "neta": 0.69,
+   "inicio": 1796309338152,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.169,
+   "gan": 3.16,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796299255028,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 1.181,
-   "gan": 16.46,
+   "inicio": 1796309337661,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.422,
+   "gan": 2.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796298388442,
-   "titulo": "Shanghai Shenhua FC vs. PKR Svay Rieng",
-   "dur": 1.037,
+   "inicio": 1796309322821,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 3.073,
+   "gan": 3.85,
+   "neta": 2.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796309322058,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.635,
    "gan": 0.5,
-   "neta": 0.27,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796298381261,
-   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
-   "dur": 0.173,
-   "gan": 0.65,
-   "neta": 0.32,
+   "neta": 0.28,
    "lado": "si"
   },
   {
-   "inicio": 1796298358295,
-   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
-   "dur": 0.495,
-   "gan": 1.01,
-   "neta": 0.38,
-   "lado": "no"
+   "inicio": 1796309321471,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.011,
+   "gan": 1.07,
+   "neta": 0.58,
+   "lado": "si"
   },
   {
-   "inicio": 1796298357855,
-   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
-   "dur": 0.381,
-   "gan": 0.59,
-   "neta": 0.28,
-   "lado": "no"
+   "inicio": 1796309320278,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 1.175,
+   "gan": 0.55,
+   "neta": 0.33,
+   "lado": "si"
   },
   {
-   "inicio": 1796298256283,
-   "titulo": "Shanghai Shenhua FC vs. PKR Svay Rieng",
-   "dur": 0.797,
-   "gan": 0.58,
-   "neta": 0.1,
-   "lado": "no"
+   "inicio": 1796309319357,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.071,
+   "gan": 0.56,
+   "neta": 0.34,
+   "lado": "si"
   },
   {
-   "inicio": 1796298240144,
-   "titulo": "Machida Zelvia vs. BG Tampines Rovers",
-   "dur": 0.566,
-   "gan": 0.81,
-   "neta": 0,
+   "inicio": 1796309318964,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.027,
+   "gan": 0.52,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796309317916,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.643,
+   "gan": 1.72,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796309317897,
+   "titulo": "Al-Shamal vs. Al Arabi Doha SC",
+   "dur": 0.037,
+   "gan": 0.53,
+   "neta": 0.19,
    "lado": "si"
   }
  ]
