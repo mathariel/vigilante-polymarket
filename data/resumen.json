@@ -1,65 +1,65 @@
 {
- "actualizado": 1796316454798,
- "inicio": 1795483654324,
+ "actualizado": 1796319471136,
+ "inicio": 1795489799236,
  "ejecucion": {
-  "inicio": 1796313454411,
-  "fin": 1796316454798,
-  "mensajes": 10857805,
+  "inicio": 1796316470799,
+  "fin": 1796319471136,
+  "mensajes": 11404135,
   "reconexiones": 0,
-  "eventos": 541,
+  "eventos": 545,
   "errores": [],
-  "nuevos": 92,
-  "nuevosRentables": 13,
-  "nuevosNeta": 32
+  "nuevos": 31,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.63
  },
- "total": 10657,
- "falsos": 5708,
+ "total": 10661,
+ "falsos": 5701,
  "largos": {
-  "episodios": 15675,
-  "eventos": 129,
+  "episodios": 15679,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 958,
+  "episodios": 961,
   "eventos": 49
  },
- "mediana": 0.363,
+ "mediana": 0.364,
  "captura": [
   {
    "s": 0.5,
-   "n": 4777,
-   "gan": 16572.84,
-   "nNeta": 1945,
-   "neta": 5060.31
+   "n": 4781,
+   "gan": 16566.48,
+   "nNeta": 1953,
+   "neta": 5061.71
   },
   {
    "s": 2,
-   "n": 2306,
-   "gan": 8709.63,
-   "nNeta": 908,
-   "neta": 2424.83
+   "n": 2303,
+   "gan": 8706.4,
+   "nNeta": 906,
+   "neta": 2424.94
   },
   {
    "s": 5,
-   "n": 1169,
-   "gan": 4292.09,
-   "nNeta": 329,
-   "neta": 494.74
+   "n": 1166,
+   "gan": 4288.86,
+   "nNeta": 327,
+   "neta": 494.85
   },
   {
    "s": 30,
-   "n": 440,
-   "gan": 2111.54,
-   "nNeta": 87,
-   "neta": 81.04
+   "n": 436,
+   "gan": 2107.46,
+   "nNeta": 86,
+   "neta": 81.49
   }
  ],
- "rentables": 3834,
+ "rentables": 3842,
  "porCapital": [
   {
    "capital": 500,
    "ops": 176,
-   "descartadas": 892,
+   "descartadas": 890,
    "neta": 245.42,
    "dias": 9.57,
    "semana": 179.56
@@ -67,7 +67,7 @@
   {
    "capital": 1000,
    "ops": 198,
-   "descartadas": 892,
+   "descartadas": 890,
    "neta": 365.26,
    "dias": 9.57,
    "semana": 267.24
@@ -75,7 +75,7 @@
   {
    "capital": 2000,
    "ops": 232,
-   "descartadas": 892,
+   "descartadas": 890,
    "neta": 652.17,
    "dias": 9.57,
    "semana": 477.15
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 82.5,
-   "episodios": 2064,
+   "horas": 83.3,
+   "episodios": 2095,
    "sospechosas": 69,
-   "realistaNeta": 417.63,
+   "realistaNeta": 419.26,
    "capital": {
     "500": 62.46,
     "1000": 92.71,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10465,
-  "n": 2966,
-  "gan": 9699.35,
-  "nNeta": 1183,
-  "neta": 2311.96
+  "conDato": 10469,
+  "n": 2955,
+  "gan": 9681.53,
+  "nNeta": 1181,
+  "neta": 2312.03
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2985
+   "n": 2983
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4187
+   "n": 4189
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2296
+   "n": 2303
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 729
+   "n": 730
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 219
+   "n": 218
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 221
+   "n": 218
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796047200000,
-   "n": 14
-  },
   {
    "h": 1796050800000,
    "n": 14
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796313600000,
-   "n": 91
+   "n": 105
+  },
+  {
+   "h": 1796317200000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1796314899436,
-   "titulo": "CD San Antonio Bulo Bulo vs. GV CD San José",
-   "dur": 1483.407,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796316287915,
+   "inicio": 1796319194314,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 5.121,
-   "gan": 0.82,
-   "neta": 0.6,
+   "dur": 276.487,
+   "gan": 0.65,
+   "neta": 0.57,
    "lado": "si"
   },
   {
-   "inicio": 1796315728303,
+   "inicio": 1796319297835,
+   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
+   "dur": 0.625,
+   "gan": 0.6,
+   "neta": 0.41,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796318998697,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 523.746,
-   "gan": 0.9,
-   "neta": 0.66,
+   "dur": 59.124,
+   "gan": 0.59,
+   "neta": 0.51,
    "lado": "si"
   },
   {
-   "inicio": 1796316011854,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.149,
-   "gan": 0.95,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796316010023,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 1.608,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796315995763,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 7.989,
-   "gan": 1.36,
-   "neta": 0.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796315985482,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 2.233,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796315908083,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.1,
-   "gan": 1.39,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796315906979,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.632,
+   "inicio": 1796319042251,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 1.058,
    "gan": 0.69,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796319015327,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 0.82,
+   "gan": 0.71,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796318993578,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 1.033,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796318990088,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 0.666,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796318981484,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 0.515,
+   "gan": 0.53,
+   "neta": 0.46,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796318912773,
+   "titulo": "Democratic 2028 presidential odds on December 4?",
+   "dur": 13.725,
+   "gan": 0.6,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796318862998,
+   "titulo": "Democratic 2028 presidential odds on December 4?",
+   "dur": 0.222,
+   "gan": 0.88,
+   "neta": 0.77,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796318114986,
+   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
+   "dur": 0.117,
+   "gan": 0.65,
    "neta": 0.01,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796315906862,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.082,
-   "gan": 0.93,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796315905346,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 1.354,
-   "gan": 0.87,
+   "inicio": 1796317991579,
+   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
+   "dur": 0.491,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796315905196,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.028,
-   "gan": 0.55,
+   "inicio": 1796317977359,
+   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
+   "dur": 1.7,
+   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796315902716,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 2.414,
-   "gan": 0.5,
+   "inicio": 1796317976420,
+   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
+   "dur": 0.158,
+   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796315902543,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.143,
-   "gan": 0.54,
+   "inicio": 1796317842741,
+   "titulo": "CD San Antonio Bulo Bulo vs. GV CD San José",
+   "dur": 14.628,
+   "gan": 1.2,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796315901780,
-   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.668,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
