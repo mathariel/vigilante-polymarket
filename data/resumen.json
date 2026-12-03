@@ -1,84 +1,84 @@
 {
- "actualizado": 1796259085696,
- "inicio": 1795417374666,
+ "actualizado": 1796262100345,
+ "inicio": 1795420395462,
  "ejecucion": {
-  "inicio": 1796256085339,
-  "fin": 1796259085696,
-  "mensajes": 11676823,
+  "inicio": 1796259100046,
+  "fin": 1796262100345,
+  "mensajes": 10646818,
   "reconexiones": 0,
-  "eventos": 536,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 26,
+  "nuevos": 21,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10967,
- "falsos": 5827,
+ "total": 10988,
+ "falsos": 5836,
  "largos": {
-  "episodios": 15181,
-  "eventos": 134,
+  "episodios": 15154,
+  "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 928,
+  "episodios": 931,
   "eventos": 53
  },
- "mediana": 0.354,
+ "mediana": 0.355,
  "captura": [
   {
    "s": 0.5,
-   "n": 4879,
-   "gan": 16658.41,
-   "nNeta": 1956,
-   "neta": 4933.72
+   "n": 4891,
+   "gan": 16726.58,
+   "nNeta": 1958,
+   "neta": 4977.15
   },
   {
    "s": 2,
-   "n": 2384,
-   "gan": 8782.09,
+   "n": 2389,
+   "gan": 8789.1,
    "nNeta": 908,
    "neta": 2305.96
   },
   {
    "s": 5,
-   "n": 1225,
-   "gan": 4433.43,
+   "n": 1228,
+   "gan": 4435.8,
    "nNeta": 329,
    "neta": 485.21
   },
   {
    "s": 30,
-   "n": 470,
-   "gan": 2203.98,
+   "n": 471,
+   "gan": 2204.76,
    "nNeta": 86,
    "neta": 78.05
   }
  ],
- "rentables": 3902,
+ "rentables": 3905,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 901,
    "neta": 252.45,
-   "dias": 9.62,
-   "semana": 183.63
+   "dias": 9.66,
+   "semana": 182.97
   },
   {
    "capital": 1000,
    "ops": 202,
    "descartadas": 901,
    "neta": 374.27,
-   "dias": 9.62,
-   "semana": 272.24
+   "dias": 9.66,
+   "semana": 271.25
   },
   {
    "capital": 2000,
    "ops": 235,
    "descartadas": 901,
    "neta": 644.32,
-   "dias": 9.62,
-   "semana": 468.66
+   "dias": 9.66,
+   "semana": 466.97
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 66.7,
-   "episodios": 1599,
-   "sospechosas": 57,
+   "horas": 67.5,
+   "episodios": 1620,
+   "sospechosas": 58,
    "realistaNeta": 249.96,
    "capital": {
     "500": 47.48,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 187,
+  "n": 188,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10780,
-  "n": 3064,
-  "gan": 9817.66,
+  "conDato": 10800,
+  "n": 3071,
+  "gan": 9827.64,
   "nNeta": 1191,
   "neta": 2212.42
  },
@@ -274,27 +274,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3092
+   "n": 3093
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4307
+   "n": 4319
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2329
+   "n": 2334
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 755
+   "n": 757
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 230
+   "n": 231
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1795996800000,
-   "n": 29
-  },
   {
    "h": 1796000400000,
    "n": 33
@@ -661,127 +657,131 @@
   },
   {
    "h": 1796256000000,
-   "n": 28
+   "n": 35
+  },
+  {
+   "h": 1796259600000,
+   "n": 14
   }
  ],
  "recientes": [
   {
-   "inicio": 1796258692142,
+   "inicio": 1796262018677,
    "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.211,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796258637372,
-   "titulo": "CR Vasco da Gama vs. EC Vitória",
-   "dur": 1.862,
-   "gan": 1,
+   "dur": 0.048,
+   "gan": 1.09,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796258555219,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.073,
-   "gan": 1.14,
-   "neta": 0.73,
-   "lado": "si"
+   "inicio": 1796262017701,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.946,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796258554993,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.182,
-   "gan": 1,
-   "neta": 0.59,
-   "lado": "si"
+   "inicio": 1796262017567,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.133,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796258263619,
+   "inicio": 1796262017394,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.162,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796262017163,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.175,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796262016944,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.218,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796260893358,
+   "titulo": "Red Bull Bragantino vs. Fluminense FC",
+   "dur": 20.81,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796260905541,
    "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 0.446,
-   "gan": 1.65,
-   "neta": 0.75,
+   "dur": 2.059,
+   "gan": 1.33,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796258179504,
+   "inicio": 1796260852172,
+   "titulo": "Red Bull Bragantino vs. Fluminense FC",
+   "dur": 38.372,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796260675315,
+   "titulo": "CR Vasco da Gama vs. EC Vitória",
+   "dur": 0.878,
+   "gan": 2.19,
+   "neta": 0.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796260246525,
+   "titulo": "CA Paranaense vs. São Paulo FC",
+   "dur": 1.534,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796260114646,
    "titulo": "Grêmio FBPA vs. Mirassol FC",
-   "dur": 0.927,
+   "dur": 0.403,
    "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796258085235,
+   "inicio": 1796260114408,
+   "titulo": "Grêmio FBPA vs. Mirassol FC",
+   "dur": 0.188,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796259709803,
+   "titulo": "Clube do Remo vs. SC Corinthians Paulista",
+   "dur": 0.828,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796259563399,
    "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.321,
-   "gan": 0.55,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796258083653,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.078,
-   "gan": 1.41,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796258083537,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.025,
-   "gan": 0.83,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796258082658,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.114,
-   "gan": 1.73,
-   "neta": 1.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796257902040,
-   "titulo": "New England Revolution vs. Philadelphia Union",
-   "dur": 0.837,
-   "gan": 0.63,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796257901971,
-   "titulo": "New England Revolution vs. Philadelphia Union",
-   "dur": 0.046,
-   "gan": 0.57,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796256338446,
-   "titulo": "Lowest temperature in Warsaw on December 3?",
-   "dur": 0.313,
-   "gan": 1.23,
-   "neta": 1.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796256190540,
-   "titulo": "Club The Strongest vs. CA Nacional Potosí",
-   "dur": 0.327,
-   "gan": 2.99,
-   "neta": 0.82,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796256190374,
-   "titulo": "Club The Strongest vs. CA Nacional Potosí",
-   "dur": 0.144,
-   "gan": 0.62,
+   "dur": 2.223,
+   "gan": 3.29,
    "neta": 0,
    "lado": "si"
   }
