@@ -1,21 +1,21 @@
 {
- "actualizado": 1796322485707,
+ "actualizado": 1796325502966,
  "inicio": 1795492791801,
  "ejecucion": {
-  "inicio": 1796319485337,
-  "fin": 1796322485707,
-  "mensajes": 11300875,
+  "inicio": 1796322502645,
+  "fin": 1796325502966,
+  "mensajes": 10223819,
   "reconexiones": 0,
-  "eventos": 550,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.27
+  "nuevos": 28,
+  "nuevosRentables": 4,
+  "nuevosNeta": 6.1
  },
- "total": 10637,
+ "total": 10664,
  "falsos": 5678,
  "largos": {
-  "episodios": 15731,
+  "episodios": 15706,
   "eventos": 130,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4763,
-   "gan": 16555,
-   "nNeta": 1945,
-   "neta": 5060.61
+   "n": 4778,
+   "gan": 16731.94,
+   "nNeta": 1956,
+   "neta": 5153.59
   },
   {
    "s": 2,
-   "n": 2290,
-   "gan": 8698.35,
-   "nNeta": 898,
-   "neta": 2423.81
+   "n": 2296,
+   "gan": 8799.28,
+   "nNeta": 902,
+   "neta": 2483.01
   },
   {
    "s": 5,
-   "n": 1158,
-   "gan": 4283.97,
-   "nNeta": 321,
-   "neta": 494.18
+   "n": 1160,
+   "gan": 4291.76,
+   "nNeta": 322,
+   "neta": 494.62
   },
   {
    "s": 30,
    "n": 431,
-   "gan": 2103.43,
+   "gan": 2103.92,
    "nNeta": 82,
    "neta": 81.25
   }
  ],
- "rentables": 3837,
+ "rentables": 3857,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 176,
-   "descartadas": 882,
-   "neta": 245.42,
-   "dias": 9.58,
-   "semana": 179.26
+   "ops": 177,
+   "descartadas": 884,
+   "neta": 245.84,
+   "dias": 9.6,
+   "semana": 179.19
   },
   {
    "capital": 1000,
-   "ops": 198,
-   "descartadas": 882,
-   "neta": 365.26,
-   "dias": 9.58,
-   "semana": 266.8
+   "ops": 199,
+   "descartadas": 884,
+   "neta": 365.68,
+   "dias": 9.6,
+   "semana": 266.54
   },
   {
    "capital": 2000,
-   "ops": 232,
-   "descartadas": 882,
-   "neta": 652.17,
-   "dias": 9.58,
-   "semana": 476.37
+   "ops": 234,
+   "descartadas": 884,
+   "neta": 654.33,
+   "dias": 9.6,
+   "semana": 476.93
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 84.2,
-   "episodios": 2109,
-   "sospechosas": 69,
-   "realistaNeta": 421.54,
+   "horas": 85,
+   "episodios": 2137,
+   "sospechosas": 70,
+   "realistaNeta": 427.64,
    "capital": {
-    "500": 62.46,
-    "1000": 92.71,
-    "2000": 136.35
+    "500": 62.88,
+    "1000": 93.13,
+    "2000": 138.51
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 192,
+  "n": 193,
   "top": [
    {
     "inicio": 1795976807121,
@@ -251,55 +251,55 @@
     "ret": 22.3
    },
    {
-    "inicio": 1795914704422,
-    "titulo": "CSD Colo-Colo vs. CD La Serena",
+    "inicio": 1796322788490,
+    "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
     "lado": "no",
-    "dur": 0.268,
-    "gan": 60.89,
-    "neta": 54.37,
-    "costo": 553.11,
-    "ret": 11
+    "dur": 3.589,
+    "gan": 61.4,
+    "neta": 56.62,
+    "costo": 342.68,
+    "ret": 17.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10445,
-  "n": 2937,
-  "gan": 9670.05,
-  "nNeta": 1173,
-  "neta": 2310.93
+  "conDato": 10471,
+  "n": 2943,
+  "gan": 9714.17,
+  "nNeta": 1177,
+  "neta": 2317.03
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2985
+   "n": 2991
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4176
+   "n": 4188
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2298
+   "n": 2305
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 727
+   "n": 729
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 214
+   "n": 215
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 217
+   "n": 216
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796054400000,
-   "n": 39
-  },
   {
    "h": 1796058000000,
    "n": 88
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796320800000,
-   "n": 12
+   "n": 36
+  },
+  {
+   "h": 1796324400000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1796322406496,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.049,
-   "gan": 1,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796321930753,
-   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
-   "dur": 12.45,
-   "gan": 1.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796321627599,
-   "titulo": "Lowest temperature in Seoul (Incheon) on December 4?",
-   "dur": 0.028,
-   "gan": 0.57,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796321477303,
+   "inicio": 1796325433950,
    "titulo": "CD Atlético Paso vs. Sevilla FC",
-   "dur": 0.153,
-   "gan": 0.76,
-   "neta": 0.48,
+   "dur": 1.921,
+   "gan": 4.57,
+   "neta": 3.5,
    "lado": "no"
   },
   {
-   "inicio": 1796321476004,
-   "titulo": "CD Atlético Paso vs. Sevilla FC",
-   "dur": 0.181,
-   "gan": 0.88,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796321343646,
-   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
-   "dur": 0.446,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796321210126,
-   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
-   "dur": 12.904,
-   "gan": 0.6,
+   "inicio": 1796325430791,
+   "titulo": "Real Ávila CF vs. Getafe CF",
+   "dur": 0.075,
+   "gan": 9.67,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796321210060,
-   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
-   "dur": 0.004,
-   "gan": 0.6,
+   "inicio": 1796325228519,
+   "titulo": "Real Ávila CF vs. Getafe CF",
+   "dur": 3.376,
+   "gan": 16.93,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796321210026,
-   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
-   "dur": 0.004,
-   "gan": 0.6,
+   "inicio": 1796325209733,
+   "titulo": "Real Ávila CF vs. Getafe CF",
+   "dur": 1.128,
+   "gan": 25.71,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796320932891,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 180.697,
-   "gan": 0.73,
-   "neta": 0.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796320842415,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 90.389,
-   "gan": 0.81,
-   "neta": 0.67,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796320878009,
-   "titulo": "CD Atlético Paso vs. Sevilla FC",
-   "dur": 0.417,
-   "gan": 0.5,
-   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1796319483204,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 1340.188,
-   "gan": 1.14,
-   "neta": 1.01,
+   "inicio": 1796324351499,
+   "titulo": "Roda JC Kerkrade vs. RKAV Volendam",
+   "dur": 43.525,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796319870511,
-   "titulo": "Highest temperature in Milan on December 5?",
-   "dur": 0.026,
+   "inicio": 1796323522873,
+   "titulo": "Real Ávila CF vs. Getafe CF",
+   "dur": 7.268,
    "gan": 0.56,
-   "neta": 0.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796322998392,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 0.719,
+   "gan": 1.78,
+   "neta": 0.86,
    "lado": "si"
   },
   {
-   "inicio": 1796319194314,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 276.487,
-   "gan": 0.65,
-   "neta": 0.57,
+   "inicio": 1796322998203,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 0.027,
+   "gan": 2,
+   "neta": 0.95,
    "lado": "si"
+  },
+  {
+   "inicio": 1796322993479,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 4.562,
+   "gan": 1.34,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322991747,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 1.215,
+   "gan": 0.76,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322986692,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 0.054,
+   "gan": 0.7,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322986599,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 0.029,
+   "gan": 0.7,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322985857,
+   "titulo": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+   "dur": 0.465,
+   "gan": 1.19,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322854434,
+   "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
+   "dur": 0.829,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796322848058,
+   "titulo": "CD Atlético Paso vs. Sevilla FC",
+   "dur": 0.976,
+   "gan": 1.31,
+   "neta": 0.86,
+   "lado": "no"
   }
  ]
 }
