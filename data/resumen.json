@@ -1,84 +1,84 @@
 {
- "actualizado": 1796262100345,
- "inicio": 1795420395462,
+ "actualizado": 1796265115251,
+ "inicio": 1795423422274,
  "ejecucion": {
-  "inicio": 1796259100046,
-  "fin": 1796262100345,
-  "mensajes": 10646818,
+  "inicio": 1796262114849,
+  "fin": 1796265115251,
+  "mensajes": 10849634,
   "reconexiones": 0,
-  "eventos": 547,
+  "eventos": 538,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 93,
+  "nuevosRentables": 8,
+  "nuevosNeta": 121.87
  },
- "total": 10988,
- "falsos": 5836,
+ "total": 11071,
+ "falsos": 5768,
  "largos": {
-  "episodios": 15154,
+  "episodios": 15137,
   "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 931,
+  "episodios": 938,
   "eventos": 53
  },
  "mediana": 0.355,
  "captura": [
   {
    "s": 0.5,
-   "n": 4891,
-   "gan": 16726.58,
-   "nNeta": 1958,
-   "neta": 4977.15
+   "n": 4927,
+   "gan": 16921.15,
+   "nNeta": 1975,
+   "neta": 5107.14
   },
   {
    "s": 2,
-   "n": 2389,
-   "gan": 8789.1,
-   "nNeta": 908,
-   "neta": 2305.96
+   "n": 2394,
+   "gan": 8933.28,
+   "nNeta": 915,
+   "neta": 2426.8
   },
   {
    "s": 5,
-   "n": 1228,
-   "gan": 4435.8,
-   "nNeta": 329,
-   "neta": 485.21
+   "n": 1227,
+   "gan": 4437.24,
+   "nNeta": 332,
+   "neta": 485.74
   },
   {
    "s": 30,
-   "n": 471,
-   "gan": 2204.76,
-   "nNeta": 86,
-   "neta": 78.05
+   "n": 466,
+   "gan": 2199.22,
+   "nNeta": 85,
+   "neta": 77.02
   }
  ],
- "rentables": 3905,
+ "rentables": 3942,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 901,
-   "neta": 252.45,
-   "dias": 9.66,
-   "semana": 182.97
+   "ops": 184,
+   "descartadas": 903,
+   "neta": 257.72,
+   "dias": 9.67,
+   "semana": 186.52
   },
   {
    "capital": 1000,
-   "ops": 202,
-   "descartadas": 901,
-   "neta": 374.27,
-   "dias": 9.66,
-   "semana": 271.25
+   "ops": 206,
+   "descartadas": 903,
+   "neta": 385.26,
+   "dias": 9.67,
+   "semana": 278.83
   },
   {
    "capital": 2000,
-   "ops": 235,
-   "descartadas": 901,
-   "neta": 644.32,
-   "dias": 9.66,
-   "semana": 466.97
+   "ops": 239,
+   "descartadas": 903,
+   "neta": 666.77,
+   "dias": 9.67,
+   "semana": 482.57
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 67.5,
-   "episodios": 1620,
-   "sospechosas": 58,
-   "realistaNeta": 249.96,
+   "horas": 68.3,
+   "episodios": 1713,
+   "sospechosas": 60,
+   "realistaNeta": 371.83,
    "capital": {
-    "500": 47.48,
-    "1000": 64.83,
-    "2000": 81.49
+    "500": 52.74,
+    "1000": 75.82,
+    "2000": 103.94
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 188,
+  "n": 190,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10800,
-  "n": 3071,
-  "gan": 9827.64,
-  "nNeta": 1191,
-  "neta": 2212.42
+  "conDato": 10881,
+  "n": 3078,
+  "gan": 9976.72,
+  "nNeta": 1198,
+  "neta": 2333.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3093
+   "n": 3110
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4319
+   "n": 4366
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2334
+   "n": 2352
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 757
+   "n": 761
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 231
+   "n": 228
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 240
+   "n": 238
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796000400000,
-   "n": 33
-  },
   {
    "h": 1796004000000,
    "n": 26
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796259600000,
-   "n": 14
+   "n": 48
+  },
+  {
+   "h": 1796263200000,
+   "n": 59
   }
  ],
  "recientes": [
   {
-   "inicio": 1796262018677,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "inicio": 1796265107218,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
    "dur": 0.048,
-   "gan": 1.09,
-   "neta": 0,
+   "gan": 0.8,
+   "neta": 0.57,
    "lado": "no"
   },
   {
-   "inicio": 1796262017701,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.946,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796265103816,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 0.329,
+   "gan": 3.63,
+   "neta": 2.8,
+   "lado": "si"
   },
   {
-   "inicio": 1796262017567,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.133,
+   "inicio": 1796265007480,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 1.024,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796265006450,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 1.028,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796264992526,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 7.741,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796264992263,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 0.218,
    "gan": 0.8,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796262017394,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.162,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796262017163,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.175,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796262016944,
-   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
-   "dur": 0.218,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796260893358,
-   "titulo": "Red Bull Bragantino vs. Fluminense FC",
-   "dur": 20.81,
+   "inicio": 1796264989579,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 0.071,
    "gan": 0.79,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796260905541,
-   "titulo": "Santos FC vs. Botafogo FR",
-   "dur": 2.059,
-   "gan": 1.33,
+   "inicio": 1796264974236,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 7.918,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796260852172,
-   "titulo": "Red Bull Bragantino vs. Fluminense FC",
-   "dur": 38.372,
-   "gan": 0.78,
-   "neta": 0,
+   "inicio": 1796264962649,
+   "titulo": "SE Palmeiras vs. Coritiba FBC",
+   "dur": 2.815,
+   "gan": 57.29,
+   "neta": 50.75,
    "lado": "no"
   },
   {
-   "inicio": 1796260675315,
-   "titulo": "CR Vasco da Gama vs. EC Vitória",
-   "dur": 0.878,
-   "gan": 2.19,
-   "neta": 0.64,
+   "inicio": 1796264914821,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 2.105,
+   "gan": 49.04,
+   "neta": 36.04,
    "lado": "si"
   },
   {
-   "inicio": 1796260246525,
-   "titulo": "CA Paranaense vs. São Paulo FC",
-   "dur": 1.534,
+   "inicio": 1796264895197,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 0.239,
+   "gan": 0.88,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796264895045,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 0.09,
+   "gan": 6.69,
+   "neta": 2.5,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796264894879,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 0.118,
+   "gan": 3.21,
+   "neta": 1.95,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796264894816,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 0.026,
    "gan": 0.79,
-   "neta": 0,
+   "neta": 0.18,
    "lado": "no"
   },
   {
-   "inicio": 1796260114646,
-   "titulo": "Grêmio FBPA vs. Mirassol FC",
-   "dur": 0.403,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796260114408,
-   "titulo": "Grêmio FBPA vs. Mirassol FC",
-   "dur": 0.188,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796259709803,
-   "titulo": "Clube do Remo vs. SC Corinthians Paulista",
-   "dur": 0.828,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796259563399,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 2.223,
-   "gan": 3.29,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796264894788,
+   "titulo": "Cruzeiro EC vs. SC Internacional",
+   "dur": 0.012,
+   "gan": 0.69,
+   "neta": 0.13,
+   "lado": "no"
   }
  ]
 }
