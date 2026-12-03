@@ -1,21 +1,21 @@
 {
- "actualizado": 1796313436440,
+ "actualizado": 1796316454798,
  "inicio": 1795483654324,
  "ejecucion": {
-  "inicio": 1796310436145,
-  "fin": 1796313436440,
-  "mensajes": 10830369,
+  "inicio": 1796313454411,
+  "fin": 1796316454798,
+  "mensajes": 10857805,
   "reconexiones": 0,
-  "eventos": 557,
+  "eventos": 541,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 1,
-  "nuevosNeta": 1.53
+  "nuevos": 92,
+  "nuevosRentables": 13,
+  "nuevosNeta": 32
  },
- "total": 10622,
- "falsos": 5697,
+ "total": 10657,
+ "falsos": 5708,
  "largos": {
-  "episodios": 15717,
+  "episodios": 15675,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 958,
   "eventos": 49
  },
- "mediana": 0.364,
+ "mediana": 0.363,
  "captura": [
   {
    "s": 0.5,
-   "n": 4764,
-   "gan": 16493.69,
-   "nNeta": 1924,
-   "neta": 5023.97
+   "n": 4777,
+   "gan": 16572.84,
+   "nNeta": 1945,
+   "neta": 5060.31
   },
   {
    "s": 2,
-   "n": 2307,
-   "gan": 8670.74,
-   "nNeta": 901,
-   "neta": 2399.36
+   "n": 2306,
+   "gan": 8709.63,
+   "nNeta": 908,
+   "neta": 2424.83
   },
   {
    "s": 5,
-   "n": 1173,
-   "gan": 4289.77,
-   "nNeta": 326,
-   "neta": 487.71
+   "n": 1169,
+   "gan": 4292.09,
+   "nNeta": 329,
+   "neta": 494.74
   },
   {
    "s": 30,
-   "n": 443,
-   "gan": 2115.98,
-   "nNeta": 86,
-   "neta": 80.38
+   "n": 440,
+   "gan": 2111.54,
+   "nNeta": 87,
+   "neta": 81.04
   }
  ],
- "rentables": 3807,
+ "rentables": 3834,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 175,
-   "descartadas": 889,
-   "neta": 241.21,
-   "dias": 9.6,
-   "semana": 175.81
+   "ops": 176,
+   "descartadas": 892,
+   "neta": 245.42,
+   "dias": 9.57,
+   "semana": 179.56
   },
   {
    "capital": 1000,
-   "ops": 195,
-   "descartadas": 889,
-   "neta": 353.88,
-   "dias": 9.6,
-   "semana": 257.93
+   "ops": 198,
+   "descartadas": 892,
+   "neta": 365.26,
+   "dias": 9.57,
+   "semana": 267.24
   },
   {
    "capital": 2000,
-   "ops": 227,
-   "descartadas": 889,
-   "neta": 625.27,
-   "dias": 9.6,
-   "semana": 455.74
+   "ops": 232,
+   "descartadas": 892,
+   "neta": 652.17,
+   "dias": 9.57,
+   "semana": 477.15
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 81.7,
-   "episodios": 1972,
+   "horas": 82.5,
+   "episodios": 2064,
    "sospechosas": 69,
-   "realistaNeta": 385.63,
+   "realistaNeta": 417.63,
    "capital": {
-    "500": 56.34,
-    "1000": 79.42,
-    "2000": 107.54
+    "500": 62.46,
+    "1000": 92.71,
+    "2000": 136.35
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 193,
+  "n": 192,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10429,
+  "conDato": 10465,
   "n": 2966,
-  "gan": 9658.92,
-  "nNeta": 1175,
-  "neta": 2284.97
+  "gan": 9699.35,
+  "nNeta": 1183,
+  "neta": 2311.96
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2980
+   "n": 2985
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4161
+   "n": 4187
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2289
+   "n": 2296
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 730
+   "n": 729
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 224
+   "n": 221
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796043600000,
-   "n": 2
-  },
   {
    "h": 1796047200000,
    "n": 14
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796310000000,
-   "n": 13
+   "n": 14
+  },
+  {
+   "h": 1796313600000,
+   "n": 91
   }
  ],
  "recientes": [
   {
-   "inicio": 1796313311172,
+   "inicio": 1796314899436,
    "titulo": "CD San Antonio Bulo Bulo vs. GV CD San José",
-   "dur": 4.741,
+   "dur": 1483.407,
    "gan": 0.87,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796312598813,
-   "titulo": "CD Atlético Paso vs. Sevilla FC",
-   "dur": 168.386,
-   "gan": 0.86,
+   "inicio": 1796316287915,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 5.121,
+   "gan": 0.82,
+   "neta": 0.6,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315728303,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 523.746,
+   "gan": 0.9,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796316011854,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.149,
+   "gan": 0.95,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796316010023,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 1.608,
+   "gan": 0.71,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315995763,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 7.989,
+   "gan": 1.36,
+   "neta": 0.4,
    "lado": "no"
   },
   {
-   "inicio": 1796312746722,
-   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
-   "dur": 0.375,
-   "gan": 2.14,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796312746515,
-   "titulo": "Al Ahli Doha SC vs. Al Sadd SC",
-   "dur": 0.207,
+   "inicio": 1796315985482,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 2.233,
    "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796312722618,
-   "titulo": "Gukesh vs. Sindarov: Game 8",
-   "dur": 1.05,
-   "gan": 4.88,
-   "neta": 3.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796312486817,
-   "titulo": "Gukesh vs. Sindarov: Game 8",
-   "dur": 2.125,
-   "gan": 5.57,
-   "neta": 2.97,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796312421209,
-   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
-   "dur": 0.806,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796312109406,
-   "titulo": "Highest temperature in NYC on December 3?",
-   "dur": 0.031,
-   "gan": 0.63,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796310701984,
-   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
-   "dur": 0.265,
-   "gan": 1.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796310673177,
-   "titulo": "Al Jazira (UAE) vs. Al Ain FC",
-   "dur": 0.29,
-   "gan": 11.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796310515691,
+   "inicio": 1796315908083,
    "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 1.362,
-   "gan": 1.56,
+   "dur": 0.1,
+   "gan": 1.39,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796310369152,
+   "inicio": 1796315906979,
    "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
-   "dur": 0.091,
-   "gan": 2,
+   "dur": 0.632,
+   "gan": 0.69,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315906862,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.082,
+   "gan": 0.93,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315905346,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 1.354,
+   "gan": 0.87,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796310108599,
-   "titulo": "Lille OSC vs. AJ Auxerre",
-   "dur": 196.878,
-   "gan": 1.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796309403015,
-   "titulo": "Al Shabab Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 5.918,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796307332348,
-   "titulo": "FC Emmen vs. FC Utrecht",
-   "dur": 2074.032,
+   "inicio": 1796315905196,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.028,
    "gan": 0.55,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315902716,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 2.414,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315902543,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.143,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796315901780,
+   "titulo": "Al Taawoun Saudi Club vs. Abha Saudi Club",
+   "dur": 0.668,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
