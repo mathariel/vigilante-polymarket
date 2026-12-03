@@ -1,21 +1,21 @@
 {
- "actualizado": 1796331537363,
- "inicio": 1795495744435,
+ "actualizado": 1796334553874,
+ "inicio": 1795498821510,
  "ejecucion": {
-  "inicio": 1796328536974,
-  "fin": 1796331537363,
-  "mensajes": 11156127,
+  "inicio": 1796331553476,
+  "fin": 1796334553874,
+  "mensajes": 10610519,
   "reconexiones": 0,
-  "eventos": 544,
+  "eventos": 537,
   "errores": [],
-  "nuevos": 63,
-  "nuevosRentables": 9,
-  "nuevosNeta": 10.17
+  "nuevos": 18,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10736,
- "falsos": 5712,
+ "total": 10754,
+ "falsos": 5715,
  "largos": {
-  "episodios": 15600,
+  "episodios": 15583,
   "eventos": 131,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4812,
-   "gan": 16837.44,
+   "n": 4822,
+   "gan": 16863,
    "nNeta": 1975,
    "neta": 5178.01
   },
   {
    "s": 2,
-   "n": 2315,
-   "gan": 8844.06,
+   "n": 2320,
+   "gan": 8859.66,
    "nNeta": 914,
    "neta": 2492.74
   },
   {
    "s": 5,
-   "n": 1169,
-   "gan": 4302.37,
+   "n": 1170,
+   "gan": 4305.11,
    "nNeta": 330,
    "neta": 501.26
   },
@@ -54,31 +54,31 @@
    "neta": 83.38
   }
  ],
- "rentables": 3900,
+ "rentables": 3902,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
    "descartadas": 898,
    "neta": 247.84,
-   "dias": 9.64,
-   "semana": 180.02
+   "dias": 9.67,
+   "semana": 179.37
   },
   {
    "capital": 1000,
    "ops": 199,
    "descartadas": 898,
    "neta": 365.54,
-   "dias": 9.64,
-   "semana": 265.51
+   "dias": 9.67,
+   "semana": 264.55
   },
   {
    "capital": 2000,
    "ops": 234,
    "descartadas": 898,
    "neta": 654.19,
-   "dias": 9.64,
-   "semana": 475.16
+   "dias": 9.67,
+   "semana": 473.45
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 86.7,
-   "episodios": 2212,
+   "horas": 87.5,
+   "episodios": 2230,
    "sospechosas": 71,
    "realistaNeta": 440.99,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10542,
-  "n": 2968,
-  "gan": 9768.46,
+  "conDato": 10560,
+  "n": 2973,
+  "gan": 9784.06,
   "nNeta": 1191,
   "neta": 2327.95
  },
@@ -274,22 +274,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3005
+   "n": 3006
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4215
+   "n": 4223
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2326
+   "n": 2334
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 736
+   "n": 737
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796061600000,
-   "n": 19
-  },
   {
    "h": 1796065200000,
    "n": 80
@@ -662,128 +658,132 @@
   {
    "h": 1796328000000,
    "n": 66
+  },
+  {
+   "h": 1796331600000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1796330802529,
-   "titulo": "Fed Decision in December?",
-   "dur": 6.901,
-   "gan": 8.7,
-   "neta": 5.42,
+   "inicio": 1796334021827,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.423,
+   "gan": 0.57,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796333641255,
+   "titulo": "Juventus FC vs. US Sassuolo Calcio",
+   "dur": 0.103,
+   "gan": 1.13,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796330800510,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.305,
-   "gan": 5.39,
-   "neta": 1.86,
+   "inicio": 1796333636561,
+   "titulo": "Juventus FC vs. US Sassuolo Calcio",
+   "dur": 2.828,
+   "gan": 0.65,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796330646826,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 2.127,
-   "gan": 1.65,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330628862,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 3.355,
-   "gan": 7.95,
+   "inicio": 1796333522268,
+   "titulo": "Juventus FC vs. US Sassuolo Calcio",
+   "dur": 1.07,
+   "gan": 1.09,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796330619651,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.15,
-   "gan": 2.58,
+   "inicio": 1796333273468,
+   "titulo": "Real Jaén CF vs. Valencia CF",
+   "dur": 0.341,
+   "gan": 1.34,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796330617655,
+   "inicio": 1796333256771,
    "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 1.067,
-   "gan": 3,
+   "dur": 0.18,
+   "gan": 0.71,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796330614006,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 2.809,
-   "gan": 4.24,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330612409,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.084,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330597366,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.082,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330594721,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 2.531,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330594099,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC - Halftime Result",
-   "dur": 1.312,
-   "gan": 3.26,
-   "neta": 2.33,
+   "inicio": 1796332886946,
+   "titulo": "Deportivo San Pedro vs. CSD Mixco",
+   "dur": 0.099,
+   "gan": 2.83,
+   "neta": 1.4,
    "lado": "no"
   },
   {
-   "inicio": 1796330593215,
+   "inicio": 1796332704196,
    "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 1.439,
-   "gan": 2.94,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796330593146,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": -0.001,
-   "gan": 0.59,
+   "dur": 2.15,
+   "gan": 5.03,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796330587952,
+   "inicio": 1796332700067,
    "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.828,
-   "gan": 0.62,
+   "dur": 1.14,
+   "gan": 0.57,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796330583848,
+   "inicio": 1796332691644,
    "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 3.79,
-   "gan": 0.9,
+   "dur": 8.307,
+   "gan": 0.82,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796332689865,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.266,
+   "gan": 1.28,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796332681095,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 4.665,
+   "gan": 5.27,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796332675351,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.731,
+   "gan": 3.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796332413839,
+   "titulo": "Real Jaén CF vs. Valencia CF",
+   "dur": 0.1,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796332347927,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 2.224,
+   "gan": 1.91,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
