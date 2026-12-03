@@ -1,50 +1,50 @@
 {
- "actualizado": 1796274171170,
- "inicio": 1795447585041,
+ "actualizado": 1796277188817,
+ "inicio": 1795459636780,
  "ejecucion": {
-  "inicio": 1796271170771,
-  "fin": 1796274171170,
-  "mensajes": 10040160,
+  "inicio": 1796274188400,
+  "fin": 1796277188817,
+  "mensajes": 11302482,
   "reconexiones": 0,
-  "eventos": 520,
+  "eventos": 521,
   "errores": [],
-  "nuevos": 17,
-  "nuevosRentables": 4,
-  "nuevosNeta": 2.14
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.91
  },
- "total": 11009,
- "falsos": 5772,
+ "total": 10970,
+ "falsos": 5756,
  "largos": {
-  "episodios": 15201,
+  "episodios": 15262,
   "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 942,
-  "eventos": 50
+  "episodios": 941,
+  "eventos": 49
  },
  "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4889,
-   "gan": 16766.76,
-   "nNeta": 1971,
-   "neta": 5082.07
+   "n": 4873,
+   "gan": 16720.09,
+   "nNeta": 1965,
+   "neta": 5067.31
   },
   {
    "s": 2,
-   "n": 2365,
-   "gan": 8790.78,
-   "nNeta": 918,
-   "neta": 2405.79
+   "n": 2361,
+   "gan": 8786.49,
+   "nNeta": 919,
+   "neta": 2406.7
   },
   {
    "s": 5,
-   "n": 1203,
-   "gan": 4346.9,
-   "nNeta": 337,
-   "neta": 489.58
+   "n": 1202,
+   "gan": 4346.39,
+   "nNeta": 338,
+   "neta": 490.49
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 80.54
   }
  ],
- "rentables": 3924,
+ "rentables": 3907,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 181,
-   "descartadas": 908,
-   "neta": 243.36,
+   "ops": 179,
+   "descartadas": 909,
+   "neta": 242.31,
    "dias": 9.41,
-   "semana": 181
+   "semana": 180.34
   },
   {
    "capital": 1000,
-   "ops": 201,
-   "descartadas": 908,
-   "neta": 356.18,
+   "ops": 199,
+   "descartadas": 909,
+   "neta": 355.13,
    "dias": 9.41,
-   "semana": 264.9
+   "semana": 264.31
   },
   {
    "capital": 2000,
-   "ops": 233,
-   "descartadas": 908,
-   "neta": 627.57,
+   "ops": 231,
+   "descartadas": 909,
+   "neta": 626.52,
    "dias": 9.41,
-   "semana": 466.74
+   "semana": 466.29
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 70.8,
-   "episodios": 1862,
+   "horas": 71.7,
+   "episodios": 1863,
    "sospechosas": 63,
-   "realistaNeta": 378.33,
+   "realistaNeta": 379.24,
    "capital": {
     "500": 52.74,
     "1000": 75.82,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 192,
+  "n": 191,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10817,
-  "n": 3047,
-  "gan": 9820.76,
-  "nNeta": 1200,
-  "neta": 2298.83
+  "conDato": 10779,
+  "n": 3039,
+  "gan": 9810.56,
+  "nNeta": 1199,
+  "neta": 2298.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3103
+   "n": 3094
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4336
+   "n": 4316
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2349
+   "n": 2340
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 755
+   "n": 754
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796011200000,
-   "n": 88
-  },
   {
    "h": 1796014800000,
    "n": 7
@@ -662,9 +658,21 @@
   {
    "h": 1796270400000,
    "n": 18
+  },
+  {
+   "h": 1796274000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796274534508,
+   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
+   "dur": 17.824,
+   "gan": 2.08,
+   "neta": 0.91,
+   "lado": "si"
+  },
   {
    "inicio": 1796273866435,
    "titulo": "Fed decisions (Sep–Dec)",
@@ -775,14 +783,6 @@
    "dur": 5.726,
    "gan": 1.33,
    "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796272550917,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 0.799,
-   "gan": 0.55,
-   "neta": 0,
    "lado": "si"
   }
  ]
