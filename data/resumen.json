@@ -1,21 +1,21 @@
 {
- "actualizado": 1796337568447,
+ "actualizado": 1796340588030,
  "inicio": 1795498821510,
  "ejecucion": {
-  "inicio": 1796334568048,
-  "fin": 1796337568447,
-  "mensajes": 9152098,
-  "reconexiones": 0,
-  "eventos": 525,
+  "inicio": 1796337587673,
+  "fin": 1796340588030,
+  "mensajes": 9759907,
+  "reconexiones": 1,
+  "eventos": 528,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 8,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10757,
- "falsos": 5719,
+ "total": 10765,
+ "falsos": 5724,
  "largos": {
-  "episodios": 15578,
+  "episodios": 15568,
   "eventos": 131,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4824,
-   "gan": 16870.16,
-   "nNeta": 1977,
-   "neta": 5183.78
+   "n": 4826,
+   "gan": 16873.06,
+   "nNeta": 1978,
+   "neta": 5185.58
   },
   {
    "s": 2,
-   "n": 2320,
-   "gan": 8859.66,
-   "nNeta": 914,
-   "neta": 2492.74
+   "n": 2321,
+   "gan": 8862.04,
+   "nNeta": 915,
+   "neta": 2494.54
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 83.38
   }
  ],
- "rentables": 3905,
+ "rentables": 3907,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
    "descartadas": 898,
    "neta": 247.84,
-   "dias": 9.71,
-   "semana": 178.72
+   "dias": 9.74,
+   "semana": 178.08
   },
   {
    "capital": 1000,
    "ops": 199,
    "descartadas": 898,
    "neta": 365.54,
-   "dias": 9.71,
-   "semana": 263.6
+   "dias": 9.74,
+   "semana": 262.65
   },
   {
    "capital": 2000,
    "ops": 234,
    "descartadas": 898,
    "neta": 654.19,
-   "dias": 9.71,
-   "semana": 471.74
+   "dias": 9.74,
+   "semana": 470.05
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 88.3,
-   "episodios": 2233,
-   "sospechosas": 72,
+   "horas": 89.2,
+   "episodios": 2241,
+   "sospechosas": 73,
    "realistaNeta": 440.99,
    "capital": {
     "500": 65.17,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 195,
+  "n": 196,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,7 +264,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10562,
+  "conDato": 10569,
   "n": 2973,
   "gan": 9784.06,
   "nNeta": 1191,
@@ -274,17 +274,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3007
+   "n": 3010
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4224
+   "n": 4227
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2335
+   "n": 2337
   },
   {
    "et": "5–30 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796068800000,
-   "n": 25
-  },
   {
    "h": 1796072400000,
    "n": 68
@@ -661,10 +657,78 @@
   },
   {
    "h": 1796335200000,
-   "n": 1
+   "n": 2
+  },
+  {
+   "h": 1796338800000,
+   "n": 7
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796339258428,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 0.45,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796339258205,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 0.01,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796339256536,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 1.351,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796339165004,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 0.152,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796339164408,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 0.005,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796339163333,
+   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
+   "dur": 0.24,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796339041812,
+   "titulo": "Highest temperature in Warsaw on December 4?",
+   "dur": 0.042,
+   "gan": 1.01,
+   "neta": 0.73,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796338162878,
+   "titulo": "Deportivo San Pedro vs. CSD Mixco",
+   "dur": 2.859,
+   "gan": 2.62,
+   "neta": 2.03,
+   "lado": "si"
+  },
   {
    "inicio": 1796335759157,
    "titulo": "Deportivo San Pedro vs. CSD Mixco",
@@ -718,70 +782,6 @@
    "titulo": "Juventus FC vs. US Sassuolo Calcio",
    "dur": 1.07,
    "gan": 1.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796333273468,
-   "titulo": "Real Jaén CF vs. Valencia CF",
-   "dur": 0.341,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796333256771,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.18,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796332886946,
-   "titulo": "Deportivo San Pedro vs. CSD Mixco",
-   "dur": 0.099,
-   "gan": 2.83,
-   "neta": 1.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796332704196,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 2.15,
-   "gan": 5.03,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796332700067,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 1.14,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796332691644,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 8.307,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796332689865,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.266,
-   "gan": 1.28,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796332681095,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 4.665,
-   "gan": 5.27,
    "neta": 0,
    "lado": "si"
   }
