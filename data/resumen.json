@@ -1,21 +1,21 @@
 {
- "actualizado": 1796301351294,
+ "actualizado": 1796304368569,
  "inicio": 1795474350954,
  "ejecucion": {
-  "inicio": 1796298350946,
-  "fin": 1796301351294,
-  "mensajes": 11576666,
-  "reconexiones": 0,
-  "eventos": 559,
+  "inicio": 1796301368158,
+  "fin": 1796304368569,
+  "mensajes": 11805429,
+  "reconexiones": 1,
+  "eventos": 564,
   "errores": [],
-  "nuevos": 7,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.69
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10717,
- "falsos": 5716,
+ "total": 10639,
+ "falsos": 5688,
  "largos": {
-  "episodios": 15583,
+  "episodios": 15695,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 958,
   "eventos": 49
  },
- "mediana": 0.362,
+ "mediana": 0.363,
  "captura": [
   {
    "s": 0.5,
-   "n": 4794,
-   "gan": 16528.19,
-   "nNeta": 1938,
-   "neta": 5017.89
+   "n": 4769,
+   "gan": 16488.56,
+   "nNeta": 1930,
+   "neta": 5012.43
   },
   {
    "s": 2,
-   "n": 2325,
-   "gan": 8696.01,
+   "n": 2317,
+   "gan": 8689.2,
    "nNeta": 911,
    "neta": 2401.21
   },
   {
    "s": 5,
-   "n": 1183,
-   "gan": 4300.84,
+   "n": 1181,
+   "gan": 4299.36,
    "nNeta": 333,
    "neta": 488.69
   },
   {
    "s": 30,
-   "n": 444,
-   "gan": 2116.94,
+   "n": 443,
+   "gan": 2116.24,
    "nNeta": 86,
    "neta": 80.38
   }
  ],
- "rentables": 3825,
+ "rentables": 3809,
  "porCapital": [
   {
    "capital": 500,
    "ops": 176,
    "descartadas": 902,
    "neta": 239.36,
-   "dias": 9.55,
-   "semana": 175.41
+   "dias": 9.57,
+   "semana": 175.14
   },
   {
    "capital": 1000,
    "ops": 196,
    "descartadas": 902,
    "neta": 352.18,
-   "dias": 9.55,
-   "semana": 258.08
+   "dias": 9.57,
+   "semana": 257.68
   },
   {
    "capital": 2000,
    "ops": 228,
    "descartadas": 902,
    "neta": 623.57,
-   "dias": 9.55,
-   "semana": 456.96
+   "dias": 9.57,
+   "semana": 456.25
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 78.3,
-   "episodios": 1898,
-   "sospechosas": 65,
+   "horas": 79.2,
+   "episodios": 1901,
+   "sospechosas": 66,
    "realistaNeta": 381.06,
    "capital": {
     "500": 53.43,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 190,
+  "n": 191,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10527,
-  "n": 2991,
-  "gan": 9693.1,
+  "conDato": 10448,
+  "n": 2981,
+  "gan": 9684.69,
   "nNeta": 1189,
   "neta": 2289.06
  },
@@ -274,22 +274,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3020
+   "n": 2987
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4191
+   "n": 4163
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2304
+   "n": 2289
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 739
+   "n": 738
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 225
+   "n": 224
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796032800000,
-   "n": 17
-  },
   {
    "h": 1796036400000,
    "n": 17
@@ -661,10 +657,38 @@
   },
   {
    "h": 1796299200000,
-   "n": 3
+   "n": 4
+  },
+  {
+   "h": 1796302800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796302909933,
+   "titulo": "Kitchee vs. Kuching City FC",
+   "dur": 0.419,
+   "gan": 5.34,
+   "neta": 2.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796302888785,
+   "titulo": "FC Emmen vs. FC Utrecht",
+   "dur": 0.681,
+   "gan": 1.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796301497291,
+   "titulo": "Highest temperature in Denver on December 3?",
+   "dur": 0.043,
+   "gan": 5.33,
+   "neta": 5.01,
+   "lado": "si"
+  },
   {
    "inicio": 1796300169754,
    "titulo": "Navbahor vs. FK Kokand 1912",
@@ -759,30 +783,6 @@
    "dur": 0.001,
    "gan": 0.5,
    "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796297377454,
-   "titulo": "Adelaide United FC vs. BG Pathum United",
-   "dur": 2.453,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796297376699,
-   "titulo": "Adelaide United FC vs. BG Pathum United",
-   "dur": 0.713,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796297376665,
-   "titulo": "Adelaide United FC vs. BG Pathum United",
-   "dur": -0.011,
-   "gan": 0.62,
-   "neta": 0,
    "lado": "no"
   }
  ]
