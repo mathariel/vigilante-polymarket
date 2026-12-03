@@ -1,36 +1,36 @@
 {
- "actualizado": 1796256071346,
- "inicio": 1795414372111,
+ "actualizado": 1796259085696,
+ "inicio": 1795417374666,
  "ejecucion": {
-  "inicio": 1796253070971,
-  "fin": 1796256071346,
-  "mensajes": 11120593,
-  "reconexiones": 1,
-  "eventos": 537,
+  "inicio": 1796256085339,
+  "fin": 1796259085696,
+  "mensajes": 11676823,
+  "reconexiones": 0,
+  "eventos": 536,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 2,
-  "nuevosNeta": 2.36
+  "nuevos": 26,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10941,
- "falsos": 5838,
+ "total": 10967,
+ "falsos": 5827,
  "largos": {
-  "episodios": 15207,
+  "episodios": 15181,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 913,
+  "episodios": 928,
   "eventos": 53
  },
- "mediana": 0.355,
+ "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4870,
-   "gan": 16639.36,
-   "nNeta": 1952,
-   "neta": 4929.27
+   "n": 4879,
+   "gan": 16658.41,
+   "nNeta": 1956,
+   "neta": 4933.72
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 78.05
   }
  ],
- "rentables": 3884,
+ "rentables": 3902,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 901,
    "neta": 252.45,
-   "dias": 9.59,
-   "semana": 184.3
+   "dias": 9.62,
+   "semana": 183.63
   },
   {
    "capital": 1000,
    "ops": 202,
    "descartadas": 901,
    "neta": 374.27,
-   "dias": 9.59,
-   "semana": 273.23
+   "dias": 9.62,
+   "semana": 272.24
   },
   {
    "capital": 2000,
    "ops": 235,
    "descartadas": 901,
    "neta": 644.32,
-   "dias": 9.59,
-   "semana": 470.37
+   "dias": 9.62,
+   "semana": 468.66
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 65.8,
-   "episodios": 1573,
-   "sospechosas": 56,
+   "horas": 66.7,
+   "episodios": 1599,
+   "sospechosas": 57,
    "realistaNeta": 249.96,
    "capital": {
     "500": 47.48,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 186,
+  "n": 187,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10755,
-  "n": 3061,
-  "gan": 9814.29,
+  "conDato": 10780,
+  "n": 3064,
+  "gan": 9817.66,
   "nNeta": 1191,
   "neta": 2212.42
  },
@@ -274,17 +274,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3086
+   "n": 3092
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4291
+   "n": 4307
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2325
+   "n": 2329
   },
   {
    "et": "5–30 s",
@@ -661,128 +661,128 @@
   },
   {
    "h": 1796256000000,
-   "n": 2
+   "n": 28
   }
  ],
  "recientes": [
   {
-   "inicio": 1796256009495,
-   "titulo": "November Inflation China - Annual",
-   "dur": 0.817,
-   "gan": 1.49,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796256007974,
-   "titulo": "November Inflation China - Annual",
-   "dur": 1.326,
-   "gan": 1.03,
-   "neta": 0.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796255884026,
-   "titulo": "Highest temperature in Moscow on December 3?",
-   "dur": 0.396,
-   "gan": 10.57,
-   "neta": 10.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796255349608,
-   "titulo": "Deportes Recoleta vs. San Luis de Quillota",
-   "dur": 0.557,
-   "gan": 2.12,
-   "neta": 1.88,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796255338743,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0,
-   "gan": 1.66,
+   "inicio": 1796258692142,
+   "titulo": "CR Flamengo vs. Associação Chapecoense de Futebol",
+   "dur": 0.211,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796255333598,
+   "inicio": 1796258637372,
+   "titulo": "CR Vasco da Gama vs. EC Vitória",
+   "dur": 1.862,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796258555219,
    "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.485,
-   "gan": 2.22,
-   "neta": 0.72,
+   "dur": 0.073,
+   "gan": 1.14,
+   "neta": 0.73,
    "lado": "si"
   },
   {
-   "inicio": 1796255024274,
-   "titulo": "Deportes Recoleta vs. San Luis de Quillota",
-   "dur": 0.06,
-   "gan": 0.66,
+   "inicio": 1796258554993,
+   "titulo": "Once Caldas vs. Independiente Medellín",
+   "dur": 0.182,
+   "gan": 1,
+   "neta": 0.59,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796258263619,
+   "titulo": "Santos FC vs. Botafogo FR",
+   "dur": 0.446,
+   "gan": 1.65,
+   "neta": 0.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796258179504,
+   "titulo": "Grêmio FBPA vs. Mirassol FC",
+   "dur": 0.927,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796258085235,
+   "titulo": "Once Caldas vs. Independiente Medellín",
+   "dur": 0.321,
+   "gan": 0.55,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796258083653,
+   "titulo": "Once Caldas vs. Independiente Medellín",
+   "dur": 0.078,
+   "gan": 1.41,
    "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1796253978210,
-   "titulo": "Boca Juniors vs. CA Platense",
-   "dur": 0.413,
-   "gan": 0.9,
-   "neta": 0.11,
+   "inicio": 1796258083537,
+   "titulo": "Once Caldas vs. Independiente Medellín",
+   "dur": 0.025,
+   "gan": 0.83,
+   "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1796253722931,
+   "inicio": 1796258082658,
    "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.217,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796253722924,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 0.004,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796253703615,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 14.485,
-   "gan": 18.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796253674692,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 3.464,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796253640352,
-   "titulo": "Once Caldas vs. Independiente Medellín",
-   "dur": 17.816,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796252723318,
-   "titulo": "Lowest temperature in Hong Kong on December 4?",
-   "dur": 8.336,
-   "gan": 0.68,
-   "neta": 0.45,
+   "dur": 0.114,
+   "gan": 1.73,
+   "neta": 1.07,
    "lado": "si"
   },
   {
-   "inicio": 1796252719658,
-   "titulo": "Lowest temperature in Hong Kong on December 4?",
-   "dur": 2.349,
-   "gan": 0.58,
-   "neta": 0.35,
+   "inicio": 1796257902040,
+   "titulo": "New England Revolution vs. Philadelphia Union",
+   "dur": 0.837,
+   "gan": 0.63,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796257901971,
+   "titulo": "New England Revolution vs. Philadelphia Union",
+   "dur": 0.046,
+   "gan": 0.57,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796256338446,
+   "titulo": "Lowest temperature in Warsaw on December 3?",
+   "dur": 0.313,
+   "gan": 1.23,
+   "neta": 1.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796256190540,
+   "titulo": "Club The Strongest vs. CA Nacional Potosí",
+   "dur": 0.327,
+   "gan": 2.99,
+   "neta": 0.82,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796256190374,
+   "titulo": "Club The Strongest vs. CA Nacional Potosí",
+   "dur": 0.144,
+   "gan": 0.62,
+   "neta": 0,
    "lado": "si"
   }
  ]
