@@ -1,84 +1,84 @@
 {
- "actualizado": 1796265115251,
- "inicio": 1795423422274,
+ "actualizado": 1796268135857,
+ "inicio": 1795429467506,
  "ejecucion": {
-  "inicio": 1796262114849,
-  "fin": 1796265115251,
-  "mensajes": 10849634,
-  "reconexiones": 0,
-  "eventos": 538,
+  "inicio": 1796265135476,
+  "fin": 1796268135857,
+  "mensajes": 9016770,
+  "reconexiones": 2,
+  "eventos": 541,
   "errores": [],
-  "nuevos": 93,
-  "nuevosRentables": 8,
-  "nuevosNeta": 121.87
+  "nuevos": 63,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2.47
  },
- "total": 11071,
- "falsos": 5768,
+ "total": 11123,
+ "falsos": 5799,
  "largos": {
-  "episodios": 15137,
+  "episodios": 15058,
   "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 938,
+  "episodios": 937,
   "eventos": 53
  },
- "mediana": 0.355,
+ "mediana": 0.351,
  "captura": [
   {
    "s": 0.5,
-   "n": 4927,
-   "gan": 16921.15,
-   "nNeta": 1975,
-   "neta": 5107.14
+   "n": 4934,
+   "gan": 16942.21,
+   "nNeta": 1986,
+   "neta": 5116.52
   },
   {
    "s": 2,
-   "n": 2394,
-   "gan": 8933.28,
-   "nNeta": 915,
-   "neta": 2426.8
+   "n": 2388,
+   "gan": 8920.51,
+   "nNeta": 917,
+   "neta": 2428.73
   },
   {
    "s": 5,
-   "n": 1227,
-   "gan": 4437.24,
+   "n": 1220,
+   "gan": 4423.09,
    "nNeta": 332,
    "neta": 485.74
   },
   {
    "s": 30,
-   "n": 466,
-   "gan": 2199.22,
+   "n": 462,
+   "gan": 2188.82,
    "nNeta": 85,
    "neta": 77.02
   }
  ],
- "rentables": 3942,
+ "rentables": 3971,
  "porCapital": [
   {
    "capital": 500,
    "ops": 184,
-   "descartadas": 903,
+   "descartadas": 905,
    "neta": 257.72,
    "dias": 9.67,
-   "semana": 186.52
+   "semana": 186.51
   },
   {
    "capital": 1000,
    "ops": 206,
-   "descartadas": 903,
+   "descartadas": 905,
    "neta": 385.26,
    "dias": 9.67,
-   "semana": 278.83
+   "semana": 278.82
   },
   {
    "capital": 2000,
    "ops": 239,
-   "descartadas": 903,
+   "descartadas": 905,
    "neta": 666.77,
    "dias": 9.67,
-   "semana": 482.57
+   "semana": 482.55
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 3,
-   "horas": 68.3,
-   "episodios": 1713,
-   "sospechosas": 60,
-   "realistaNeta": 371.83,
+   "horas": 69.2,
+   "episodios": 1776,
+   "sospechosas": 61,
+   "realistaNeta": 374.3,
    "capital": {
     "500": 52.74,
     "1000": 75.82,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 190,
+  "n": 191,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10881,
-  "n": 3078,
-  "gan": 9976.72,
-  "nNeta": 1198,
-  "neta": 2333.26
+  "conDato": 10932,
+  "n": 3076,
+  "gan": 9969.65,
+  "nNeta": 1202,
+  "neta": 2335.72
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3110
+   "n": 3140
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4366
+   "n": 4384
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2352
+   "n": 2361
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 761
+   "n": 758
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 228
+   "n": 227
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 238
+   "n": 235
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796004000000,
-   "n": 26
-  },
   {
    "h": 1796007600000,
    "n": 9
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796263200000,
-   "n": 59
+   "n": 105
+  },
+  {
+   "h": 1796266800000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1796265107218,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 0.048,
-   "gan": 0.8,
-   "neta": 0.57,
+   "inicio": 1796268103831,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 1.838,
+   "gan": 0.95,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796265103816,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 0.329,
-   "gan": 3.63,
-   "neta": 2.8,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796265007480,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 1.024,
-   "gan": 0.66,
+   "inicio": 1796268094438,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 1.226,
+   "gan": 2.03,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796265006450,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 1.028,
-   "gan": 1.1,
+   "inicio": 1796268093202,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.348,
+   "gan": 1.79,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796268093052,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": -0.001,
+   "gan": 0.71,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796264992526,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 7.741,
-   "gan": 0.59,
+   "inicio": 1796268092102,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.496,
+   "gan": 3.88,
+   "neta": 2.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796268002749,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.032,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796264992263,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 0.218,
-   "gan": 0.8,
+   "inicio": 1796268002232,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.135,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796264989579,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 0.071,
-   "gan": 0.79,
+   "inicio": 1796268001700,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.189,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796264974236,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 7.918,
-   "gan": 0.66,
+   "inicio": 1796268000990,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.358,
+   "gan": 0.57,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796267952298,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 1.101,
+   "gan": 1.44,
+   "neta": 0.01,
    "lado": "si"
   },
   {
-   "inicio": 1796264962649,
-   "titulo": "SE Palmeiras vs. Coritiba FBC",
-   "dur": 2.815,
-   "gan": 57.29,
-   "neta": 50.75,
+   "inicio": 1796267846704,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.861,
+   "gan": 5.21,
+   "neta": 2.63,
    "lado": "no"
   },
   {
-   "inicio": 1796264914821,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 2.105,
-   "gan": 49.04,
-   "neta": 36.04,
+   "inicio": 1796267845466,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.645,
+   "gan": 0.94,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796267845146,
+   "titulo": "Atlético Nacional vs. Independiente Santa Fe",
+   "dur": 0.318,
+   "gan": 1.81,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796267390306,
+   "titulo": "Highest temperature in Moscow on December 3?",
+   "dur": 3.204,
+   "gan": 1.58,
+   "neta": 1.55,
    "lado": "si"
   },
   {
-   "inicio": 1796264895197,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 0.239,
-   "gan": 0.88,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796264895045,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 0.09,
-   "gan": 6.69,
-   "neta": 2.5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796264894879,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 0.118,
-   "gan": 3.21,
-   "neta": 1.95,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796264894816,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 0.026,
-   "gan": 0.79,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796264894788,
-   "titulo": "Cruzeiro EC vs. SC Internacional",
-   "dur": 0.012,
-   "gan": 0.69,
-   "neta": 0.13,
-   "lado": "no"
+   "inicio": 1796267389396,
+   "titulo": "Highest temperature in Moscow on December 3?",
+   "dur": 0.487,
+   "gan": 1.55,
+   "neta": 1.53,
+   "lado": "si"
   }
  ]
 }
