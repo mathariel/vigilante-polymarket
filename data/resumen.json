@@ -1,84 +1,84 @@
 {
- "actualizado": 1796286251175,
- "inicio": 1795468664129,
+ "actualizado": 1796289277997,
+ "inicio": 1795471605890,
  "ejecucion": {
-  "inicio": 1796283250768,
-  "fin": 1796286251175,
-  "mensajes": 11669549,
+  "inicio": 1796286277731,
+  "fin": 1796289277997,
+  "mensajes": 12191716,
   "reconexiones": 1,
-  "eventos": 526,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 0,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10808,
- "falsos": 5717,
+ "total": 10793,
+ "falsos": 5721,
  "largos": {
-  "episodios": 15476,
-  "eventos": 128,
+  "episodios": 15483,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 944,
+  "episodios": 955,
   "eventos": 49
  },
- "mediana": 0.354,
+ "mediana": 0.353,
  "captura": [
   {
    "s": 0.5,
-   "n": 4800,
-   "gan": 16519.6,
-   "nNeta": 1940,
-   "neta": 5023.2
+   "n": 4794,
+   "gan": 16506.24,
+   "nNeta": 1938,
+   "neta": 5021.13
   },
   {
    "s": 2,
-   "n": 2330,
-   "gan": 8686.52,
+   "n": 2326,
+   "gan": 8682.34,
    "nNeta": 911,
    "neta": 2402.96
   },
   {
    "s": 5,
-   "n": 1188,
-   "gan": 4302.49,
+   "n": 1186,
+   "gan": 4301.33,
    "nNeta": 334,
    "neta": 488.85
   },
   {
    "s": 30,
-   "n": 448,
-   "gan": 2119.85,
+   "n": 447,
+   "gan": 2119.23,
    "nNeta": 87,
    "neta": 80.54
   }
  ],
- "rentables": 3865,
+ "rentables": 3863,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
    "descartadas": 900,
    "neta": 241.44,
-   "dias": 9.42,
-   "semana": 179.43
+   "dias": 9.45,
+   "semana": 178.83
   },
   {
    "capital": 1000,
    "ops": 198,
    "descartadas": 900,
    "neta": 354.26,
-   "dias": 9.42,
-   "semana": 263.27
+   "dias": 9.45,
+   "semana": 262.38
   },
   {
    "capital": 2000,
    "ops": 230,
    "descartadas": 900,
    "neta": 625.65,
-   "dias": 9.42,
-   "semana": 464.95
+   "dias": 9.45,
+   "semana": 463.38
   }
  ],
  "maxBloqueoH": 24,
@@ -143,7 +143,7 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 74.2,
+   "horas": 75,
    "episodios": 1870,
    "sospechosas": 65,
    "realistaNeta": 379.24,
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10617,
-  "n": 2999,
-  "gan": 9689.5,
+  "conDato": 10602,
+  "n": 2995,
+  "gan": 9685.32,
   "nNeta": 1189,
   "neta": 2290.47
  },
@@ -274,27 +274,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3060
+   "n": 3056
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4240
+   "n": 4233
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2302
+   "n": 2300
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 740
+   "n": 739
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 222
+   "n": 221
   },
   {
    "et": "> 5 min",
@@ -353,13 +353,6 @@
    "mediana": 0.191
   },
   {
-   "titulo": "Spain General Election: BNG # of seats?",
-   "n": 124,
-   "gan": 122.78,
-   "neta": 0.06,
-   "mediana": 0.574
-  },
-  {
    "titulo": "Atlético Nacional vs. Independiente Santa Fe",
    "n": 121,
    "gan": 190.7,
@@ -372,6 +365,13 @@
    "gan": 612.27,
    "neta": 225.16,
    "mediana": 0.485
+  },
+  {
+   "titulo": "Spain General Election: BNG # of seats?",
+   "n": 114,
+   "gan": 116.91,
+   "neta": 0.06,
+   "mediana": 0.583
   }
  ],
  "porHora": [
