@@ -1,48 +1,48 @@
 {
- "actualizado": 1796277188817,
- "inicio": 1795459636780,
+ "actualizado": 1796280214254,
+ "inicio": 1795462640829,
  "ejecucion": {
-  "inicio": 1796274188400,
-  "fin": 1796277188817,
-  "mensajes": 11302482,
+  "inicio": 1796277213985,
+  "fin": 1796280214254,
+  "mensajes": 11542691,
   "reconexiones": 0,
-  "eventos": 521,
+  "eventos": 517,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.91
+  "nuevos": 6,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10970,
- "falsos": 5756,
+ "total": 10931,
+ "falsos": 5754,
  "largos": {
-  "episodios": 15262,
-  "eventos": 128,
+  "episodios": 15309,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
   "episodios": 941,
   "eventos": 49
  },
- "mediana": 0.354,
+ "mediana": 0.353,
  "captura": [
   {
    "s": 0.5,
-   "n": 4873,
-   "gan": 16720.09,
-   "nNeta": 1965,
-   "neta": 5067.31
+   "n": 4852,
+   "gan": 16666.49,
+   "nNeta": 1961,
+   "neta": 5065.37
   },
   {
    "s": 2,
-   "n": 2361,
-   "gan": 8786.49,
+   "n": 2352,
+   "gan": 8749.3,
    "nNeta": 919,
    "neta": 2406.7
   },
   {
    "s": 5,
-   "n": 1202,
-   "gan": 4346.39,
+   "n": 1198,
+   "gan": 4341.84,
    "nNeta": 338,
    "neta": 490.49
   },
@@ -54,31 +54,31 @@
    "neta": 80.54
   }
  ],
- "rentables": 3907,
+ "rentables": 3908,
  "porCapital": [
   {
    "capital": 500,
    "ops": 179,
-   "descartadas": 909,
+   "descartadas": 908,
    "neta": 242.31,
-   "dias": 9.41,
-   "semana": 180.34
+   "dias": 9.42,
+   "semana": 180.02
   },
   {
    "capital": 1000,
    "ops": 199,
-   "descartadas": 909,
+   "descartadas": 908,
    "neta": 355.13,
-   "dias": 9.41,
-   "semana": 264.31
+   "dias": 9.42,
+   "semana": 263.83
   },
   {
    "capital": 2000,
    "ops": 231,
-   "descartadas": 909,
+   "descartadas": 908,
    "neta": 626.52,
-   "dias": 9.41,
-   "semana": 466.29
+   "dias": 9.42,
+   "semana": 465.45
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 71.7,
-   "episodios": 1863,
-   "sospechosas": 63,
+   "horas": 72.5,
+   "episodios": 1869,
+   "sospechosas": 65,
    "realistaNeta": 379.24,
    "capital": {
     "500": 52.74,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 191,
+  "n": 192,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10779,
-  "n": 3039,
-  "gan": 9810.56,
-  "nNeta": 1199,
-  "neta": 2298.69
+  "conDato": 10739,
+  "n": 3025,
+  "gan": 9764,
+  "nNeta": 1198,
+  "neta": 2298.25
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3094
+   "n": 3086
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4316
+   "n": 4300
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2340
+   "n": 2329
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 754
+   "n": 750
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796014800000,
-   "n": 7
-  },
   {
    "h": 1796018400000,
    "n": 5
@@ -661,10 +657,62 @@
   },
   {
    "h": 1796274000000,
-   "n": 1
+   "n": 4
+  },
+  {
+   "h": 1796277600000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796279434765,
+   "titulo": "Highest temperature in Beijing on December 3?",
+   "dur": 0.027,
+   "gan": 0.59,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796279387566,
+   "titulo": "Highest temperature in Beijing on December 3?",
+   "dur": 0.014,
+   "gan": 2.58,
+   "neta": 2.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796279387214,
+   "titulo": "Highest temperature in Beijing on December 3?",
+   "dur": 0.026,
+   "gan": 7.76,
+   "neta": 7.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796277510704,
+   "titulo": "Highest temperature in Busan on December 3?",
+   "dur": 0.088,
+   "gan": 0.74,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796277510575,
+   "titulo": "Highest temperature in Busan on December 3?",
+   "dur": 0.037,
+   "gan": 0.67,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796277510192,
+   "titulo": "Highest temperature in Busan on December 3?",
+   "dur": 0.033,
+   "gan": 0.69,
+   "neta": 0.66,
+   "lado": "si"
+  },
   {
    "inicio": 1796274534508,
    "titulo": "San Jose Earthquakes vs. Houston Dynamo",
@@ -735,54 +783,6 @@
    "dur": 0.032,
    "gan": 0.68,
    "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796273461716,
-   "titulo": "Highest temperature in Munich on December 3?",
-   "dur": 0.265,
-   "gan": 9.81,
-   "neta": 9.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796272787400,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 1.423,
-   "gan": 0.99,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796272564853,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 0.033,
-   "gan": 0.55,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796272564569,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 0.213,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796272564385,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 0.005,
-   "gan": 0.51,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796272551846,
-   "titulo": "San Jose Earthquakes vs. Houston Dynamo",
-   "dur": 5.726,
-   "gan": 1.33,
-   "neta": 0.04,
    "lado": "si"
   }
  ]
