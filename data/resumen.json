@@ -1,21 +1,21 @@
 {
- "actualizado": 1796334553874,
+ "actualizado": 1796337568447,
  "inicio": 1795498821510,
  "ejecucion": {
-  "inicio": 1796331553476,
-  "fin": 1796334553874,
-  "mensajes": 10610519,
+  "inicio": 1796334568048,
+  "fin": 1796337568447,
+  "mensajes": 9152098,
   "reconexiones": 0,
-  "eventos": 537,
+  "eventos": 525,
   "errores": [],
-  "nuevos": 18,
+  "nuevos": 3,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10754,
- "falsos": 5715,
+ "total": 10757,
+ "falsos": 5719,
  "largos": {
-  "episodios": 15583,
+  "episodios": 15578,
   "eventos": 131,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4822,
-   "gan": 16863,
-   "nNeta": 1975,
-   "neta": 5178.01
+   "n": 4824,
+   "gan": 16870.16,
+   "nNeta": 1977,
+   "neta": 5183.78
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 83.38
   }
  ],
- "rentables": 3902,
+ "rentables": 3905,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
    "descartadas": 898,
    "neta": 247.84,
-   "dias": 9.67,
-   "semana": 179.37
+   "dias": 9.71,
+   "semana": 178.72
   },
   {
    "capital": 1000,
    "ops": 199,
    "descartadas": 898,
    "neta": 365.54,
-   "dias": 9.67,
-   "semana": 264.55
+   "dias": 9.71,
+   "semana": 263.6
   },
   {
    "capital": 2000,
    "ops": 234,
    "descartadas": 898,
    "neta": 654.19,
-   "dias": 9.67,
-   "semana": 473.45
+   "dias": 9.71,
+   "semana": 471.74
   }
  ],
  "maxBloqueoH": 24,
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 87.5,
-   "episodios": 2230,
-   "sospechosas": 71,
+   "horas": 88.3,
+   "episodios": 2233,
+   "sospechosas": 72,
    "realistaNeta": 440.99,
    "capital": {
     "500": 65.17,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 194,
+  "n": 195,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,7 +264,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10560,
+  "conDato": 10562,
   "n": 2973,
   "gan": 9784.06,
   "nNeta": 1191,
@@ -274,17 +274,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3006
+   "n": 3007
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4223
+   "n": 4224
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2334
+   "n": 2335
   },
   {
    "et": "5–30 s",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796065200000,
-   "n": 80
-  },
   {
    "h": 1796068800000,
    "n": 25
@@ -661,10 +657,38 @@
   },
   {
    "h": 1796331600000,
-   "n": 18
+   "n": 20
+  },
+  {
+   "h": 1796335200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796335759157,
+   "titulo": "Deportivo San Pedro vs. CSD Mixco",
+   "dur": 0.972,
+   "gan": 4.94,
+   "neta": 4.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796334676452,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 0.028,
+   "gan": 1.28,
+   "neta": 1.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796334674899,
+   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
+   "dur": 1.485,
+   "gan": 2.1,
+   "neta": 1.76,
+   "lado": "no"
+  },
   {
    "inicio": 1796334021827,
    "titulo": "Tottenham Hotspur FC vs. Fulham FC",
@@ -760,30 +784,6 @@
    "gan": 5.27,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1796332675351,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.731,
-   "gan": 3.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796332413839,
-   "titulo": "Real Jaén CF vs. Valencia CF",
-   "dur": 0.1,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796332347927,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 2.224,
-   "gan": 1.91,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
