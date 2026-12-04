@@ -1,84 +1,84 @@
 {
- "actualizado": 1796419296032,
- "inicio": 1795535093666,
+ "actualizado": 1796422316993,
+ "inicio": 1795541154988,
  "ejecucion": {
-  "inicio": 1796416295609,
-  "fin": 1796419296032,
-  "mensajes": 13260384,
-  "reconexiones": 2,
-  "eventos": 621,
+  "inicio": 1796419316564,
+  "fin": 1796422316993,
+  "mensajes": 11497304,
+  "reconexiones": 0,
+  "eventos": 598,
   "errores": [],
-  "nuevos": 88,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.06
+  "nuevos": 178,
+  "nuevosRentables": 14,
+  "nuevosNeta": 10.52
  },
- "total": 9957,
- "falsos": 5903,
+ "total": 10058,
+ "falsos": 5916,
  "largos": {
-  "episodios": 16217,
-  "eventos": 130,
+  "episodios": 16115,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1011,
-  "eventos": 54
+  "episodios": 1001,
+  "eventos": 51
  },
- "mediana": 0.471,
+ "mediana": 0.465,
  "captura": [
   {
    "s": 0.5,
-   "n": 4882,
-   "gan": 17259.91,
-   "nNeta": 2065,
-   "neta": 5321.79
+   "n": 4905,
+   "gan": 17234.25,
+   "nNeta": 2089,
+   "neta": 5358.47
   },
   {
    "s": 2,
-   "n": 2358,
-   "gan": 9044.44,
-   "nNeta": 953,
-   "neta": 2557.54
+   "n": 2354,
+   "gan": 9000.49,
+   "nNeta": 963,
+   "neta": 2567.01
   },
   {
    "s": 5,
-   "n": 1185,
-   "gan": 4431.62,
-   "nNeta": 357,
-   "neta": 556.57
+   "n": 1173,
+   "gan": 4372.61,
+   "nNeta": 359,
+   "neta": 562.37
   },
   {
    "s": 30,
-   "n": 427,
-   "gan": 2129.08,
+   "n": 418,
+   "gan": 2069.2,
    "nNeta": 94,
    "neta": 92.33
   }
  ],
- "rentables": 4080,
+ "rentables": 4128,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 952,
-   "neta": 239.11,
-   "dias": 10.13,
-   "semana": 165.18
+   "descartadas": 963,
+   "neta": 245.95,
+   "dias": 10.09,
+   "semana": 170.56
   },
   {
    "capital": 1000,
-   "ops": 200,
-   "descartadas": 952,
-   "neta": 369.56,
-   "dias": 10.13,
-   "semana": 255.3
+   "ops": 202,
+   "descartadas": 963,
+   "neta": 378.44,
+   "dias": 10.09,
+   "semana": 262.45
   },
   {
    "capital": 2000,
-   "ops": 235,
-   "descartadas": 952,
-   "neta": 658.21,
-   "dias": 10.13,
-   "semana": 454.7
+   "ops": 237,
+   "descartadas": 963,
+   "neta": 665.51,
+   "dias": 10.09,
+   "semana": 461.52
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 110.8,
-   "episodios": 2835,
-   "sospechosas": 82,
-   "realistaNeta": 536.73,
+   "horas": 111.7,
+   "episodios": 3013,
+   "sospechosas": 84,
+   "realistaNeta": 547.25,
    "capital": {
-    "500": 73.27,
-    "1000": 118.58,
-    "2000": 163.96
+    "500": 76.71,
+    "1000": 126.59,
+    "2000": 171.97
    },
    "cumple": true
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9753,
+  "conDato": 9854,
   "n": 2951,
-  "gan": 9958,
-  "nNeta": 1246,
-  "neta": 2400.52
+  "gan": 9915.89,
+  "nNeta": 1259,
+  "neta": 2410.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2316
+   "n": 2356
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4030
+   "n": 4088
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2403
+   "n": 2418
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 758
+   "n": 755
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 220
+   "n": 214
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 207
+   "n": 204
   }
  ],
  "porEvento": [
@@ -339,6 +339,13 @@
    "mediana": 0.197
   },
   {
+   "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
+   "n": 138,
+   "gan": 195.98,
+   "neta": 47.71,
+   "mediana": 0.185
+  },
+  {
    "titulo": "Paris Saint-Germain FC vs. AS Roma",
    "n": 127,
    "gan": 486.48,
@@ -365,20 +372,9 @@
    "gan": 135.16,
    "neta": 5.69,
    "mediana": 0.204
-  },
-  {
-   "titulo": "Harrogate Town AFC vs. Yeovil Town FC",
-   "n": 104,
-   "gan": 148.42,
-   "neta": 37.83,
-   "mediana": 1.572
   }
  ],
  "porHora": [
-  {
-   "h": 1796144400000,
-   "n": 93
-  },
   {
    "h": 1796148000000,
    "n": 55
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796418000000,
-   "n": 29
+   "n": 105
+  },
+  {
+   "h": 1796421600000,
+   "n": 102
   }
  ],
  "recientes": [
   {
-   "inicio": 1796419158050,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 3.32,
+   "inicio": 1796422210915,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.126,
+   "gan": 0.59,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422202380,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.045,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422200100,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.211,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422199983,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.116,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422199392,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.083,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422185667,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.174,
    "gan": 0.54,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796419114897,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 0.738,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796419109771,
-   "titulo": "Vitesse Arnhem vs. VVV Venlo",
-   "dur": 0.552,
-   "gan": 0.68,
-   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1796418855012,
-   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
-   "dur": 0.075,
+   "inicio": 1796422185447,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.065,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422185404,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.013,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422184417,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.054,
    "gan": 0.53,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418852058,
-   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
-   "dur": 2.111,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418789775,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 5.231,
-   "gan": 2.01,
-   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796418772780,
-   "titulo": "Sheffield United FC vs. West Ham United FC",
-   "dur": 0.735,
-   "gan": 3.26,
-   "neta": 1.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418624603,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 5.642,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418611425,
-   "titulo": "Bologna FC 1909 vs. AS Roma",
-   "dur": 4.354,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418610113,
-   "titulo": "Bologna FC 1909 vs. AS Roma",
-   "dur": 0.035,
-   "gan": 2.12,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796418602132,
-   "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
-   "dur": 0.816,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796418511558,
-   "titulo": "Sporting CP vs. CS Marítimo",
-   "dur": 0.213,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796418426841,
-   "titulo": "Sporting CP vs. CS Marítimo",
-   "dur": 1.672,
-   "gan": 4.38,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796418410732,
-   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
-   "dur": 9.132,
-   "gan": 1.39,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796418417767,
+   "inicio": 1796422184233,
    "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.238,
-   "gan": 0.84,
+   "dur": 0.039,
+   "gan": 0.53,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422183079,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.064,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422168862,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.024,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422138760,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.688,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422138606,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.042,
+   "gan": 0.88,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422138363,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.107,
+   "gan": 0.99,
+   "neta": 0.07,
    "lado": "si"
   }
  ]
