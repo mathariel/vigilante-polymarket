@@ -1,50 +1,50 @@
 {
- "actualizado": 1796413260831,
- "inicio": 1795510867900,
+ "actualizado": 1796416279129,
+ "inicio": 1795519819004,
  "ejecucion": {
-  "inicio": 1796410260498,
-  "fin": 1796413260831,
-  "mensajes": 13647106,
-  "reconexiones": 0,
-  "eventos": 596,
+  "inicio": 1796413278750,
+  "fin": 1796416279129,
+  "mensajes": 13534149,
+  "reconexiones": 2,
+  "eventos": 597,
   "errores": [],
-  "nuevos": 85,
-  "nuevosRentables": 6,
-  "nuevosNeta": 5.15
+  "nuevos": 53,
+  "nuevosRentables": 4,
+  "nuevosNeta": 16.63
  },
- "total": 9886,
- "falsos": 5909,
+ "total": 9884,
+ "falsos": 5876,
  "largos": {
-  "episodios": 16282,
-  "eventos": 132,
+  "episodios": 16315,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1007,
-  "eventos": 52
+  "episodios": 1011,
+  "eventos": 54
  },
- "mediana": 0.47,
+ "mediana": 0.472,
  "captura": [
   {
    "s": 0.5,
-   "n": 4843,
-   "gan": 17163.36,
-   "nNeta": 2055,
-   "neta": 5310.78
+   "n": 4854,
+   "gan": 17231.51,
+   "nNeta": 2059,
+   "neta": 5327.75
   },
   {
    "s": 2,
-   "n": 2345,
-   "gan": 9018.76,
-   "nNeta": 952,
-   "neta": 2554.14
+   "n": 2350,
+   "gan": 9048.33,
+   "nNeta": 953,
+   "neta": 2568.21
   },
   {
    "s": 5,
-   "n": 1178,
-   "gan": 4419.94,
-   "nNeta": 356,
-   "neta": 555.89
+   "n": 1181,
+   "gan": 4427.66,
+   "nNeta": 357,
+   "neta": 555.83
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 92.33
   }
  ],
- "rentables": 4062,
+ "rentables": 4059,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 181,
+   "ops": 182,
    "descartadas": 951,
-   "neta": 250.87,
-   "dias": 10.32,
-   "semana": 170.1
+   "neta": 249.97,
+   "dias": 10.15,
+   "semana": 172.32
   },
   {
    "capital": 1000,
-   "ops": 201,
+   "ops": 202,
    "descartadas": 951,
-   "neta": 366.26,
-   "dias": 10.32,
-   "semana": 248.34
+   "neta": 380.42,
+   "dias": 10.15,
+   "semana": 262.25
   },
   {
    "capital": 2000,
-   "ops": 236,
+   "ops": 237,
    "descartadas": 951,
-   "neta": 654.91,
-   "dias": 10.32,
-   "semana": 444.06
+   "neta": 669.07,
+   "dias": 10.15,
+   "semana": 461.24
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 109.2,
-   "episodios": 2694,
-   "sospechosas": 79,
-   "realistaNeta": 519.04,
+   "horas": 110,
+   "episodios": 2747,
+   "sospechosas": 82,
+   "realistaNeta": 535.67,
    "capital": {
-    "500": 71.73,
-    "1000": 101.98,
-    "2000": 147.36
+    "500": 73.27,
+    "1000": 118.58,
+    "2000": 163.96
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 202,
+  "n": 205,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9684,
-  "n": 2934,
-  "gan": 9905.95,
-  "nNeta": 1246,
-  "neta": 2397.57
+  "conDato": 9679,
+  "n": 2940,
+  "gan": 9958.35,
+  "nNeta": 1247,
+  "neta": 2411.64
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2289
+   "n": 2288
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4013
+   "n": 4002
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2383
+   "n": 2390
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 751
+   "n": 754
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796137200000,
-   "n": 2
-  },
   {
    "h": 1796140800000,
    "n": 1
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796410800000,
-   "n": 84
+   "n": 101
+  },
+  {
+   "h": 1796414400000,
+   "n": 36
   }
  ],
  "recientes": [
   {
-   "inicio": 1796412180310,
-   "titulo": "Marumo Gallants FC vs. Chippa United FC",
-   "dur": 1080.191,
-   "gan": 4.04,
-   "neta": 3.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413251108,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 1.747,
-   "gan": 0.52,
-   "neta": 0.14,
+   "inicio": 1796416160041,
+   "titulo": "Bologna FC 1909 vs. AS Roma - Halftime Result",
+   "dur": 0.045,
+   "gan": 1.8,
+   "neta": 1.59,
    "lado": "no"
   },
   {
-   "inicio": 1796413250776,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 0.206,
-   "gan": 0.52,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796413250314,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 0.011,
-   "gan": 0.64,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796413249245,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 0.238,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413207600,
-   "titulo": "Manta FC vs. Mushuc Runa SC",
-   "dur": 1.775,
-   "gan": 1,
+   "inicio": 1796416058666,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 0.079,
+   "gan": 0.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796413194728,
-   "titulo": "FC Bayern München vs. SC Paderborn 07",
-   "dur": 1.964,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413175841,
-   "titulo": "FCV Farul Constanţa vs. FCSB",
-   "dur": 0.245,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413084641,
-   "titulo": "Molde FK vs. Viking FK",
-   "dur": 1.776,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413085834,
-   "titulo": "Bologna FC 1909 vs. AS Roma",
-   "dur": 0.209,
-   "gan": 27.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413075876,
-   "titulo": "Leixoes SC vs. CD Feirense",
-   "dur": 0.11,
-   "gan": 0.5,
-   "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413075275,
-   "titulo": "Leixoes SC vs. CD Feirense",
-   "dur": 0.59,
-   "gan": 0.54,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796413075212,
-   "titulo": "Leixoes SC vs. CD Feirense",
-   "dur": 0.016,
-   "gan": 0.58,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796412992465,
-   "titulo": "Molde FK vs. Viking FK",
-   "dur": 2.953,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796412871939,
+   "inicio": 1796416033172,
    "titulo": "Telstar 1963 vs. FC Groningen",
-   "dur": 0.018,
-   "gan": 0.5,
+   "dur": 0.29,
+   "gan": 1.03,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1796415958058,
+   "titulo": "FC Annecy vs. Stade Lavallois Mayenne FC",
+   "dur": 0.617,
+   "gan": 2.67,
+   "neta": 2.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415957910,
+   "titulo": "FC Annecy vs. Stade Lavallois Mayenne FC",
+   "dur": 0.021,
+   "gan": 1.36,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415862517,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 1.226,
+   "gan": 7.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796415381428,
+   "titulo": "Montpellier HSC vs. FC Nantes",
+   "dur": 1.611,
+   "gan": 15.3,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796415365450,
+   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
+   "dur": 1.218,
+   "gan": 2.44,
+   "neta": 0.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796415271640,
+   "titulo": "Montpellier HSC vs. FC Nantes",
+   "dur": 0.406,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796415262454,
+   "titulo": "Montpellier HSC vs. FC Nantes",
+   "dur": 0.458,
+   "gan": 0.98,
+   "neta": 0.77,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415262420,
+   "titulo": "Montpellier HSC vs. FC Nantes",
+   "dur": 0.016,
+   "gan": 0.72,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415158476,
+   "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
+   "dur": 6.125,
+   "gan": 9.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415093292,
+   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
+   "dur": 0.992,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415093228,
+   "titulo": "Toulouse FC vs. Paris Saint-Germain FC",
+   "dur": 0.059,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796415085089,
+   "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
+   "dur": 0.018,
+   "gan": 0.91,
+   "neta": 0.13,
+   "lado": "si"
   }
  ]
 }
