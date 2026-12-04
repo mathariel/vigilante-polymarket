@@ -1,21 +1,21 @@
 {
- "actualizado": 1796346622713,
+ "actualizado": 1796349896241,
  "inicio": 1795498821510,
  "ejecucion": {
-  "inicio": 1796343622320,
-  "fin": 1796346622713,
-  "mensajes": 9026285,
+  "inicio": 1796346895860,
+  "fin": 1796349896241,
+  "mensajes": 8900748,
   "reconexiones": 0,
-  "eventos": 508,
+  "eventos": 510,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 5,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.04
  },
- "total": 10766,
- "falsos": 5725,
+ "total": 10770,
+ "falsos": 5736,
  "largos": {
-  "episodios": 15570,
+  "episodios": 15557,
   "eventos": 131,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4826,
-   "gan": 16873.06,
-   "nNeta": 1978,
-   "neta": 5185.58
+   "n": 4827,
+   "gan": 16873.84,
+   "nNeta": 1980,
+   "neta": 5187.84
   },
   {
    "s": 2,
    "n": 2321,
-   "gan": 8862.04,
-   "nNeta": 915,
-   "neta": 2494.54
+   "gan": 8859.78,
+   "nNeta": 916,
+   "neta": 2494.58
   },
   {
    "s": 5,
-   "n": 1170,
-   "gan": 4305.11,
+   "n": 1169,
+   "gan": 4302.13,
    "nNeta": 330,
    "neta": 501.26
   },
   {
    "s": 30,
-   "n": 433,
-   "gan": 2102.98,
+   "n": 432,
+   "gan": 2100,
    "nNeta": 86,
    "neta": 83.38
   }
  ],
- "rentables": 3908,
+ "rentables": 3911,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
-   "descartadas": 898,
+   "descartadas": 899,
    "neta": 247.84,
-   "dias": 9.81,
-   "semana": 176.82
+   "dias": 9.85,
+   "semana": 176.14
   },
   {
    "capital": 1000,
    "ops": 199,
-   "descartadas": 898,
+   "descartadas": 899,
    "neta": 365.54,
-   "dias": 9.81,
-   "semana": 260.78
+   "dias": 9.85,
+   "semana": 259.78
   },
   {
    "capital": 2000,
    "ops": 234,
-   "descartadas": 898,
+   "descartadas": 899,
    "neta": 654.19,
-   "dias": 9.81,
-   "semana": 466.71
+   "dias": 9.85,
+   "semana": 464.91
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 90.8,
-   "episodios": 2242,
+   "horas": 91.7,
+   "episodios": 2247,
    "sospechosas": 73,
-   "realistaNeta": 440.99,
+   "realistaNeta": 441.03,
    "capital": {
     "500": 65.17,
     "1000": 95.42,
@@ -264,11 +264,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10570,
+  "conDato": 10574,
   "n": 2973,
-  "gan": 9784.06,
-  "nNeta": 1191,
-  "neta": 2327.95
+  "gan": 9781.85,
+  "nNeta": 1192,
+  "neta": 2327.99
  },
  "duraciones": [
   {
@@ -279,12 +279,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4228
+   "n": 4232
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2337
+   "n": 2338
   },
   {
    "et": "5–30 s",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 216
+   "n": 215
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796072400000,
-   "n": 68
-  },
   {
    "h": 1796076000000,
    "n": 14
@@ -662,9 +658,53 @@
   {
    "h": 1796338800000,
    "n": 8
+  },
+  {
+   "h": 1796346000000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796349508259,
+   "titulo": "Club Aurora vs. Club Independiente Petrolero",
+   "dur": 0.826,
+   "gan": 1.65,
+   "neta": 1.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796349468513,
+   "titulo": "Club Aurora vs. Club Independiente Petrolero",
+   "dur": 3.564,
+   "gan": 0.77,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796349084587,
+   "titulo": "Club Aurora vs. Club Independiente Petrolero",
+   "dur": 0.128,
+   "gan": 1.23,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796349065983,
+   "titulo": "Club Aurora vs. Club Independiente Petrolero",
+   "dur": 0.121,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796348895066,
+   "titulo": "Club Aurora vs. Club Independiente Petrolero",
+   "dur": 0.461,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796341444144,
    "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
@@ -744,46 +784,6 @@
    "gan": 4.94,
    "neta": 4.01,
    "lado": "si"
-  },
-  {
-   "inicio": 1796334676452,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.028,
-   "gan": 1.28,
-   "neta": 1.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796334674899,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 1.485,
-   "gan": 2.1,
-   "neta": 1.76,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796334021827,
-   "titulo": "Tottenham Hotspur FC vs. Fulham FC",
-   "dur": 0.423,
-   "gan": 0.57,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796333641255,
-   "titulo": "Juventus FC vs. US Sassuolo Calcio",
-   "dur": 0.103,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796333636561,
-   "titulo": "Juventus FC vs. US Sassuolo Calcio",
-   "dur": 2.828,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
