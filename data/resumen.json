@@ -1,21 +1,21 @@
 {
- "actualizado": 1796395143438,
+ "actualizado": 1796398162576,
  "inicio": 1795507795880,
  "ejecucion": {
-  "inicio": 1796392143047,
-  "fin": 1796395143438,
-  "mensajes": 11417010,
-  "reconexiones": 2,
-  "eventos": 595,
+  "inicio": 1796395162269,
+  "fin": 1796398162576,
+  "mensajes": 10885530,
+  "reconexiones": 0,
+  "eventos": 608,
   "errores": [],
-  "nuevos": 38,
-  "nuevosRentables": 9,
-  "nuevosNeta": 3.24
+  "nuevos": 11,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.35
  },
- "total": 10268,
- "falsos": 5872,
+ "total": 10244,
+ "falsos": 5883,
  "largos": {
-  "episodios": 15923,
+  "episodios": 15940,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1007,
   "eventos": 52
  },
- "mediana": 0.416,
+ "mediana": 0.42,
  "captura": [
   {
    "s": 0.5,
-   "n": 4831,
-   "gan": 16984.09,
-   "nNeta": 2020,
-   "neta": 5225.97
+   "n": 4836,
+   "gan": 16994.3,
+   "nNeta": 2023,
+   "neta": 5229.5
   },
   {
    "s": 2,
-   "n": 2345,
-   "gan": 8943.99,
+   "n": 2349,
+   "gan": 8951.03,
    "nNeta": 946,
    "neta": 2527.18
   },
   {
    "s": 5,
-   "n": 1189,
-   "gan": 4374.84,
+   "n": 1191,
+   "gan": 4380.1,
    "nNeta": 355,
    "neta": 531.85
   },
   {
    "s": 30,
    "n": 437,
-   "gan": 2137.57,
+   "gan": 2137.73,
    "nNeta": 93,
    "neta": 88.73
   }
  ],
- "rentables": 3983,
+ "rentables": 3987,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
+   "ops": 181,
    "descartadas": 938,
-   "neta": 248.62,
-   "dias": 10.27,
-   "semana": 169.48
+   "neta": 249.97,
+   "dias": 10.3,
+   "semana": 169.82
   },
   {
    "capital": 1000,
-   "ops": 201,
+   "ops": 202,
    "descartadas": 938,
-   "neta": 366.32,
-   "dias": 10.27,
-   "semana": 249.71
+   "neta": 367.67,
+   "dias": 10.3,
+   "semana": 249.78
   },
   {
    "capital": 2000,
-   "ops": 236,
+   "ops": 237,
    "descartadas": 938,
-   "neta": 654.97,
-   "dias": 10.27,
-   "semana": 446.47
+   "neta": 656.32,
+   "dias": 10.3,
+   "semana": 445.87
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 104.2,
-   "episodios": 2423,
-   "sospechosas": 76,
-   "realistaNeta": 480.02,
+   "horas": 105,
+   "episodios": 2434,
+   "sospechosas": 77,
+   "realistaNeta": 481.37,
    "capital": {
-    "500": 65.95,
-    "1000": 96.2,
-    "2000": 141.58
+    "500": 67.3,
+    "1000": 97.55,
+    "2000": 142.93
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 199,
+  "n": 200,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10069,
-  "n": 2953,
-  "gan": 9842.7,
-  "nNeta": 1233,
-  "neta": 2366.7
+  "conDato": 10044,
+  "n": 2955,
+  "gan": 9849.16,
+  "nNeta": 1234,
+  "neta": 2368.05
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2615
+   "n": 2590
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4089
+   "n": 4083
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2353
+   "n": 2358
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 752
+   "n": 754
   },
   {
    "et": "30 s–5 min",
@@ -305,10 +305,10 @@
  "porEvento": [
   {
    "titulo": "Elon Musk Net Worth on November 30?",
-   "n": 561,
-   "gan": 371.41,
+   "n": 527,
+   "gan": 348.59,
    "neta": 1.83,
-   "mediana": 0.088
+   "mediana": 0.089
   },
   {
    "titulo": "3rd largest private company end of November?",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796119200000,
-   "n": 22
-  },
   {
    "h": 1796122800000,
    "n": 8
@@ -661,10 +657,102 @@
   },
   {
    "h": 1796392800000,
-   "n": 36
+   "n": 41
+  },
+  {
+   "h": 1796396400000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796398143027,
+   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
+   "dur": 19.245,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796398144040,
+   "titulo": "Lowest temperature in Hong Kong on December 5?",
+   "dur": 1.109,
+   "gan": 0.57,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796396648930,
+   "titulo": "Al Shahaniya vs. Al Gharafa SC",
+   "dur": 1.024,
+   "gan": 0.9,
+   "neta": 0.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796396491200,
+   "titulo": "FK Pardubice vs. SK Slavia Praha",
+   "dur": 1.082,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796396460805,
+   "titulo": "Highest temperature in Qingdao on December 4?",
+   "dur": 0.036,
+   "gan": 0.64,
+   "neta": 0.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796396459720,
+   "titulo": "Highest temperature in Qingdao on December 4?",
+   "dur": 0.878,
+   "gan": 4.53,
+   "neta": 4.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796395544965,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 0.104,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796395420011,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 120.855,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796395404991,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 3.68,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796395394997,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 3.786,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796395346279,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 27.663,
+   "gan": 4.5,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796395111378,
    "titulo": "Sindarov vs. Gukesh: Game 9",
@@ -695,94 +783,6 @@
    "dur": 1.291,
    "gan": 2.3,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394441452,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.309,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394441335,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.037,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394441192,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.035,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394441059,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.05,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394440735,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.244,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394439902,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 0.063,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394315436,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 32.146,
-   "gan": 0.67,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394115817,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 5.959,
-   "gan": 0.63,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394115654,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.06,
-   "gan": 0.63,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394107279,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 7.747,
-   "gan": 0.63,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394107125,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.052,
-   "gan": 0.63,
-   "neta": 0.44,
    "lado": "si"
   }
  ]
