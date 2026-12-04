@@ -1,21 +1,21 @@
 {
- "actualizado": 1796392124822,
+ "actualizado": 1796395143438,
  "inicio": 1795507795880,
  "ejecucion": {
-  "inicio": 1796389124423,
-  "fin": 1796392124822,
-  "mensajes": 11816342,
-  "reconexiones": 0,
-  "eventos": 587,
+  "inicio": 1796392143047,
+  "fin": 1796395143438,
+  "mensajes": 11417010,
+  "reconexiones": 2,
+  "eventos": 595,
   "errores": [],
-  "nuevos": 72,
-  "nuevosRentables": 15,
-  "nuevosNeta": 24.81
+  "nuevos": 38,
+  "nuevosRentables": 9,
+  "nuevosNeta": 3.24
  },
- "total": 10325,
- "falsos": 5851,
+ "total": 10268,
+ "falsos": 5872,
  "largos": {
-  "episodios": 15885,
+  "episodios": 15923,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1007,
   "eventos": 52
  },
- "mediana": 0.408,
+ "mediana": 0.416,
  "captura": [
   {
    "s": 0.5,
-   "n": 4822,
-   "gan": 16964.07,
-   "nNeta": 2011,
-   "neta": 5222.73
+   "n": 4831,
+   "gan": 16984.09,
+   "nNeta": 2020,
+   "neta": 5225.97
   },
   {
    "s": 2,
-   "n": 2334,
-   "gan": 8933.5,
-   "nNeta": 937,
-   "neta": 2523.94
+   "n": 2345,
+   "gan": 8943.99,
+   "nNeta": 946,
+   "neta": 2527.18
   },
   {
    "s": 5,
-   "n": 1182,
-   "gan": 4371.03,
-   "nNeta": 347,
-   "neta": 528.63
+   "n": 1189,
+   "gan": 4374.84,
+   "nNeta": 355,
+   "neta": 531.85
   },
   {
    "s": 30,
-   "n": 435,
-   "gan": 2136.29,
-   "nNeta": 91,
-   "neta": 87.72
+   "n": 437,
+   "gan": 2137.57,
+   "nNeta": 93,
+   "neta": 88.73
   }
  ],
- "rentables": 3970,
+ "rentables": 3983,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 929,
+   "descartadas": 938,
    "neta": 248.62,
-   "dias": 10.23,
-   "semana": 170.06
+   "dias": 10.27,
+   "semana": 169.48
   },
   {
    "capital": 1000,
    "ops": 201,
-   "descartadas": 929,
+   "descartadas": 938,
    "neta": 366.32,
-   "dias": 10.23,
-   "semana": 250.56
+   "dias": 10.27,
+   "semana": 249.71
   },
   {
    "capital": 2000,
    "ops": 236,
-   "descartadas": 929,
+   "descartadas": 938,
    "neta": 654.97,
-   "dias": 10.23,
-   "semana": 447.99
+   "dias": 10.27,
+   "semana": 446.47
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 103.3,
-   "episodios": 2385,
-   "sospechosas": 75,
-   "realistaNeta": 476.78,
+   "horas": 104.2,
+   "episodios": 2423,
+   "sospechosas": 76,
+   "realistaNeta": 480.02,
    "capital": {
     "500": 65.95,
     "1000": 96.2,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 198,
+  "n": 199,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10127,
-  "n": 2951,
-  "gan": 9834.65,
-  "nNeta": 1224,
-  "neta": 2363.46
+  "conDato": 10069,
+  "n": 2953,
+  "gan": 9842.7,
+  "nNeta": 1233,
+  "neta": 2366.7
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2665
+   "n": 2615
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4112
+   "n": 4089
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2344
+   "n": 2353
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 747
+   "n": 752
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 224
+   "n": 226
   },
   {
    "et": "> 5 min",
@@ -305,10 +305,10 @@
  "porEvento": [
   {
    "titulo": "Elon Musk Net Worth on November 30?",
-   "n": 656,
-   "gan": 441.33,
+   "n": 561,
+   "gan": 371.41,
    "neta": 1.83,
-   "mediana": 0.089
+   "mediana": 0.088
   },
   {
    "titulo": "3rd largest private company end of November?",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796115600000,
-   "n": 13
-  },
   {
    "h": 1796119200000,
    "n": 22
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796389200000,
-   "n": 71
+   "n": 73
+  },
+  {
+   "h": 1796392800000,
+   "n": 36
   }
  ],
  "recientes": [
   {
-   "inicio": 1796392097486,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 2.216,
-   "gan": 1.31,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392097426,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 0.055,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392077856,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 0.098,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392077245,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 0.054,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392076968,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 0.119,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392062043,
-   "titulo": "Dewa United vs. Madura United",
-   "dur": 0.73,
-   "gan": 0.52,
+   "inicio": 1796395111378,
+   "titulo": "Sindarov vs. Gukesh: Game 9",
+   "dur": 1.033,
+   "gan": 1.62,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796392056196,
-   "titulo": "NEOM SC vs. Al Kholood Saudi Club",
-   "dur": 3.863,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796392058862,
-   "titulo": "Dewa United vs. Madura United",
-   "dur": 1.403,
-   "gan": 0.57,
+   "inicio": 1796394477779,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 1.657,
+   "gan": 5.3,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796392041835,
-   "titulo": "Dewa United vs. Madura United",
-   "dur": 0.126,
+   "inicio": 1796394471189,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 5.306,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394450655,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 1.291,
+   "gan": 2.3,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394441452,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.309,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394441335,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.037,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394441192,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.035,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394441059,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.05,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394440735,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.244,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394439902,
+   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.063,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394315436,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 32.146,
+   "gan": 0.67,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796394115817,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 5.959,
    "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796392001463,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 2.068,
-   "gan": 0.69,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796391877865,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 1.845,
-   "gan": 0.5,
    "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1796391872318,
+   "inicio": 1796394115654,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 5.47,
-   "gan": 0.5,
+   "dur": 0.06,
+   "gan": 0.63,
    "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1796391871988,
+   "inicio": 1796394107279,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.261,
-   "gan": 0.5,
+   "dur": 7.747,
+   "gan": 0.63,
    "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1796391868957,
+   "inicio": 1796394107125,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 2.896,
-   "gan": 0.54,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796391515306,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.433,
-   "gan": 0.77,
-   "neta": 0.57,
+   "dur": 0.052,
+   "gan": 0.63,
+   "neta": 0.44,
    "lado": "si"
   }
  ]
