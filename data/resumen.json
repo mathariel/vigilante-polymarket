@@ -1,84 +1,84 @@
 {
- "actualizado": 1796410244389,
- "inicio": 1795507795880,
+ "actualizado": 1796413260831,
+ "inicio": 1795510867900,
  "ejecucion": {
-  "inicio": 1796407244101,
-  "fin": 1796410244389,
-  "mensajes": 11611081,
+  "inicio": 1796410260498,
+  "fin": 1796413260831,
+  "mensajes": 13647106,
   "reconexiones": 0,
-  "eventos": 606,
+  "eventos": 596,
   "errores": [],
-  "nuevos": 47,
-  "nuevosRentables": 3,
-  "nuevosNeta": 27.62
+  "nuevos": 85,
+  "nuevosRentables": 6,
+  "nuevosNeta": 5.15
  },
- "total": 9969,
- "falsos": 5920,
+ "total": 9886,
+ "falsos": 5909,
  "largos": {
-  "episodios": 16186,
-  "eventos": 133,
+  "episodios": 16282,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
   "episodios": 1007,
   "eventos": 52
  },
- "mediana": 0.468,
+ "mediana": 0.47,
  "captura": [
   {
    "s": 0.5,
-   "n": 4874,
-   "gan": 17177.41,
-   "nNeta": 2056,
-   "neta": 5297.25
+   "n": 4843,
+   "gan": 17163.36,
+   "nNeta": 2055,
+   "neta": 5310.78
   },
   {
    "s": 2,
-   "n": 2372,
-   "gan": 9056.81,
-   "nNeta": 957,
-   "neta": 2556.28
+   "n": 2345,
+   "gan": 9018.76,
+   "nNeta": 952,
+   "neta": 2554.14
   },
   {
    "s": 5,
-   "n": 1198,
-   "gan": 4448.86,
-   "nNeta": 360,
-   "neta": 557.86
+   "n": 1178,
+   "gan": 4419.94,
+   "nNeta": 356,
+   "neta": 555.89
   },
   {
    "s": 30,
-   "n": 437,
-   "gan": 2138.58,
+   "n": 427,
+   "gan": 2129.08,
    "nNeta": 94,
-   "neta": 89.15
+   "neta": 92.33
   }
  ],
- "rentables": 4058,
+ "rentables": 4062,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 182,
-   "descartadas": 952,
-   "neta": 250.36,
-   "dias": 10.41,
-   "semana": 168.36
+   "ops": 181,
+   "descartadas": 951,
+   "neta": 250.87,
+   "dias": 10.32,
+   "semana": 170.1
   },
   {
    "capital": 1000,
-   "ops": 203,
-   "descartadas": 952,
-   "neta": 368.06,
-   "dias": 10.41,
-   "semana": 247.51
+   "ops": 201,
+   "descartadas": 951,
+   "neta": 366.26,
+   "dias": 10.32,
+   "semana": 248.34
   },
   {
    "capital": 2000,
-   "ops": 238,
-   "descartadas": 952,
-   "neta": 656.71,
-   "dias": 10.41,
-   "semana": 441.61
+   "ops": 236,
+   "descartadas": 951,
+   "neta": 654.91,
+   "dias": 10.32,
+   "semana": 444.06
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 108.3,
-   "episodios": 2609,
-   "sospechosas": 77,
-   "realistaNeta": 513.89,
+   "horas": 109.2,
+   "episodios": 2694,
+   "sospechosas": 79,
+   "realistaNeta": 519.04,
    "capital": {
-    "500": 67.69,
-    "1000": 97.94,
-    "2000": 143.32
+    "500": 71.73,
+    "1000": 101.98,
+    "2000": 147.36
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 200,
+  "n": 202,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9769,
-  "n": 2962,
-  "gan": 9949.84,
-  "nNeta": 1249,
-  "neta": 2400.57
+  "conDato": 9684,
+  "n": 2934,
+  "gan": 9905.95,
+  "nNeta": 1246,
+  "neta": 2397.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2334
+   "n": 2289
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4022
+   "n": 4013
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2392
+   "n": 2383
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 761
+   "n": 751
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 227
+   "n": 220
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 210
+   "n": 207
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796133600000,
-   "n": 3
-  },
   {
    "h": 1796137200000,
    "n": 2
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796407200000,
-   "n": 47
+   "n": 48
+  },
+  {
+   "h": 1796410800000,
+   "n": 84
   }
  ],
  "recientes": [
   {
-   "inicio": 1796410087569,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 1.386,
-   "gan": 0.73,
-   "neta": 0.11,
+   "inicio": 1796412180310,
+   "titulo": "Marumo Gallants FC vs. Chippa United FC",
+   "dur": 1080.191,
+   "gan": 4.04,
+   "neta": 3.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413251108,
+   "titulo": "FC Bayern München vs. SC Paderborn 07",
+   "dur": 1.747,
+   "gan": 0.52,
+   "neta": 0.14,
    "lado": "no"
   },
   {
-   "inicio": 1796410063489,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.012,
-   "gan": 0.66,
+   "inicio": 1796413250776,
+   "titulo": "FC Bayern München vs. SC Paderborn 07",
+   "dur": 0.206,
+   "gan": 0.52,
+   "neta": 0.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796413250314,
+   "titulo": "FC Bayern München vs. SC Paderborn 07",
+   "dur": 0.011,
+   "gan": 0.64,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796413249245,
+   "titulo": "FC Bayern München vs. SC Paderborn 07",
+   "dur": 0.238,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413207600,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 1.775,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796413194728,
+   "titulo": "FC Bayern München vs. SC Paderborn 07",
+   "dur": 1.964,
+   "gan": 0.94,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413175841,
+   "titulo": "FCV Farul Constanţa vs. FCSB",
+   "dur": 0.245,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413084641,
+   "titulo": "Molde FK vs. Viking FK",
+   "dur": 1.776,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413085834,
+   "titulo": "Bologna FC 1909 vs. AS Roma",
+   "dur": 0.209,
+   "gan": 27.11,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413075876,
+   "titulo": "Leixoes SC vs. CD Feirense",
+   "dur": 0.11,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796413075275,
+   "titulo": "Leixoes SC vs. CD Feirense",
+   "dur": 0.59,
+   "gan": 0.54,
    "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1796410061243,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.927,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796410028924,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.346,
-   "gan": 2.35,
+   "inicio": 1796413075212,
+   "titulo": "Leixoes SC vs. CD Feirense",
+   "dur": 0.016,
+   "gan": 0.58,
    "neta": 0.03,
    "lado": "si"
   },
   {
-   "inicio": 1796410028769,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.026,
-   "gan": 0.53,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796410028279,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.445,
-   "gan": 0.7,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796410028066,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.076,
-   "gan": 0.53,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796410027977,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.034,
-   "gan": 0.53,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796410027429,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.276,
-   "gan": 3.33,
+   "inicio": 1796412992465,
+   "titulo": "Molde FK vs. Viking FK",
+   "dur": 2.953,
+   "gan": 0.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796409995317,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 1.121,
-   "gan": 1.28,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796409994831,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.023,
-   "gan": 0.52,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796409994201,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.023,
-   "gan": 0.55,
+   "inicio": 1796412871939,
+   "titulo": "Telstar 1963 vs. FC Groningen",
+   "dur": 0.018,
+   "gan": 0.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796409986814,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.787,
-   "gan": 3.53,
-   "neta": 2.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796409986434,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.097,
-   "gan": 1.36,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796409986205,
-   "titulo": "Wieczysta Krakow vs. Korona Kielce",
-   "dur": 0.154,
-   "gan": 1.36,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
