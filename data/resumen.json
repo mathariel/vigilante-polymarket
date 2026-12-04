@@ -1,21 +1,21 @@
 {
- "actualizado": 1796422316993,
- "inicio": 1795541154988,
+ "actualizado": 1796425334508,
+ "inicio": 1795550186597,
  "ejecucion": {
-  "inicio": 1796419316564,
-  "fin": 1796422316993,
-  "mensajes": 11497304,
+  "inicio": 1796422334126,
+  "fin": 1796425334508,
+  "mensajes": 9692580,
   "reconexiones": 0,
-  "eventos": 598,
+  "eventos": 582,
   "errores": [],
-  "nuevos": 178,
-  "nuevosRentables": 14,
-  "nuevosNeta": 10.52
+  "nuevos": 7,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.25
  },
  "total": 10058,
- "falsos": 5916,
+ "falsos": 5918,
  "largos": {
-  "episodios": 16115,
+  "episodios": 16116,
   "eventos": 129,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4905,
-   "gan": 17234.25,
-   "nNeta": 2089,
-   "neta": 5358.47
+   "n": 4907,
+   "gan": 17231.74,
+   "nNeta": 2093,
+   "neta": 5360.31
   },
   {
    "s": 2,
-   "n": 2354,
-   "gan": 9000.49,
-   "nNeta": 963,
-   "neta": 2567.01
+   "n": 2355,
+   "gan": 9001.45,
+   "nNeta": 964,
+   "neta": 2567.5
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 92.33
   }
  ],
- "rentables": 4128,
+ "rentables": 4133,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 963,
+   "descartadas": 964,
    "neta": 245.95,
-   "dias": 10.09,
-   "semana": 170.56
+   "dias": 10.13,
+   "semana": 169.97
   },
   {
    "capital": 1000,
-   "ops": 202,
-   "descartadas": 963,
-   "neta": 378.44,
-   "dias": 10.09,
-   "semana": 262.45
+   "ops": 203,
+   "descartadas": 964,
+   "neta": 378.93,
+   "dias": 10.13,
+   "semana": 261.88
   },
   {
    "capital": 2000,
-   "ops": 237,
-   "descartadas": 963,
-   "neta": 665.51,
-   "dias": 10.09,
-   "semana": 461.52
+   "ops": 238,
+   "descartadas": 964,
+   "neta": 666.39,
+   "dias": 10.13,
+   "semana": 460.54
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 111.7,
-   "episodios": 3013,
+   "horas": 112.5,
+   "episodios": 3020,
    "sospechosas": 84,
-   "realistaNeta": 547.25,
+   "realistaNeta": 548.5,
    "capital": {
     "500": 76.71,
-    "1000": 126.59,
-    "2000": 171.97
+    "1000": 127.07,
+    "2000": 172.85
    },
    "cumple": true
   }
@@ -265,26 +265,26 @@
  "realista": {
   "reaccion": 0.5,
   "conDato": 9854,
-  "n": 2951,
-  "gan": 9915.89,
-  "nNeta": 1259,
-  "neta": 2410.33
+  "n": 2953,
+  "gan": 9917.53,
+  "nNeta": 1261,
+  "neta": 2410.97
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2356
+   "n": 2357
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4088
+   "n": 4086
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2418
+   "n": 2419
   },
   {
    "et": "5–30 s",
@@ -661,10 +661,66 @@
   },
   {
    "h": 1796421600000,
-   "n": 102
+   "n": 109
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796424145780,
+   "titulo": "Highest temperature in Madrid on December 5?",
+   "dur": 0.075,
+   "gan": 0.79,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422606437,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 1.681,
+   "gan": 0.51,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422597352,
+   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
+   "dur": 0.813,
+   "gan": 1.81,
+   "neta": 0.7,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422593581,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 0.402,
+   "gan": 4.58,
+   "neta": 0.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422545982,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 3.225,
+   "gan": 0.53,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422542680,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 3.266,
+   "gan": 1.1,
+   "neta": 0.78,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796422503850,
+   "titulo": "Sporting CP vs. CS Marítimo",
+   "dur": 0.954,
+   "gan": 0.69,
+   "neta": 0.19,
+   "lado": "si"
+  },
   {
    "inicio": 1796422210915,
    "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
@@ -727,62 +783,6 @@
    "dur": 0.013,
    "gan": 0.54,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422184417,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.054,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422184233,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.039,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422183079,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.064,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422168862,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.024,
-   "gan": 0.5,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422138760,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.688,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422138606,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.042,
-   "gan": 0.88,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422138363,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.107,
-   "gan": 0.99,
-   "neta": 0.07,
    "lado": "si"
   }
  ]
