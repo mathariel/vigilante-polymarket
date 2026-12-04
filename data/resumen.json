@@ -1,21 +1,21 @@
 {
- "actualizado": 1796352913515,
- "inicio": 1795498821510,
+ "actualizado": 1796355928768,
+ "inicio": 1795501857753,
  "ejecucion": {
-  "inicio": 1796349913123,
-  "fin": 1796352913515,
-  "mensajes": 8376293,
+  "inicio": 1796352928383,
+  "fin": 1796355928768,
+  "mensajes": 8767542,
   "reconexiones": 0,
-  "eventos": 514,
+  "eventos": 502,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.58
+  "nuevos": 19,
+  "nuevosRentables": 5,
+  "nuevosNeta": 4.15
  },
- "total": 10769,
- "falsos": 5750,
+ "total": 10787,
+ "falsos": 5753,
  "largos": {
-  "episodios": 15548,
+  "episodios": 15530,
   "eventos": 131,
   "dias": 7
  },
@@ -27,39 +27,39 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4826,
-   "gan": 16871.62,
-   "nNeta": 1981,
-   "neta": 5188.42
+   "n": 4836,
+   "gan": 16878.36,
+   "nNeta": 1986,
+   "neta": 5193.09
   },
   {
    "s": 2,
-   "n": 2320,
-   "gan": 8857.56,
-   "nNeta": 917,
-   "neta": 2495.16
+   "n": 2327,
+   "gan": 8861.56,
+   "nNeta": 922,
+   "neta": 2499.83
   },
   {
    "s": 5,
-   "n": 1168,
-   "gan": 4299.91,
-   "nNeta": 331,
-   "neta": 501.84
+   "n": 1175,
+   "gan": 4303.91,
+   "nNeta": 336,
+   "neta": 506.51
   },
   {
    "s": 30,
-   "n": 430,
-   "gan": 2096.98,
-   "nNeta": 86,
-   "neta": 83.38
+   "n": 433,
+   "gan": 2097.4,
+   "nNeta": 90,
+   "neta": 87.12
   }
  ],
- "rentables": 3912,
+ "rentables": 3917,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
-   "descartadas": 900,
+   "descartadas": 905,
    "neta": 247.84,
    "dias": 9.85,
    "semana": 176.13
@@ -67,7 +67,7 @@
   {
    "capital": 1000,
    "ops": 199,
-   "descartadas": 900,
+   "descartadas": 905,
    "neta": 365.54,
    "dias": 9.85,
    "semana": 259.78
@@ -75,7 +75,7 @@
   {
    "capital": 2000,
    "ops": 234,
-   "descartadas": 900,
+   "descartadas": 905,
    "neta": 654.19,
    "dias": 9.85,
    "semana": 464.91
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 4,
-   "horas": 92.5,
-   "episodios": 2248,
+   "horas": 93.3,
+   "episodios": 2268,
    "sospechosas": 73,
-   "realistaNeta": 441.61,
+   "realistaNeta": 446.34,
    "capital": {
     "500": 65.17,
     "1000": 95.42,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10573,
-  "n": 2972,
-  "gan": 9779.63,
-  "nNeta": 1193,
-  "neta": 2328.57
+  "conDato": 10591,
+  "n": 2980,
+  "gan": 9784.9,
+  "nNeta": 1198,
+  "neta": 2333.24
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3010
+   "n": 3015
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4232
+   "n": 4235
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2338
+   "n": 2341
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 738
+   "n": 742
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 217
+   "n": 221
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 213
+   "n": 212
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796079600000,
-   "n": 3
-  },
   {
    "h": 1796083200000,
    "n": 2
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796349600000,
-   "n": 1
+   "n": 2
+  },
+  {
+   "h": 1796353200000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1796352885170,
+   "inicio": 1796355575686,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 26.572,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796355554434,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 1.04,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796355263490,
    "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 27.957,
+   "dur": 178.052,
+   "gan": 0.57,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796354579476,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 225.846,
+   "gan": 1.12,
+   "neta": 0.93,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796354514832,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 47.809,
+   "gan": 1.12,
+   "neta": 0.93,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796354411508,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 50.052,
+   "gan": 1.12,
+   "neta": 0.93,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796354328846,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 23.064,
+   "gan": 1.12,
+   "neta": 0.93,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796352924057,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 1368.596,
    "gan": 0.8,
    "neta": 0.58,
    "lado": "si"
   },
   {
-   "inicio": 1796349508259,
-   "titulo": "Club Aurora vs. Club Independiente Petrolero",
-   "dur": 0.826,
-   "gan": 1.65,
-   "neta": 1.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796349468513,
-   "titulo": "Club Aurora vs. Club Independiente Petrolero",
-   "dur": 3.564,
-   "gan": 0.77,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796349084587,
-   "titulo": "Club Aurora vs. Club Independiente Petrolero",
-   "dur": 0.128,
-   "gan": 1.23,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796349065983,
-   "titulo": "Club Aurora vs. Club Independiente Petrolero",
-   "dur": 0.121,
-   "gan": 0.65,
+   "inicio": 1796353977566,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 0.011,
+   "gan": 0.68,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796348895066,
-   "titulo": "Club Aurora vs. Club Independiente Petrolero",
-   "dur": 0.461,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796341444144,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.408,
-   "gan": 0.53,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796339258428,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.45,
-   "gan": 0.51,
+   "inicio": 1796353977176,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 0.227,
+   "gan": 1.13,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796339258205,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.01,
-   "gan": 0.52,
+   "inicio": 1796353975082,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 0.082,
+   "gan": 1.03,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796339256536,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 1.351,
-   "gan": 0.52,
+   "inicio": 1796353974440,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 0.079,
+   "gan": 1.03,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796339165004,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.152,
-   "gan": 0.72,
+   "inicio": 1796353972586,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 1.016,
+   "gan": 1.27,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796339164408,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.005,
-   "gan": 0.65,
+   "inicio": 1796353970802,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 1.67,
+   "gan": 1.27,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796339163333,
-   "titulo": "Liverpool Montevideo vs. CA Penarol Montevideo",
-   "dur": 0.24,
-   "gan": 0.7,
+   "inicio": 1796353970598,
+   "titulo": "CF Monterrey vs. CD Guadalajara",
+   "dur": 0.1,
+   "gan": 1.27,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796339041812,
-   "titulo": "Highest temperature in Warsaw on December 4?",
-   "dur": 0.042,
-   "gan": 1.01,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796338162878,
-   "titulo": "Deportivo San Pedro vs. CSD Mixco",
-   "dur": 2.859,
-   "gan": 2.62,
-   "neta": 2.03,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
