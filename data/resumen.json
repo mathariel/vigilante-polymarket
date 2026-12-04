@@ -1,21 +1,21 @@
 {
- "actualizado": 1796398162576,
+ "actualizado": 1796401180709,
  "inicio": 1795507795880,
  "ejecucion": {
-  "inicio": 1796395162269,
-  "fin": 1796398162576,
-  "mensajes": 10885530,
-  "reconexiones": 0,
-  "eventos": 608,
+  "inicio": 1796398180340,
+  "fin": 1796401180709,
+  "mensajes": 10547906,
+  "reconexiones": 1,
+  "eventos": 604,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 1,
-  "nuevosNeta": 1.35
+  "nuevos": 13,
+  "nuevosRentables": 7,
+  "nuevosNeta": 2.23
  },
- "total": 10244,
- "falsos": 5883,
+ "total": 10165,
+ "falsos": 5891,
  "largos": {
-  "episodios": 15940,
+  "episodios": 16014,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1007,
   "eventos": 52
  },
- "mediana": 0.42,
+ "mediana": 0.429,
  "captura": [
   {
    "s": 0.5,
-   "n": 4836,
-   "gan": 16994.3,
-   "nNeta": 2023,
-   "neta": 5229.5
+   "n": 4842,
+   "gan": 17004.78,
+   "nNeta": 2031,
+   "neta": 5232.04
   },
   {
    "s": 2,
-   "n": 2349,
-   "gan": 8951.03,
-   "nNeta": 946,
-   "neta": 2527.18
+   "n": 2355,
+   "gan": 8958.26,
+   "nNeta": 953,
+   "neta": 2529.71
   },
   {
    "s": 5,
-   "n": 1191,
-   "gan": 4380.1,
-   "nNeta": 355,
-   "neta": 531.85
+   "n": 1194,
+   "gan": 4383.69,
+   "nNeta": 358,
+   "neta": 533.32
   },
   {
    "s": 30,
-   "n": 437,
-   "gan": 2137.73,
-   "nNeta": 93,
-   "neta": 88.73
+   "n": 439,
+   "gan": 2140.27,
+   "nNeta": 94,
+   "neta": 89.15
   }
  ],
- "rentables": 3987,
+ "rentables": 3996,
  "porCapital": [
   {
    "capital": 500,
    "ops": 181,
-   "descartadas": 938,
+   "descartadas": 945,
    "neta": 249.97,
-   "dias": 10.3,
-   "semana": 169.82
+   "dias": 10.34,
+   "semana": 169.25
   },
   {
    "capital": 1000,
    "ops": 202,
-   "descartadas": 938,
+   "descartadas": 945,
    "neta": 367.67,
-   "dias": 10.3,
-   "semana": 249.78
+   "dias": 10.34,
+   "semana": 248.93
   },
   {
    "capital": 2000,
    "ops": 237,
-   "descartadas": 938,
+   "descartadas": 945,
    "neta": 656.32,
-   "dias": 10.3,
-   "semana": 445.87
+   "dias": 10.34,
+   "semana": 444.36
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 105,
-   "episodios": 2434,
+   "horas": 105.8,
+   "episodios": 2447,
    "sospechosas": 77,
-   "realistaNeta": 481.37,
+   "realistaNeta": 483.6,
    "capital": {
     "500": 67.3,
     "1000": 97.55,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10044,
-  "n": 2955,
-  "gan": 9849.16,
-  "nNeta": 1234,
-  "neta": 2368.05
+  "conDato": 9965,
+  "n": 2957,
+  "gan": 9853.45,
+  "nNeta": 1241,
+  "neta": 2370.28
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2590
+   "n": 2528
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4083
+   "n": 4060
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2358
+   "n": 2361
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 754
+   "n": 755
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 226
+   "n": 228
   },
   {
    "et": "> 5 min",
@@ -304,18 +304,18 @@
  ],
  "porEvento": [
   {
-   "titulo": "Elon Musk Net Worth on November 30?",
-   "n": 527,
-   "gan": 348.59,
-   "neta": 1.83,
-   "mediana": 0.089
-  },
-  {
    "titulo": "3rd largest private company end of November?",
    "n": 514,
    "gan": 334.18,
    "neta": 225.34,
    "mediana": 2.073
+  },
+  {
+   "titulo": "Elon Musk Net Worth on November 30?",
+   "n": 435,
+   "gan": 287.11,
+   "neta": 1.83,
+   "mediana": 0.088
   },
   {
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796122800000,
-   "n": 8
-  },
   {
    "h": 1796126400000,
    "n": 3
@@ -661,10 +657,118 @@
   },
   {
    "h": 1796396400000,
-   "n": 6
+   "n": 11
+  },
+  {
+   "h": 1796400000000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796400958310,
+   "titulo": "Fed Decision in December?",
+   "dur": 48.247,
+   "gan": 1.74,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796400537579,
+   "titulo": "Fed Decision in December?",
+   "dur": 19.707,
+   "gan": 0.5,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796400268794,
+   "titulo": "FK Pardubice vs. SK Slavia Praha",
+   "dur": 3.364,
+   "gan": 3.09,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796400138526,
+   "titulo": "FK Pardubice vs. SK Slavia Praha",
+   "dur": 1.297,
+   "gan": 2.83,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796400063697,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.03,
+   "gan": 0.63,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796400056426,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 2.442,
+   "gan": 1.11,
+   "neta": 0.32,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796400054294,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.877,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796400053636,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.621,
+   "gan": 1.19,
+   "neta": 0.34,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796399416074,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 2.203,
+   "gan": 0.57,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796399412792,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 3.203,
+   "gan": 0.61,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796398963945,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 15.957,
+   "gan": 0.9,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796398932718,
+   "titulo": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 1.087,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796398181476,
+   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
+   "dur": 124.962,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796398143027,
    "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
@@ -679,110 +783,6 @@
    "dur": 1.109,
    "gan": 0.57,
    "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796396648930,
-   "titulo": "Al Shahaniya vs. Al Gharafa SC",
-   "dur": 1.024,
-   "gan": 0.9,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796396491200,
-   "titulo": "FK Pardubice vs. SK Slavia Praha",
-   "dur": 1.082,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796396460805,
-   "titulo": "Highest temperature in Qingdao on December 4?",
-   "dur": 0.036,
-   "gan": 0.64,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796396459720,
-   "titulo": "Highest temperature in Qingdao on December 4?",
-   "dur": 0.878,
-   "gan": 4.53,
-   "neta": 4.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395544965,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 0.104,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395420011,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 120.855,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395404991,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 3.68,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395394997,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 3.786,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395346279,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 27.663,
-   "gan": 4.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796395111378,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 1.033,
-   "gan": 1.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394477779,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 1.657,
-   "gan": 5.3,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394471189,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 5.306,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796394450655,
-   "titulo": "Al Khaleej Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 1.291,
-   "gan": 2.3,
-   "neta": 0,
    "lado": "si"
   }
  ]
