@@ -1,84 +1,84 @@
 {
- "actualizado": 1796407230547,
+ "actualizado": 1796410244389,
  "inicio": 1795507795880,
  "ejecucion": {
-  "inicio": 1796404230161,
-  "fin": 1796407230547,
-  "mensajes": 11139736,
+  "inicio": 1796407244101,
+  "fin": 1796410244389,
+  "mensajes": 11611081,
   "reconexiones": 0,
-  "eventos": 599,
+  "eventos": 606,
   "errores": [],
-  "nuevos": 98,
-  "nuevosRentables": 5,
-  "nuevosNeta": 2.67
+  "nuevos": 47,
+  "nuevosRentables": 3,
+  "nuevosNeta": 27.62
  },
- "total": 10116,
- "falsos": 5910,
+ "total": 9969,
+ "falsos": 5920,
  "largos": {
-  "episodios": 16048,
-  "eventos": 132,
+  "episodios": 16186,
+  "eventos": 133,
   "dias": 7
  },
  "enEspera": {
   "episodios": 1007,
   "eventos": 52
  },
- "mediana": 0.441,
+ "mediana": 0.468,
  "captura": [
   {
    "s": 0.5,
-   "n": 4866,
-   "gan": 17085.89,
-   "nNeta": 2047,
-   "neta": 5279.84
+   "n": 4874,
+   "gan": 17177.41,
+   "nNeta": 2056,
+   "neta": 5297.25
   },
   {
    "s": 2,
-   "n": 2370,
-   "gan": 8973.91,
-   "nNeta": 956,
-   "neta": 2532.13
+   "n": 2372,
+   "gan": 9056.81,
+   "nNeta": 957,
+   "neta": 2556.28
   },
   {
    "s": 5,
-   "n": 1199,
-   "gan": 4384.01,
-   "nNeta": 359,
-   "neta": 533.71
+   "n": 1198,
+   "gan": 4448.86,
+   "nNeta": 360,
+   "neta": 557.86
   },
   {
    "s": 30,
-   "n": 439,
-   "gan": 2140.27,
+   "n": 437,
+   "gan": 2138.58,
    "nNeta": 94,
    "neta": 89.15
   }
  ],
- "rentables": 4036,
+ "rentables": 4058,
  "porCapital": [
   {
    "capital": 500,
    "ops": 182,
-   "descartadas": 949,
+   "descartadas": 952,
    "neta": 250.36,
    "dias": 10.41,
-   "semana": 168.37
+   "semana": 168.36
   },
   {
    "capital": 1000,
    "ops": 203,
-   "descartadas": 949,
+   "descartadas": 952,
    "neta": 368.06,
    "dias": 10.41,
-   "semana": 247.52
+   "semana": 247.51
   },
   {
    "capital": 2000,
    "ops": 238,
-   "descartadas": 949,
+   "descartadas": 952,
    "neta": 656.71,
    "dias": 10.41,
-   "semana": 441.64
+   "semana": 441.61
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 107.5,
-   "episodios": 2562,
+   "horas": 108.3,
+   "episodios": 2609,
    "sospechosas": 77,
-   "realistaNeta": 486.27,
+   "realistaNeta": 513.89,
    "capital": {
     "500": 67.69,
     "1000": 97.94,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9916,
-  "n": 2967,
-  "gan": 9866.51,
-  "nNeta": 1246,
-  "neta": 2372.95
+  "conDato": 9769,
+  "n": 2962,
+  "gan": 9949.84,
+  "nNeta": 1249,
+  "neta": 2400.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2458
+   "n": 2334
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4052
+   "n": 4022
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2384
+   "n": 2392
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 760
+   "n": 761
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 228
+   "n": 227
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 211
+   "n": 210
   }
  ],
  "porEvento": [
@@ -309,13 +309,6 @@
    "gan": 334.18,
    "neta": 225.34,
    "mediana": 2.073
-  },
-  {
-   "titulo": "Elon Musk Net Worth on November 30?",
-   "n": 284,
-   "gan": 187.26,
-   "neta": 1.83,
-   "mediana": 0.09
   },
   {
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
@@ -372,13 +365,16 @@
    "gan": 135.16,
    "neta": 5.69,
    "mediana": 0.204
+  },
+  {
+   "titulo": "Harrogate Town AFC vs. Yeovil Town FC",
+   "n": 104,
+   "gan": 148.42,
+   "neta": 37.83,
+   "mediana": 1.572
   }
  ],
  "porHora": [
-  {
-   "h": 1796130000000,
-   "n": 5
-  },
   {
    "h": 1796133600000,
    "n": 3
@@ -662,128 +658,132 @@
   {
    "h": 1796403600000,
    "n": 101
+  },
+  {
+   "h": 1796407200000,
+   "n": 47
   }
  ],
  "recientes": [
   {
-   "inicio": 1796406825179,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 1.038,
-   "gan": 1.7,
-   "neta": 1.08,
+   "inicio": 1796410087569,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 1.386,
+   "gan": 0.73,
+   "neta": 0.11,
    "lado": "no"
   },
   {
-   "inicio": 1796406722347,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 1.29,
-   "gan": 6.12,
-   "neta": 4.01,
-   "lado": "no"
+   "inicio": 1796410063489,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.012,
+   "gan": 0.66,
+   "neta": 0.07,
+   "lado": "si"
   },
   {
-   "inicio": 1796406721459,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 0.145,
+   "inicio": 1796410061243,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.927,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796410028924,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.346,
+   "gan": 2.35,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796410028769,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.026,
    "gan": 0.53,
-   "neta": 0.38,
-   "lado": "no"
+   "neta": 0.05,
+   "lado": "si"
   },
   {
-   "inicio": 1796406718508,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 1.499,
-   "gan": 44.8,
-   "neta": 26.13,
-   "lado": "no"
+   "inicio": 1796410028279,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.445,
+   "gan": 0.7,
+   "neta": 0.19,
+   "lado": "si"
   },
   {
-   "inicio": 1796406717149,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 1.138,
+   "inicio": 1796410028066,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.076,
    "gan": 0.53,
-   "neta": 0.46,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796406712629,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.77,
-   "gan": 1.57,
-   "neta": 1.19,
+   "neta": 0.1,
    "lado": "si"
   },
   {
-   "inicio": 1796406709256,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.067,
-   "gan": 0.55,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796406709154,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.064,
-   "gan": 0.55,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796406709044,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.082,
-   "gan": 0.69,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796406708997,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.029,
-   "gan": 0.56,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796406703182,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 5.76,
-   "gan": 0.51,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796406703331,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 0.789,
-   "gan": 0.61,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796406702838,
-   "titulo": "Sindarov vs. Gukesh: Game 9",
-   "dur": 0.148,
-   "gan": 10.08,
-   "neta": 8.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796406691513,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.571,
+   "inicio": 1796410027977,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.034,
    "gan": 0.53,
-   "neta": 0.34,
-   "lado": "no"
+   "neta": 0.21,
+   "lado": "si"
   },
   {
-   "inicio": 1796406647584,
-   "titulo": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.986,
+   "inicio": 1796410027429,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.276,
+   "gan": 3.33,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409995317,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 1.121,
+   "gan": 1.28,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409994831,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.023,
    "gan": 0.52,
-   "neta": 0.24,
-   "lado": "no"
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409994201,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.023,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409986814,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.787,
+   "gan": 3.53,
+   "neta": 2.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409986434,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.097,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796409986205,
+   "titulo": "Wieczysta Krakow vs. Korona Kielce",
+   "dur": 0.154,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
