@@ -1,84 +1,84 @@
 {
- "actualizado": 1796503765226,
- "inicio": 1795631668699,
+ "actualizado": 1796506781336,
+ "inicio": 1795634649425,
  "ejecucion": {
-  "inicio": 1796500764837,
-  "fin": 1796503765226,
-  "mensajes": 11697451,
+  "inicio": 1796503780932,
+  "fin": 1796506781336,
+  "mensajes": 12562251,
   "reconexiones": 1,
-  "eventos": 576,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 80,
-  "nuevosRentables": 6,
-  "nuevosNeta": 7.02
+  "nuevos": 100,
+  "nuevosRentables": 9,
+  "nuevosNeta": 24.62
  },
- "total": 10578,
- "falsos": 5968,
+ "total": 10575,
+ "falsos": 5935,
  "largos": {
-  "episodios": 15723,
+  "episodios": 15755,
   "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 997,
-  "eventos": 47
+  "episodios": 1008,
+  "eventos": 45
  },
- "mediana": 0.476,
+ "mediana": 0.474,
  "captura": [
   {
    "s": 0.5,
-   "n": 5211,
-   "gan": 18819.88,
-   "nNeta": 2187,
-   "neta": 5772.22
+   "n": 5200,
+   "gan": 18215.36,
+   "nNeta": 2186,
+   "neta": 5529.71
   },
   {
    "s": 2,
-   "n": 2507,
-   "gan": 9806.78,
-   "nNeta": 986,
-   "neta": 2633.52
+   "n": 2500,
+   "gan": 9383.93,
+   "nNeta": 985,
+   "neta": 2489.91
   },
   {
    "s": 5,
-   "n": 1270,
-   "gan": 4889.13,
-   "nNeta": 363,
-   "neta": 579.26
+   "n": 1259,
+   "gan": 4845.33,
+   "nNeta": 358,
+   "neta": 576.54
   },
   {
    "s": 30,
    "n": 468,
-   "gan": 2445.42,
+   "gan": 2446.9,
    "nNeta": 101,
    "neta": 103.98
   }
  ],
- "rentables": 4317,
+ "rentables": 4311,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 172,
-   "descartadas": 990,
-   "neta": 231.28,
-   "dias": 10.05,
-   "semana": 161.14
+   "ops": 175,
+   "descartadas": 985,
+   "neta": 244.21,
+   "dias": 10.02,
+   "semana": 170.52
   },
   {
    "capital": 1000,
-   "ops": 193,
-   "descartadas": 990,
-   "neta": 366.12,
-   "dias": 10.05,
-   "semana": 255.09
+   "ops": 194,
+   "descartadas": 985,
+   "neta": 376.72,
+   "dias": 10.02,
+   "semana": 263.05
   },
   {
    "capital": 2000,
-   "ops": 230,
-   "descartadas": 990,
-   "neta": 692.15,
-   "dias": 10.05,
-   "semana": 482.24
+   "ops": 232,
+   "descartadas": 985,
+   "neta": 715.27,
+   "dias": 10.02,
+   "semana": 499.45
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 134.2,
-   "episodios": 4111,
+   "horas": 135,
+   "episodios": 4211,
    "sospechosas": 110,
-   "realistaNeta": 664.36,
+   "realistaNeta": 688.98,
    "capital": {
-    "500": 91.26,
-    "1000": 153.79,
-    "2000": 225.36
+    "500": 104.66,
+    "1000": 167.19,
+    "2000": 240.89
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 224,
+  "n": 222,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10354,
-  "n": 3116,
-  "gan": 10890.96,
-  "nNeta": 1284,
-  "neta": 2466.57
+  "conDato": 10353,
+  "n": 3106,
+  "gan": 10400.96,
+  "nNeta": 1282,
+  "neta": 2320.5
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2436
+   "n": 2445
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4305
+   "n": 4303
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2542
+   "n": 2543
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 802
+   "n": 791
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 246
+   "n": 247
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 222
+   "n": 221
   }
  ],
  "porEvento": [
@@ -332,13 +332,6 @@
    "mediana": 0.195
   },
   {
-   "titulo": "Sporting CP vs. Manchester United FC",
-   "n": 144,
-   "gan": 315.53,
-   "neta": 31.83,
-   "mediana": 0.197
-  },
-  {
    "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
    "n": 138,
    "gan": 195.98,
@@ -346,11 +339,11 @@
    "mediana": 0.185
   },
   {
-   "titulo": "Paris Saint-Germain FC vs. AS Roma",
-   "n": 127,
-   "gan": 486.48,
-   "neta": 144.19,
-   "mediana": 0.191
+   "titulo": "Sporting CP vs. Manchester United FC",
+   "n": 128,
+   "gan": 291.36,
+   "neta": 31,
+   "mediana": 0.215
   },
   {
    "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
@@ -367,6 +360,13 @@
    "mediana": 0.197
   },
   {
+   "titulo": "Paris Saint-Germain FC vs. AS Roma",
+   "n": 120,
+   "gan": 303.55,
+   "neta": 39.08,
+   "mediana": 0.178
+  },
+  {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
    "n": 117,
    "gan": 612.27,
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796220000000,
-   "n": 24
-  },
   {
    "h": 1796223600000,
    "n": 9
@@ -661,127 +657,131 @@
   },
   {
    "h": 1796500800000,
-   "n": 79
+   "n": 84
+  },
+  {
+   "h": 1796504400000,
+   "n": 95
   }
  ],
  "recientes": [
   {
-   "inicio": 1796503758965,
-   "titulo": "RC Strasbourg Alsace vs. FC Lorient",
-   "dur": 1.91,
-   "gan": 1.69,
+   "inicio": 1796506614274,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 48.051,
+   "gan": 2,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796506645989,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 0.265,
+   "gan": 4.5,
+   "neta": 3.74,
    "lado": "si"
   },
   {
-   "inicio": 1796503749227,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.202,
+   "inicio": 1796506644028,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 0.572,
+   "gan": 15.18,
+   "neta": 9.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506637422,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 0.162,
+   "gan": 1.01,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506637048,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 0.059,
    "gan": 0.51,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796503749017,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.183,
-   "gan": 0.85,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796503748925,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.063,
-   "gan": 1.02,
-   "neta": 0.65,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796503748387,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.51,
-   "gan": 0.51,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796503719337,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.292,
-   "gan": 1.19,
-   "neta": 0,
+   "neta": 0.24,
    "lado": "si"
   },
   {
-   "inicio": 1796503710279,
-   "titulo": "AZ vs. PSV",
-   "dur": 3.664,
-   "gan": 1.63,
-   "neta": 0.85,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796503708389,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.235,
-   "gan": 3.24,
-   "neta": 1.7,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796503708344,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.024,
-   "gan": 0.57,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796503708275,
-   "titulo": "AZ vs. PSV",
+   "inicio": 1796506636692,
+   "titulo": "SSC Napoli vs. US Lecce",
    "dur": 0.06,
-   "gan": 1.92,
-   "neta": 0.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796503707972,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.263,
-   "gan": 2.8,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796503616874,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.118,
    "gan": 0.69,
-   "neta": 0.07,
+   "neta": 0.22,
    "lado": "si"
   },
   {
-   "inicio": 1796503589666,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.027,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796506626884,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 2.207,
+   "gan": 16.01,
+   "neta": 9.89,
+   "lado": "si"
   },
   {
-   "inicio": 1796503587670,
-   "titulo": "AZ vs. PSV",
-   "dur": 1.042,
-   "gan": 0.72,
+   "inicio": 1796506421580,
+   "titulo": "CD Palestino vs. Everton de Viña del Mar",
+   "dur": 0.64,
+   "gan": 1.88,
    "neta": 0.11,
    "lado": "no"
   },
   {
-   "inicio": 1796503585808,
-   "titulo": "AZ vs. PSV",
-   "dur": 0.129,
+   "inicio": 1796506311946,
+   "titulo": "AS Monaco FC vs. Angers SCO",
+   "dur": 0.389,
+   "gan": 2.11,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506230044,
+   "titulo": "FC Barcelona vs. RC Celta de Vigo",
+   "dur": 1.036,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796506183803,
+   "titulo": "AS Monaco FC vs. Angers SCO",
+   "dur": 0.518,
+   "gan": 1.43,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506178274,
+   "titulo": "AS Monaco FC vs. Angers SCO",
+   "dur": 0.666,
    "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506131022,
+   "titulo": "AS Monaco FC vs. Angers SCO",
+   "dur": 3.87,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796506076547,
+   "titulo": "FC Barcelona vs. RC Celta de Vigo",
+   "dur": 1.052,
+   "gan": 3.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796505933920,
+   "titulo": "SSC Napoli vs. US Lecce",
+   "dur": 1.141,
+   "gan": 0.74,
    "neta": 0,
    "lado": "no"
   }
