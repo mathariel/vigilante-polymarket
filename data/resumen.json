@@ -1,21 +1,21 @@
 {
- "actualizado": 1796509798335,
- "inicio": 1795637699209,
+ "actualizado": 1796512814078,
+ "inicio": 1795641175505,
  "ejecucion": {
-  "inicio": 1796506798080,
-  "fin": 1796509798335,
-  "mensajes": 9671256,
+  "inicio": 1796509813683,
+  "fin": 1796512814078,
+  "mensajes": 9270973,
   "reconexiones": 0,
-  "eventos": 553,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 98,
-  "nuevosRentables": 12,
-  "nuevosNeta": 5.08
+  "nuevos": 36,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.82
  },
- "total": 10588,
- "falsos": 5883,
+ "total": 10542,
+ "falsos": 5906,
  "largos": {
-  "episodios": 15804,
+  "episodios": 15835,
   "eventos": 130,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1005,
   "eventos": 43
  },
- "mediana": 0.47,
+ "mediana": 0.471,
  "captura": [
   {
    "s": 0.5,
-   "n": 5189,
-   "gan": 18164.83,
-   "nNeta": 2194,
-   "neta": 5533.59
+   "n": 5173,
+   "gan": 18065.93,
+   "nNeta": 2193,
+   "neta": 5508.41
   },
   {
    "s": 2,
-   "n": 2492,
-   "gan": 9359.09,
-   "nNeta": 986,
-   "neta": 2491.02
+   "n": 2485,
+   "gan": 9348.89,
+   "nNeta": 985,
+   "neta": 2490.35
   },
   {
    "s": 5,
-   "n": 1254,
-   "gan": 4821.49,
+   "n": 1253,
+   "gan": 4817.9,
    "nNeta": 358,
-   "neta": 576.96
+   "neta": 576.68
   },
   {
    "s": 30,
-   "n": 473,
-   "gan": 2450.48,
-   "nNeta": 106,
-   "neta": 105.15
+   "n": 475,
+   "gan": 2453.28,
+   "nNeta": 107,
+   "neta": 105.45
   }
  ],
- "rentables": 4335,
+ "rentables": 4326,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 176,
+   "ops": 180,
    "descartadas": 987,
-   "neta": 244.49,
-   "dias": 10.04,
-   "semana": 170.47
+   "neta": 319.23,
+   "dias": 10.07,
+   "semana": 221.9
   },
   {
    "capital": 1000,
-   "ops": 195,
+   "ops": 201,
    "descartadas": 987,
-   "neta": 377,
-   "dias": 10.04,
-   "semana": 262.85
+   "neta": 459.91,
+   "dias": 10.07,
+   "semana": 319.69
   },
   {
    "capital": 2000,
    "ops": 233,
    "descartadas": 987,
-   "neta": 715.55,
-   "dias": 10.04,
-   "semana": 498.9
+   "neta": 710.77,
+   "dias": 10.07,
+   "semana": 494.06
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 135.8,
-   "episodios": 4309,
+   "horas": 136.7,
+   "episodios": 4345,
    "sospechosas": 110,
-   "realistaNeta": 694.06,
+   "realistaNeta": 694.88,
    "capital": {
-    "500": 104.94,
-    "1000": 167.47,
-    "2000": 241.17
+    "500": 105.28,
+    "1000": 167.81,
+    "2000": 241.51
    },
    "cumple": true
   }
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10366,
-  "n": 3100,
-  "gan": 10379.13,
-  "nNeta": 1285,
-  "neta": 2323.43
+  "conDato": 10320,
+  "n": 3088,
+  "gan": 10334.41,
+  "nNeta": 1284,
+  "neta": 2315.77
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2462
+   "n": 2447
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4310
+   "n": 4293
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2536
+   "n": 2523
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 781
+   "n": 778
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 251
+   "n": 253
   },
   {
    "et": "> 5 min",
@@ -339,13 +339,6 @@
    "mediana": 0.185
   },
   {
-   "titulo": "Sporting CP vs. Manchester United FC",
-   "n": 124,
-   "gan": 287.24,
-   "neta": 31,
-   "mediana": 0.196
-  },
-  {
    "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
    "n": 124,
    "gan": 96.78,
@@ -360,6 +353,13 @@
    "mediana": 0.197
   },
   {
+   "titulo": "Sporting CP vs. Manchester United FC",
+   "n": 119,
+   "gan": 282.14,
+   "neta": 30.78,
+   "mediana": 0.182
+  },
+  {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
    "n": 117,
    "gan": 612.27,
@@ -367,18 +367,14 @@
    "mediana": 0.485
   },
   {
-   "titulo": "Paris Saint-Germain FC vs. AS Roma",
-   "n": 105,
-   "gan": 243.7,
-   "neta": 35.43,
-   "mediana": 0.175
+   "titulo": "Harrogate Town AFC vs. Yeovil Town FC",
+   "n": 104,
+   "gan": 148.42,
+   "neta": 37.83,
+   "mediana": 1.572
   }
  ],
  "porHora": [
-  {
-   "h": 1796227200000,
-   "n": 5
-  },
   {
    "h": 1796230800000,
    "n": 33
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796508000000,
-   "n": 50
+   "n": 64
+  },
+  {
+   "h": 1796511600000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1796509258471,
-   "titulo": "Fed Decision in December?",
-   "dur": 228.655,
-   "gan": 0.71,
-   "neta": 0.23,
+   "inicio": 1796512791138,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 1.239,
+   "gan": 2.4,
+   "neta": 1.01,
    "lado": "si"
   },
   {
-   "inicio": 1796509474752,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 0.082,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509474468,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 0.239,
-   "gan": 0.7,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509474438,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": -0.013,
-   "gan": 0.78,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509474166,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 0.239,
+   "inicio": 1796512790943,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.085,
    "gan": 0.54,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509449634,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 2.562,
-   "gan": 3.42,
-   "neta": 0.74,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509443760,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 0.453,
-   "gan": 20.16,
-   "neta": 7.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509265168,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 3.742,
-   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796509264929,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 0.175,
-   "gan": 1.9,
+   "inicio": 1796512790728,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.098,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796508844956,
-   "titulo": "Fed Decision in December?",
-   "dur": 413.483,
+   "inicio": 1796512790471,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.101,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796512790276,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.103,
+   "gan": 1.04,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796512786589,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 1.68,
+   "gan": 2.22,
+   "neta": 0.81,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796512785812,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.12,
+   "gan": 0.65,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796512785778,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.027,
+   "gan": 0.85,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796512785683,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.089,
    "gan": 0.67,
-   "neta": 0.22,
-   "lado": "si"
+   "neta": 0.03,
+   "lado": "no"
   },
   {
-   "inicio": 1796509094807,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 4.961,
+   "inicio": 1796512595786,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.845,
    "gan": 0.58,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509093688,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 0.301,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509092871,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 0.043,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509087511,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 0.127,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796509040674,
-   "titulo": "SC Braga vs. FC Arouca",
-   "dur": 0.5,
-   "gan": 2.79,
-   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796512595182,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.598,
+   "gan": 1.41,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796512460958,
+   "titulo": "Club Always Ready vs. GV CD San José",
+   "dur": 0.236,
+   "gan": 0.67,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796512129221,
+   "titulo": "Fed Decision in December?",
+   "dur": 148.132,
+   "gan": 0.63,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796511838110,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.737,
+   "gan": 5,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796511837947,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.064,
+   "gan": 0.5,
+   "neta": 0.02,
+   "lado": "no"
   }
  ]
 }
