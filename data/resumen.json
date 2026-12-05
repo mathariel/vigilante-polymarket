@@ -1,21 +1,21 @@
 {
- "actualizado": 1796443446510,
+ "actualizado": 1796446463518,
  "inicio": 1795553187795,
  "ejecucion": {
-  "inicio": 1796440446239,
-  "fin": 1796443446510,
-  "mensajes": 9082901,
-  "reconexiones": 0,
-  "eventos": 574,
+  "inicio": 1796443463118,
+  "fin": 1796446463518,
+  "mensajes": 10066813,
+  "reconexiones": 1,
+  "eventos": 593,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10002,
- "falsos": 5911,
+ "total": 9980,
+ "falsos": 5903,
  "largos": {
-  "episodios": 16201,
+  "episodios": 16238,
   "eventos": 132,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4871,
-   "gan": 17133.13,
-   "nNeta": 2078,
-   "neta": 5331.97
+   "n": 4865,
+   "gan": 17138.75,
+   "nNeta": 2076,
+   "neta": 5330.64
   },
   {
    "s": 2,
-   "n": 2337,
-   "gan": 8927.84,
+   "n": 2336,
+   "gan": 8927.54,
    "nNeta": 956,
    "neta": 2542.21
   },
   {
    "s": 5,
-   "n": 1166,
-   "gan": 4344.56,
+   "n": 1165,
+   "gan": 4344.26,
    "nNeta": 355,
    "neta": 558.23
   },
   {
    "s": 30,
-   "n": 418,
-   "gan": 2065.95,
+   "n": 419,
+   "gan": 2066.71,
    "nNeta": 94,
    "neta": 92.33
   }
  ],
- "rentables": 4118,
+ "rentables": 4108,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 956,
    "neta": 234.41,
-   "dias": 10.3,
-   "semana": 159.25
+   "dias": 10.34,
+   "semana": 158.71
   },
   {
    "capital": 1000,
    "ops": 201,
    "descartadas": 956,
    "neta": 362.43,
-   "dias": 10.3,
-   "semana": 246.22
+   "dias": 10.34,
+   "semana": 245.39
   },
   {
    "capital": 2000,
    "ops": 235,
    "descartadas": 956,
    "neta": 642.96,
-   "dias": 10.3,
-   "semana": 436.8
+   "dias": 10.34,
+   "semana": 435.33
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 117.5,
-   "episodios": 3033,
+   "horas": 118.3,
+   "episodios": 3036,
    "sospechosas": 86,
    "realistaNeta": 548.5,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9796,
-  "n": 2928,
-  "gan": 9835.41,
+  "conDato": 9774,
+  "n": 2927,
+  "gan": 9835.11,
   "nNeta": 1250,
   "neta": 2384.36
  },
@@ -274,27 +274,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2352
+   "n": 2344
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4064
+   "n": 4050
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2397
+   "n": 2398
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 748
+   "n": 746
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 215
+   "n": 216
   },
   {
    "et": "> 5 min",
@@ -661,10 +661,34 @@
   },
   {
    "h": 1796443200000,
-   "n": 1
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796445656130,
+   "titulo": "Yokohama FC vs. Vanraure Hachinohe FC",
+   "dur": 1.275,
+   "gan": 5.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796445638848,
+   "titulo": "Yokohama FC vs. Vanraure Hachinohe FC",
+   "dur": 1.404,
+   "gan": 13.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796443462717,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 259.73,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796443354615,
    "titulo": "Manta FC vs. Mushuc Runa SC",
@@ -759,30 +783,6 @@
    "dur": 0.063,
    "gan": 0.75,
    "neta": 0.72,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796427009281,
-   "titulo": "Highest temperature in Munich on December 5?",
-   "dur": 0.091,
-   "gan": 0.88,
-   "neta": 0.86,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796424145780,
-   "titulo": "Highest temperature in Madrid on December 5?",
-   "dur": 0.075,
-   "gan": 0.79,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422606437,
-   "titulo": "Sporting CP vs. CS Marítimo",
-   "dur": 1.681,
-   "gan": 0.51,
-   "neta": 0.35,
    "lado": "si"
   }
  ]
