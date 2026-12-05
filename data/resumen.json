@@ -1,21 +1,21 @@
 {
- "actualizado": 1796476624723,
+ "actualizado": 1796479640851,
  "inicio": 1795559238132,
  "ejecucion": {
-  "inicio": 1796473624421,
-  "fin": 1796476624723,
-  "mensajes": 11118488,
-  "reconexiones": 3,
-  "eventos": 639,
+  "inicio": 1796476640534,
+  "fin": 1796479640851,
+  "mensajes": 11927249,
+  "reconexiones": 0,
+  "eventos": 658,
   "errores": [],
-  "nuevos": 59,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.04
+  "nuevos": 89,
+  "nuevosRentables": 11,
+  "nuevosNeta": 38.01
  },
- "total": 10075,
- "falsos": 5855,
+ "total": 10159,
+ "falsos": 5870,
  "largos": {
-  "episodios": 16264,
+  "episodios": 16173,
   "eventos": 134,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1002,
   "eventos": 51
  },
- "mediana": 0.466,
+ "mediana": 0.467,
  "captura": [
   {
    "s": 0.5,
-   "n": 4921,
-   "gan": 17342.6,
-   "nNeta": 2107,
-   "neta": 5380.35
+   "n": 4967,
+   "gan": 17564.09,
+   "nNeta": 2130,
+   "neta": 5437.35
   },
   {
    "s": 2,
-   "n": 2366,
-   "gan": 9025.56,
-   "nNeta": 970,
-   "neta": 2552.7
+   "n": 2386,
+   "gan": 9154.52,
+   "nNeta": 976,
+   "neta": 2590.2
   },
   {
    "s": 5,
-   "n": 1190,
-   "gan": 4383.82,
-   "nNeta": 363,
-   "neta": 562.89
+   "n": 1199,
+   "gan": 4417.29,
+   "nNeta": 364,
+   "neta": 564.45
   },
   {
    "s": 30,
-   "n": 445,
-   "gan": 2133.51,
+   "n": 446,
+   "gan": 2142.15,
    "nNeta": 102,
    "neta": 97.04
   }
  ],
- "rentables": 4181,
+ "rentables": 4231,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 976,
-   "neta": 229.93,
-   "dias": 10.62,
-   "semana": 151.59
+   "ops": 181,
+   "descartadas": 984,
+   "neta": 235.65,
+   "dias": 10.6,
+   "semana": 155.58
   },
   {
    "capital": 1000,
-   "ops": 200,
-   "descartadas": 976,
-   "neta": 354.66,
-   "dias": 10.62,
-   "semana": 233.82
+   "ops": 201,
+   "descartadas": 984,
+   "neta": 366.63,
+   "dias": 10.6,
+   "semana": 242.06
   },
   {
    "capital": 2000,
-   "ops": 234,
-   "descartadas": 976,
-   "neta": 635.19,
-   "dias": 10.62,
-   "semana": 418.77
+   "ops": 235,
+   "descartadas": 984,
+   "neta": 659.67,
+   "dias": 10.6,
+   "semana": 435.53
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 126.7,
-   "episodios": 3240,
-   "sospechosas": 99,
-   "realistaNeta": 562.8,
+   "horas": 127.5,
+   "episodios": 3330,
+   "sospechosas": 100,
+   "realistaNeta": 600.81,
    "capital": {
-    "500": 79.49,
-    "1000": 129.85,
-    "2000": 175.63
+    "500": 85.2,
+    "1000": 141.82,
+    "2000": 200.11
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 218,
+  "n": 219,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9857,
-  "n": 2963,
-  "gan": 9942.76,
-  "nNeta": 1269,
-  "neta": 2386.38
+  "conDato": 9940,
+  "n": 2988,
+  "gan": 10089.83,
+  "nNeta": 1279,
+  "neta": 2424.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2364
+   "n": 2379
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4087
+   "n": 4121
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2411
+   "n": 2436
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 745
+   "n": 753
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 232
+   "n": 233
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796194800000,
-   "n": 3
-  },
   {
    "h": 1796198400000,
    "n": 2
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796475600000,
-   "n": 4
+   "n": 84
+  },
+  {
+   "h": 1796479200000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1796473627014,
+   "inicio": 1796478989185,
+   "titulo": "Chelmsford City vs. Slough Town",
+   "dur": 614.058,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796479524066,
+   "titulo": "Highest temperature in Busan on December 5?",
+   "dur": 0.327,
+   "gan": 3.7,
+   "neta": 3.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479443122,
+   "titulo": "Real Racing Club vs. RC Deportivo A Coruña",
+   "dur": 0.222,
+   "gan": 0.5,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479432970,
+   "titulo": "NK Rudeš vs. NK Istra 1961",
+   "dur": 0.005,
+   "gan": 0.51,
+   "neta": 0.32,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796479432286,
+   "titulo": "NK Rudeš vs. NK Istra 1961",
+   "dur": -0.01,
+   "gan": 0.51,
+   "neta": 0.32,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796479405039,
+   "titulo": "Chelsea FC vs. Liverpool FC",
+   "dur": 1.007,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479259344,
+   "titulo": "Chelsea FC vs. Liverpool FC",
+   "dur": 0.718,
+   "gan": 5.38,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479243427,
    "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 2997.41,
-   "gan": 16.59,
+   "dur": 0.656,
+   "gan": 1.2,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796475990851,
-   "titulo": "FC CSKA 1948 vs. FC Lokomotiv 1929 Sofia",
-   "dur": 1.816,
-   "gan": 0.54,
+   "inicio": 1796479239019,
+   "titulo": "CD Palestino vs. Everton de Viña del Mar",
+   "dur": 3.807,
+   "gan": 1,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796479225736,
+   "titulo": "Hatta SC vs. Ittihad Kalba FC",
+   "dur": 0.269,
+   "gan": 3.35,
+   "neta": 1.58,
    "lado": "si"
   },
   {
-   "inicio": 1796475883502,
-   "titulo": "FC CSKA 1948 vs. FC Lokomotiv 1929 Sofia",
-   "dur": 0.838,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796475692970,
+   "inicio": 1796479206517,
    "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.386,
-   "gan": 0.9,
-   "neta": 0.04,
+   "dur": 1.163,
+   "gan": 19.25,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796475692785,
+   "inicio": 1796479183519,
    "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.109,
-   "gan": 0.55,
+   "dur": 5.825,
+   "gan": 0.87,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796475559209,
-   "titulo": "Bolton Wanderers FC vs. Blackburn Rovers FC",
-   "dur": 0.504,
+   "inicio": 1796479178474,
+   "titulo": "Chelsea FC vs. Liverpool FC",
+   "dur": 4.765,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479166078,
+   "titulo": "Chelsea FC vs. Liverpool FC",
+   "dur": 0.789,
+   "gan": 0.59,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796479161683,
+   "titulo": "Chelsea FC vs. Liverpool FC",
+   "dur": 0.431,
    "gan": 0.76,
-   "neta": 0.42,
+   "neta": 0.09,
    "lado": "si"
-  },
-  {
-   "inicio": 1796475242897,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.048,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475242804,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.052,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475242742,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.039,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475242352,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.347,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475237242,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.072,
-   "gan": 0.5,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475237105,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.021,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475235549,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 1.545,
-   "gan": 0.7,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475235312,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.069,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796475233773,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 0.922,
-   "gan": 0.67,
-   "neta": 0.03,
-   "lado": "no"
   }
  ]
 }
