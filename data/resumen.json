@@ -1,21 +1,21 @@
 {
- "actualizado": 1796488685207,
- "inicio": 1795583402096,
+ "actualizado": 1796491699788,
+ "inicio": 1795601493652,
  "ejecucion": {
-  "inicio": 1796485684813,
-  "fin": 1796488685207,
-  "mensajes": 14365783,
-  "reconexiones": 0,
-  "eventos": 675,
+  "inicio": 1796488699481,
+  "fin": 1796491699788,
+  "mensajes": 12941812,
+  "reconexiones": 2,
+  "eventos": 645,
   "errores": [],
-  "nuevos": 205,
-  "nuevosRentables": 7,
-  "nuevosNeta": 3.61
+  "nuevos": 122,
+  "nuevosRentables": 12,
+  "nuevosNeta": 18.87
  },
- "total": 10436,
- "falsos": 5901,
+ "total": 10529,
+ "falsos": 5924,
  "largos": {
-  "episodios": 15893,
+  "episodios": 15784,
   "eventos": 131,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 5121,
-   "gan": 18230.33,
-   "nNeta": 2156,
-   "neta": 5529.25
+   "n": 5172,
+   "gan": 18605.44,
+   "nNeta": 2174,
+   "neta": 5670.92
   },
   {
    "s": 2,
-   "n": 2473,
-   "gan": 9564.68,
-   "nNeta": 980,
-   "neta": 2601.28
+   "n": 2501,
+   "gan": 9785.9,
+   "nNeta": 987,
+   "neta": 2621.28
   },
   {
    "s": 5,
-   "n": 1252,
-   "gan": 4712.52,
-   "nNeta": 363,
-   "neta": 565.71
+   "n": 1267,
+   "gan": 4894.47,
+   "nNeta": 365,
+   "neta": 581.58
   },
   {
    "s": 30,
-   "n": 461,
-   "gan": 2332.96,
-   "nNeta": 101,
-   "neta": 98.44
+   "n": 467,
+   "gan": 2476.93,
+   "nNeta": 102,
+   "neta": 105.59
   }
  ],
- "rentables": 4265,
+ "rentables": 4304,
  "porCapital": [
   {
    "capital": 500,
    "ops": 179,
-   "descartadas": 987,
-   "neta": 233.07,
-   "dias": 10.26,
-   "semana": 158.97
+   "descartadas": 992,
+   "neta": 233.31,
+   "dias": 10.25,
+   "semana": 159.28
   },
   {
    "capital": 1000,
    "ops": 199,
-   "descartadas": 987,
-   "neta": 364.06,
-   "dias": 10.26,
-   "semana": 248.3
+   "descartadas": 992,
+   "neta": 364.3,
+   "dias": 10.25,
+   "semana": 248.7
   },
   {
    "capital": 2000,
    "ops": 233,
-   "descartadas": 987,
-   "neta": 657.1,
-   "dias": 10.26,
-   "semana": 448.17
+   "descartadas": 992,
+   "neta": 657.34,
+   "dias": 10.25,
+   "semana": 448.74
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 130,
-   "episodios": 3698,
-   "sospechosas": 103,
-   "realistaNeta": 616.41,
+   "horas": 130.8,
+   "episodios": 3820,
+   "sospechosas": 106,
+   "realistaNeta": 635.28,
    "capital": {
-    "500": 85.5,
-    "1000": 142.12,
-    "2000": 200.41
+    "500": 86.29,
+    "1000": 142.91,
+    "2000": 201.2
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 220,
+  "n": 223,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10216,
-  "n": 3085,
-  "gan": 10605.32,
-  "nNeta": 1284,
-  "neta": 2434.84
+  "conDato": 10306,
+  "n": 3114,
+  "gan": 10830.36,
+  "nNeta": 1290,
+  "neta": 2452.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2418
+   "n": 2435
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4243
+   "n": 4280
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2498
+   "n": 2522
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 791
+   "n": 800
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 244
+   "n": 246
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 217
+   "n": 221
   }
  ],
  "porEvento": [
@@ -353,6 +353,13 @@
    "mediana": 0.191
   },
   {
+   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
+   "n": 124,
+   "gan": 96.78,
+   "neta": 3.56,
+   "mediana": 0.311
+  },
+  {
    "titulo": "Atlético Nacional vs. Independiente Santa Fe",
    "n": 121,
    "gan": 190.7,
@@ -365,20 +372,9 @@
    "gan": 612.27,
    "neta": 225.16,
    "mediana": 0.485
-  },
-  {
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "n": 112,
-   "gan": 84.1,
-   "neta": 1.35,
-   "mediana": 0.298
   }
  ],
  "porHora": [
-  {
-   "h": 1796205600000,
-   "n": 13
-  },
   {
    "h": 1796209200000,
    "n": 34
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796486400000,
-   "n": 180
+   "n": 266
+  },
+  {
+   "h": 1796490000000,
+   "n": 36
   }
  ],
  "recientes": [
   {
-   "inicio": 1796487587105,
+   "inicio": 1796490640323,
    "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 1097.712,
+   "dur": 1059.161,
    "gan": 2.09,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796488674160,
-   "titulo": "Lille OSC vs. AJ Auxerre",
-   "dur": 0.036,
-   "gan": 0.8,
+   "inicio": 1796491672512,
+   "titulo": "FC Vaduz vs. Young Boys Bern",
+   "dur": 0.432,
+   "gan": 3.22,
+   "neta": 1.88,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796491635012,
+   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
+   "dur": 0.078,
+   "gan": 0.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796488665229,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 6.296,
+   "inicio": 1796491634649,
+   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
+   "dur": 0.101,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491575353,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 4.571,
+   "gan": 1.78,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796491567310,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 7.962,
+   "gan": 2.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796491561076,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.01,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491548609,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.028,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491547903,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.248,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491547721,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.004,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491543440,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 4.224,
+   "gan": 3.97,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796491482831,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.125,
    "gan": 0.85,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796488665199,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 0.027,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796491456799,
+   "titulo": "Sharjah FC vs. Khor Fakkan Club",
+   "dur": 1.179,
+   "gan": 0.91,
+   "neta": 0.13,
+   "lado": "si"
   },
   {
-   "inicio": 1796488660676,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 2.389,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488662123,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 0.553,
-   "gan": 0.67,
+   "inicio": 1796491456561,
+   "titulo": "Sharjah FC vs. Khor Fakkan Club",
+   "dur": 0.035,
+   "gan": 0.84,
    "neta": 0.33,
    "lado": "si"
   },
   {
-   "inicio": 1796488661482,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 0.639,
-   "gan": 2.59,
-   "neta": 0.56,
+   "inicio": 1796491449685,
+   "titulo": "Sharjah FC vs. Khor Fakkan Club",
+   "dur": 3.324,
+   "gan": 3.04,
+   "neta": 2.95,
    "lado": "si"
-  },
-  {
-   "inicio": 1796488658591,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 0.092,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488658337,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 0.188,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488658243,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 0.006,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488656316,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 0.593,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488621594,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 31.458,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488641418,
-   "titulo": "Aberdeen FC vs. Dundee United FC",
-   "dur": 0.627,
-   "gan": 1.4,
-   "neta": 1.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488640624,
-   "titulo": "Aberdeen FC vs. Dundee United FC",
-   "dur": 0.734,
-   "gan": 1.3,
-   "neta": 1.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796488606183,
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "dur": 8.998,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
