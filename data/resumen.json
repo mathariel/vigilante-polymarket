@@ -1,84 +1,84 @@
 {
- "actualizado": 1796494715471,
- "inicio": 1795604499143,
+ "actualizado": 1796497730556,
+ "inicio": 1795610501791,
  "ejecucion": {
-  "inicio": 1796491715083,
-  "fin": 1796494715471,
-  "mensajes": 13066485,
-  "reconexiones": 1,
-  "eventos": 638,
+  "inicio": 1796494730241,
+  "fin": 1796497730556,
+  "mensajes": 11217793,
+  "reconexiones": 0,
+  "eventos": 613,
   "errores": [],
-  "nuevos": 58,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.8
+  "nuevos": 130,
+  "nuevosRentables": 8,
+  "nuevosNeta": 19.52
  },
- "total": 10565,
- "falsos": 5934,
+ "total": 10598,
+ "falsos": 5960,
  "largos": {
-  "episodios": 15747,
-  "eventos": 131,
+  "episodios": 15696,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1001,
-  "eventos": 50
+  "episodios": 999,
+  "eventos": 49
  },
- "mediana": 0.475,
+ "mediana": 0.474,
  "captura": [
   {
    "s": 0.5,
-   "n": 5205,
-   "gan": 18745,
-   "nNeta": 2182,
-   "neta": 5727.22
+   "n": 5216,
+   "gan": 18767.82,
+   "nNeta": 2175,
+   "neta": 5748.84
   },
   {
    "s": 2,
-   "n": 2520,
-   "gan": 9831.83,
-   "nNeta": 989,
-   "neta": 2621.77
+   "n": 2524,
+   "gan": 9820.04,
+   "nNeta": 983,
+   "neta": 2630.89
   },
   {
    "s": 5,
-   "n": 1276,
-   "gan": 4908.68,
-   "nNeta": 365,
-   "neta": 580.65
+   "n": 1270,
+   "gan": 4884.95,
+   "nNeta": 362,
+   "neta": 578.07
   },
   {
    "s": 30,
-   "n": 470,
-   "gan": 2480.51,
-   "nNeta": 102,
-   "neta": 104.66
+   "n": 465,
+   "gan": 2439.67,
+   "nNeta": 101,
+   "neta": 103.98
   }
  ],
- "rentables": 4313,
+ "rentables": 4295,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 991,
-   "neta": 233.3,
-   "dias": 10.23,
-   "semana": 159.68
+   "ops": 170,
+   "descartadas": 989,
+   "neta": 229.79,
+   "dias": 10.03,
+   "semana": 160.41
   },
   {
    "capital": 1000,
-   "ops": 200,
-   "descartadas": 991,
-   "neta": 364.29,
-   "dias": 10.23,
-   "semana": 249.32
+   "ops": 191,
+   "descartadas": 989,
+   "neta": 364.63,
+   "dias": 10.03,
+   "semana": 254.54
   },
   {
    "capital": 2000,
-   "ops": 234,
-   "descartadas": 991,
-   "neta": 657.33,
-   "dias": 10.23,
-   "semana": 449.88
+   "ops": 227,
+   "descartadas": 989,
+   "neta": 686.79,
+   "dias": 10.03,
+   "semana": 479.44
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 131.7,
-   "episodios": 3879,
-   "sospechosas": 107,
-   "realistaNeta": 637.08,
+   "horas": 132.5,
+   "episodios": 4010,
+   "sospechosas": 110,
+   "realistaNeta": 656.6,
    "capital": {
-    "500": 88.09,
-    "1000": 144.71,
-    "2000": 203
+    "500": 89.77,
+    "1000": 152.3,
+    "2000": 220
    },
    "cumple": true
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10341,
-  "n": 3132,
-  "gan": 10874.76,
-  "nNeta": 1290,
-  "neta": 2451.6
+  "conDato": 10374,
+  "n": 3129,
+  "gan": 10878.1,
+  "nNeta": 1280,
+  "neta": 2460.07
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2436
+   "n": 2443
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4288
+   "n": 4304
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2540
+   "n": 2556
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 806
+   "n": 805
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 248
+   "n": 245
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 222
+   "n": 220
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796212800000,
-   "n": 4
-  },
   {
    "h": 1796216400000,
    "n": 31
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796493600000,
-   "n": 19
+   "n": 132
+  },
+  {
+   "h": 1796497200000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1796494635312,
-   "titulo": "Manta FC vs. Mushuc Runa SC",
-   "dur": 79.775,
-   "gan": 1.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796494550813,
-   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol - Halftime Result",
-   "dur": 164.274,
-   "gan": 0.5,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796491650856,
+   "inicio": 1796494677466,
    "titulo": "GNK Dinamo Zagreb vs. NK Osijek",
-   "dur": 3064.231,
+   "dur": 3052.777,
    "gan": 0.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796494530850,
-   "titulo": "Calcio Padova vs. L.R. Vicenza",
-   "dur": 1.004,
-   "gan": 3.6,
-   "neta": 1.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796494474440,
-   "titulo": "FC Vaduz vs. Young Boys Bern",
-   "dur": 2.841,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796494471472,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 2.664,
-   "gan": 2.62,
+   "inicio": 1796497725028,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 0.083,
+   "gan": 5.28,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796494473724,
-   "titulo": "FC Vaduz vs. Young Boys Bern",
-   "dur": 0.134,
+   "inicio": 1796497655288,
+   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol",
+   "dur": 0.006,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796497643391,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 1.059,
+   "gan": 1.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796497639444,
+   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol",
+   "dur": 1.408,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796497628645,
+   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol",
+   "dur": 0.087,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796497576292,
+   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol",
+   "dur": 1.046,
+   "gan": 3.32,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796497565801,
+   "titulo": "Eintracht Frankfurt vs. SV Werder Bremen",
+   "dur": 0.321,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796497557819,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 0.105,
+   "gan": 5.47,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796497380602,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 14.333,
    "gan": 0.7,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796494429672,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.709,
-   "gan": 2.5,
+   "inicio": 1796497362686,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 6.712,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796494321566,
-   "titulo": "SS Juve Stabia vs. Benevento Calcio",
-   "dur": 3.785,
-   "gan": 3.67,
+   "inicio": 1796497352449,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 4.305,
+   "gan": 0.8,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796494313882,
-   "titulo": "Calcio Padova vs. L.R. Vicenza",
-   "dur": 0.429,
-   "gan": 1.5,
-   "neta": 1.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796494295829,
-   "titulo": "SS Juve Stabia vs. Benevento Calcio",
-   "dur": 0.318,
-   "gan": 5.8,
+   "inicio": 1796497352302,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 0.02,
+   "gan": 0.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796494258293,
-   "titulo": "Lille OSC vs. AJ Auxerre",
-   "dur": 0.853,
-   "gan": 0.74,
-   "neta": 0.53,
    "lado": "no"
   },
   {
-   "inicio": 1796494244127,
-   "titulo": "Lille OSC vs. AJ Auxerre",
-   "dur": 0.596,
-   "gan": 0.94,
-   "neta": 0.6,
+   "inicio": 1796497346742,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 4.46,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796494185271,
-   "titulo": "Lille OSC vs. AJ Auxerre",
-   "dur": 1.27,
-   "gan": 0.74,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796494098500,
-   "titulo": "Manchester United FC vs. Coventry City FC",
-   "dur": 1.046,
-   "gan": 6.18,
-   "neta": 0.02,
+   "inicio": 1796497346052,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 0.648,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "no"
   }
  ]
