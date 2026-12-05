@@ -1,48 +1,48 @@
 {
- "actualizado": 1796431365033,
+ "actualizado": 1796434380031,
  "inicio": 1795550186597,
  "ejecucion": {
-  "inicio": 1796428364644,
-  "fin": 1796431365033,
-  "mensajes": 9002943,
+  "inicio": 1796431379645,
+  "fin": 1796434380031,
+  "mensajes": 9201007,
   "reconexiones": 0,
-  "eventos": 571,
+  "eventos": 562,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10049,
+ "total": 10042,
  "falsos": 5916,
  "largos": {
-  "episodios": 16131,
+  "episodios": 16140,
   "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1001,
+  "episodios": 1002,
   "eventos": 51
  },
- "mediana": 0.464,
+ "mediana": 0.463,
  "captura": [
   {
    "s": 0.5,
-   "n": 4901,
-   "gan": 17220.29,
+   "n": 4896,
+   "gan": 17209.29,
    "nNeta": 2089,
    "neta": 5358.4
   },
   {
    "s": 2,
-   "n": 2350,
-   "gan": 8993.96,
+   "n": 2347,
+   "gan": 8985.08,
    "nNeta": 960,
    "neta": 2565.59
   },
   {
    "s": 5,
-   "n": 1171,
-   "gan": 4369.11,
+   "n": 1169,
+   "gan": 4362.68,
    "nNeta": 357,
    "neta": 560.92
   },
@@ -54,31 +54,31 @@
    "neta": 92.33
   }
  ],
- "rentables": 4131,
+ "rentables": 4134,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 960,
    "neta": 245.95,
-   "dias": 10.2,
-   "semana": 168.81
+   "dias": 10.23,
+   "semana": 168.24
   },
   {
    "capital": 1000,
    "ops": 203,
    "descartadas": 960,
    "neta": 378.93,
-   "dias": 10.2,
-   "semana": 260.08
+   "dias": 10.23,
+   "semana": 259.2
   },
   {
    "capital": 2000,
    "ops": 238,
    "descartadas": 960,
    "neta": 666.39,
-   "dias": 10.2,
-   "semana": 457.39
+   "dias": 10.23,
+   "semana": 455.83
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 114.2,
-   "episodios": 3023,
+   "horas": 115,
+   "episodios": 3027,
    "sospechosas": 86,
    "realistaNeta": 548.5,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9843,
-  "n": 2948,
-  "gan": 9910.04,
+  "conDato": 9836,
+  "n": 2943,
+  "gan": 9899.04,
   "nNeta": 1257,
   "neta": 2409.06
  },
@@ -274,22 +274,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2356
+   "n": 2358
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4083
+   "n": 4079
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2416
+   "n": 2413
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 753
+   "n": 751
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796151600000,
-   "n": 33
-  },
   {
    "h": 1796155200000,
    "n": 44
@@ -662,9 +658,45 @@
   {
    "h": 1796425200000,
    "n": 3
+  },
+  {
+   "h": 1796432400000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796433104824,
+   "titulo": "OpenRouter token usage week of November 30?",
+   "dur": 0.022,
+   "gan": 1.09,
+   "neta": 0.82,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796433103928,
+   "titulo": "OpenRouter token usage week of November 30?",
+   "dur": 0.025,
+   "gan": 0.84,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796433102624,
+   "titulo": "OpenRouter token usage week of November 30?",
+   "dur": 0.003,
+   "gan": 0.63,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796433102563,
+   "titulo": "OpenRouter token usage week of November 30?",
+   "dur": 0.035,
+   "gan": 0.83,
+   "neta": 0.53,
+   "lado": "si"
+  },
   {
    "inicio": 1796427010504,
    "titulo": "Highest temperature in Munich on December 5?",
@@ -751,38 +783,6 @@
    "dur": 0.126,
    "gan": 0.59,
    "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422202380,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.045,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422200100,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.211,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422199983,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.116,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422199392,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.083,
-   "gan": 0.76,
-   "neta": 0,
    "lado": "si"
   }
  ]
