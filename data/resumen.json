@@ -1,21 +1,21 @@
 {
- "actualizado": 1796458536025,
+ "actualizado": 1796461551508,
  "inicio": 1795556231798,
  "ejecucion": {
-  "inicio": 1796455535658,
-  "fin": 1796458536025,
-  "mensajes": 10241134,
-  "reconexiones": 7,
-  "eventos": 609,
+  "inicio": 1796458551118,
+  "fin": 1796461551508,
+  "mensajes": 8955660,
+  "reconexiones": 0,
+  "eventos": 617,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 2,
-  "nuevosNeta": 3.34
+  "nuevos": 8,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9982,
- "falsos": 5830,
+ "total": 9975,
+ "falsos": 5832,
  "largos": {
-  "episodios": 16337,
+  "episodios": 16351,
   "eventos": 133,
   "dias": 7
  },
@@ -23,43 +23,43 @@
   "episodios": 1002,
   "eventos": 51
  },
- "mediana": 0.467,
+ "mediana": 0.466,
  "captura": [
   {
    "s": 0.5,
-   "n": 4879,
-   "gan": 17157.58,
-   "nNeta": 2092,
-   "neta": 5341.47
+   "n": 4873,
+   "gan": 17158.67,
+   "nNeta": 2088,
+   "neta": 5347.32
   },
   {
    "s": 2,
-   "n": 2347,
-   "gan": 8922.7,
-   "nNeta": 965,
-   "neta": 2545.51
+   "n": 2342,
+   "gan": 8915.27,
+   "nNeta": 962,
+   "neta": 2545.39
   },
   {
    "s": 5,
-   "n": 1175,
-   "gan": 4341.25,
-   "nNeta": 360,
-   "neta": 560.13
+   "n": 1171,
+   "gan": 4335.05,
+   "nNeta": 357,
+   "neta": 560.01
   },
   {
    "s": 30,
    "n": 434,
-   "gan": 2097.44,
+   "gan": 2094.09,
    "nNeta": 99,
    "neta": 95.28
   }
  ],
- "rentables": 4131,
+ "rentables": 4132,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 973,
+   "descartadas": 968,
    "neta": 229.93,
    "dias": 10.44,
    "semana": 154.12
@@ -67,7 +67,7 @@
   {
    "capital": 1000,
    "ops": 200,
-   "descartadas": 973,
+   "descartadas": 968,
    "neta": 354.66,
    "dias": 10.44,
    "semana": 237.73
@@ -75,7 +75,7 @@
   {
    "capital": 2000,
    "ops": 234,
-   "descartadas": 973,
+   "descartadas": 968,
    "neta": 635.19,
    "dias": 10.44,
    "semana": 425.76
@@ -143,9 +143,9 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 121.7,
-   "episodios": 3131,
-   "sospechosas": 92,
+   "horas": 122.5,
+   "episodios": 3139,
+   "sospechosas": 93,
    "realistaNeta": 559.08,
    "capital": {
     "500": 79.49,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 211,
+  "n": 212,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9771,
-  "n": 2944,
-  "gan": 9838.13,
-  "nNeta": 1266,
-  "neta": 2382.87
+  "conDato": 9763,
+  "n": 2937,
+  "gan": 9833.02,
+  "nNeta": 1261,
+  "neta": 2382.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2338
+   "n": 2339
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4045
+   "n": 4044
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2401
+   "n": 2398
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 741
+   "n": 737
   },
   {
    "et": "30 s–5 min",
@@ -661,10 +661,74 @@
   },
   {
    "h": 1796457600000,
-   "n": 3
+   "n": 11
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796458998954,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
+   "dur": 2552.167,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796461181596,
+   "titulo": "Highest temperature in Tokyo on December 5?",
+   "dur": 0.947,
+   "gan": 7.29,
+   "neta": 7.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796460828720,
+   "titulo": "Highest temperature in Tokyo on December 5?",
+   "dur": 0.03,
+   "gan": 0.51,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796460824598,
+   "titulo": "Highest temperature in Tokyo on December 5?",
+   "dur": 0.03,
+   "gan": 0.51,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796460816835,
+   "titulo": "Highest temperature in Tokyo on December 5?",
+   "dur": 0.002,
+   "gan": 0.69,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796460274124,
+   "titulo": "FC Andorra vs. Real Oviedo",
+   "dur": 1.533,
+   "gan": 4.37,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796459247251,
+   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
+   "dur": 0.221,
+   "gan": 0.74,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796459246869,
+   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
+   "dur": 0.275,
+   "gan": 1.09,
+   "neta": 0.81,
+   "lado": "si"
+  },
   {
    "inicio": 1796458521389,
    "titulo": "Mantova 1911 vs. Ascoli Calcio 1898 FC",
@@ -720,70 +784,6 @@
    "gan": 0.63,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1796456779881,
-   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
-   "dur": 0.478,
-   "gan": 2.24,
-   "neta": 1.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796456736935,
-   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
-   "dur": 1.776,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456730966,
-   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
-   "dur": 0.028,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456441571,
-   "titulo": "Debreceni VSC vs. Kisvarda FC",
-   "dur": 0.567,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456434911,
-   "titulo": "Debreceni VSC vs. Kisvarda FC",
-   "dur": 5.97,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456425206,
-   "titulo": "Debreceni VSC vs. Kisvarda FC",
-   "dur": 7.27,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456328398,
-   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
-   "dur": 0.073,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796456216574,
-   "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
-   "dur": 95.033,
-   "gan": 21.09,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
