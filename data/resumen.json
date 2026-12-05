@@ -1,21 +1,21 @@
 {
- "actualizado": 1796491699788,
- "inicio": 1795601493652,
+ "actualizado": 1796494715471,
+ "inicio": 1795604499143,
  "ejecucion": {
-  "inicio": 1796488699481,
-  "fin": 1796491699788,
-  "mensajes": 12941812,
-  "reconexiones": 2,
-  "eventos": 645,
+  "inicio": 1796491715083,
+  "fin": 1796494715471,
+  "mensajes": 13066485,
+  "reconexiones": 1,
+  "eventos": 638,
   "errores": [],
-  "nuevos": 122,
-  "nuevosRentables": 12,
-  "nuevosNeta": 18.87
+  "nuevos": 58,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.8
  },
- "total": 10529,
- "falsos": 5924,
+ "total": 10565,
+ "falsos": 5934,
  "largos": {
-  "episodios": 15784,
+  "episodios": 15747,
   "eventos": 131,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1001,
   "eventos": 50
  },
- "mediana": 0.472,
+ "mediana": 0.475,
  "captura": [
   {
    "s": 0.5,
-   "n": 5172,
-   "gan": 18605.44,
-   "nNeta": 2174,
-   "neta": 5670.92
+   "n": 5205,
+   "gan": 18745,
+   "nNeta": 2182,
+   "neta": 5727.22
   },
   {
    "s": 2,
-   "n": 2501,
-   "gan": 9785.9,
-   "nNeta": 987,
-   "neta": 2621.28
+   "n": 2520,
+   "gan": 9831.83,
+   "nNeta": 989,
+   "neta": 2621.77
   },
   {
    "s": 5,
-   "n": 1267,
-   "gan": 4894.47,
+   "n": 1276,
+   "gan": 4908.68,
    "nNeta": 365,
-   "neta": 581.58
+   "neta": 580.65
   },
   {
    "s": 30,
-   "n": 467,
-   "gan": 2476.93,
+   "n": 470,
+   "gan": 2480.51,
    "nNeta": 102,
-   "neta": 105.59
+   "neta": 104.66
   }
  ],
- "rentables": 4304,
+ "rentables": 4313,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 179,
-   "descartadas": 992,
-   "neta": 233.31,
-   "dias": 10.25,
-   "semana": 159.28
+   "ops": 180,
+   "descartadas": 991,
+   "neta": 233.3,
+   "dias": 10.23,
+   "semana": 159.68
   },
   {
    "capital": 1000,
-   "ops": 199,
-   "descartadas": 992,
-   "neta": 364.3,
-   "dias": 10.25,
-   "semana": 248.7
+   "ops": 200,
+   "descartadas": 991,
+   "neta": 364.29,
+   "dias": 10.23,
+   "semana": 249.32
   },
   {
    "capital": 2000,
-   "ops": 233,
-   "descartadas": 992,
-   "neta": 657.34,
-   "dias": 10.25,
-   "semana": 448.74
+   "ops": 234,
+   "descartadas": 991,
+   "neta": 657.33,
+   "dias": 10.23,
+   "semana": 449.88
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 130.8,
-   "episodios": 3820,
-   "sospechosas": 106,
-   "realistaNeta": 635.28,
+   "horas": 131.7,
+   "episodios": 3879,
+   "sospechosas": 107,
+   "realistaNeta": 637.08,
    "capital": {
-    "500": 86.29,
-    "1000": 142.91,
-    "2000": 201.2
+    "500": 88.09,
+    "1000": 144.71,
+    "2000": 203
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 223,
+  "n": 224,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10306,
-  "n": 3114,
-  "gan": 10830.36,
+  "conDato": 10341,
+  "n": 3132,
+  "gan": 10874.76,
   "nNeta": 1290,
-  "neta": 2452.66
+  "neta": 2451.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2435
+   "n": 2436
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4280
+   "n": 4288
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2522
+   "n": 2540
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 800
+   "n": 806
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 246
+   "n": 248
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 221
+   "n": 222
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796209200000,
-   "n": 34
-  },
   {
    "h": 1796212800000,
    "n": 4
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796490000000,
-   "n": 36
+   "n": 76
+  },
+  {
+   "h": 1796493600000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1796490640323,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 1059.161,
-   "gan": 2.09,
+   "inicio": 1796494635312,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 79.775,
+   "gan": 1.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796491672512,
+   "inicio": 1796494550813,
+   "titulo": "Villarreal CF vs. Real Sociedad de Fútbol - Halftime Result",
+   "dur": 164.274,
+   "gan": 0.5,
+   "neta": 0.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796491650856,
+   "titulo": "GNK Dinamo Zagreb vs. NK Osijek",
+   "dur": 3064.231,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494530850,
+   "titulo": "Calcio Padova vs. L.R. Vicenza",
+   "dur": 1.004,
+   "gan": 3.6,
+   "neta": 1.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796494474440,
    "titulo": "FC Vaduz vs. Young Boys Bern",
-   "dur": 0.432,
-   "gan": 3.22,
-   "neta": 1.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796491635012,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 0.078,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491634649,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 0.101,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491575353,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 4.571,
-   "gan": 1.78,
+   "dur": 2.841,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796491567310,
+   "inicio": 1796494471472,
    "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 7.962,
+   "dur": 2.664,
+   "gan": 2.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494473724,
+   "titulo": "FC Vaduz vs. Young Boys Bern",
+   "dur": 0.134,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796494429672,
+   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
+   "dur": 0.709,
    "gan": 2.5,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494321566,
+   "titulo": "SS Juve Stabia vs. Benevento Calcio",
+   "dur": 3.785,
+   "gan": 3.67,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796491561076,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.01,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491548609,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.028,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491547903,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.248,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491547721,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.004,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491543440,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 4.224,
-   "gan": 3.97,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491482831,
-   "titulo": "Frosinone Calcio vs. FC Internazionale Milano",
-   "dur": 0.125,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796491456799,
-   "titulo": "Sharjah FC vs. Khor Fakkan Club",
-   "dur": 1.179,
-   "gan": 0.91,
-   "neta": 0.13,
+   "inicio": 1796494313882,
+   "titulo": "Calcio Padova vs. L.R. Vicenza",
+   "dur": 0.429,
+   "gan": 1.5,
+   "neta": 1.05,
    "lado": "si"
   },
   {
-   "inicio": 1796491456561,
-   "titulo": "Sharjah FC vs. Khor Fakkan Club",
-   "dur": 0.035,
-   "gan": 0.84,
-   "neta": 0.33,
+   "inicio": 1796494295829,
+   "titulo": "SS Juve Stabia vs. Benevento Calcio",
+   "dur": 0.318,
+   "gan": 5.8,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796491449685,
-   "titulo": "Sharjah FC vs. Khor Fakkan Club",
-   "dur": 3.324,
-   "gan": 3.04,
-   "neta": 2.95,
-   "lado": "si"
+   "inicio": 1796494258293,
+   "titulo": "Lille OSC vs. AJ Auxerre",
+   "dur": 0.853,
+   "gan": 0.74,
+   "neta": 0.53,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494244127,
+   "titulo": "Lille OSC vs. AJ Auxerre",
+   "dur": 0.596,
+   "gan": 0.94,
+   "neta": 0.6,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494185271,
+   "titulo": "Lille OSC vs. AJ Auxerre",
+   "dur": 1.27,
+   "gan": 0.74,
+   "neta": 0.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796494098500,
+   "titulo": "Manchester United FC vs. Coventry City FC",
+   "dur": 1.046,
+   "gan": 6.18,
+   "neta": 0.02,
+   "lado": "no"
   }
  ]
 }
