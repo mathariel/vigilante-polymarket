@@ -1,21 +1,21 @@
 {
- "actualizado": 1796464566285,
+ "actualizado": 1796467580829,
  "inicio": 1795559238132,
  "ejecucion": {
-  "inicio": 1796461565886,
-  "fin": 1796464566285,
-  "mensajes": 8896960,
-  "reconexiones": 7,
-  "eventos": 620,
+  "inicio": 1796464580436,
+  "fin": 1796467580829,
+  "mensajes": 9752808,
+  "reconexiones": 20,
+  "eventos": 595,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 23,
+  "nuevosRentables": 8,
+  "nuevosNeta": 3.68
  },
- "total": 9978,
+ "total": 10001,
  "falsos": 5835,
  "largos": {
-  "episodios": 16351,
+  "episodios": 16337,
   "eventos": 133,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4875,
-   "gan": 17159.86,
-   "nNeta": 2088,
-   "neta": 5347.32
+   "n": 4891,
+   "gan": 17186.88,
+   "nNeta": 2097,
+   "neta": 5354.13
   },
   {
    "s": 2,
-   "n": 2344,
-   "gan": 8916.46,
-   "nNeta": 962,
-   "neta": 2545.39
+   "n": 2357,
+   "gan": 8937.11,
+   "nNeta": 970,
+   "neta": 2549.07
   },
   {
    "s": 5,
-   "n": 1173,
-   "gan": 4336.24,
-   "nNeta": 357,
-   "neta": 560.01
+   "n": 1183,
+   "gan": 4345.91,
+   "nNeta": 363,
+   "neta": 562.89
   },
   {
    "s": 30,
-   "n": 435,
-   "gan": 2094.61,
-   "nNeta": 99,
-   "neta": 95.28
+   "n": 441,
+   "gan": 2101.71,
+   "nNeta": 102,
+   "neta": 97.04
   }
  ],
- "rentables": 4132,
+ "rentables": 4147,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 968,
+   "descartadas": 976,
    "neta": 229.93,
-   "dias": 10.48,
-   "semana": 153.61
+   "dias": 10.51,
+   "semana": 153.1
   },
   {
    "capital": 1000,
    "ops": 200,
-   "descartadas": 968,
+   "descartadas": 976,
    "neta": 354.66,
-   "dias": 10.48,
-   "semana": 236.94
+   "dias": 10.51,
+   "semana": 236.15
   },
   {
    "capital": 2000,
    "ops": 234,
-   "descartadas": 968,
+   "descartadas": 976,
    "neta": 635.19,
-   "dias": 10.48,
-   "semana": 424.34
+   "dias": 10.51,
+   "semana": 422.93
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 123.3,
-   "episodios": 3142,
-   "sospechosas": 93,
-   "realistaNeta": 559.08,
+   "horas": 124.2,
+   "episodios": 3165,
+   "sospechosas": 95,
+   "realistaNeta": 562.76,
    "capital": {
     "500": 79.49,
     "1000": 129.85,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 212,
+  "n": 214,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9766,
-  "n": 2939,
-  "gan": 9834.21,
-  "nNeta": 1261,
-  "neta": 2382.69
+  "conDato": 9787,
+  "n": 2952,
+  "gan": 9854.86,
+  "nNeta": 1269,
+  "neta": 2386.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2339
+   "n": 2343
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4045
+   "n": 4051
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2398
+   "n": 2401
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 738
+   "n": 742
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 229
+   "n": 230
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 206
+   "n": 211
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796180400000,
-   "n": 5
-  },
   {
    "h": 1796184000000,
    "n": 3
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796461200000,
-   "n": 3
+   "n": 6
+  },
+  {
+   "h": 1796464800000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1796461530947,
+   "inicio": 1796465237980,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 2342.46,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796467268296,
+   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
+   "dur": 0.022,
+   "gan": 0.56,
+   "neta": 0.17,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796467205168,
+   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
+   "dur": 9.744,
+   "gan": 0.6,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796467138140,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 10.662,
+   "gan": 0.54,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796466837447,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 3.741,
+   "gan": 0.51,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796466829828,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 2.472,
+   "gan": 0.51,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796466829295,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 0.224,
+   "gan": 0.51,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796466172474,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 656.445,
+   "gan": 0.58,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796464582598,
    "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
-   "dur": 3034.942,
+   "dur": 2133.031,
    "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796463597478,
-   "titulo": "CDT Real Oruro vs. CD Real Tomayapo",
-   "dur": 24.481,
-   "gan": 0.67,
+   "inicio": 1796466610164,
+   "titulo": "NK Slaven Belupo vs. HNK Hajduk Split",
+   "dur": 0.259,
+   "gan": 2.09,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796462453699,
+   "inicio": 1796466173912,
+   "titulo": "NK Slaven Belupo vs. HNK Hajduk Split",
+   "dur": 23.959,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796465670248,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 502.135,
+   "gan": 0.73,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796465892507,
+   "titulo": "NK Slaven Belupo vs. HNK Hajduk Split",
+   "dur": 0.563,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796465853573,
+   "titulo": "NK Slaven Belupo vs. HNK Hajduk Split",
+   "dur": 38.513,
+   "gan": 3.15,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796465755309,
    "titulo": "Western Sydney Wanderers FC vs. Perth Glory FC",
-   "dur": 0.156,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796458998954,
-   "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
-   "dur": 2552.167,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796461181596,
-   "titulo": "Highest temperature in Tokyo on December 5?",
-   "dur": 0.947,
-   "gan": 7.29,
-   "neta": 7.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796460828720,
-   "titulo": "Highest temperature in Tokyo on December 5?",
-   "dur": 0.03,
-   "gan": 0.51,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796460824598,
-   "titulo": "Highest temperature in Tokyo on December 5?",
-   "dur": 0.03,
-   "gan": 0.51,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796460816835,
-   "titulo": "Highest temperature in Tokyo on December 5?",
-   "dur": 0.002,
-   "gan": 0.69,
-   "neta": 0.66,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796460274124,
-   "titulo": "FC Andorra vs. Real Oviedo",
-   "dur": 1.533,
-   "gan": 4.37,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796459247251,
-   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
-   "dur": 0.221,
-   "gan": 0.74,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796459246869,
-   "titulo": "Elon Musk # tweets December 3 - December 5, 2026?",
-   "dur": 0.275,
-   "gan": 1.09,
-   "neta": 0.81,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796458521389,
-   "titulo": "Mantova 1911 vs. Ascoli Calcio 1898 FC",
-   "dur": 0.522,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796458018339,
-   "titulo": "Dundee FC vs. Falkirk FC",
-   "dur": 37.848,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796457997267,
-   "titulo": "Dundee FC vs. Falkirk FC",
-   "dur": 1.182,
-   "gan": 3.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796457185244,
-   "titulo": "Highest temperature in Busan on December 6?",
-   "dur": 0.052,
-   "gan": 0.76,
-   "neta": 0.52,
+   "dur": 0.077,
+   "gan": 0.56,
+   "neta": 0.02,
    "lado": "si"
   }
  ]
