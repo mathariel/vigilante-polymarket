@@ -1,19 +1,19 @@
 {
- "actualizado": 1796461551508,
- "inicio": 1795556231798,
+ "actualizado": 1796464566285,
+ "inicio": 1795559238132,
  "ejecucion": {
-  "inicio": 1796458551118,
-  "fin": 1796461551508,
-  "mensajes": 8955660,
-  "reconexiones": 0,
-  "eventos": 617,
+  "inicio": 1796461565886,
+  "fin": 1796464566285,
+  "mensajes": 8896960,
+  "reconexiones": 7,
+  "eventos": 620,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9975,
- "falsos": 5832,
+ "total": 9978,
+ "falsos": 5835,
  "largos": {
   "episodios": 16351,
   "eventos": 133,
@@ -23,33 +23,33 @@
   "episodios": 1002,
   "eventos": 51
  },
- "mediana": 0.466,
+ "mediana": 0.467,
  "captura": [
   {
    "s": 0.5,
-   "n": 4873,
-   "gan": 17158.67,
+   "n": 4875,
+   "gan": 17159.86,
    "nNeta": 2088,
    "neta": 5347.32
   },
   {
    "s": 2,
-   "n": 2342,
-   "gan": 8915.27,
+   "n": 2344,
+   "gan": 8916.46,
    "nNeta": 962,
    "neta": 2545.39
   },
   {
    "s": 5,
-   "n": 1171,
-   "gan": 4335.05,
+   "n": 1173,
+   "gan": 4336.24,
    "nNeta": 357,
    "neta": 560.01
   },
   {
    "s": 30,
-   "n": 434,
-   "gan": 2094.09,
+   "n": 435,
+   "gan": 2094.61,
    "nNeta": 99,
    "neta": 95.28
   }
@@ -61,24 +61,24 @@
    "ops": 180,
    "descartadas": 968,
    "neta": 229.93,
-   "dias": 10.44,
-   "semana": 154.12
+   "dias": 10.48,
+   "semana": 153.61
   },
   {
    "capital": 1000,
    "ops": 200,
    "descartadas": 968,
    "neta": 354.66,
-   "dias": 10.44,
-   "semana": 237.73
+   "dias": 10.48,
+   "semana": 236.94
   },
   {
    "capital": 2000,
    "ops": 234,
    "descartadas": 968,
    "neta": 635.19,
-   "dias": 10.44,
-   "semana": 425.76
+   "dias": 10.48,
+   "semana": 424.34
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 122.5,
-   "episodios": 3139,
+   "horas": 123.3,
+   "episodios": 3142,
    "sospechosas": 93,
    "realistaNeta": 559.08,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9763,
-  "n": 2937,
-  "gan": 9833.02,
+  "conDato": 9766,
+  "n": 2939,
+  "gan": 9834.21,
   "nNeta": 1261,
   "neta": 2382.69
  },
@@ -279,7 +279,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4044
+   "n": 4045
   },
   {
    "et": "1–5 s",
@@ -289,7 +289,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 737
+   "n": 738
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 205
+   "n": 206
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796176800000,
-   "n": 10
-  },
   {
    "h": 1796180400000,
    "n": 5
@@ -662,9 +658,37 @@
   {
    "h": 1796457600000,
    "n": 11
+  },
+  {
+   "h": 1796461200000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796461530947,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
+   "dur": 3034.942,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796463597478,
+   "titulo": "CDT Real Oruro vs. CD Real Tomayapo",
+   "dur": 24.481,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796462453699,
+   "titulo": "Western Sydney Wanderers FC vs. Perth Glory FC",
+   "dur": 0.156,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796458998954,
    "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
@@ -759,30 +783,6 @@
    "dur": 0.052,
    "gan": 0.76,
    "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796457115211,
-   "titulo": "Hannover 96 vs. Hertha BSC",
-   "dur": 0.713,
-   "gan": 10.29,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796456798308,
-   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
-   "dur": 0.13,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796456798242,
-   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
-   "dur": 0.009,
-   "gan": 0.63,
-   "neta": 0,
    "lado": "si"
   }
  ]
