@@ -1,84 +1,84 @@
 {
- "actualizado": 1796482655948,
- "inicio": 1795562266953,
+ "actualizado": 1796485670295,
+ "inicio": 1795568308089,
  "ejecucion": {
-  "inicio": 1796479655635,
-  "fin": 1796482655948,
-  "mensajes": 13408634,
-  "reconexiones": 19,
-  "eventos": 670,
+  "inicio": 1796482669960,
+  "fin": 1796485670295,
+  "mensajes": 14224137,
+  "reconexiones": 1,
+  "eventos": 683,
   "errores": [],
-  "nuevos": 59,
-  "nuevosRentables": 5,
-  "nuevosNeta": 6.52
+  "nuevos": 101,
+  "nuevosRentables": 6,
+  "nuevosNeta": 4.87
  },
- "total": 10203,
- "falsos": 5896,
+ "total": 10289,
+ "falsos": 5884,
  "largos": {
-  "episodios": 16115,
-  "eventos": 134,
+  "episodios": 16049,
+  "eventos": 133,
   "dias": 7
  },
  "enEspera": {
   "episodios": 1001,
   "eventos": 50
  },
- "mediana": 0.467,
+ "mediana": 0.47,
  "captura": [
   {
    "s": 0.5,
-   "n": 4989,
-   "gan": 17785.24,
-   "nNeta": 2137,
-   "neta": 5493.52
+   "n": 5042,
+   "gan": 17970.17,
+   "nNeta": 2143,
+   "neta": 5488
   },
   {
    "s": 2,
-   "n": 2395,
-   "gan": 9208.06,
-   "nNeta": 977,
-   "neta": 2595.87
+   "n": 2436,
+   "gan": 9402.11,
+   "nNeta": 982,
+   "neta": 2601.34
   },
   {
    "s": 5,
-   "n": 1206,
-   "gan": 4455.92,
-   "nNeta": 365,
-   "neta": 565.43
+   "n": 1235,
+   "gan": 4619.79,
+   "nNeta": 368,
+   "neta": 567.04
   },
   {
    "s": 30,
-   "n": 450,
-   "gan": 2172.49,
-   "nNeta": 103,
-   "neta": 97.96
+   "n": 463,
+   "gan": 2265.69,
+   "nNeta": 105,
+   "neta": 99.62
   }
  ],
- "rentables": 4256,
+ "rentables": 4265,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 181,
-   "descartadas": 986,
-   "neta": 235.65,
-   "dias": 10.58,
-   "semana": 155.87
+   "ops": 182,
+   "descartadas": 989,
+   "neta": 235.94,
+   "dias": 10.44,
+   "semana": 158.18
   },
   {
    "capital": 1000,
-   "ops": 201,
-   "descartadas": 986,
-   "neta": 366.63,
-   "dias": 10.58,
-   "semana": 242.51
+   "ops": 202,
+   "descartadas": 989,
+   "neta": 366.93,
+   "dias": 10.44,
+   "semana": 245.99
   },
   {
    "capital": 2000,
-   "ops": 235,
-   "descartadas": 986,
-   "neta": 659.67,
-   "dias": 10.58,
-   "semana": 436.34
+   "ops": 236,
+   "descartadas": 989,
+   "neta": 659.97,
+   "dias": 10.44,
+   "semana": 442.45
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 128.3,
-   "episodios": 3389,
-   "sospechosas": 101,
-   "realistaNeta": 607.33,
+   "horas": 129.2,
+   "episodios": 3493,
+   "sospechosas": 102,
+   "realistaNeta": 612.8,
    "capital": {
-    "500": 85.2,
-    "1000": 141.82,
-    "2000": 200.11
+    "500": 85.5,
+    "1000": 142.12,
+    "2000": 200.41
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 220,
+  "n": 219,
   "top": [
    {
     "inicio": 1795976807121,
@@ -179,16 +179,6 @@
     "neta": 164.79,
     "costo": 1412.94,
     "ret": 14.5
-   },
-   {
-    "inicio": 1795574360666,
-    "titulo": "América de Cali vs. AD Cali",
-    "lado": "si",
-    "dur": 0.306,
-    "gan": 203.32,
-    "neta": 172.21,
-    "costo": 1185.34,
-    "ret": 17.2
    },
    {
     "inicio": 1795776824106,
@@ -259,47 +249,57 @@
     "neta": 54.37,
     "costo": 553.11,
     "ret": 11
+   },
+   {
+    "inicio": 1796259331323,
+    "titulo": "New England Revolution vs. Philadelphia Union - Halftime Result",
+    "lado": "si",
+    "dur": 0.782,
+    "gan": 55.19,
+    "neta": 45.67,
+    "costo": 364.58,
+    "ret": 15.1
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9983,
-  "n": 3001,
-  "gan": 10239.93,
-  "nNeta": 1282,
-  "neta": 2430.62
+  "conDato": 10070,
+  "n": 3044,
+  "gan": 10434.77,
+  "nNeta": 1287,
+  "neta": 2435.64
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2388
+   "n": 2398
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4142
+   "n": 4171
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2443
+   "n": 2460
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 756
+   "n": 772
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 235
+   "n": 245
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 215
+   "n": 218
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796198400000,
-   "n": 2
-  },
   {
    "h": 1796202000000,
    "n": 2
@@ -661,127 +657,131 @@
   },
   {
    "h": 1796479200000,
-   "n": 69
+   "n": 78
+  },
+  {
+   "h": 1796482800000,
+   "n": 95
   }
  ],
  "recientes": [
   {
-   "inicio": 1796482655544,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.093,
-   "gan": 0.92,
-   "neta": 0.89,
+   "inicio": 1796484484703,
+   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
+   "dur": 1185.259,
+   "gan": 0.62,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482539552,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 116.085,
-   "gan": 0.76,
-   "neta": 0.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796482215417,
-   "titulo": "Manchester United FC vs. Coventry City FC - Halftime Result",
-   "dur": 440.22,
-   "gan": 7.18,
+   "inicio": 1796484398586,
+   "titulo": "Racing Club de Lens vs. Le Havre AC",
+   "dur": 1271.376,
+   "gan": 3.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796481460200,
-   "titulo": "FK Csíkszereda Miercurea Ciuc vs. FC Argeș Pitești",
-   "dur": 1195.437,
-   "gan": 17.55,
+   "inicio": 1796485596772,
+   "titulo": "Aston Villa FC vs. Crystal Palace FC",
+   "dur": 5.825,
+   "gan": 1.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796480008157,
-   "titulo": "Chelsea FC vs. Liverpool FC",
-   "dur": 2647.48,
-   "gan": 2.03,
+   "inicio": 1796485358751,
+   "titulo": "Leeds United FC vs. Ipswich Town FC",
+   "dur": 0.154,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796485357366,
+   "titulo": "AFC Bournemouth vs. Hull City AFC",
+   "dur": 0.03,
+   "gan": 0.9,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796482655382,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.086,
-   "gan": 0.89,
-   "neta": 0.86,
+   "inicio": 1796485356849,
+   "titulo": "AFC Bournemouth vs. Hull City AFC",
+   "dur": 0.057,
+   "gan": 0.93,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796485278027,
+   "titulo": "Aston Villa FC vs. Crystal Palace FC",
+   "dur": 0.482,
+   "gan": 1.25,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1796482655313,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.024,
-   "gan": 0.85,
-   "neta": 0.82,
+   "inicio": 1796485257654,
+   "titulo": "SC Freiburg vs. TSG 1899 Hoffenheim",
+   "dur": 0.287,
+   "gan": 1.17,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482655167,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.072,
-   "gan": 0.82,
-   "neta": 0.79,
+   "inicio": 1796485253455,
+   "titulo": "SC Freiburg vs. TSG 1899 Hoffenheim",
+   "dur": 0.877,
+   "gan": 1,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482654927,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.04,
-   "gan": 0.78,
-   "neta": 0.75,
+   "inicio": 1796485223007,
+   "titulo": "FC Augsburg vs. 1. FC Köln",
+   "dur": 3.069,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796485207514,
+   "titulo": "SC Freiburg vs. TSG 1899 Hoffenheim",
+   "dur": 16.923,
+   "gan": 1.23,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482654756,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.107,
-   "gan": 0.74,
-   "neta": 0.71,
+   "inicio": 1796485124321,
+   "titulo": "Rayo Vallecano de Madrid vs. Levante UD",
+   "dur": 3.972,
+   "gan": 0.54,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482654680,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.027,
-   "gan": 0.7,
-   "neta": 0.67,
+   "inicio": 1796485113329,
+   "titulo": "Rayo Vallecano de Madrid vs. Levante UD",
+   "dur": 0.962,
+   "gan": 0.54,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482654437,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.116,
-   "gan": 0.65,
-   "neta": 0.62,
+   "inicio": 1796485068087,
+   "titulo": "AFC Bournemouth vs. Hull City AFC",
+   "dur": 4.033,
+   "gan": 1.32,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796482654351,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.042,
-   "gan": 0.61,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796482654001,
-   "titulo": "Highest temperature in Busan on December 5?",
-   "dur": 0.117,
-   "gan": 0.55,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796482583523,
-   "titulo": "CD Palestino vs. Everton de Viña del Mar",
-   "dur": 48.9,
-   "gan": 2.93,
+   "inicio": 1796485014987,
+   "titulo": "AC Monza vs. Como 1907",
+   "dur": 28.456,
+   "gan": 1.03,
    "neta": 0,
    "lado": "no"
   }
