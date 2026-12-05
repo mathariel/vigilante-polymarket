@@ -1,84 +1,84 @@
 {
- "actualizado": 1796440422242,
+ "actualizado": 1796443446510,
  "inicio": 1795553187795,
  "ejecucion": {
-  "inicio": 1796437421811,
-  "fin": 1796440422242,
-  "mensajes": 9029323,
+  "inicio": 1796440446239,
+  "fin": 1796443446510,
+  "mensajes": 9082901,
   "reconexiones": 0,
-  "eventos": 570,
+  "eventos": 574,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10009,
- "falsos": 5914,
+ "total": 10002,
+ "falsos": 5911,
  "largos": {
-  "episodios": 16185,
-  "eventos": 131,
+  "episodios": 16201,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
   "episodios": 1002,
   "eventos": 51
  },
- "mediana": 0.46,
+ "mediana": 0.461,
  "captura": [
   {
    "s": 0.5,
-   "n": 4873,
-   "gan": 17136.65,
+   "n": 4871,
+   "gan": 17133.13,
    "nNeta": 2078,
    "neta": 5331.97
   },
   {
    "s": 2,
-   "n": 2338,
-   "gan": 8930.83,
+   "n": 2337,
+   "gan": 8927.84,
    "nNeta": 956,
    "neta": 2542.21
   },
   {
    "s": 5,
-   "n": 1167,
-   "gan": 4347.55,
+   "n": 1166,
+   "gan": 4344.56,
    "nNeta": 355,
    "neta": 558.23
   },
   {
    "s": 30,
-   "n": 417,
-   "gan": 2065.09,
+   "n": 418,
+   "gan": 2065.95,
    "nNeta": 94,
    "neta": 92.33
   }
  ],
- "rentables": 4120,
+ "rentables": 4118,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 956,
    "neta": 234.41,
-   "dias": 10.27,
-   "semana": 159.79
+   "dias": 10.3,
+   "semana": 159.25
   },
   {
    "capital": 1000,
    "ops": 201,
    "descartadas": 956,
    "neta": 362.43,
-   "dias": 10.27,
-   "semana": 247.06
+   "dias": 10.3,
+   "semana": 246.22
   },
   {
    "capital": 2000,
    "ops": 235,
    "descartadas": 956,
    "neta": 642.96,
-   "dias": 10.27,
-   "semana": 438.29
+   "dias": 10.3,
+   "semana": 436.8
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 5,
-   "horas": 116.7,
-   "episodios": 3032,
+   "horas": 117.5,
+   "episodios": 3033,
    "sospechosas": 86,
    "realistaNeta": 548.5,
    "capital": {
@@ -264,9 +264,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9803,
-  "n": 2929,
-  "gan": 9838.4,
+  "conDato": 9796,
+  "n": 2928,
+  "gan": 9835.41,
   "nNeta": 1250,
   "neta": 2384.36
  },
@@ -274,12 +274,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2354
+   "n": 2352
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4068
+   "n": 4064
   },
   {
    "et": "1–5 s",
@@ -289,12 +289,12 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 750
+   "n": 748
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 214
+   "n": 215
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796158800000,
-   "n": 116
-  },
   {
    "h": 1796162400000,
    "n": 2
@@ -662,9 +658,21 @@
   {
    "h": 1796436000000,
    "n": 5
+  },
+  {
+   "h": 1796443200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796443354615,
+   "titulo": "Manta FC vs. Mushuc Runa SC",
+   "dur": 91.627,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796436132882,
    "titulo": "Club Universitario de Deportes vs. CS Huancayo",
@@ -775,14 +783,6 @@
    "dur": 1.681,
    "gan": 0.51,
    "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796422597352,
-   "titulo": "Club Olimpia vs. Sportivo San Lorenzo",
-   "dur": 0.813,
-   "gan": 1.81,
-   "neta": 0.7,
    "lado": "si"
   }
  ]
