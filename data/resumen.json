@@ -1,21 +1,21 @@
 {
- "actualizado": 1796455521885,
+ "actualizado": 1796458536025,
  "inicio": 1795556231798,
  "ejecucion": {
-  "inicio": 1796452521489,
-  "fin": 1796455521885,
-  "mensajes": 11824066,
-  "reconexiones": 0,
-  "eventos": 605,
+  "inicio": 1796455535658,
+  "fin": 1796458536025,
+  "mensajes": 10241134,
+  "reconexiones": 7,
+  "eventos": 609,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 14,
-  "nuevosNeta": 6.11
+  "nuevos": 19,
+  "nuevosRentables": 2,
+  "nuevosNeta": 3.34
  },
- "total": 9984,
- "falsos": 5838,
+ "total": 9982,
+ "falsos": 5830,
  "largos": {
-  "episodios": 16320,
+  "episodios": 16337,
   "eventos": 133,
   "dias": 7
  },
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 4879,
-   "gan": 17156.02,
-   "nNeta": 2095,
-   "neta": 5339.8
+   "gan": 17157.58,
+   "nNeta": 2092,
+   "neta": 5341.47
   },
   {
    "s": 2,
-   "n": 2348,
-   "gan": 8921.54,
-   "nNeta": 967,
-   "neta": 2547.33
+   "n": 2347,
+   "gan": 8922.7,
+   "nNeta": 965,
+   "neta": 2545.51
   },
   {
    "s": 5,
    "n": 1175,
-   "gan": 4339.07,
-   "nNeta": 362,
-   "neta": 561.95
+   "gan": 4341.25,
+   "nNeta": 360,
+   "neta": 560.13
   },
   {
    "s": 30,
-   "n": 431,
-   "gan": 2075.29,
+   "n": 434,
+   "gan": 2097.44,
    "nNeta": 99,
    "neta": 95.28
   }
  ],
- "rentables": 4137,
+ "rentables": 4131,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
    "descartadas": 973,
-   "neta": 234.41,
-   "dias": 10.41,
-   "semana": 157.65
+   "neta": 229.93,
+   "dias": 10.44,
+   "semana": 154.12
   },
   {
    "capital": 1000,
-   "ops": 201,
+   "ops": 200,
    "descartadas": 973,
-   "neta": 362.43,
-   "dias": 10.41,
-   "semana": 243.75
+   "neta": 354.66,
+   "dias": 10.44,
+   "semana": 237.73
   },
   {
    "capital": 2000,
-   "ops": 235,
+   "ops": 234,
    "descartadas": 973,
-   "neta": 642.96,
-   "dias": 10.41,
-   "semana": 432.41
+   "neta": 635.19,
+   "dias": 10.44,
+   "semana": 425.76
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 120.8,
-   "episodios": 3112,
-   "sospechosas": 89,
-   "realistaNeta": 555.74,
+   "horas": 121.7,
+   "episodios": 3131,
+   "sospechosas": 92,
+   "realistaNeta": 559.08,
    "capital": {
-    "500": 76.71,
-    "1000": 127.07,
-    "2000": 172.85
+    "500": 79.49,
+    "1000": 129.85,
+    "2000": 175.63
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 208,
+  "n": 211,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9776,
+  "conDato": 9771,
   "n": 2944,
-  "gan": 9851.28,
-  "nNeta": 1267,
-  "neta": 2391.57
+  "gan": 9838.13,
+  "nNeta": 1266,
+  "neta": 2382.87
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2334
+   "n": 2338
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4049
+   "n": 4045
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2403
+   "n": 2401
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 744
+   "n": 741
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 226
+   "n": 229
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796173200000,
-   "n": 16
-  },
   {
    "h": 1796176800000,
    "n": 10
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796454000000,
+   "n": 19
+  },
+  {
+   "h": 1796457600000,
    "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1796454579666,
-   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
-   "dur": 1.416,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796454024182,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 118.147,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796454022373,
-   "titulo": "Rams Başakşehir FK vs. Fenerbahçe SK",
-   "dur": 1.298,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796453784163,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.29,
-   "gan": 0.57,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796453783818,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.156,
-   "gan": 0.58,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796453598591,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 184.638,
-   "gan": 1.02,
-   "neta": 0.64,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796453298645,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 290.426,
-   "gan": 1,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796453517826,
-   "titulo": "1. FC Nürnberg vs. VfL Bochum",
-   "dur": 1.793,
-   "gan": 20.63,
+   "inicio": 1796458521389,
+   "titulo": "Mantova 1911 vs. Ascoli Calcio 1898 FC",
+   "dur": 0.522,
+   "gan": 0.93,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796453502345,
-   "titulo": "1. FC Nürnberg vs. VfL Bochum",
-   "dur": 0.813,
-   "gan": 3.36,
+   "inicio": 1796458018339,
+   "titulo": "Dundee FC vs. Falkirk FC",
+   "dur": 37.848,
+   "gan": 0.72,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796453291345,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 7.186,
-   "gan": 0.7,
-   "neta": 0.43,
-   "lado": "si"
+   "inicio": 1796457997267,
+   "titulo": "Dundee FC vs. Falkirk FC",
+   "dur": 1.182,
+   "gan": 3.78,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796453243891,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 47.319,
-   "gan": 0.85,
+   "inicio": 1796457185244,
+   "titulo": "Highest temperature in Busan on December 6?",
+   "dur": 0.052,
+   "gan": 0.76,
    "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796453202407,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 40.772,
-   "gan": 0.9,
-   "neta": 0.55,
+   "inicio": 1796457115211,
+   "titulo": "Hannover 96 vs. Hertha BSC",
+   "dur": 0.713,
+   "gan": 10.29,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456798308,
+   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
+   "dur": 0.13,
+   "gan": 0.51,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796453054668,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 147.563,
-   "gan": 1,
-   "neta": 0.62,
+   "inicio": 1796456798242,
+   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
+   "dur": 0.009,
+   "gan": 0.63,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796453029989,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 24.583,
-   "gan": 0.56,
-   "neta": 0.34,
+   "inicio": 1796456779881,
+   "titulo": "Cerezo Ōsaka vs. FC Mito Holly Hock",
+   "dur": 0.478,
+   "gan": 2.24,
+   "neta": 1.95,
    "lado": "si"
   },
   {
-   "inicio": 1796453016168,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 3.697,
-   "gan": 0.56,
-   "neta": 0.34,
+   "inicio": 1796456736935,
+   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
+   "dur": 1.776,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456730966,
+   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
+   "dur": 0.028,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456441571,
+   "titulo": "Debreceni VSC vs. Kisvarda FC",
+   "dur": 0.567,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456434911,
+   "titulo": "Debreceni VSC vs. Kisvarda FC",
+   "dur": 5.97,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456425206,
+   "titulo": "Debreceni VSC vs. Kisvarda FC",
+   "dur": 7.27,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796456328398,
+   "titulo": "V-Varen Nagasaki vs. Shimizu S-Pulse",
+   "dur": 0.073,
+   "gan": 0.62,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796456216574,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hazem SC",
+   "dur": 95.033,
+   "gan": 21.09,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
