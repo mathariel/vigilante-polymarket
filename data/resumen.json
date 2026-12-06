@@ -1,21 +1,21 @@
 {
- "actualizado": 1796536948882,
+ "actualizado": 1796539964093,
  "inicio": 1795664838466,
  "ejecucion": {
-  "inicio": 1796533948528,
-  "fin": 1796536948882,
-  "mensajes": 10814921,
+  "inicio": 1796536963677,
+  "fin": 1796539964093,
+  "mensajes": 11915523,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 588,
   "errores": [],
-  "nuevos": 22,
-  "nuevosRentables": 7,
-  "nuevosNeta": 9.8
+  "nuevos": 37,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.72
  },
- "total": 10621,
- "falsos": 5805,
+ "total": 10639,
+ "falsos": 5814,
  "largos": {
-  "episodios": 15927,
+  "episodios": 15910,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 998,
   "eventos": 39
  },
- "mediana": 0.462,
+ "mediana": 0.465,
  "captura": [
   {
    "s": 0.5,
-   "n": 5179,
-   "gan": 17968.23,
-   "nNeta": 2229,
-   "neta": 5459.48
+   "n": 5192,
+   "gan": 18078.22,
+   "nNeta": 2231,
+   "neta": 5529.31
   },
   {
    "s": 2,
-   "n": 2486,
-   "gan": 9229.73,
-   "nNeta": 990,
-   "neta": 2421.07
+   "n": 2493,
+   "gan": 9260.24,
+   "nNeta": 989,
+   "neta": 2423.6
   },
   {
    "s": 5,
-   "n": 1260,
-   "gan": 4753.34,
-   "nNeta": 365,
-   "neta": 538.86
+   "n": 1268,
+   "gan": 4773.86,
+   "nNeta": 367,
+   "neta": 542.37
   },
   {
    "s": 30,
-   "n": 480,
-   "gan": 2527.62,
-   "nNeta": 112,
-   "neta": 138.96
+   "n": 484,
+   "gan": 2538.7,
+   "nNeta": 115,
+   "neta": 142.98
   }
  ],
- "rentables": 4408,
+ "rentables": 4411,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 176,
-   "descartadas": 1015,
-   "neta": 233.2,
-   "dias": 10.08,
-   "semana": 161.95
+   "ops": 173,
+   "descartadas": 1018,
+   "neta": 231.74,
+   "dias": 10.04,
+   "semana": 161.55
   },
   {
    "capital": 1000,
-   "ops": 192,
-   "descartadas": 1015,
-   "neta": 361.06,
-   "dias": 10.08,
-   "semana": 250.76
+   "ops": 189,
+   "descartadas": 1018,
+   "neta": 359.6,
+   "dias": 10.04,
+   "semana": 250.68
   },
   {
    "capital": 2000,
-   "ops": 224,
-   "descartadas": 1015,
-   "neta": 611.92,
-   "dias": 10.08,
-   "semana": 424.98
+   "ops": 221,
+   "descartadas": 1018,
+   "neta": 610.46,
+   "dias": 10.04,
+   "semana": 425.56
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 143.3,
-   "episodios": 4709,
-   "sospechosas": 112,
-   "realistaNeta": 746.37,
+   "horas": 144.2,
+   "episodios": 4747,
+   "sospechosas": 113,
+   "realistaNeta": 751.29,
    "capital": {
     "500": 109.61,
     "1000": 172.14,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 221,
+  "n": 219,
   "top": [
    {
     "inicio": 1795976807121,
@@ -231,6 +231,16 @@
     "ret": 22.3
    },
    {
+    "inicio": 1796539177575,
+    "titulo": "Sydney FC vs. Melbourne Victory FC - Halftime Result",
+    "lado": "si",
+    "dur": 0.564,
+    "gan": 62.75,
+    "neta": 52.18,
+    "costo": 330.25,
+    "ret": 19
+   },
+   {
     "inicio": 1796322788490,
     "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
     "lado": "no",
@@ -249,57 +259,47 @@
     "neta": 54.37,
     "costo": 553.11,
     "ret": 11
-   },
-   {
-    "inicio": 1796259331323,
-    "titulo": "New England Revolution vs. Philadelphia Union - Halftime Result",
-    "lado": "si",
-    "dur": 0.782,
-    "gan": 55.19,
-    "neta": 45.67,
-    "costo": 364.58,
-    "ret": 15.1
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10400,
-  "n": 3093,
-  "gan": 10209.31,
+  "conDato": 10420,
+  "n": 3103,
+  "gan": 10237.68,
   "nNeta": 1303,
-  "neta": 2249.69
+  "neta": 2252.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2511
+   "n": 2514
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4305
+   "n": 4309
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2519
+   "n": 2522
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 780
+   "n": 784
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 253
+   "n": 255
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 227
+   "n": 229
   }
  ],
  "porEvento": [
@@ -368,17 +368,13 @@
   },
   {
    "titulo": "Fed decisions (Sep–Dec)",
-   "n": 108,
-   "gan": 90.76,
-   "neta": 71.54,
+   "n": 109,
+   "gan": 91.38,
+   "neta": 72.11,
    "mediana": 5.959
   }
  ],
  "porHora": [
-  {
-   "h": 1796252400000,
-   "n": 14
-  },
   {
    "h": 1796256000000,
    "n": 35
@@ -662,128 +658,132 @@
   {
    "h": 1796533200000,
    "n": 40
+  },
+  {
+   "h": 1796536800000,
+   "n": 38
   }
  ],
  "recientes": [
   {
-   "inicio": 1796533950299,
+   "inicio": 1796539953085,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 10.596,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796536964428,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 2998.231,
+   "dur": 2999.253,
    "gan": 2.39,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796533950756,
-   "titulo": "Fed Decision in December?",
-   "dur": 2997.774,
-   "gan": 16.46,
-   "neta": 7.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536385363,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.355,
-   "gan": 0.9,
-   "neta": 0.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536382790,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 1.767,
-   "gan": 0.79,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536345050,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.01,
-   "gan": 0.5,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536344985,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.059,
-   "gan": 0.54,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536344798,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.115,
-   "gan": 0.5,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796536344491,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.279,
-   "gan": 1.04,
-   "neta": 0.77,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796535813420,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.062,
-   "gan": 5.21,
+   "inicio": 1796539820623,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 131.235,
+   "gan": 2.25,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796535631524,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.038,
-   "gan": 0.76,
+   "inicio": 1796539815689,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 1.074,
+   "gan": 0.57,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539815436,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 0.15,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539782256,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 1.799,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539712501,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 6.491,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539709806,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 0.02,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539663643,
+   "titulo": "Sanfrecce Hiroshima vs. Vissel Kōbe",
+   "dur": 0.927,
+   "gan": 0.53,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1796535586297,
-   "titulo": "Montedio Yamagata vs. Iwaki FC",
-   "dur": 0.703,
-   "gan": 0.83,
-   "neta": 0.68,
+   "inicio": 1796539619254,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 6.732,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539623740,
+   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
+   "dur": 0.17,
+   "gan": 1.02,
+   "neta": 0.11,
    "lado": "si"
   },
   {
-   "inicio": 1796535150204,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 21.036,
-   "gan": 0.5,
-   "neta": 0.46,
+   "inicio": 1796539623643,
+   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
+   "dur": 0.075,
+   "gan": 0.88,
+   "neta": 0.28,
    "lado": "si"
   },
   {
-   "inicio": 1796535082906,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 67.092,
-   "gan": 0.5,
-   "neta": 0.46,
+   "inicio": 1796539623266,
+   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
+   "dur": 0.365,
+   "gan": 0.55,
+   "neta": 0.21,
    "lado": "si"
   },
   {
-   "inicio": 1796535007940,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 7.428,
-   "gan": 0.5,
+   "inicio": 1796539623233,
+   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
+   "dur": 0.005,
+   "gan": 0.87,
    "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1796534826557,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 1.86,
-   "gan": 0.5,
-   "neta": 0.47,
-   "lado": "si"
+   "inicio": 1796539548568,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 6.422,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
