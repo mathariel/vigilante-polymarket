@@ -1,21 +1,21 @@
 {
- "actualizado": 1796555055795,
- "inicio": 1795704237564,
+ "actualizado": 1796558072402,
+ "inicio": 1795704310776,
  "ejecucion": {
-  "inicio": 1796552055400,
-  "fin": 1796555055795,
-  "mensajes": 9966284,
-  "reconexiones": 3,
-  "eventos": 596,
+  "inicio": 1796555071998,
+  "fin": 1796558072402,
+  "mensajes": 10182120,
+  "reconexiones": 8,
+  "eventos": 629,
   "errores": [],
-  "nuevos": 25,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 44,
+  "nuevosRentables": 11,
+  "nuevosNeta": 218.25
  },
- "total": 10878,
- "falsos": 5877,
+ "total": 10922,
+ "falsos": 5890,
  "largos": {
-  "episodios": 15657,
+  "episodios": 15610,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 998,
   "eventos": 39
  },
- "mediana": 0.472,
+ "mediana": 0.474,
  "captura": [
   {
    "s": 0.5,
-   "n": 5346,
-   "gan": 18345.37,
-   "nNeta": 2306,
-   "neta": 5540.01
+   "n": 5370,
+   "gan": 19059.78,
+   "nNeta": 2323,
+   "neta": 5972.62
   },
   {
    "s": 2,
-   "n": 2582,
-   "gan": 9443.62,
-   "nNeta": 1018,
-   "neta": 2440.74
+   "n": 2601,
+   "gan": 10134.79,
+   "nNeta": 1030,
+   "neta": 2862.51
   },
   {
    "s": 5,
-   "n": 1309,
-   "gan": 4888.37,
-   "nNeta": 368,
-   "neta": 542.16
+   "n": 1322,
+   "gan": 5558.53,
+   "nNeta": 375,
+   "neta": 950.32
   },
   {
    "s": 30,
-   "n": 505,
-   "gan": 2626.04,
+   "n": 507,
+   "gan": 2629.7,
    "nNeta": 115,
    "neta": 142.47
   }
  ],
- "rentables": 4540,
+ "rentables": 4570,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 175,
-   "descartadas": 1057,
-   "neta": 238.32,
-   "dias": 9.84,
-   "semana": 169.45
+   "ops": 177,
+   "descartadas": 1061,
+   "neta": 262.32,
+   "dias": 9.88,
+   "semana": 185.86
   },
   {
    "capital": 1000,
-   "ops": 194,
-   "descartadas": 1057,
-   "neta": 369.93,
-   "dias": 9.84,
-   "semana": 263.03
+   "ops": 196,
+   "descartadas": 1061,
+   "neta": 406.6,
+   "dias": 9.88,
+   "semana": 288.09
   },
   {
    "capital": 2000,
-   "ops": 226,
-   "descartadas": 1057,
-   "neta": 621.54,
-   "dias": 9.84,
-   "semana": 441.94
+   "ops": 228,
+   "descartadas": 1061,
+   "neta": 693.38,
+   "dias": 9.88,
+   "semana": 491.27
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 148.3,
-   "episodios": 5054,
-   "sospechosas": 117,
-   "realistaNeta": 775.31,
+   "horas": 149.2,
+   "episodios": 5098,
+   "sospechosas": 119,
+   "realistaNeta": 993.56,
    "capital": {
-    "500": 121.84,
-    "1000": 188.12,
-    "2000": 262.57
+    "500": 145.85,
+    "1000": 224.79,
+    "2000": 334.41
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 219,
+  "n": 221,
   "top": [
    {
     "inicio": 1795976807121,
@@ -169,6 +169,16 @@
     "neta": 224.08,
     "costo": 959.48,
     "ret": 26.1
+   },
+   {
+    "inicio": 1796557058801,
+    "titulo": "ADO Den Haag vs. SBV Excelsior",
+    "lado": "no",
+    "dur": 7.221,
+    "gan": 242.82,
+    "neta": 211.75,
+    "costo": 2002.86,
+    "ret": 12.1
    },
    {
     "inicio": 1795967296849,
@@ -249,57 +259,47 @@
     "neta": 56.62,
     "costo": 342.68,
     "ret": 17.9
-   },
-   {
-    "inicio": 1795914704422,
-    "titulo": "CSD Colo-Colo vs. CD La Serena",
-    "lado": "no",
-    "dur": 0.268,
-    "gan": 60.89,
-    "neta": 54.37,
-    "costo": 553.11,
-    "ret": 11
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10659,
-  "n": 3210,
-  "gan": 10441.58,
-  "nNeta": 1347,
-  "neta": 2270.64
+  "conDato": 10701,
+  "n": 3228,
+  "gan": 10899.19,
+  "nNeta": 1358,
+  "neta": 2488.89
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2554
+   "n": 2557
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4381
+   "n": 4400
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2607
+   "n": 2616
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 804
+   "n": 815
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 266
+   "n": 267
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 239
+   "n": 240
   }
  ],
  "porEvento": [
@@ -661,128 +661,128 @@
   },
   {
    "h": 1796554800000,
-   "n": 2
+   "n": 46
   }
  ],
  "recientes": [
   {
-   "inicio": 1796554842070,
-   "titulo": "FK Termez Surkhon vs. FK Kokand 1912",
-   "dur": 0.057,
-   "gan": 11.09,
-   "neta": 10.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796554839591,
-   "titulo": "FK Termez Surkhon vs. FK Kokand 1912",
-   "dur": 0.211,
-   "gan": 0.77,
+   "inicio": 1796555893314,
+   "titulo": "FK Mladost Lucani vs. FK Zemun",
+   "dur": 2178.687,
+   "gan": 3.12,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796554472697,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 365.199,
-   "gan": 0.9,
+   "inicio": 1796558027054,
+   "titulo": "Kerala Blasters FC vs. Churchill Brothers SC",
+   "dur": 0.218,
+   "gan": 0.6,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796557993626,
+   "titulo": "Kayserispor vs. Bodrum FK",
+   "dur": 0.453,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796553749870,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 24.252,
-   "gan": 8.1,
+   "inicio": 1796557730123,
+   "titulo": "FK Fakel Voronezh vs. FK Rostov",
+   "dur": 2.363,
+   "gan": 3.41,
+   "neta": 1.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796557482130,
+   "titulo": "Genoa CFC vs. Torino FC",
+   "dur": 10.156,
+   "gan": 1.74,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796553373108,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.031,
-   "gan": 0.53,
+   "inicio": 1796557460823,
+   "titulo": "Genoa CFC vs. Torino FC",
+   "dur": 6.49,
+   "gan": 1.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796553371826,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.22,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796553371622,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.071,
+   "inicio": 1796557174898,
+   "titulo": "Kerala Blasters FC vs. Churchill Brothers SC",
+   "dur": 0.687,
    "gan": 0.5,
-   "neta": 0,
+   "neta": 0.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796557111757,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 0.064,
+   "gan": 4.94,
+   "neta": 1.03,
    "lado": "no"
   },
   {
-   "inicio": 1796553369321,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.148,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796553369049,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.111,
-   "gan": 0.61,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796553368816,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.226,
-   "gan": 0.54,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796553368755,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.053,
+   "inicio": 1796557103922,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 0.251,
    "gan": 0.52,
-   "neta": 0.15,
+   "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1796553368650,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.037,
-   "gan": 0.61,
-   "neta": 0.15,
+   "inicio": 1796557081293,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 3.334,
+   "gan": 2.35,
+   "neta": 1.51,
    "lado": "no"
   },
   {
-   "inicio": 1796553368601,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.048,
-   "gan": 0.61,
-   "neta": 0.15,
+   "inicio": 1796557076270,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 2.359,
+   "gan": 1.75,
+   "neta": 1.07,
    "lado": "no"
   },
   {
-   "inicio": 1796553368567,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.023,
-   "gan": 0.61,
-   "neta": 0.15,
+   "inicio": 1796557074997,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 1.264,
+   "gan": 10.25,
+   "neta": 7.54,
    "lado": "no"
   },
   {
-   "inicio": 1796553368535,
-   "titulo": "Erzurumspor FK vs. Kocaelispor",
-   "dur": 0.021,
-   "gan": 0.61,
-   "neta": 0.15,
+   "inicio": 1796557071293,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 3.486,
+   "gan": 4,
+   "neta": 3.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796557068526,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 1.564,
+   "gan": 2.97,
+   "neta": 2.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796557067809,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 0.235,
+   "gan": 1,
+   "neta": 0.46,
    "lado": "no"
   }
  ]
