@@ -1,22 +1,22 @@
 {
- "actualizado": 1796570128889,
- "inicio": 1795710937711,
+ "actualizado": 1796573143434,
+ "inicio": 1795716460036,
  "ejecucion": {
-  "inicio": 1796567128593,
-  "fin": 1796570128889,
-  "mensajes": 13632479,
+  "inicio": 1796570143026,
+  "fin": 1796573143434,
+  "mensajes": 13667284,
   "reconexiones": 0,
-  "eventos": 641,
+  "eventos": 655,
   "errores": [],
-  "nuevos": 81,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.15
+  "nuevos": 117,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.47
  },
- "total": 11081,
- "falsos": 5955,
+ "total": 11092,
+ "falsos": 5921,
  "largos": {
-  "episodios": 15413,
-  "eventos": 127,
+  "episodios": 15442,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 5466,
-   "gan": 19304.48,
-   "nNeta": 2342,
-   "neta": 6036.18
+   "n": 5471,
+   "gan": 19328.47,
+   "nNeta": 2330,
+   "neta": 6034.41
   },
   {
    "s": 2,
-   "n": 2644,
-   "gan": 10239.64,
-   "nNeta": 1036,
-   "neta": 2862.95
+   "n": 2641,
+   "gan": 10248.51,
+   "nNeta": 1028,
+   "neta": 2860.29
   },
   {
    "s": 5,
-   "n": 1344,
-   "gan": 5629.2,
-   "nNeta": 379,
-   "neta": 951.09
+   "n": 1345,
+   "gan": 5626.57,
+   "nNeta": 376,
+   "neta": 949.74
   },
   {
    "s": 30,
-   "n": 510,
-   "gan": 2635.85,
-   "nNeta": 115,
-   "neta": 142.47
+   "n": 509,
+   "gan": 2620.3,
+   "nNeta": 114,
+   "neta": 142.37
   }
  ],
- "rentables": 4631,
+ "rentables": 4624,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 175,
-   "descartadas": 1066,
-   "neta": 262.32,
+   "ops": 166,
+   "descartadas": 1063,
+   "neta": 257.48,
    "dias": 9.88,
-   "semana": 185.92
+   "semana": 182.51
   },
   {
    "capital": 1000,
-   "ops": 194,
-   "descartadas": 1066,
-   "neta": 406.61,
+   "ops": 188,
+   "descartadas": 1063,
+   "neta": 417.83,
    "dias": 9.88,
-   "semana": 288.18
+   "semana": 296.17
   },
   {
    "capital": 2000,
-   "ops": 226,
-   "descartadas": 1066,
-   "neta": 693.31,
+   "ops": 219,
+   "descartadas": 1063,
+   "neta": 735.33,
    "dias": 9.88,
-   "semana": 491.38
+   "semana": 521.22
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 152.5,
-   "episodios": 5363,
-   "sospechosas": 122,
-   "realistaNeta": 998.63,
+   "horas": 153.3,
+   "episodios": 5480,
+   "sospechosas": 123,
+   "realistaNeta": 999.1,
    "capital": {
     "500": 146.48,
     "1000": 225.42,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 224,
+  "n": 222,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10857,
+  "conDato": 10870,
   "n": 3282,
-  "gan": 11024.66,
-  "nNeta": 1365,
-  "neta": 2491.62
+  "gan": 11036.45,
+  "nNeta": 1356,
+  "neta": 2488.36
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2565
+   "n": 2560
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4481
+   "n": 4494
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2664
+   "n": 2666
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 834
+   "n": 836
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 268
+   "n": 267
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796295600000,
-   "n": 21
-  },
   {
    "h": 1796299200000,
    "n": 4
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796569200000,
-   "n": 19
+   "n": 130
+  },
+  {
+   "h": 1796572800000,
+   "n": 6
   }
  ],
  "recientes": [
   {
-   "inicio": 1796570043506,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 9.435,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796570036628,
+   "inicio": 1796573133019,
    "titulo": "FC Schalke 04 vs. BV Borussia 09 Dortmund",
-   "dur": 0.196,
-   "gan": 1.01,
-   "neta": 0.2,
+   "dur": 0.021,
+   "gan": 0.51,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796570036261,
+   "inicio": 1796573132857,
    "titulo": "FC Schalke 04 vs. BV Borussia 09 Dortmund",
-   "dur": 0.219,
-   "gan": 1.68,
-   "neta": 1.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796570022478,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 13.444,
-   "gan": 2.31,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796570012855,
-   "titulo": "Newcastle United FC vs. Sunderland AFC",
-   "dur": 0.316,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569949379,
-   "titulo": "Newcastle United FC vs. Sunderland AFC",
-   "dur": 0.74,
-   "gan": 1.02,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796569707955,
-   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
-   "dur": 0.58,
-   "gan": 1.71,
-   "neta": 1.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569707909,
-   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
-   "dur": 0.026,
-   "gan": 1.36,
-   "neta": 1.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569304601,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 394.524,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569646528,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 6.492,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569555169,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 3.278,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569551573,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 1.643,
-   "gan": 3.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569501950,
-   "titulo": "Go Ahead Eagles vs. FC Twente",
-   "dur": 0.462,
-   "gan": 5.35,
-   "neta": 3.6,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796569464396,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 12.255,
+   "dur": 0.156,
    "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796569451316,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 11.368,
-   "gan": 0.51,
+   "inicio": 1796573010054,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 1.232,
+   "gan": 0.53,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796572996427,
+   "titulo": "FK Vojvodina Novi Sad vs. FK Novi Pazar",
+   "dur": 0.052,
+   "gan": 0.56,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572983540,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 0.984,
+   "gan": 0.59,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796572901723,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 3.309,
+   "gan": 2.44,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572730374,
+   "titulo": "Panathinaikos Athens vs. Aris Thessaloniki",
+   "dur": 0.33,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796572611868,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 0.139,
+   "gan": 5.22,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572607898,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 3.809,
+   "gan": 8.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572584772,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 3.495,
+   "gan": 9.18,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572518592,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 0.704,
+   "gan": 1.18,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572473808,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 1.398,
+   "gan": 1.35,
+   "neta": 1.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572435116,
+   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
+   "dur": 5.524,
+   "gan": 1.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572420245,
+   "titulo": "Athletic Club vs. Real Madrid CF",
+   "dur": 15.864,
+   "gan": 3.33,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796572425874,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 0.996,
+   "gan": 0.8,
+   "neta": 0.34,
    "lado": "si"
   }
  ]
