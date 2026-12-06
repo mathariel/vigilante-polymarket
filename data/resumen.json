@@ -1,21 +1,21 @@
 {
- "actualizado": 1796512814078,
+ "actualizado": 1796515832595,
  "inicio": 1795641175505,
  "ejecucion": {
-  "inicio": 1796509813683,
-  "fin": 1796512814078,
-  "mensajes": 9270973,
-  "reconexiones": 0,
-  "eventos": 556,
+  "inicio": 1796512832231,
+  "fin": 1796515832595,
+  "mensajes": 7619428,
+  "reconexiones": 1,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 36,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.82
+  "nuevos": 30,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.56
  },
- "total": 10542,
- "falsos": 5906,
+ "total": 10524,
+ "falsos": 5901,
  "largos": {
-  "episodios": 15835,
+  "episodios": 15866,
   "eventos": 130,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 1005,
   "eventos": 43
  },
- "mediana": 0.471,
+ "mediana": 0.472,
  "captura": [
   {
    "s": 0.5,
-   "n": 5173,
-   "gan": 18065.93,
-   "nNeta": 2193,
-   "neta": 5508.41
+   "n": 5170,
+   "gan": 18013.3,
+   "nNeta": 2192,
+   "neta": 5503.2
   },
   {
    "s": 2,
-   "n": 2485,
-   "gan": 9348.89,
-   "nNeta": 985,
-   "neta": 2490.35
+   "n": 2484,
+   "gan": 9322.27,
+   "nNeta": 984,
+   "neta": 2485.72
   },
   {
    "s": 5,
-   "n": 1253,
-   "gan": 4817.9,
+   "n": 1255,
+   "gan": 4800.35,
    "nNeta": 358,
-   "neta": 576.68
+   "neta": 572.08
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 105.45
   }
  ],
- "rentables": 4326,
+ "rentables": 4325,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 987,
-   "neta": 319.23,
-   "dias": 10.07,
-   "semana": 221.9
+   "ops": 181,
+   "descartadas": 986,
+   "neta": 319.78,
+   "dias": 10.1,
+   "semana": 221.52
   },
   {
    "capital": 1000,
-   "ops": 201,
-   "descartadas": 987,
-   "neta": 459.91,
-   "dias": 10.07,
-   "semana": 319.69
+   "ops": 202,
+   "descartadas": 986,
+   "neta": 460.46,
+   "dias": 10.1,
+   "semana": 318.98
   },
   {
    "capital": 2000,
-   "ops": 233,
-   "descartadas": 987,
-   "neta": 710.77,
-   "dias": 10.07,
-   "semana": 494.06
+   "ops": 234,
+   "descartadas": 986,
+   "neta": 711.32,
+   "dias": 10.1,
+   "semana": 492.76
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 136.7,
-   "episodios": 4345,
+   "horas": 137.5,
+   "episodios": 4375,
    "sospechosas": 110,
-   "realistaNeta": 694.88,
+   "realistaNeta": 695.44,
    "capital": {
-    "500": 105.28,
-    "1000": 167.81,
-    "2000": 241.51
+    "500": 105.83,
+    "1000": 168.36,
+    "2000": 242.06
    },
    "cumple": true
   }
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10320,
-  "n": 3088,
-  "gan": 10334.41,
+  "conDato": 10302,
+  "n": 3086,
+  "gan": 10305.51,
   "nNeta": 1284,
-  "neta": 2315.77
+  "neta": 2311.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2447
+   "n": 2431
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4293
+   "n": 4288
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2523
+   "n": 2524
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 778
+   "n": 780
   },
   {
    "et": "30 s–5 min",
@@ -353,13 +353,6 @@
    "mediana": 0.197
   },
   {
-   "titulo": "Sporting CP vs. Manchester United FC",
-   "n": 119,
-   "gan": 282.14,
-   "neta": 30.78,
-   "mediana": 0.182
-  },
-  {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
    "n": 117,
    "gan": 612.27,
@@ -372,13 +365,16 @@
    "gan": 148.42,
    "neta": 37.83,
    "mediana": 1.572
+  },
+  {
+   "titulo": "Fed decisions (Sep–Dec)",
+   "n": 103,
+   "gan": 88.22,
+   "neta": 69.17,
+   "mediana": 5.492
   }
  ],
  "porHora": [
-  {
-   "h": 1796230800000,
-   "n": 33
-  },
   {
    "h": 1796234400000,
    "n": 43
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796511600000,
-   "n": 22
+   "n": 42
+  },
+  {
+   "h": 1796515200000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1796512791138,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 1.239,
-   "gan": 2.4,
-   "neta": 1.01,
-   "lado": "si"
+   "inicio": 1796515687917,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 1.089,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796512790943,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.085,
-   "gan": 0.54,
+   "inicio": 1796515687681,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.211,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796515635824,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 10.031,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796515570157,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 1.426,
+   "gan": 1.48,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796512790728,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.098,
-   "gan": 0.54,
+   "inicio": 1796515510996,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.172,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796512790471,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.101,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796512790276,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.103,
-   "gan": 1.04,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796512786589,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 1.68,
-   "gan": 2.22,
-   "neta": 0.81,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796512785812,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.12,
+   "inicio": 1796515502923,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.466,
    "gan": 0.65,
-   "neta": 0.03,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796512785778,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.027,
-   "gan": 0.85,
-   "neta": 0.23,
+   "inicio": 1796515495464,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 7.242,
+   "gan": 1.21,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796512785683,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.089,
-   "gan": 0.67,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796512595786,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.845,
+   "inicio": 1796515493843,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 1.484,
    "gan": 0.58,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796512595182,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.598,
-   "gan": 1.41,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796512460958,
-   "titulo": "Club Always Ready vs. GV CD San José",
-   "dur": 0.236,
-   "gan": 0.67,
-   "neta": 0.11,
    "lado": "no"
   },
   {
-   "inicio": 1796512129221,
-   "titulo": "Fed Decision in December?",
-   "dur": 148.132,
-   "gan": 0.63,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796511838110,
-   "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.737,
-   "gan": 5,
-   "neta": 0.21,
+   "inicio": 1796515493631,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.12,
+   "gan": 0.96,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796511837947,
+   "inicio": 1796515492907,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.712,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796513746597,
+   "titulo": "SD Aucas vs. CD Universidad Catolica del Ecuador",
+   "dur": 0.11,
+   "gan": 1.76,
+   "neta": 1.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796513110130,
    "titulo": "LDU Quito vs. CSD Independiente del Valle",
-   "dur": 0.064,
-   "gan": 0.5,
-   "neta": 0.02,
+   "dur": 0.523,
+   "gan": 0.73,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796513102880,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.912,
+   "gan": 2.1,
+   "neta": 0.6,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796513074256,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 10.585,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796513020879,
+   "titulo": "LDU Quito vs. CSD Independiente del Valle",
+   "dur": 0.479,
+   "gan": 0.84,
+   "neta": 0,
    "lado": "no"
   }
  ]
