@@ -1,84 +1,84 @@
 {
- "actualizado": 1796530918663,
- "inicio": 1795652787990,
+ "actualizado": 1796533933341,
+ "inicio": 1795658817635,
  "ejecucion": {
-  "inicio": 1796527918270,
-  "fin": 1796530918663,
-  "mensajes": 8533186,
+  "inicio": 1796530932949,
+  "fin": 1796533933341,
+  "mensajes": 8832597,
   "reconexiones": 0,
-  "eventos": 553,
+  "eventos": 566,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 45,
+  "nuevosRentables": 13,
+  "nuevosNeta": 14.44
  },
- "total": 10602,
- "falsos": 5818,
+ "total": 10620,
+ "falsos": 5803,
  "largos": {
-  "episodios": 15915,
+  "episodios": 15922,
   "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1000,
-  "eventos": 41
+  "episodios": 998,
+  "eventos": 39
  },
- "mediana": 0.467,
+ "mediana": 0.466,
  "captura": [
   {
    "s": 0.5,
-   "n": 5186,
-   "gan": 17964.08,
-   "nNeta": 2230,
-   "neta": 5438.95
+   "n": 5188,
+   "gan": 17954.57,
+   "nNeta": 2239,
+   "neta": 5451.79
   },
   {
    "s": 2,
-   "n": 2503,
-   "gan": 9248.1,
+   "n": 2498,
+   "gan": 9218.12,
    "nNeta": 1003,
-   "neta": 2407.22
+   "neta": 2414.86
   },
   {
    "s": 5,
-   "n": 1277,
-   "gan": 4768.28,
-   "nNeta": 380,
-   "neta": 525.53
+   "n": 1272,
+   "gan": 4741.73,
+   "nNeta": 378,
+   "neta": 532.65
   },
   {
    "s": 30,
-   "n": 488,
-   "gan": 2497.84,
-   "nNeta": 121,
-   "neta": 125.14
+   "n": 486,
+   "gan": 2512.9,
+   "nNeta": 119,
+   "neta": 132.61
   }
  ],
- "rentables": 4385,
+ "rentables": 4411,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 1015,
-   "neta": 233.84,
-   "dias": 10.09,
-   "semana": 162.16
+   "ops": 177,
+   "descartadas": 1025,
+   "neta": 233.73,
+   "dias": 10.06,
+   "semana": 162.7
   },
   {
    "capital": 1000,
-   "ops": 196,
-   "descartadas": 1015,
-   "neta": 361.7,
-   "dias": 10.09,
-   "semana": 250.84
+   "ops": 193,
+   "descartadas": 1025,
+   "neta": 361.59,
+   "dias": 10.06,
+   "semana": 251.71
   },
   {
    "capital": 2000,
-   "ops": 228,
-   "descartadas": 1015,
-   "neta": 612.56,
-   "dias": 10.09,
-   "semana": 424.81
+   "ops": 225,
+   "descartadas": 1025,
+   "neta": 612.45,
+   "dias": 10.06,
+   "semana": 426.33
   }
  ],
  "maxBloqueoH": 24,
@@ -142,15 +142,15 @@
   },
   {
    "lunes": "2026-11-30",
-   "dias": 6,
-   "horas": 141.7,
-   "episodios": 4641,
-   "sospechosas": 111,
-   "realistaNeta": 722.13,
+   "dias": 7,
+   "horas": 142.5,
+   "episodios": 4687,
+   "sospechosas": 112,
+   "realistaNeta": 736.57,
    "capital": {
-    "500": 107.45,
-    "1000": 169.98,
-    "2000": 243.68
+    "500": 109.61,
+    "1000": 172.14,
+    "2000": 245.84
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 220,
+  "n": 221,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10382,
-  "n": 3104,
-  "gan": 10221.84,
-  "nNeta": 1307,
-  "neta": 2231.19
+  "conDato": 10399,
+  "n": 3103,
+  "gan": 10196.47,
+  "nNeta": 1314,
+  "neta": 2242.72
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2504
+   "n": 2507
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4284
+   "n": 4297
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2511
+   "n": 2518
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 789
+   "n": 786
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 262
+   "n": 260
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796248800000,
-   "n": 30
-  },
   {
    "h": 1796252400000,
    "n": 14
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796529600000,
-   "n": 10
+   "n": 38
+  },
+  {
+   "h": 1796533200000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1796529855659,
-   "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 1062.613,
-   "gan": 2.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796527915633,
+   "inicio": 1796530936050,
    "titulo": "Fed Decision in December?",
-   "dur": 3002.639,
-   "gan": 16.99,
-   "neta": 8.18,
+   "dur": 2996.901,
+   "gan": 22.22,
+   "neta": 8.54,
    "lado": "si"
   },
   {
-   "inicio": 1796530581219,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 11.007,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530580248,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.027,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530562435,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 16.028,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530558125,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.071,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530558062,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.012,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530558022,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.003,
-   "gan": 0.59,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530557951,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.07,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796530557259,
-   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
-   "dur": 0.656,
-   "gan": 0.85,
-   "neta": 0.41,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796529618312,
+   "inicio": 1796530925979,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 218.308,
-   "gan": 0.96,
+   "dur": 3006.972,
+   "gan": 2.39,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796528249037,
-   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
-   "dur": 0.089,
-   "gan": 0.58,
-   "neta": 0.18,
+   "inicio": 1796533904571,
+   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
+   "dur": 0.32,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796533626826,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.295,
+   "gan": 0.6,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796528107828,
-   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
-   "dur": 0.036,
-   "gan": 0.73,
-   "neta": 0.54,
+   "inicio": 1796533574121,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.199,
+   "gan": 0.57,
+   "neta": 0.34,
    "lado": "si"
   },
   {
-   "inicio": 1796528107789,
-   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
-   "dur": 0.038,
-   "gan": 2.03,
-   "neta": 1.7,
+   "inicio": 1796533545467,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 4.628,
+   "gan": 0.57,
+   "neta": 0.34,
    "lado": "si"
   },
   {
-   "inicio": 1796528107650,
-   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
-   "dur": 0.094,
-   "gan": 1.17,
-   "neta": 0.86,
+   "inicio": 1796533480352,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 1.078,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533478320,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.029,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533457718,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 1.075,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533421683,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.019,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533417883,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.103,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533374804,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.063,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533306734,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 1.075,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533303624,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 1.084,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796533294514,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.104,
+   "gan": 0.57,
+   "neta": 0.34,
    "lado": "si"
   }
  ]
