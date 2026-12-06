@@ -1,50 +1,50 @@
 {
- "actualizado": 1796585211049,
- "inicio": 1795728204287,
+ "actualizado": 1796588229930,
+ "inicio": 1795728205167,
  "ejecucion": {
-  "inicio": 1796582210662,
-  "fin": 1796585211049,
-  "mensajes": 10986438,
-  "reconexiones": 0,
-  "eventos": 598,
+  "inicio": 1796585229530,
+  "fin": 1796588229930,
+  "mensajes": 10750096,
+  "reconexiones": 1,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.7
+  "nuevos": 20,
+  "nuevosRentables": 4,
+  "nuevosNeta": 14.02
  },
- "total": 11145,
- "falsos": 5870,
+ "total": 11111,
+ "falsos": 5849,
  "largos": {
-  "episodios": 15463,
-  "eventos": 129,
+  "episodios": 15523,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1003,
-  "eventos": 43
+  "episodios": 1002,
+  "eventos": 42
  },
  "mediana": 0.479,
  "captura": [
   {
    "s": 0.5,
-   "n": 5504,
-   "gan": 19559.22,
-   "nNeta": 2351,
-   "neta": 6108.79
+   "n": 5486,
+   "gan": 19520.77,
+   "nNeta": 2338,
+   "neta": 6078.71
   },
   {
    "s": 2,
-   "n": 2650,
-   "gan": 10366.5,
-   "nNeta": 1032,
-   "neta": 2866.1
+   "n": 2645,
+   "gan": 10348.26,
+   "nNeta": 1029,
+   "neta": 2847.89
   },
   {
    "s": 5,
-   "n": 1341,
-   "gan": 5653.22,
-   "nNeta": 374,
-   "neta": 946.18
+   "n": 1339,
+   "gan": 5660.58,
+   "nNeta": 373,
+   "neta": 948.84
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 142.34
   }
  ],
- "rentables": 4666,
+ "rentables": 4644,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 172,
-   "descartadas": 1064,
-   "neta": 261.07,
-   "dias": 9.9,
-   "semana": 184.52
+   "ops": 175,
+   "descartadas": 1062,
+   "neta": 267.79,
+   "dias": 9.87,
+   "semana": 189.9
   },
   {
    "capital": 1000,
-   "ops": 195,
-   "descartadas": 1064,
-   "neta": 426.76,
-   "dias": 9.9,
-   "semana": 301.62
+   "ops": 198,
+   "descartadas": 1062,
+   "neta": 432.47,
+   "dias": 9.87,
+   "semana": 306.69
   },
   {
    "capital": 2000,
-   "ops": 224,
-   "descartadas": 1064,
-   "neta": 742.42,
-   "dias": 9.9,
-   "semana": 524.72
+   "ops": 227,
+   "descartadas": 1062,
+   "neta": 740.83,
+   "dias": 9.87,
+   "semana": 525.37
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 156.7,
-   "episodios": 5788,
+   "horas": 157.5,
+   "episodios": 5808,
    "sospechosas": 132,
-   "realistaNeta": 1032.45,
+   "realistaNeta": 1046.47,
    "capital": {
-    "500": 150.2,
-    "1000": 234.26,
-    "2000": 346.01
+    "500": 160.41,
+    "1000": 247.35,
+    "2000": 359.86
    },
    "cumple": true
   }
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10914,
-  "n": 3293,
-  "gan": 11145.41,
-  "nNeta": 1357,
-  "neta": 2483.3
+  "conDato": 10880,
+  "n": 3287,
+  "gan": 11122.18,
+  "nNeta": 1354,
+  "neta": 2462.96
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2575
+   "n": 2573
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4508
+   "n": 4488
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2693
+   "n": 2683
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 831
+   "n": 829
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796310000000,
-   "n": 14
-  },
   {
    "h": 1796313600000,
    "n": 105
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796583600000,
-   "n": 15
+   "n": 24
+  },
+  {
+   "h": 1796587200000,
+   "n": 11
   }
  ],
  "recientes": [
   {
-   "inicio": 1796585181069,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 0.398,
-   "gan": 0.6,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796585116148,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 0.144,
-   "gan": 0.63,
+   "inicio": 1796587948359,
+   "titulo": "Beitar Jerusalem FC vs. Hapoel Be`er Sheva FC",
+   "dur": 0.444,
+   "gan": 0.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796585093878,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 0.27,
-   "gan": 1.04,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796585091334,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 0.15,
-   "gan": 0.55,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796585088636,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 0.019,
-   "gan": 0.51,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796585088333,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 0.247,
-   "gan": 1.37,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796585081891,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 1.493,
-   "gan": 0.59,
+   "inicio": 1796587862350,
+   "titulo": "Virtus Entella vs. Empoli FC",
+   "dur": 2.796,
+   "gan": 2.35,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796585060098,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 1.738,
-   "gan": 1.41,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796584972803,
-   "titulo": "Alemannia Aachen vs. TSV Havelse",
-   "dur": 2.662,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796584833579,
-   "titulo": "Hamarkameratene vs. Sandefjord Fotball",
-   "dur": 0.115,
+   "inicio": 1796587862153,
+   "titulo": "Virtus Entella vs. Empoli FC",
+   "dur": 0.054,
    "gan": 0.55,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796584701437,
+   "inicio": 1796587854290,
+   "titulo": "Virtus Entella vs. Empoli FC",
+   "dur": 7.615,
+   "gan": 12.4,
+   "neta": 5.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796587843645,
+   "titulo": "Virtus Entella vs. Empoli FC",
+   "dur": 0.65,
+   "gan": 4.98,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796587830865,
+   "titulo": "Virtus Entella vs. Empoli FC",
+   "dur": 0.621,
+   "gan": 2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796587739353,
    "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 0.286,
-   "gan": 1.5,
+   "dur": 3.571,
+   "gan": 13.28,
+   "neta": 8.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796587707545,
+   "titulo": "SCU Torreense vs. Sporting CP B",
+   "dur": 0.438,
+   "gan": 0.57,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796584393548,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 1.851,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796583895960,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 1.094,
-   "gan": 2.96,
-   "neta": 0,
+   "inicio": 1796587517486,
+   "titulo": "SCU Torreense vs. Sporting CP B",
+   "dur": 0.748,
+   "gan": 2.7,
+   "neta": 2.24,
    "lado": "si"
   },
   {
-   "inicio": 1796583683579,
-   "titulo": "AC Horsens vs. FC København",
-   "dur": 1.488,
-   "gan": 0.6,
+   "inicio": 1796587388433,
+   "titulo": "SCU Torreense vs. Sporting CP B",
+   "dur": 0.033,
+   "gan": 0.52,
    "neta": 0.41,
    "lado": "no"
   },
   {
-   "inicio": 1796583677313,
-   "titulo": "Getafe CF vs. Valencia CF",
-   "dur": 0.675,
-   "gan": 0.96,
-   "neta": 0.34,
+   "inicio": 1796587388114,
+   "titulo": "SCU Torreense vs. Sporting CP B",
+   "dur": 0.025,
+   "gan": 0.52,
+   "neta": 0.41,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796586936706,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 0.243,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796586838685,
+   "titulo": "Estoril Praia vs. Vitória SC",
+   "dur": 0.328,
+   "gan": 1.21,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796586836531,
+   "titulo": "Estoril Praia vs. Vitória SC",
+   "dur": 2.136,
+   "gan": 0.87,
+   "neta": 0.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796586732081,
+   "titulo": "Estoril Praia vs. Vitória SC",
+   "dur": 1.644,
+   "gan": 1.5,
+   "neta": 0.27,
    "lado": "no"
   }
  ]
