@@ -1,84 +1,84 @@
 {
- "actualizado": 1796597274860,
- "inicio": 1795770412943,
+ "actualizado": 1796600296979,
+ "inicio": 1795773433066,
  "ejecucion": {
-  "inicio": 1796594274470,
-  "fin": 1796597274860,
-  "mensajes": 9997676,
+  "inicio": 1796597296702,
+  "fin": 1796600296979,
+  "mensajes": 9063086,
   "reconexiones": 0,
-  "eventos": 525,
+  "eventos": 516,
   "errores": [],
-  "nuevos": 74,
+  "nuevos": 7,
   "nuevosRentables": 3,
-  "nuevosNeta": 1.06
+  "nuevosNeta": 1.12
  },
- "total": 11295,
- "falsos": 5825,
+ "total": 11263,
+ "falsos": 5831,
  "largos": {
-  "episodios": 15377,
-  "eventos": 125,
+  "episodios": 15406,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1005,
+  "episodios": 1006,
   "eventos": 42
  },
  "mediana": 0.459,
  "captura": [
   {
    "s": 0.5,
-   "n": 5489,
-   "gan": 19015.3,
-   "nNeta": 2308,
-   "neta": 5836.69
+   "n": 5478,
+   "gan": 18966.33,
+   "nNeta": 2300,
+   "neta": 5807.63
   },
   {
    "s": 2,
-   "n": 2631,
-   "gan": 9797.99,
-   "nNeta": 1014,
-   "neta": 2530.26
+   "n": 2629,
+   "gan": 9796.11,
+   "nNeta": 1016,
+   "neta": 2530.47
   },
   {
    "s": 5,
-   "n": 1329,
-   "gan": 5509.98,
-   "nNeta": 367,
-   "neta": 900.48
+   "n": 1327,
+   "gan": 5508.17,
+   "nNeta": 369,
+   "neta": 900.92
   },
   {
    "s": 30,
-   "n": 511,
-   "gan": 2654.11,
-   "nNeta": 114,
-   "neta": 143.95
+   "n": 512,
+   "gan": 2654.65,
+   "nNeta": 115,
+   "neta": 144.17
   }
  ],
- "rentables": 4608,
+ "rentables": 4588,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 169,
-   "descartadas": 1062,
-   "neta": 265.24,
-   "dias": 9.53,
-   "semana": 194.89
+   "ops": 171,
+   "descartadas": 1064,
+   "neta": 280.08,
+   "dias": 9.55,
+   "semana": 205.38
   },
   {
    "capital": 1000,
-   "ops": 196,
-   "descartadas": 1062,
-   "neta": 431.22,
-   "dias": 9.53,
-   "semana": 316.85
+   "ops": 198,
+   "descartadas": 1064,
+   "neta": 437.88,
+   "dias": 9.55,
+   "semana": 321.09
   },
   {
    "capital": 2000,
-   "ops": 232,
-   "descartadas": 1062,
-   "neta": 711.75,
-   "dias": 9.53,
-   "semana": 522.97
+   "ops": 230,
+   "descartadas": 1064,
+   "neta": 709.34,
+   "dias": 9.55,
+   "semana": 520.14
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 160,
-   "episodios": 6279,
+   "horas": 160.8,
+   "episodios": 6286,
    "sospechosas": 135,
-   "realistaNeta": 1056.1,
+   "realistaNeta": 1057.22,
    "capital": {
-    "500": 160.6,
-    "1000": 249.39,
-    "2000": 365.62
+    "500": 161.28,
+    "1000": 250.07,
+    "2000": 366.3
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 228,
+  "n": 222,
   "top": [
    {
     "inicio": 1796593676729,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11067,
-  "n": 3276,
-  "gan": 10665.65,
+  "conDato": 11041,
+  "n": 3273,
+  "gan": 10661.1,
   "nNeta": 1337,
-  "neta": 2174.1
+  "neta": 2171.18
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2669
+   "n": 2655
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4582
+   "n": 4569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2687
+   "n": 2684
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 818
+   "n": 815
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 265
+   "n": 266
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796320800000,
-   "n": 36
-  },
   {
    "h": 1796324400000,
    "n": 13
@@ -661,10 +657,70 @@
   },
   {
    "h": 1796594400000,
-   "n": 69
+   "n": 74
+  },
+  {
+   "h": 1796598000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796598092580,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 61.442,
+   "gan": 0.54,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796598067049,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 5.516,
+   "gan": 0.55,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796597825490,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.019,
+   "gan": 0.57,
+   "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796597661220,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 0.854,
+   "gan": 2.44,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796597638260,
+   "titulo": "CA River Plate vs. CA Independiente",
+   "dur": 1.762,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796597486789,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 2.093,
+   "gan": 0.98,
+   "neta": 0.69,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796597399290,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 0.159,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796596288510,
    "titulo": "FC Dallas vs. St. Louis City SC",
@@ -728,62 +784,6 @@
    "gan": 0.54,
    "neta": 0.36,
    "lado": "si"
-  },
-  {
-   "inicio": 1796596087776,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 1.725,
-   "gan": 0.72,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796596015912,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 20.715,
-   "gan": 4.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796595955999,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.226,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796595714979,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.049,
-   "gan": 1.06,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796595702963,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.62,
-   "gan": 0.91,
-   "neta": 0.74,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796595702713,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.078,
-   "gan": 0.9,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796595687955,
-   "titulo": "CD Cobresal vs. CSD Colo-Colo",
-   "dur": 0.586,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
