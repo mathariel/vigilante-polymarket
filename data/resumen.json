@@ -1,21 +1,21 @@
 {
- "actualizado": 1796518848168,
+ "actualizado": 1796521865918,
  "inicio": 1795641175505,
  "ejecucion": {
-  "inicio": 1796515847781,
-  "fin": 1796518848168,
-  "mensajes": 6828608,
+  "inicio": 1796518865559,
+  "fin": 1796521865918,
+  "mensajes": 7277329,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.52
+  "nuevos": 18,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.71
  },
- "total": 10513,
- "falsos": 5897,
+ "total": 10485,
+ "falsos": 5896,
  "largos": {
-  "episodios": 15888,
+  "episodios": 15926,
   "eventos": 130,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1005,
   "eventos": 43
  },
- "mediana": 0.472,
+ "mediana": 0.475,
  "captura": [
   {
    "s": 0.5,
-   "n": 5167,
-   "gan": 17997.71,
-   "nNeta": 2191,
-   "neta": 5502.39
+   "n": 5162,
+   "gan": 17887.7,
+   "nNeta": 2190,
+   "neta": 5432.91
   },
   {
    "s": 2,
    "n": 2485,
-   "gan": 9320.36,
+   "gan": 9220.62,
    "nNeta": 985,
-   "neta": 2486.57
+   "neta": 2418.88
   },
   {
    "s": 5,
-   "n": 1257,
-   "gan": 4804.88,
+   "n": 1258,
+   "gan": 4706.51,
    "nNeta": 359,
-   "neta": 573.35
+   "neta": 505.66
   },
   {
    "s": 30,
-   "n": 476,
-   "gan": 2456.76,
-   "nNeta": 108,
-   "neta": 106.72
+   "n": 480,
+   "gan": 2463.66,
+   "nNeta": 110,
+   "neta": 108.7
   }
  ],
- "rentables": 4322,
+ "rentables": 4317,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 180,
-   "descartadas": 988,
-   "neta": 323.56,
-   "dias": 10.14,
-   "semana": 223.4
+   "ops": 178,
+   "descartadas": 989,
+   "neta": 255.94,
+   "dias": 10.17,
+   "semana": 176.12
   },
   {
    "capital": 1000,
-   "ops": 201,
-   "descartadas": 988,
-   "neta": 459.79,
-   "dias": 10.14,
-   "semana": 317.46
+   "ops": 199,
+   "descartadas": 989,
+   "neta": 388.03,
+   "dias": 10.17,
+   "semana": 267.02
   },
   {
    "capital": 2000,
-   "ops": 233,
-   "descartadas": 988,
-   "neta": 710.65,
-   "dias": 10.14,
-   "semana": 490.67
+   "ops": 231,
+   "descartadas": 989,
+   "neta": 638.89,
+   "dias": 10.17,
+   "semana": 439.64
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 138.3,
-   "episodios": 4384,
+   "horas": 139.2,
+   "episodios": 4403,
    "sospechosas": 110,
-   "realistaNeta": 696.96,
+   "realistaNeta": 698.94,
    "capital": {
     "500": 105.83,
     "1000": 168.36,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10291,
-  "n": 3085,
-  "gan": 10299.84,
-  "nNeta": 1285,
-  "neta": 2312.54
+  "conDato": 10263,
+  "n": 3083,
+  "gan": 10192.66,
+  "nNeta": 1284,
+  "neta": 2242.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2430
+   "n": 2416
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4281
+   "n": 4273
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2519
+   "n": 2513
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 781
+   "n": 778
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 253
+   "n": 254
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 223
+   "n": 226
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796234400000,
-   "n": 43
-  },
   {
    "h": 1796238000000,
    "n": 47
@@ -662,127 +658,131 @@
   {
    "h": 1796515200000,
    "n": 19
+  },
+  {
+   "h": 1796518800000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1796518294229,
+   "inicio": 1796521182038,
+   "titulo": "Best AI model on December 7?",
+   "dur": 683.523,
+   "gan": 0.98,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796518853238,
    "titulo": "Fed Decision in December?",
-   "dur": 553.555,
+   "dur": 3012.323,
    "gan": 3.48,
    "neta": 1.27,
    "lado": "si"
   },
   {
-   "inicio": 1796518723496,
+   "inicio": 1796521332023,
+   "titulo": "CA Bucaramanga vs. Millonarios FC",
+   "dur": 0.35,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796520694642,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 21.337,
-   "gan": 0.54,
+   "dur": 6.545,
+   "gan": 1.85,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796518705362,
+   "inicio": 1796520681727,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 18.077,
-   "gan": 1.3,
+   "dur": 0.783,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796518269326,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.523,
-   "gan": 5.52,
-   "neta": 1.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796518005471,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.502,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796517795609,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 2.961,
-   "gan": 0.7,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796516122501,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.392,
-   "gan": 0.59,
+   "inicio": 1796520680698,
+   "titulo": "FK Mladost Lucani vs. FK Zemun",
+   "dur": 0.157,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796516122334,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.002,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796515950274,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.329,
-   "gan": 6.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796515687917,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 1.089,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796515687681,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.211,
-   "gan": 0.79,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796515635824,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 10.031,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796515570157,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 1.426,
-   "gan": 1.48,
+   "inicio": 1796520405832,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 0.28,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796515510996,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.172,
-   "gan": 0.51,
+   "inicio": 1796520403978,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 1.767,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796520381205,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 0.108,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796520354790,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 0.165,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796520241383,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 3.697,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796519710936,
+   "titulo": "Highest temperature in Toronto on December 6?",
+   "dur": 0.041,
+   "gan": 0.55,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796519204122,
+   "titulo": "FK Mladost Lucani vs. FK Zemun",
+   "dur": 486.469,
+   "gan": 1,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796515502923,
+   "inicio": 1796519645738,
    "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.466,
-   "gan": 0.65,
+   "dur": 37.641,
+   "gan": 0.81,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796519543689,
+   "titulo": "New England Revolution vs. Columbus Crew",
+   "dur": 0.223,
+   "gan": 0.89,
+   "neta": 0.16,
    "lado": "no"
   }
  ]
