@@ -1,21 +1,21 @@
 {
- "actualizado": 1796567114750,
- "inicio": 1795704531929,
+ "actualizado": 1796570128889,
+ "inicio": 1795710937711,
  "ejecucion": {
-  "inicio": 1796564114356,
-  "fin": 1796567114750,
-  "mensajes": 14070229,
-  "reconexiones": 1,
-  "eventos": 662,
+  "inicio": 1796567128593,
+  "fin": 1796570128889,
+  "mensajes": 13632479,
+  "reconexiones": 0,
+  "eventos": 641,
   "errores": [],
-  "nuevos": 108,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.93
+  "nuevos": 81,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.15
  },
- "total": 11097,
- "falsos": 5941,
+ "total": 11081,
+ "falsos": 5955,
  "largos": {
-  "episodios": 15407,
+  "episodios": 15413,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 998,
   "eventos": 39
  },
- "mediana": 0.472,
+ "mediana": 0.478,
  "captura": [
   {
    "s": 0.5,
-   "n": 5450,
-   "gan": 19233.83,
-   "nNeta": 2338,
-   "neta": 6025.99
+   "n": 5466,
+   "gan": 19304.48,
+   "nNeta": 2342,
+   "neta": 6036.18
   },
   {
    "s": 2,
-   "n": 2636,
-   "gan": 10192.71,
-   "nNeta": 1034,
-   "neta": 2862.89
+   "n": 2644,
+   "gan": 10239.64,
+   "nNeta": 1036,
+   "neta": 2862.95
   },
   {
    "s": 5,
-   "n": 1335,
-   "gan": 5578.44,
-   "nNeta": 378,
-   "neta": 950.72
+   "n": 1344,
+   "gan": 5629.2,
+   "nNeta": 379,
+   "neta": 951.09
   },
   {
    "s": 30,
-   "n": 508,
-   "gan": 2632.7,
+   "n": 510,
+   "gan": 2635.85,
    "nNeta": 115,
    "neta": 142.47
   }
  ],
- "rentables": 4618,
+ "rentables": 4631,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 177,
-   "descartadas": 1065,
+   "ops": 175,
+   "descartadas": 1066,
    "neta": 262.32,
-   "dias": 9.87,
-   "semana": 185.96
+   "dias": 9.88,
+   "semana": 185.92
   },
   {
    "capital": 1000,
-   "ops": 196,
-   "descartadas": 1065,
-   "neta": 406.6,
-   "dias": 9.87,
-   "semana": 288.24
+   "ops": 194,
+   "descartadas": 1066,
+   "neta": 406.61,
+   "dias": 9.88,
+   "semana": 288.18
   },
   {
    "capital": 2000,
-   "ops": 228,
-   "descartadas": 1065,
-   "neta": 693.38,
-   "dias": 9.87,
-   "semana": 491.54
+   "ops": 226,
+   "descartadas": 1066,
+   "neta": 693.31,
+   "dias": 9.88,
+   "semana": 491.38
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 151.7,
-   "episodios": 5282,
+   "horas": 152.5,
+   "episodios": 5363,
    "sospechosas": 122,
-   "realistaNeta": 997.48,
+   "realistaNeta": 998.63,
    "capital": {
-    "500": 145.85,
-    "1000": 224.79,
-    "2000": 334.41
+    "500": 146.48,
+    "1000": 225.42,
+    "2000": 335.04
    },
    "cumple": true
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10873,
-  "n": 3273,
-  "gan": 10974.87,
-  "nNeta": 1364,
-  "neta": 2491.72
+  "conDato": 10857,
+  "n": 3282,
+  "gan": 11024.66,
+  "nNeta": 1365,
+  "neta": 2491.62
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2594
+   "n": 2565
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4476
+   "n": 4481
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2665
+   "n": 2664
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 827
+   "n": 834
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 267
+   "n": 268
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 241
+   "n": 242
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796292000000,
-   "n": 4
-  },
   {
    "h": 1796295600000,
    "n": 21
@@ -661,127 +657,131 @@
   },
   {
    "h": 1796565600000,
-   "n": 87
+   "n": 149
+  },
+  {
+   "h": 1796569200000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1796567072916,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 0.028,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567069228,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 2.604,
-   "gan": 1.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567069588,
-   "titulo": "Newcastle United FC vs. Sunderland AFC",
-   "dur": 0.138,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796567048868,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 0.848,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567034722,
-   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
-   "dur": 1.396,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567033170,
-   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
-   "dur": 0.304,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567031604,
-   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
-   "dur": 1.463,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796567004332,
-   "titulo": "Everton FC vs. Fulham FC",
-   "dur": 2.104,
-   "gan": 2.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796566952831,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 2.489,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796566907783,
+   "inicio": 1796570043506,
    "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 43.11,
-   "gan": 0.74,
+   "dur": 9.435,
+   "gan": 1.27,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796566941023,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 9.437,
+   "inicio": 1796570036628,
+   "titulo": "FC Schalke 04 vs. BV Borussia 09 Dortmund",
+   "dur": 0.196,
+   "gan": 1.01,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796570036261,
+   "titulo": "FC Schalke 04 vs. BV Borussia 09 Dortmund",
+   "dur": 0.219,
+   "gan": 1.68,
+   "neta": 1.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796570022478,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 13.444,
+   "gan": 2.31,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796570012855,
+   "titulo": "Newcastle United FC vs. Sunderland AFC",
+   "dur": 0.316,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569949379,
+   "titulo": "Newcastle United FC vs. Sunderland AFC",
+   "dur": 0.74,
+   "gan": 1.02,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796569707955,
+   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
+   "dur": 0.58,
+   "gan": 1.71,
+   "neta": 1.38,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569707909,
+   "titulo": "ES Troyes AC vs. Olympique Lyonnais",
+   "dur": 0.026,
+   "gan": 1.36,
+   "neta": 1.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569304601,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 394.524,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569646528,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 6.492,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569555169,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 3.278,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569551573,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 1.643,
+   "gan": 3.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569501950,
+   "titulo": "Go Ahead Eagles vs. FC Twente",
+   "dur": 0.462,
+   "gan": 5.35,
+   "neta": 3.6,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796569464396,
+   "titulo": "SS Lazio vs. Atalanta BC",
+   "dur": 12.255,
    "gan": 0.53,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796566949831,
-   "titulo": "Celta Fortuna vs. RCD Mallorca",
-   "dur": 0.988,
-   "gan": 1.16,
-   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796566940677,
-   "titulo": "Beşiktaş JK vs. Samsunspor",
-   "dur": 0.134,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796566891272,
+   "inicio": 1796569451316,
    "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 1.976,
-   "gan": 4.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796566890746,
-   "titulo": "SS Lazio vs. Atalanta BC",
-   "dur": 0.094,
-   "gan": 0.6,
+   "dur": 11.368,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   }
