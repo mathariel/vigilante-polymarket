@@ -1,21 +1,21 @@
 {
- "actualizado": 1796524889054,
- "inicio": 1795641175505,
+ "actualizado": 1796527904412,
+ "inicio": 1795647854831,
  "ejecucion": {
-  "inicio": 1796521888780,
-  "fin": 1796524889054,
-  "mensajes": 7463662,
+  "inicio": 1796524904071,
+  "fin": 1796527904412,
+  "mensajes": 8892023,
   "reconexiones": 0,
-  "eventos": 557,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 92,
-  "nuevosRentables": 10,
-  "nuevosNeta": 3.24
+  "nuevos": 123,
+  "nuevosRentables": 18,
+  "nuevosNeta": 6.86
  },
- "total": 10519,
- "falsos": 5876,
+ "total": 10593,
+ "falsos": 5817,
  "largos": {
-  "episodios": 15925,
+  "episodios": 15918,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1000,
   "eventos": 41
  },
- "mediana": 0.471,
+ "mediana": 0.468,
  "captura": [
   {
    "s": 0.5,
-   "n": 5160,
-   "gan": 17855.16,
-   "nNeta": 2199,
-   "neta": 5416.02
+   "n": 5184,
+   "gan": 17932.23,
+   "nNeta": 2226,
+   "neta": 5425.84
   },
   {
    "s": 2,
-   "n": 2488,
-   "gan": 9215.07,
-   "nNeta": 990,
-   "neta": 2400.95
+   "n": 2501,
+   "gan": 9230.2,
+   "nNeta": 1002,
+   "neta": 2399.04
   },
   {
    "s": 5,
-   "n": 1266,
-   "gan": 4732.57,
-   "nNeta": 367,
-   "neta": 509.05
+   "n": 1274,
+   "gan": 4748.01,
+   "nNeta": 379,
+   "neta": 517.35
   },
   {
    "s": 30,
-   "n": 483,
-   "gan": 2466.43,
-   "nNeta": 115,
-   "neta": 111.02
+   "n": 487,
+   "gan": 2478.96,
+   "nNeta": 120,
+   "neta": 116.96
   }
  ],
- "rentables": 4334,
+ "rentables": 4372,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 178,
-   "descartadas": 999,
-   "neta": 243.39,
+   "ops": 180,
+   "descartadas": 1014,
+   "neta": 233.84,
    "dias": 10.13,
-   "semana": 168.21
+   "semana": 161.61
   },
   {
    "capital": 1000,
-   "ops": 197,
-   "descartadas": 999,
-   "neta": 373.34,
+   "ops": 196,
+   "descartadas": 1014,
+   "neta": 361.7,
    "dias": 10.13,
-   "semana": 258.02
+   "semana": 249.98
   },
   {
    "capital": 2000,
-   "ops": 229,
-   "descartadas": 999,
-   "neta": 624.2,
+   "ops": 228,
+   "descartadas": 1014,
+   "neta": 612.56,
    "dias": 10.13,
-   "semana": 431.39
+   "semana": 423.35
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 140,
-   "episodios": 4496,
-   "sospechosas": 110,
-   "realistaNeta": 703.03,
+   "horas": 140.8,
+   "episodios": 4620,
+   "sospechosas": 111,
+   "realistaNeta": 713.95,
    "capital": {
-    "500": 105.83,
-    "1000": 168.36,
-    "2000": 242.06
+    "500": 107.45,
+    "1000": 169.98,
+    "2000": 243.68
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 221,
+  "n": 220,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10298,
-  "n": 3088,
-  "gan": 10187.95,
-  "nNeta": 1292,
-  "neta": 2225.36
+  "conDato": 10373,
+  "n": 3102,
+  "gan": 10203.94,
+  "nNeta": 1306,
+  "neta": 2223.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2465
+   "n": 2493
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4257
+   "n": 4288
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2505
+   "n": 2512
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 783
+   "n": 787
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 257
+   "n": 261
   },
   {
    "et": "> 5 min",
@@ -323,6 +323,13 @@
    "gan": 810.45,
    "neta": 371.86,
    "mediana": 0.182
+  },
+  {
+   "titulo": "AD Cali vs. América de Cali",
+   "n": 161,
+   "gan": 181.42,
+   "neta": 24.21,
+   "mediana": 0.084
   },
   {
    "titulo": "Málaga CF vs. Athletic Club",
@@ -365,20 +372,9 @@
    "gan": 148.42,
    "neta": 37.83,
    "mediana": 1.572
-  },
-  {
-   "titulo": "Fed decisions (Sep–Dec)",
-   "n": 103,
-   "gan": 88.22,
-   "neta": 69.17,
-   "mediana": 5.492
   }
  ],
  "porHora": [
-  {
-   "h": 1796241600000,
-   "n": 167
-  },
   {
    "h": 1796245200000,
    "n": 119
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796522400000,
-   "n": 91
+   "n": 108
+  },
+  {
+   "h": 1796526000000,
+   "n": 107
   }
  ],
  "recientes": [
   {
-   "inicio": 1796524790779,
+   "inicio": 1796524889936,
    "titulo": "Fed Decision in December?",
-   "dur": 98.004,
-   "gan": 0.52,
-   "neta": 0.25,
+   "dur": 3014.137,
+   "gan": 10.22,
+   "neta": 4.06,
    "lado": "si"
   },
   {
-   "inicio": 1796524777272,
-   "titulo": "Fed Decision in December?",
-   "dur": 13.398,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527804991,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.117,
+   "gan": 0.55,
+   "neta": 0.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527788046,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.402,
+   "gan": 0.5,
+   "neta": 0.28,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527782743,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.531,
+   "gan": 2.11,
+   "neta": 1.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527765597,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 1.31,
+   "gan": 0.72,
+   "neta": 0.38,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527622058,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.682,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527586259,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.363,
+   "gan": 1.43,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796524675738,
-   "titulo": "Fed Decision in December?",
-   "dur": 99.337,
-   "gan": 0.57,
-   "neta": 0.3,
+   "inicio": 1796527543343,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.156,
+   "gan": 4,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796524661756,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.058,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527531570,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.98,
+   "gan": 4.02,
+   "neta": 0.01,
    "lado": "si"
   },
   {
-   "inicio": 1796524661391,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.081,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527530720,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.699,
+   "gan": 0.74,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796524661036,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.071,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527528122,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 2.123,
+   "gan": 4,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796524660300,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.062,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527508213,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.26,
+   "gan": 2.09,
+   "neta": 0.12,
    "lado": "si"
   },
   {
-   "inicio": 1796524638444,
-   "titulo": "Fed Decision in December?",
-   "dur": 1.622,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527501992,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.534,
+   "gan": 0.84,
+   "neta": 0.6,
    "lado": "si"
   },
   {
-   "inicio": 1796524637631,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.165,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527501426,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.531,
+   "gan": 1.48,
+   "neta": 1.14,
    "lado": "si"
   },
   {
-   "inicio": 1796524637402,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.057,
-   "gan": 0.64,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796524637203,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.049,
-   "gan": 0.64,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796524563319,
-   "titulo": "Fed Decision in December?",
-   "dur": 19.586,
-   "gan": 0.64,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796524563258,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.031,
-   "gan": 0.64,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796524542798,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.045,
-   "gan": 0.64,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796524542733,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.026,
-   "gan": 0.64,
-   "neta": 0.37,
+   "inicio": 1796527501333,
+   "titulo": "AD Cali vs. América de Cali",
+   "dur": 0.067,
+   "gan": 5.58,
+   "neta": 4.3,
    "lado": "si"
   }
  ]
