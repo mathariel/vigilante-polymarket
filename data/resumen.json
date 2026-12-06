@@ -1,84 +1,84 @@
 {
- "actualizado": 1796588229930,
- "inicio": 1795728205167,
+ "actualizado": 1796591245178,
+ "inicio": 1795731198042,
  "ejecucion": {
-  "inicio": 1796585229530,
-  "fin": 1796588229930,
-  "mensajes": 10750096,
-  "reconexiones": 1,
-  "eventos": 555,
+  "inicio": 1796588244799,
+  "fin": 1796591245178,
+  "mensajes": 9888744,
+  "reconexiones": 0,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 4,
-  "nuevosNeta": 14.02
+  "nuevos": 65,
+  "nuevosRentables": 6,
+  "nuevosNeta": 3.77
  },
- "total": 11111,
- "falsos": 5849,
+ "total": 11158,
+ "falsos": 5860,
  "largos": {
-  "episodios": 15523,
-  "eventos": 128,
+  "episodios": 15469,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1002,
-  "eventos": 42
+  "episodios": 1006,
+  "eventos": 43
  },
- "mediana": 0.479,
+ "mediana": 0.482,
  "captura": [
   {
    "s": 0.5,
-   "n": 5486,
-   "gan": 19520.77,
-   "nNeta": 2338,
-   "neta": 6078.71
+   "n": 5515,
+   "gan": 19684,
+   "nNeta": 2351,
+   "neta": 6085.14
   },
   {
    "s": 2,
-   "n": 2645,
-   "gan": 10348.26,
-   "nNeta": 1029,
-   "neta": 2847.89
+   "n": 2657,
+   "gan": 10386.59,
+   "nNeta": 1035,
+   "neta": 2851.66
   },
   {
    "s": 5,
-   "n": 1339,
-   "gan": 5660.58,
-   "nNeta": 373,
-   "neta": 948.84
+   "n": 1345,
+   "gan": 5684.06,
+   "nNeta": 377,
+   "neta": 951.87
   },
   {
    "s": 30,
-   "n": 510,
-   "gan": 2650.02,
-   "nNeta": 113,
-   "neta": 142.34
+   "n": 513,
+   "gan": 2655.03,
+   "nNeta": 114,
+   "neta": 143.03
   }
  ],
- "rentables": 4644,
+ "rentables": 4660,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 175,
-   "descartadas": 1062,
-   "neta": 267.79,
+   "ops": 174,
+   "descartadas": 1067,
+   "neta": 267.26,
    "dias": 9.87,
-   "semana": 189.9
+   "semana": 189.6
   },
   {
    "capital": 1000,
-   "ops": 198,
-   "descartadas": 1062,
-   "neta": 432.47,
+   "ops": 197,
+   "descartadas": 1067,
+   "neta": 431.81,
    "dias": 9.87,
-   "semana": 306.69
+   "semana": 306.34
   },
   {
    "capital": 2000,
    "ops": 227,
-   "descartadas": 1062,
-   "neta": 740.83,
+   "descartadas": 1067,
+   "neta": 742.04,
    "dias": 9.87,
-   "semana": 525.37
+   "semana": 526.44
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 157.5,
-   "episodios": 5808,
+   "horas": 158.3,
+   "episodios": 5873,
    "sospechosas": 132,
-   "realistaNeta": 1046.47,
+   "realistaNeta": 1050.24,
    "capital": {
     "500": 160.41,
     "1000": 247.35,
-    "2000": 359.86
+    "2000": 361.73
    },
    "cumple": true
   }
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10880,
-  "n": 3287,
-  "gan": 11122.18,
-  "nNeta": 1354,
-  "neta": 2462.96
+  "conDato": 10927,
+  "n": 3299,
+  "gan": 11225.81,
+  "nNeta": 1359,
+  "neta": 2466.21
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2573
+   "n": 2575
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4488
+   "n": 4510
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2683
+   "n": 2700
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 829
+   "n": 832
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 266
+   "n": 268
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 244
+   "n": 245
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796313600000,
-   "n": 105
-  },
   {
    "h": 1796317200000,
    "n": 19
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796587200000,
-   "n": 11
+   "n": 52
+  },
+  {
+   "h": 1796590800000,
+   "n": 24
   }
  ],
  "recientes": [
   {
-   "inicio": 1796587948359,
-   "titulo": "Beitar Jerusalem FC vs. Hapoel Be`er Sheva FC",
-   "dur": 0.444,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796589855474,
+   "titulo": "ADO Den Haag vs. SBV Excelsior",
+   "dur": 1389.328,
+   "gan": 0.93,
+   "neta": 0.81,
+   "lado": "no"
   },
   {
-   "inicio": 1796587862350,
-   "titulo": "Virtus Entella vs. Empoli FC",
-   "dur": 2.796,
-   "gan": 2.35,
+   "inicio": 1796591119360,
+   "titulo": "AC Milan vs. Parma Calcio 1913",
+   "dur": 1.094,
+   "gan": 0.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796587862153,
-   "titulo": "Virtus Entella vs. Empoli FC",
-   "dur": 0.054,
+   "inicio": 1796591070628,
+   "titulo": "Grêmio FBPA vs. SE Palmeiras",
+   "dur": 1.201,
+   "gan": 0.81,
+   "neta": 0.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796591047097,
+   "titulo": "Grêmio FBPA vs. SE Palmeiras",
+   "dur": 3.022,
+   "gan": 0.63,
+   "neta": 0.37,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796591021911,
+   "titulo": "Girona FC vs. Real Valladolid CF",
+   "dur": 2.437,
+   "gan": 4.2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796590997657,
+   "titulo": "Girona FC vs. Real Valladolid CF",
+   "dur": 0.499,
+   "gan": 27.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796590991918,
+   "titulo": "Girona FC vs. Real Valladolid CF",
+   "dur": 0.285,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796590980426,
+   "titulo": "Girona FC vs. Real Valladolid CF",
+   "dur": 1.126,
+   "gan": 1.1,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796590974668,
+   "titulo": "Girona FC vs. Real Valladolid CF",
+   "dur": 1.558,
+   "gan": 66.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796590888607,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 1.479,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796590887926,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 0.485,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796590884760,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 2.084,
+   "gan": 1.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796590869181,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 0.618,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796590866103,
+   "titulo": "Olympique de Marseille vs. OGC Nice",
+   "dur": 0.176,
    "gan": 0.55,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796587854290,
-   "titulo": "Virtus Entella vs. Empoli FC",
-   "dur": 7.615,
-   "gan": 12.4,
-   "neta": 5.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796587843645,
-   "titulo": "Virtus Entella vs. Empoli FC",
-   "dur": 0.65,
-   "gan": 4.98,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796587830865,
-   "titulo": "Virtus Entella vs. Empoli FC",
-   "dur": 0.621,
-   "gan": 2,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796587739353,
-   "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 3.571,
-   "gan": 13.28,
-   "neta": 8.62,
    "lado": "si"
   },
   {
-   "inicio": 1796587707545,
-   "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 0.438,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796587517486,
-   "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 0.748,
-   "gan": 2.7,
-   "neta": 2.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796587388433,
-   "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 0.033,
-   "gan": 0.52,
-   "neta": 0.41,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796587388114,
-   "titulo": "SCU Torreense vs. Sporting CP B",
-   "dur": 0.025,
-   "gan": 0.52,
-   "neta": 0.41,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796586936706,
+   "inicio": 1796590864927,
    "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 0.243,
-   "gan": 0.69,
+   "dur": 0.389,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1796586838685,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 0.328,
-   "gan": 1.21,
-   "neta": 0.91,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796586836531,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 2.136,
-   "gan": 0.87,
-   "neta": 0.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796586732081,
-   "titulo": "Estoril Praia vs. Vitória SC",
-   "dur": 1.644,
-   "gan": 1.5,
-   "neta": 0.27,
-   "lado": "no"
   }
  ]
 }
