@@ -1,84 +1,84 @@
 {
- "actualizado": 1796539964093,
- "inicio": 1795664838466,
+ "actualizado": 1796542987309,
+ "inicio": 1795670265205,
  "ejecucion": {
-  "inicio": 1796536963677,
-  "fin": 1796539964093,
-  "mensajes": 11915523,
-  "reconexiones": 0,
-  "eventos": 588,
+  "inicio": 1796539987033,
+  "fin": 1796542987309,
+  "mensajes": 11215718,
+  "reconexiones": 7,
+  "eventos": 602,
   "errores": [],
-  "nuevos": 37,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.72
+  "nuevos": 200,
+  "nuevosRentables": 47,
+  "nuevosNeta": 16.71
  },
- "total": 10639,
- "falsos": 5814,
+ "total": 10820,
+ "falsos": 5813,
  "largos": {
-  "episodios": 15910,
-  "eventos": 129,
+  "episodios": 15743,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
   "episodios": 998,
   "eventos": 39
  },
- "mediana": 0.465,
+ "mediana": 0.473,
  "captura": [
   {
    "s": 0.5,
-   "n": 5192,
-   "gan": 18078.22,
-   "nNeta": 2231,
-   "neta": 5529.31
+   "n": 5319,
+   "gan": 18232.4,
+   "nNeta": 2302,
+   "neta": 5545.4
   },
   {
    "s": 2,
-   "n": 2493,
-   "gan": 9260.24,
-   "nNeta": 989,
-   "neta": 2423.6
+   "n": 2564,
+   "gan": 9367.24,
+   "nNeta": 1020,
+   "neta": 2436.32
   },
   {
    "s": 5,
-   "n": 1268,
-   "gan": 4773.86,
-   "nNeta": 367,
-   "neta": 542.37
+   "n": 1297,
+   "gan": 4823.85,
+   "nNeta": 373,
+   "neta": 542.73
   },
   {
    "s": 30,
-   "n": 484,
-   "gan": 2538.7,
+   "n": 491,
+   "gan": 2566.98,
    "nNeta": 115,
-   "neta": 142.98
+   "neta": 142.47
   }
  ],
- "rentables": 4411,
+ "rentables": 4516,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 173,
-   "descartadas": 1018,
-   "neta": 231.74,
-   "dias": 10.04,
-   "semana": 161.55
+   "ops": 176,
+   "descartadas": 1055,
+   "neta": 237.18,
+   "dias": 9.87,
+   "semana": 168.14
   },
   {
    "capital": 1000,
-   "ops": 189,
-   "descartadas": 1018,
-   "neta": 359.6,
-   "dias": 10.04,
-   "semana": 250.68
+   "ops": 194,
+   "descartadas": 1055,
+   "neta": 366.42,
+   "dias": 9.87,
+   "semana": 259.76
   },
   {
    "capital": 2000,
-   "ops": 221,
-   "descartadas": 1018,
-   "neta": 610.46,
-   "dias": 10.04,
-   "semana": 425.56
+   "ops": 226,
+   "descartadas": 1055,
+   "neta": 617.28,
+   "dias": 9.87,
+   "semana": 437.6
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 144.2,
-   "episodios": 4747,
+   "horas": 145,
+   "episodios": 4948,
    "sospechosas": 113,
-   "realistaNeta": 751.29,
+   "realistaNeta": 768,
    "capital": {
-    "500": 109.61,
-    "1000": 172.14,
-    "2000": 245.84
+    "500": 119.55,
+    "1000": 183.46,
+    "2000": 257.16
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 219,
+  "n": 218,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10420,
-  "n": 3103,
-  "gan": 10237.68,
-  "nNeta": 1303,
-  "neta": 2252.6
+  "conDato": 10602,
+  "n": 3191,
+  "gan": 10363.89,
+  "nNeta": 1345,
+  "neta": 2264.81
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2514
+   "n": 2540
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4309
+   "n": 4357
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2522
+   "n": 2600
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 784
+   "n": 806
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 255
+   "n": 259
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 229
+   "n": 232
   }
  ],
  "porEvento": [
@@ -323,6 +323,13 @@
    "gan": 810.45,
    "neta": 371.86,
    "mediana": 0.182
+  },
+  {
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "n": 172,
+   "gan": 151.59,
+   "neta": 18.39,
+   "mediana": 1.097
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -365,20 +372,9 @@
    "gan": 612.27,
    "neta": 225.16,
    "mediana": 0.485
-  },
-  {
-   "titulo": "Fed decisions (Sep–Dec)",
-   "n": 109,
-   "gan": 91.38,
-   "neta": 72.11,
-   "mediana": 5.959
   }
  ],
  "porHora": [
-  {
-   "h": 1796256000000,
-   "n": 35
-  },
   {
    "h": 1796259600000,
    "n": 48
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796536800000,
-   "n": 38
+   "n": 48
+  },
+  {
+   "h": 1796540400000,
+   "n": 191
   }
  ],
  "recientes": [
   {
-   "inicio": 1796539953085,
+   "inicio": 1796542927012,
    "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 10.596,
-   "gan": 2.25,
+   "dur": 60.024,
+   "gan": 1.33,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796536964428,
+   "inicio": 1796542838191,
+   "titulo": "VfL Wolfsburg vs. 1. FC Magdeburg",
+   "dur": 148.845,
+   "gan": 3.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796539978878,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 2999.253,
+   "dur": 3008.158,
    "gan": 2.39,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796539820623,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 131.235,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542938131,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 0.694,
+   "gan": 0.6,
+   "neta": 0.05,
    "lado": "no"
   },
   {
-   "inicio": 1796539815689,
+   "inicio": 1796542932573,
    "titulo": "FC Imabari vs. Ōita Trinita",
-   "dur": 1.074,
+   "dur": 5.478,
    "gan": 0.57,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796541354994,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 1571.801,
+   "gan": 2.03,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796539815436,
+   "inicio": 1796542824568,
    "titulo": "FC Imabari vs. Ōita Trinita",
-   "dur": 0.15,
-   "gan": 0.61,
+   "dur": 3.364,
+   "gan": 1.13,
+   "neta": 0.32,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796542727614,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 1.675,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796539782256,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 1.799,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542724991,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 0.341,
+   "gan": 0.68,
+   "neta": 0.14,
    "lado": "no"
   },
   {
-   "inicio": 1796539712501,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 6.491,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542724893,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 0.047,
+   "gan": 1.37,
+   "neta": 0.3,
    "lado": "no"
   },
   {
-   "inicio": 1796539709806,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 0.02,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542679172,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 13.509,
+   "gan": 0.75,
+   "neta": 0.13,
    "lado": "no"
   },
   {
-   "inicio": 1796539663643,
-   "titulo": "Sanfrecce Hiroshima vs. Vissel Kōbe",
-   "dur": 0.927,
-   "gan": 0.53,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796539619254,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 6.732,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542669775,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 3.326,
+   "gan": 1.08,
+   "neta": 0.19,
    "lado": "no"
   },
   {
-   "inicio": 1796539623740,
-   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
-   "dur": 0.17,
-   "gan": 1.02,
-   "neta": 0.11,
+   "inicio": 1796542667271,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 1.747,
+   "gan": 0.71,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796542528526,
+   "titulo": "Kashiwa Reysol vs. Avispa Fukuoka",
+   "dur": 0.6,
+   "gan": 0.5,
+   "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1796539623643,
-   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
-   "dur": 0.075,
-   "gan": 0.88,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796539623266,
-   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
-   "dur": 0.365,
-   "gan": 0.55,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796539623233,
-   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
-   "dur": 0.005,
-   "gan": 0.87,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796539548568,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 6.422,
-   "gan": 2.25,
-   "neta": 0,
+   "inicio": 1796542504789,
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "dur": 4.592,
+   "gan": 0.72,
+   "neta": 0.17,
    "lado": "no"
   }
  ]
