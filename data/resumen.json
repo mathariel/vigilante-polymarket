@@ -1,21 +1,21 @@
 {
- "actualizado": 1796533933341,
- "inicio": 1795658817635,
+ "actualizado": 1796536948882,
+ "inicio": 1795664838466,
  "ejecucion": {
-  "inicio": 1796530932949,
-  "fin": 1796533933341,
-  "mensajes": 8832597,
+  "inicio": 1796533948528,
+  "fin": 1796536948882,
+  "mensajes": 10814921,
   "reconexiones": 0,
-  "eventos": 566,
+  "eventos": 569,
   "errores": [],
-  "nuevos": 45,
-  "nuevosRentables": 13,
-  "nuevosNeta": 14.44
+  "nuevos": 22,
+  "nuevosRentables": 7,
+  "nuevosNeta": 9.8
  },
- "total": 10620,
- "falsos": 5803,
+ "total": 10621,
+ "falsos": 5805,
  "largos": {
-  "episodios": 15922,
+  "episodios": 15927,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 998,
   "eventos": 39
  },
- "mediana": 0.466,
+ "mediana": 0.462,
  "captura": [
   {
    "s": 0.5,
-   "n": 5188,
-   "gan": 17954.57,
-   "nNeta": 2239,
-   "neta": 5451.79
+   "n": 5179,
+   "gan": 17968.23,
+   "nNeta": 2229,
+   "neta": 5459.48
   },
   {
    "s": 2,
-   "n": 2498,
-   "gan": 9218.12,
-   "nNeta": 1003,
-   "neta": 2414.86
+   "n": 2486,
+   "gan": 9229.73,
+   "nNeta": 990,
+   "neta": 2421.07
   },
   {
    "s": 5,
-   "n": 1272,
-   "gan": 4741.73,
-   "nNeta": 378,
-   "neta": 532.65
+   "n": 1260,
+   "gan": 4753.34,
+   "nNeta": 365,
+   "neta": 538.86
   },
   {
    "s": 30,
-   "n": 486,
-   "gan": 2512.9,
-   "nNeta": 119,
-   "neta": 132.61
+   "n": 480,
+   "gan": 2527.62,
+   "nNeta": 112,
+   "neta": 138.96
   }
  ],
- "rentables": 4411,
+ "rentables": 4408,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 177,
-   "descartadas": 1025,
-   "neta": 233.73,
-   "dias": 10.06,
-   "semana": 162.7
+   "ops": 176,
+   "descartadas": 1015,
+   "neta": 233.2,
+   "dias": 10.08,
+   "semana": 161.95
   },
   {
    "capital": 1000,
-   "ops": 193,
-   "descartadas": 1025,
-   "neta": 361.59,
-   "dias": 10.06,
-   "semana": 251.71
+   "ops": 192,
+   "descartadas": 1015,
+   "neta": 361.06,
+   "dias": 10.08,
+   "semana": 250.76
   },
   {
    "capital": 2000,
-   "ops": 225,
-   "descartadas": 1025,
-   "neta": 612.45,
-   "dias": 10.06,
-   "semana": 426.33
+   "ops": 224,
+   "descartadas": 1015,
+   "neta": 611.92,
+   "dias": 10.08,
+   "semana": 424.98
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 142.5,
-   "episodios": 4687,
+   "horas": 143.3,
+   "episodios": 4709,
    "sospechosas": 112,
-   "realistaNeta": 736.57,
+   "realistaNeta": 746.37,
    "capital": {
     "500": 109.61,
     "1000": 172.14,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10399,
-  "n": 3103,
-  "gan": 10196.47,
-  "nNeta": 1314,
-  "neta": 2242.72
+  "conDato": 10400,
+  "n": 3093,
+  "gan": 10209.31,
+  "nNeta": 1303,
+  "neta": 2249.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2507
+   "n": 2511
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4297
+   "n": 4305
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2518
+   "n": 2519
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 786
+   "n": 780
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 260
+   "n": 253
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 226
+   "n": 227
   }
  ],
  "porEvento": [
@@ -367,11 +367,11 @@
    "mediana": 0.485
   },
   {
-   "titulo": "Harrogate Town AFC vs. Yeovil Town FC",
-   "n": 104,
-   "gan": 148.42,
-   "neta": 37.83,
-   "mediana": 1.572
+   "titulo": "Fed decisions (Sep–Dec)",
+   "n": 108,
+   "gan": 90.76,
+   "neta": 71.54,
+   "mediana": 5.959
   }
  ],
  "porHora": [
@@ -661,128 +661,128 @@
   },
   {
    "h": 1796533200000,
-   "n": 18
+   "n": 40
   }
  ],
  "recientes": [
   {
-   "inicio": 1796530936050,
-   "titulo": "Fed Decision in December?",
-   "dur": 2996.901,
-   "gan": 22.22,
-   "neta": 8.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796530925979,
+   "inicio": 1796533950299,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 3006.972,
+   "dur": 2998.231,
    "gan": 2.39,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796533904571,
-   "titulo": "Jeonbuk Hyundai Motors FC vs. Incheon United FC",
-   "dur": 0.32,
+   "inicio": 1796533950756,
+   "titulo": "Fed Decision in December?",
+   "dur": 2997.774,
+   "gan": 16.46,
+   "neta": 7.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536385363,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.355,
+   "gan": 0.9,
+   "neta": 0.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536382790,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 1.767,
+   "gan": 0.79,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536345050,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.01,
    "gan": 0.5,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536344985,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.059,
+   "gan": 0.54,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536344798,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.115,
+   "gan": 0.5,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796536344491,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.279,
+   "gan": 1.04,
+   "neta": 0.77,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796535813420,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.062,
+   "gan": 5.21,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796533626826,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.295,
-   "gan": 0.6,
-   "neta": 0.37,
+   "inicio": 1796535631524,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.038,
+   "gan": 0.76,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796533574121,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.199,
-   "gan": 0.57,
-   "neta": 0.34,
+   "inicio": 1796535586297,
+   "titulo": "Montedio Yamagata vs. Iwaki FC",
+   "dur": 0.703,
+   "gan": 0.83,
+   "neta": 0.68,
    "lado": "si"
   },
   {
-   "inicio": 1796533545467,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 4.628,
-   "gan": 0.57,
-   "neta": 0.34,
+   "inicio": 1796535150204,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 21.036,
+   "gan": 0.5,
+   "neta": 0.46,
    "lado": "si"
   },
   {
-   "inicio": 1796533480352,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.078,
-   "gan": 0.57,
-   "neta": 0.34,
+   "inicio": 1796535082906,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 67.092,
+   "gan": 0.5,
+   "neta": 0.46,
    "lado": "si"
   },
   {
-   "inicio": 1796533478320,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.029,
-   "gan": 0.57,
-   "neta": 0.34,
+   "inicio": 1796535007940,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 7.428,
+   "gan": 0.5,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1796533457718,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.075,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533421683,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.019,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533417883,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.103,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533374804,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.063,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533306734,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.075,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533303624,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.084,
-   "gan": 0.57,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796533294514,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.104,
-   "gan": 0.57,
-   "neta": 0.34,
+   "inicio": 1796534826557,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 1.86,
+   "gan": 0.5,
+   "neta": 0.47,
    "lado": "si"
   }
  ]
