@@ -1,50 +1,50 @@
 {
- "actualizado": 1796579175510,
+ "actualizado": 1796582191319,
  "inicio": 1795722147108,
  "ejecucion": {
-  "inicio": 1796576175114,
-  "fin": 1796579175510,
-  "mensajes": 13440804,
-  "reconexiones": 1,
-  "eventos": 620,
+  "inicio": 1796579191004,
+  "fin": 1796582191319,
+  "mensajes": 12046921,
+  "reconexiones": 0,
+  "eventos": 615,
   "errores": [],
-  "nuevos": 46,
+  "nuevos": 70,
   "nuevosRentables": 5,
-  "nuevosNeta": 14.51
+  "nuevosNeta": 12.46
  },
- "total": 11117,
- "falsos": 5902,
+ "total": 11133,
+ "falsos": 5888,
  "largos": {
-  "episodios": 15451,
-  "eventos": 130,
+  "episodios": 15454,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 999,
-  "eventos": 40
+  "episodios": 1000,
+  "eventos": 41
  },
- "mediana": 0.485,
+ "mediana": 0.479,
  "captura": [
   {
    "s": 0.5,
-   "n": 5504,
-   "gan": 19323.17,
-   "nNeta": 2336,
-   "neta": 5975.87
+   "n": 5497,
+   "gan": 19326.13,
+   "nNeta": 2343,
+   "neta": 6001.72
   },
   {
    "s": 2,
-   "n": 2661,
-   "gan": 10302.47,
+   "n": 2648,
+   "gan": 10276.03,
    "nNeta": 1032,
-   "neta": 2865.31
+   "neta": 2865.18
   },
   {
    "s": 5,
-   "n": 1352,
-   "gan": 5660.6,
-   "nNeta": 377,
-   "neta": 947.74
+   "n": 1340,
+   "gan": 5651.28,
+   "nNeta": 374,
+   "neta": 946.18
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 142.34
   }
  ],
- "rentables": 4638,
+ "rentables": 4652,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 173,
-   "descartadas": 1065,
-   "neta": 261.32,
-   "dias": 9.89,
-   "semana": 185.02
+   "ops": 171,
+   "descartadas": 1066,
+   "neta": 260.33,
+   "dias": 9.88,
+   "semana": 184.39
   },
   {
    "capital": 1000,
-   "ops": 195,
-   "descartadas": 1065,
-   "neta": 424.66,
-   "dias": 9.89,
-   "semana": 300.66
+   "ops": 194,
+   "descartadas": 1066,
+   "neta": 426.02,
+   "dias": 9.88,
+   "semana": 301.75
   },
   {
    "capital": 2000,
-   "ops": 224,
-   "descartadas": 1065,
-   "neta": 738.18,
-   "dias": 9.89,
-   "semana": 522.64
+   "ops": 223,
+   "descartadas": 1066,
+   "neta": 741.68,
+   "dias": 9.88,
+   "semana": 525.33
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 155,
-   "episodios": 5653,
+   "horas": 155.8,
+   "episodios": 5723,
    "sospechosas": 130,
-   "realistaNeta": 1018.29,
+   "realistaNeta": 1030.75,
    "capital": {
-    "500": 149.27,
-    "1000": 230.98,
-    "2000": 340.6
+    "500": 149.46,
+    "1000": 233.52,
+    "2000": 345.27
    },
    "cumple": true
   }
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10888,
-  "n": 3306,
-  "gan": 11082.94,
+  "conDato": 10904,
+  "n": 3294,
+  "gan": 11061.31,
   "nNeta": 1358,
-  "neta": 2474.91
+  "neta": 2482.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2567
+   "n": 2572
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4486
+   "n": 4505
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2685
+   "n": 2688
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 842
+   "n": 830
   },
   {
    "et": "30 s–5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796302800000,
-   "n": 3
-  },
   {
    "h": 1796306400000,
    "n": 57
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796576400000,
-   "n": 35
+   "n": 63
+  },
+  {
+   "h": 1796580000000,
+   "n": 42
   }
  ],
  "recientes": [
   {
-   "inicio": 1796579060709,
-   "titulo": "Juventus FC vs. Udinese Calcio",
-   "dur": 0.09,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796578714141,
-   "titulo": "GKS Piast Gliwice vs. Jagiellonia Bialystok",
-   "dur": 2.064,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796578714058,
-   "titulo": "Colombe Sportive Du Dja Et Lobo vs. Simba SC",
-   "dur": 0.336,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796578407331,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 3.438,
-   "gan": 0.77,
-   "neta": 0.42,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578115599,
-   "titulo": "Kristiansund BK vs. Lillestrøm SK",
-   "dur": 2.179,
-   "gan": 0.68,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578113214,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 0.57,
-   "gan": 0.5,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578108519,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 1.084,
-   "gan": 0.5,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578105136,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 0.198,
-   "gan": 0.5,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578104584,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 0.339,
-   "gan": 0.5,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578104465,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 0.068,
-   "gan": 0.6,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578084599,
-   "titulo": "Gukesh vs. Sindarov: Game 10",
-   "dur": 2.095,
-   "gan": 14.78,
-   "neta": 8.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796578058196,
+   "inicio": 1796582114466,
    "titulo": "Charlotte FC vs. FC Cincinnati",
-   "dur": 5.515,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796578032088,
-   "titulo": "SK Sturm Graz vs. FK Austria Wien",
-   "dur": 2.185,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576179035,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 1853.087,
-   "gan": 1,
+   "dur": 0.117,
+   "gan": 0.9,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796578027792,
-   "titulo": "SK Sturm Graz vs. FK Austria Wien",
-   "dur": 0.22,
-   "gan": 0.86,
+   "inicio": 1796581933969,
+   "titulo": "Charlotte FC vs. FC Cincinnati",
+   "dur": 1.803,
+   "gan": 0.8,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796581926833,
+   "titulo": "Hamarkameratene vs. Sandefjord Fotball",
+   "dur": 0.873,
+   "gan": 17.35,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796581234534,
+   "titulo": "Tottenham Hotspur FC vs. Arsenal FC",
+   "dur": 0.252,
+   "gan": 0.51,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796581169935,
+   "titulo": "Tottenham Hotspur FC vs. Arsenal FC",
+   "dur": 0.889,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580843967,
+   "titulo": "Stade Rennais FC 1901 vs. Stade Brestois 29",
+   "dur": 1.135,
+   "gan": 2.35,
+   "neta": 2.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580768557,
+   "titulo": "SV 07 Elversberg vs. VfB Stuttgart",
+   "dur": 0.671,
+   "gan": 1,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580757949,
+   "titulo": "SV 07 Elversberg vs. VfB Stuttgart",
+   "dur": 3.144,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580753972,
+   "titulo": "Stade Rennais FC 1901 vs. Stade Brestois 29",
+   "dur": 0.055,
+   "gan": 0.55,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580752939,
+   "titulo": "Stade Rennais FC 1901 vs. Stade Brestois 29",
+   "dur": 0.968,
+   "gan": 0.65,
+   "neta": 0.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580749756,
+   "titulo": "Stade Rennais FC 1901 vs. Stade Brestois 29",
+   "dur": 1.809,
+   "gan": 10.73,
+   "neta": 10.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580663185,
+   "titulo": "Getafe CF vs. Valencia CF",
+   "dur": 0.541,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580662548,
+   "titulo": "Getafe CF vs. Valencia CF",
+   "dur": 0.538,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580661926,
+   "titulo": "Getafe CF vs. Valencia CF",
+   "dur": 0.17,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796580632724,
+   "titulo": "Moghreb Athletic Tétouan vs. Union Touarga Sports",
+   "dur": 1.168,
+   "gan": 0.8,
+   "neta": 0.15,
    "lado": "si"
   }
  ]
