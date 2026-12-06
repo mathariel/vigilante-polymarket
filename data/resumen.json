@@ -1,21 +1,21 @@
 {
- "actualizado": 1796549021533,
- "inicio": 1795702067621,
+ "actualizado": 1796552040882,
+ "inicio": 1795704164433,
  "ejecucion": {
-  "inicio": 1796546021146,
-  "fin": 1796549021533,
-  "mensajes": 9867660,
-  "reconexiones": 2,
-  "eventos": 601,
+  "inicio": 1796549040489,
+  "fin": 1796552040882,
+  "mensajes": 9498696,
+  "reconexiones": 0,
+  "eventos": 614,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 15,
+  "nuevosRentables": 1,
+  "nuevosNeta": 4.65
  },
- "total": 10837,
- "falsos": 5872,
+ "total": 10853,
+ "falsos": 5873,
  "largos": {
-  "episodios": 15689,
+  "episodios": 15679,
   "eventos": 127,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 5330,
-   "gan": 18292.39,
-   "nNeta": 2303,
-   "neta": 5517.69
+   "n": 5341,
+   "gan": 18327.3,
+   "nNeta": 2306,
+   "neta": 5540.01
   },
   {
    "s": 2,
-   "n": 2571,
-   "gan": 9416.91,
-   "nNeta": 1017,
-   "neta": 2436.09
+   "n": 2577,
+   "gan": 9425.61,
+   "nNeta": 1018,
+   "neta": 2440.74
   },
   {
    "s": 5,
-   "n": 1299,
-   "gan": 4866.81,
+   "n": 1304,
+   "gan": 4870.36,
    "nNeta": 368,
    "neta": 542.16
   },
   {
    "s": 30,
-   "n": 497,
-   "gan": 2613.4,
+   "n": 501,
+   "gan": 2616.13,
    "nNeta": 115,
    "neta": 142.47
   }
  ],
- "rentables": 4522,
+ "rentables": 4525,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 174,
+   "ops": 175,
    "descartadas": 1057,
-   "neta": 236.03,
-   "dias": 9.78,
-   "semana": 169.02
+   "neta": 238.32,
+   "dias": 9.81,
+   "semana": 170.05
   },
   {
    "capital": 1000,
-   "ops": 193,
+   "ops": 194,
    "descartadas": 1057,
-   "neta": 366.03,
-   "dias": 9.78,
-   "semana": 262.12
+   "neta": 369.93,
+   "dias": 9.81,
+   "semana": 263.97
   },
   {
    "capital": 2000,
-   "ops": 225,
+   "ops": 226,
    "descartadas": 1057,
-   "neta": 616.89,
-   "dias": 9.78,
-   "semana": 441.76
+   "neta": 621.54,
+   "dias": 9.81,
+   "semana": 443.51
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 146.7,
-   "episodios": 5013,
-   "sospechosas": 113,
-   "realistaNeta": 770.66,
+   "horas": 147.5,
+   "episodios": 5029,
+   "sospechosas": 115,
+   "realistaNeta": 775.31,
    "capital": {
-    "500": 119.55,
-    "1000": 184.22,
-    "2000": 257.92
+    "500": 121.84,
+    "1000": 188.12,
+    "2000": 262.57
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 215,
+  "n": 217,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10622,
-  "n": 3199,
-  "gan": 10414.81,
-  "nNeta": 1346,
-  "neta": 2265.99
+  "conDato": 10636,
+  "n": 3205,
+  "gan": 10423.51,
+  "nNeta": 1347,
+  "neta": 2270.64
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2536
+   "n": 2541
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4370
+   "n": 4374
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2605
+   "n": 2607
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 802
+   "n": 803
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 260
+   "n": 263
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 237
+   "n": 238
   }
  ],
  "porEvento": [
@@ -375,14 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796263200000,
-   "n": 105
-  },
-  {
-   "h": 1796266800000,
-   "n": 85
-  },
   {
    "h": 1796270400000,
    "n": 18
@@ -662,127 +654,135 @@
   {
    "h": 1796544000000,
    "n": 40
+  },
+  {
+   "h": 1796547600000,
+   "n": 9
+  },
+  {
+   "h": 1796551200000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1796546006735,
+   "inicio": 1796551934786,
+   "titulo": "Ehime FC vs. FC Ryukyu",
+   "dur": 3.308,
+   "gan": 5.15,
+   "neta": 4.65,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796551791415,
+   "titulo": "Persebaya Surabaya vs. Persib Bandung",
+   "dur": 0.737,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796551791411,
+   "titulo": "Persebaya Surabaya vs. Persib Bandung",
+   "dur": 0.003,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796551677489,
+   "titulo": "Persebaya Surabaya vs. Persib Bandung",
+   "dur": 0.796,
+   "gan": 1.45,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796551677445,
+   "titulo": "Persebaya Surabaya vs. Persib Bandung",
+   "dur": 0.043,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796551677425,
+   "titulo": "Persebaya Surabaya vs. Persib Bandung",
+   "dur": 0.015,
+   "gan": 1.19,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796551554907,
    "titulo": "PAE PS Kalamata vs. APO Levadiakos FC",
-   "dur": 3014.414,
-   "gan": 0.9,
+   "dur": 74.302,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796546019024,
+   "inicio": 1796550836400,
+   "titulo": "Asteras Tripolis vs. AE Kifisia FC",
+   "dur": 10.398,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796550833235,
+   "titulo": "Asteras Tripolis vs. AE Kifisia FC",
+   "dur": 0.975,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796550832589,
+   "titulo": "Asteras Tripolis vs. AE Kifisia FC",
+   "dur": 0.046,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796550830699,
+   "titulo": "Asteras Tripolis vs. AE Kifisia FC",
+   "dur": 1.063,
+   "gan": 5.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796549744580,
+   "titulo": "PAE PS Kalamata vs. APO Levadiakos FC",
+   "dur": 80.156,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796548800012,
    "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 3002.125,
-   "gan": 2.41,
+   "dur": 438.927,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796547050513,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.116,
-   "gan": 0.63,
-   "neta": 0.06,
+   "inicio": 1796549121412,
+   "titulo": "Highest temperature in Tel Aviv on December 6?",
+   "dur": 0.849,
+   "gan": 17.7,
+   "neta": 17.54,
    "lado": "si"
   },
   {
-   "inicio": 1796547049450,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": -0.014,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546810377,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.431,
-   "gan": 0.6,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546810297,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.048,
-   "gan": 0.8,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546810011,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.271,
-   "gan": 0.96,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546808985,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 1.014,
-   "gan": 0.52,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546808664,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.315,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546808342,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.281,
-   "gan": 0.64,
-   "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546808232,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.09,
-   "gan": 0.56,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546807766,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.082,
-   "gan": 0.77,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546807631,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.133,
-   "gan": 0.89,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546807503,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.102,
-   "gan": 0.5,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796546807437,
-   "titulo": "FC Machida Zelvia vs. Fagiano Okayama",
-   "dur": 0.051,
-   "gan": 0.51,
-   "neta": 0.06,
+   "inicio": 1796549121291,
+   "titulo": "Highest temperature in Tel Aviv on December 6?",
+   "dur": 0.044,
+   "gan": 12.6,
+   "neta": 12.52,
    "lado": "si"
   }
  ]
