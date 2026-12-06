@@ -1,84 +1,84 @@
 {
- "actualizado": 1796576158282,
- "inicio": 1795719157598,
+ "actualizado": 1796579175510,
+ "inicio": 1795722147108,
  "ejecucion": {
-  "inicio": 1796573157860,
-  "fin": 1796576158282,
-  "mensajes": 12527771,
+  "inicio": 1796576175114,
+  "fin": 1796579175510,
+  "mensajes": 13440804,
   "reconexiones": 1,
-  "eventos": 649,
+  "eventos": 620,
   "errores": [],
-  "nuevos": 127,
-  "nuevosRentables": 8,
-  "nuevosNeta": 4.68
+  "nuevos": 46,
+  "nuevosRentables": 5,
+  "nuevosNeta": 14.51
  },
- "total": 11123,
- "falsos": 5900,
+ "total": 11117,
+ "falsos": 5902,
  "largos": {
-  "episodios": 15441,
-  "eventos": 129,
+  "episodios": 15451,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 998,
-  "eventos": 39
+  "episodios": 999,
+  "eventos": 40
  },
- "mediana": 0.479,
+ "mediana": 0.485,
  "captura": [
   {
    "s": 0.5,
-   "n": 5491,
-   "gan": 19276.46,
-   "nNeta": 2330,
-   "neta": 5950.48
+   "n": 5504,
+   "gan": 19323.17,
+   "nNeta": 2336,
+   "neta": 5975.87
   },
   {
    "s": 2,
-   "n": 2655,
-   "gan": 10282.11,
-   "nNeta": 1028,
-   "neta": 2850.95
+   "n": 2661,
+   "gan": 10302.47,
+   "nNeta": 1032,
+   "neta": 2865.31
   },
   {
    "s": 5,
-   "n": 1350,
-   "gan": 5659.58,
-   "nNeta": 376,
-   "neta": 946.05
+   "n": 1352,
+   "gan": 5660.6,
+   "nNeta": 377,
+   "neta": 947.74
   },
   {
    "s": 30,
-   "n": 509,
-   "gan": 2649.02,
+   "n": 510,
+   "gan": 2650.02,
    "nNeta": 113,
    "neta": 142.34
   }
  ],
- "rentables": 4636,
+ "rentables": 4638,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 172,
-   "descartadas": 1064,
-   "neta": 261.07,
-   "dias": 9.87,
-   "semana": 185.07
+   "ops": 173,
+   "descartadas": 1065,
+   "neta": 261.32,
+   "dias": 9.89,
+   "semana": 185.02
   },
   {
    "capital": 1000,
-   "ops": 193,
-   "descartadas": 1064,
-   "neta": 421.64,
-   "dias": 9.87,
-   "semana": 298.91
+   "ops": 195,
+   "descartadas": 1065,
+   "neta": 424.66,
+   "dias": 9.89,
+   "semana": 300.66
   },
   {
    "capital": 2000,
-   "ops": 222,
-   "descartadas": 1064,
-   "neta": 735.16,
-   "dias": 9.87,
-   "semana": 521.17
+   "ops": 224,
+   "descartadas": 1065,
+   "neta": 738.18,
+   "dias": 9.89,
+   "semana": 522.64
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 154.2,
-   "episodios": 5607,
-   "sospechosas": 125,
-   "realistaNeta": 1003.78,
+   "horas": 155,
+   "episodios": 5653,
+   "sospechosas": 130,
+   "realistaNeta": 1018.29,
    "capital": {
-    "500": 149.02,
-    "1000": 227.96,
-    "2000": 337.58
+    "500": 149.27,
+    "1000": 230.98,
+    "2000": 340.6
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 224,
+  "n": 229,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,32 +264,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10899,
-  "n": 3298,
-  "gan": 11050.02,
-  "nNeta": 1355,
-  "neta": 2460.74
+  "conDato": 10888,
+  "n": 3306,
+  "gan": 11082.94,
+  "nNeta": 1358,
+  "neta": 2474.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2571
+   "n": 2567
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4496
+   "n": 4486
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2679
+   "n": 2685
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 841
+   "n": 842
   },
   {
    "et": "30 s–5 min",
@@ -299,7 +299,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 243
+   "n": 244
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796299200000,
-   "n": 4
-  },
   {
    "h": 1796302800000,
    "n": 3
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796572800000,
-   "n": 133
+   "n": 144
+  },
+  {
+   "h": 1796576400000,
+   "n": 35
   }
  ],
  "recientes": [
   {
-   "inicio": 1796574446892,
-   "titulo": "AD Ceuta FC vs. Albacete Balompié",
-   "dur": 1710.971,
-   "gan": 26.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796576156015,
-   "titulo": "Highest temperature in Chicago on December 6?",
-   "dur": 1.414,
-   "gan": 0.57,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576155439,
-   "titulo": "Highest temperature in Chicago on December 6?",
-   "dur": 0.224,
-   "gan": 0.54,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576126883,
-   "titulo": "Highest temperature in Chicago on December 6?",
-   "dur": 0.829,
-   "gan": 7.25,
-   "neta": 7.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576067864,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.774,
-   "gan": 1.17,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576067666,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.136,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576066163,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.192,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576065617,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.405,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576065210,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.113,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576065105,
-   "titulo": "CF Estrela da Amadora vs. Gil Vicente FC",
-   "dur": 0.039,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796576061705,
-   "titulo": "Highest temperature in Chicago on December 6?",
-   "dur": 0.445,
+   "inicio": 1796579060709,
+   "titulo": "Juventus FC vs. Udinese Calcio",
+   "dur": 0.09,
    "gan": 0.52,
-   "neta": 0.18,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796576048171,
-   "titulo": "RC Deportivo Fabril vs. Real Aviles CF",
-   "dur": 0.892,
-   "gan": 0.8,
-   "neta": 0.7,
+   "inicio": 1796578714141,
+   "titulo": "GKS Piast Gliwice vs. Jagiellonia Bialystok",
+   "dur": 2.064,
+   "gan": 1,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796575971359,
-   "titulo": "Lowest temperature in Hong Kong on December 8?",
-   "dur": 0.027,
-   "gan": 0.58,
-   "neta": 0.46,
+   "inicio": 1796578714058,
+   "titulo": "Colombe Sportive Du Dja Et Lobo vs. Simba SC",
+   "dur": 0.336,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796578407331,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 3.438,
+   "gan": 0.77,
+   "neta": 0.42,
    "lado": "no"
   },
   {
-   "inicio": 1796575931983,
-   "titulo": "Stade Rennais FC 1901 vs. Stade Brestois 29",
-   "dur": 0.875,
-   "gan": 1.41,
-   "neta": 0.11,
+   "inicio": 1796578115599,
+   "titulo": "Kristiansund BK vs. Lillestrøm SK",
+   "dur": 2.179,
+   "gan": 0.68,
+   "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1796575865650,
-   "titulo": "KAS Eupen vs. RFC Seraing",
-   "dur": 2.026,
-   "gan": 0.96,
-   "neta": 0.78,
+   "inicio": 1796578113214,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 0.57,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578108519,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 1.084,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578105136,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 0.198,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578104584,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 0.339,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578104465,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 0.068,
+   "gan": 0.6,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578084599,
+   "titulo": "Gukesh vs. Sindarov: Game 10",
+   "dur": 2.095,
+   "gan": 14.78,
+   "neta": 8.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578058196,
+   "titulo": "Charlotte FC vs. FC Cincinnati",
+   "dur": 5.515,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796578032088,
+   "titulo": "SK Sturm Graz vs. FK Austria Wien",
+   "dur": 2.185,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796576179035,
+   "titulo": "AD Ceuta FC vs. Albacete Balompié",
+   "dur": 1853.087,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796578027792,
+   "titulo": "SK Sturm Graz vs. FK Austria Wien",
+   "dur": 0.22,
+   "gan": 0.86,
+   "neta": 0,
    "lado": "si"
   }
  ]
