@@ -1,21 +1,21 @@
 {
- "actualizado": 1796527904412,
- "inicio": 1795647854831,
+ "actualizado": 1796530918663,
+ "inicio": 1795652787990,
  "ejecucion": {
-  "inicio": 1796524904071,
-  "fin": 1796527904412,
-  "mensajes": 8892023,
+  "inicio": 1796527918270,
+  "fin": 1796530918663,
+  "mensajes": 8533186,
   "reconexiones": 0,
-  "eventos": 540,
+  "eventos": 553,
   "errores": [],
-  "nuevos": 123,
-  "nuevosRentables": 18,
-  "nuevosNeta": 6.86
+  "nuevos": 20,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10593,
- "falsos": 5817,
+ "total": 10602,
+ "falsos": 5818,
  "largos": {
-  "episodios": 15918,
+  "episodios": 15915,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1000,
   "eventos": 41
  },
- "mediana": 0.468,
+ "mediana": 0.467,
  "captura": [
   {
    "s": 0.5,
-   "n": 5184,
-   "gan": 17932.23,
-   "nNeta": 2226,
-   "neta": 5425.84
+   "n": 5186,
+   "gan": 17964.08,
+   "nNeta": 2230,
+   "neta": 5438.95
   },
   {
    "s": 2,
-   "n": 2501,
-   "gan": 9230.2,
-   "nNeta": 1002,
-   "neta": 2399.04
+   "n": 2503,
+   "gan": 9248.1,
+   "nNeta": 1003,
+   "neta": 2407.22
   },
   {
    "s": 5,
-   "n": 1274,
-   "gan": 4748.01,
-   "nNeta": 379,
-   "neta": 517.35
+   "n": 1277,
+   "gan": 4768.28,
+   "nNeta": 380,
+   "neta": 525.53
   },
   {
    "s": 30,
-   "n": 487,
-   "gan": 2478.96,
-   "nNeta": 120,
-   "neta": 116.96
+   "n": 488,
+   "gan": 2497.84,
+   "nNeta": 121,
+   "neta": 125.14
   }
  ],
- "rentables": 4372,
+ "rentables": 4385,
  "porCapital": [
   {
    "capital": 500,
    "ops": 180,
-   "descartadas": 1014,
+   "descartadas": 1015,
    "neta": 233.84,
-   "dias": 10.13,
-   "semana": 161.61
+   "dias": 10.09,
+   "semana": 162.16
   },
   {
    "capital": 1000,
    "ops": 196,
-   "descartadas": 1014,
+   "descartadas": 1015,
    "neta": 361.7,
-   "dias": 10.13,
-   "semana": 249.98
+   "dias": 10.09,
+   "semana": 250.84
   },
   {
    "capital": 2000,
    "ops": 228,
-   "descartadas": 1014,
+   "descartadas": 1015,
    "neta": 612.56,
-   "dias": 10.13,
-   "semana": 423.35
+   "dias": 10.09,
+   "semana": 424.81
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 140.8,
-   "episodios": 4620,
+   "horas": 141.7,
+   "episodios": 4641,
    "sospechosas": 111,
-   "realistaNeta": 713.95,
+   "realistaNeta": 722.13,
    "capital": {
     "500": 107.45,
     "1000": 169.98,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10373,
-  "n": 3102,
-  "gan": 10203.94,
-  "nNeta": 1306,
-  "neta": 2223.01
+  "conDato": 10382,
+  "n": 3104,
+  "gan": 10221.84,
+  "nNeta": 1307,
+  "neta": 2231.19
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2493
+   "n": 2504
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4288
+   "n": 4284
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2512
+   "n": 2511
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 787
+   "n": 789
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 261
+   "n": 262
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796245200000,
-   "n": 119
-  },
   {
    "h": 1796248800000,
    "n": 30
@@ -661,128 +657,132 @@
   },
   {
    "h": 1796526000000,
-   "n": 107
+   "n": 118
+  },
+  {
+   "h": 1796529600000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1796524889936,
+   "inicio": 1796529855659,
+   "titulo": "FK Mladost Lucani vs. FK Zemun",
+   "dur": 1062.613,
+   "gan": 2.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796527915633,
    "titulo": "Fed Decision in December?",
-   "dur": 3014.137,
-   "gan": 10.22,
-   "neta": 4.06,
+   "dur": 3002.639,
+   "gan": 16.99,
+   "neta": 8.18,
    "lado": "si"
   },
   {
-   "inicio": 1796527804991,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.117,
-   "gan": 0.55,
-   "neta": 0.47,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796527788046,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.402,
-   "gan": 0.5,
-   "neta": 0.28,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796527782743,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.531,
-   "gan": 2.11,
-   "neta": 1.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796527765597,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 1.31,
-   "gan": 0.72,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796527622058,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.682,
-   "gan": 0.75,
+   "inicio": 1796530581219,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 11.007,
+   "gan": 0.78,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796527586259,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.363,
-   "gan": 1.43,
+   "inicio": 1796530580248,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.027,
+   "gan": 1.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796527543343,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.156,
-   "gan": 4,
+   "inicio": 1796530562435,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 16.028,
+   "gan": 0.61,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796527531570,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.98,
-   "gan": 4.02,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796527530720,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.699,
-   "gan": 0.74,
+   "inicio": 1796530558125,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.071,
+   "gan": 0.54,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796527528122,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 2.123,
-   "gan": 4,
+   "inicio": 1796530558062,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.012,
+   "gan": 0.54,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796530558022,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.003,
+   "gan": 0.59,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796530557951,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.07,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796530557259,
+   "titulo": "CF Cruz Azul vs. Deportivo Toluca FC",
+   "dur": 0.656,
+   "gan": 0.85,
+   "neta": 0.41,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796529618312,
+   "titulo": "FK Mladost Lucani vs. FK Zemun",
+   "dur": 218.308,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796528249037,
+   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
+   "dur": 0.089,
+   "gan": 0.58,
+   "neta": 0.18,
    "lado": "si"
   },
   {
-   "inicio": 1796527508213,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.26,
-   "gan": 2.09,
-   "neta": 0.12,
+   "inicio": 1796528107828,
+   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
+   "dur": 0.036,
+   "gan": 0.73,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1796527501992,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.534,
-   "gan": 0.84,
-   "neta": 0.6,
+   "inicio": 1796528107789,
+   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
+   "dur": 0.038,
+   "gan": 2.03,
+   "neta": 1.7,
    "lado": "si"
   },
   {
-   "inicio": 1796527501426,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.531,
-   "gan": 1.48,
-   "neta": 1.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796527501333,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 0.067,
-   "gan": 5.58,
-   "neta": 4.3,
+   "inicio": 1796528107650,
+   "titulo": "Wellington Phoenix FC vs. Adelaide United FC",
+   "dur": 0.094,
+   "gan": 1.17,
+   "neta": 0.86,
    "lado": "si"
   }
  ]
