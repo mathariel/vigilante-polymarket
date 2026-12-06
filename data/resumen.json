@@ -1,84 +1,84 @@
 {
- "actualizado": 1796521865918,
+ "actualizado": 1796524889054,
  "inicio": 1795641175505,
  "ejecucion": {
-  "inicio": 1796518865559,
-  "fin": 1796521865918,
-  "mensajes": 7277329,
+  "inicio": 1796521888780,
+  "fin": 1796524889054,
+  "mensajes": 7463662,
   "reconexiones": 0,
-  "eventos": 554,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 18,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.71
+  "nuevos": 92,
+  "nuevosRentables": 10,
+  "nuevosNeta": 3.24
  },
- "total": 10485,
- "falsos": 5896,
+ "total": 10519,
+ "falsos": 5876,
  "largos": {
-  "episodios": 15926,
-  "eventos": 130,
+  "episodios": 15925,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1005,
-  "eventos": 43
+  "episodios": 1000,
+  "eventos": 41
  },
- "mediana": 0.475,
+ "mediana": 0.471,
  "captura": [
   {
    "s": 0.5,
-   "n": 5162,
-   "gan": 17887.7,
-   "nNeta": 2190,
-   "neta": 5432.91
+   "n": 5160,
+   "gan": 17855.16,
+   "nNeta": 2199,
+   "neta": 5416.02
   },
   {
    "s": 2,
-   "n": 2485,
-   "gan": 9220.62,
-   "nNeta": 985,
-   "neta": 2418.88
+   "n": 2488,
+   "gan": 9215.07,
+   "nNeta": 990,
+   "neta": 2400.95
   },
   {
    "s": 5,
-   "n": 1258,
-   "gan": 4706.51,
-   "nNeta": 359,
-   "neta": 505.66
+   "n": 1266,
+   "gan": 4732.57,
+   "nNeta": 367,
+   "neta": 509.05
   },
   {
    "s": 30,
-   "n": 480,
-   "gan": 2463.66,
-   "nNeta": 110,
-   "neta": 108.7
+   "n": 483,
+   "gan": 2466.43,
+   "nNeta": 115,
+   "neta": 111.02
   }
  ],
- "rentables": 4317,
+ "rentables": 4334,
  "porCapital": [
   {
    "capital": 500,
    "ops": 178,
-   "descartadas": 989,
-   "neta": 255.94,
-   "dias": 10.17,
-   "semana": 176.12
+   "descartadas": 999,
+   "neta": 243.39,
+   "dias": 10.13,
+   "semana": 168.21
   },
   {
    "capital": 1000,
-   "ops": 199,
-   "descartadas": 989,
-   "neta": 388.03,
-   "dias": 10.17,
-   "semana": 267.02
+   "ops": 197,
+   "descartadas": 999,
+   "neta": 373.34,
+   "dias": 10.13,
+   "semana": 258.02
   },
   {
    "capital": 2000,
-   "ops": 231,
-   "descartadas": 989,
-   "neta": 638.89,
-   "dias": 10.17,
-   "semana": 439.64
+   "ops": 229,
+   "descartadas": 999,
+   "neta": 624.2,
+   "dias": 10.13,
+   "semana": 431.39
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 6,
-   "horas": 139.2,
-   "episodios": 4403,
+   "horas": 140,
+   "episodios": 4496,
    "sospechosas": 110,
-   "realistaNeta": 698.94,
+   "realistaNeta": 703.03,
    "capital": {
     "500": 105.83,
     "1000": 168.36,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 222,
+  "n": 221,
   "top": [
    {
     "inicio": 1795976807121,
@@ -264,37 +264,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10263,
-  "n": 3083,
-  "gan": 10192.66,
-  "nNeta": 1284,
-  "neta": 2242.6
+  "conDato": 10298,
+  "n": 3088,
+  "gan": 10187.95,
+  "nNeta": 1292,
+  "neta": 2225.36
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2416
+   "n": 2465
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4273
+   "n": 4257
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2513
+   "n": 2505
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 778
+   "n": 783
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 254
+   "n": 257
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796238000000,
-   "n": 47
-  },
   {
    "h": 1796241600000,
    "n": 167
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796518800000,
-   "n": 19
+   "n": 21
+  },
+  {
+   "h": 1796522400000,
+   "n": 91
   }
  ],
  "recientes": [
   {
-   "inicio": 1796521182038,
-   "titulo": "Best AI model on December 7?",
-   "dur": 683.523,
-   "gan": 0.98,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796518853238,
+   "inicio": 1796524790779,
    "titulo": "Fed Decision in December?",
-   "dur": 3012.323,
-   "gan": 3.48,
-   "neta": 1.27,
+   "dur": 98.004,
+   "gan": 0.52,
+   "neta": 0.25,
    "lado": "si"
   },
   {
-   "inicio": 1796521332023,
-   "titulo": "CA Bucaramanga vs. Millonarios FC",
-   "dur": 0.35,
-   "gan": 0.56,
-   "neta": 0,
+   "inicio": 1796524777272,
+   "titulo": "Fed Decision in December?",
+   "dur": 13.398,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796520694642,
-   "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 6.545,
-   "gan": 1.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796520681727,
-   "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 0.783,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796520680698,
-   "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 0.157,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796520405832,
-   "titulo": "New England Revolution vs. Columbus Crew",
-   "dur": 0.28,
-   "gan": 0.55,
-   "neta": 0,
+   "inicio": 1796524675738,
+   "titulo": "Fed Decision in December?",
+   "dur": 99.337,
+   "gan": 0.57,
+   "neta": 0.3,
    "lado": "si"
   },
   {
-   "inicio": 1796520403978,
-   "titulo": "New England Revolution vs. Columbus Crew",
-   "dur": 1.767,
-   "gan": 0.58,
-   "neta": 0,
+   "inicio": 1796524661756,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.058,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796520381205,
-   "titulo": "New England Revolution vs. Columbus Crew",
-   "dur": 0.108,
-   "gan": 0.88,
-   "neta": 0,
+   "inicio": 1796524661391,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.081,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796520354790,
-   "titulo": "New England Revolution vs. Columbus Crew",
+   "inicio": 1796524661036,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.071,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796524660300,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.062,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796524638444,
+   "titulo": "Fed Decision in December?",
+   "dur": 1.622,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796524637631,
+   "titulo": "Fed Decision in December?",
    "dur": 0.165,
-   "gan": 0.55,
-   "neta": 0,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796520241383,
-   "titulo": "New England Revolution vs. Columbus Crew",
-   "dur": 3.697,
-   "gan": 0.56,
-   "neta": 0,
+   "inicio": 1796524637402,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.057,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796519710936,
-   "titulo": "Highest temperature in Toronto on December 6?",
-   "dur": 0.041,
-   "gan": 0.55,
-   "neta": 0.43,
+   "inicio": 1796524637203,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.049,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796519204122,
-   "titulo": "FK Mladost Lucani vs. FK Zemun",
-   "dur": 486.469,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796519645738,
-   "titulo": "AD Cali vs. América de Cali",
-   "dur": 37.641,
-   "gan": 0.81,
-   "neta": 0,
+   "inicio": 1796524563319,
+   "titulo": "Fed Decision in December?",
+   "dur": 19.586,
+   "gan": 0.64,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1796519543689,
-   "titulo": "New England Revolution vs. Columbus Crew",
-   "dur": 0.223,
-   "gan": 0.89,
-   "neta": 0.16,
-   "lado": "no"
+   "inicio": 1796524563258,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.031,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796524542798,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.045,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796524542733,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.026,
+   "gan": 0.64,
+   "neta": 0.37,
+   "lado": "si"
   }
  ]
 }
