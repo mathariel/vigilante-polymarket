@@ -1,84 +1,84 @@
 {
- "actualizado": 1796591245178,
- "inicio": 1795731198042,
+ "actualizado": 1796594259557,
+ "inicio": 1795737154513,
  "ejecucion": {
-  "inicio": 1796588244799,
-  "fin": 1796591245178,
-  "mensajes": 9888744,
+  "inicio": 1796591259171,
+  "fin": 1796594259557,
+  "mensajes": 10851374,
   "reconexiones": 0,
-  "eventos": 544,
+  "eventos": 543,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 6,
-  "nuevosNeta": 3.77
+  "nuevos": 332,
+  "nuevosRentables": 9,
+  "nuevosNeta": 4.8
  },
- "total": 11158,
- "falsos": 5860,
+ "total": 11363,
+ "falsos": 5822,
  "largos": {
-  "episodios": 15469,
-  "eventos": 127,
+  "episodios": 15308,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1006,
-  "eventos": 43
+  "episodios": 1005,
+  "eventos": 42
  },
- "mediana": 0.482,
+ "mediana": 0.461,
  "captura": [
   {
    "s": 0.5,
-   "n": 5515,
-   "gan": 19684,
-   "nNeta": 2351,
-   "neta": 6085.14
+   "n": 5536,
+   "gan": 20096.71,
+   "nNeta": 2347,
+   "neta": 6403.04
   },
   {
    "s": 2,
-   "n": 2657,
-   "gan": 10386.59,
-   "nNeta": 1035,
-   "neta": 2851.66
+   "n": 2656,
+   "gan": 10374.47,
+   "nNeta": 1032,
+   "neta": 2850.38
   },
   {
    "s": 5,
-   "n": 1345,
-   "gan": 5684.06,
-   "nNeta": 377,
-   "neta": 951.87
+   "n": 1337,
+   "gan": 5661.07,
+   "nNeta": 372,
+   "neta": 952.87
   },
   {
    "s": 30,
-   "n": 513,
-   "gan": 2655.03,
+   "n": 512,
+   "gan": 2655.37,
    "nNeta": 114,
-   "neta": 143.03
+   "neta": 143.95
   }
  ],
- "rentables": 4660,
+ "rentables": 4680,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 174,
-   "descartadas": 1067,
-   "neta": 267.26,
-   "dias": 9.87,
-   "semana": 189.6
+   "ops": 162,
+   "descartadas": 1068,
+   "neta": 259.56,
+   "dias": 9.5,
+   "semana": 191.16
   },
   {
    "capital": 1000,
-   "ops": 197,
-   "descartadas": 1067,
-   "neta": 431.81,
-   "dias": 9.87,
-   "semana": 306.34
+   "ops": 187,
+   "descartadas": 1068,
+   "neta": 420.96,
+   "dias": 9.5,
+   "semana": 310.04
   },
   {
    "capital": 2000,
-   "ops": 227,
-   "descartadas": 1067,
-   "neta": 742.04,
-   "dias": 9.87,
-   "semana": 526.44
+   "ops": 217,
+   "descartadas": 1068,
+   "neta": 733.4,
+   "dias": 9.5,
+   "semana": 540.14
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 158.3,
-   "episodios": 5873,
-   "sospechosas": 132,
-   "realistaNeta": 1050.24,
+   "horas": 159.2,
+   "episodios": 6205,
+   "sospechosas": 134,
+   "realistaNeta": 1055.04,
    "capital": {
-    "500": 160.41,
-    "1000": 247.35,
-    "2000": 361.73
+    "500": 160.6,
+    "1000": 249.39,
+    "2000": 365.62
    },
    "cumple": true
   }
@@ -158,8 +158,18 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 231,
+  "n": 230,
   "top": [
+   {
+    "inicio": 1796593676729,
+    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+    "lado": "no",
+    "dur": 1.407,
+    "gan": 371.58,
+    "neta": 324.05,
+    "costo": 3107.48,
+    "ret": 12
+   },
    {
     "inicio": 1795976807121,
     "titulo": "Arsenal FC vs. Manchester City FC",
@@ -249,57 +259,47 @@
     "neta": 52.18,
     "costo": 330.25,
     "ret": 19
-   },
-   {
-    "inicio": 1796322788490,
-    "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
-    "lado": "no",
-    "dur": 3.589,
-    "gan": 61.4,
-    "neta": 56.62,
-    "costo": 342.68,
-    "ret": 17.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10927,
-  "n": 3299,
-  "gan": 11225.81,
-  "nNeta": 1359,
-  "neta": 2466.21
+  "conDato": 11133,
+  "n": 3301,
+  "gan": 11232.91,
+  "nNeta": 1354,
+  "neta": 2463.94
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2575
+   "n": 2667
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4510
+   "n": 4614
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2700
+   "n": 2717
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 832
+   "n": 825
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 268
+   "n": 266
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 245
+   "n": 246
   }
  ],
  "porEvento": [
@@ -309,6 +309,13 @@
    "gan": 334.18,
    "neta": 225.34,
    "mediana": 2.073
+  },
+  {
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "n": 297,
+   "gan": 798.67,
+   "neta": 376.43,
+   "mediana": 0.162
   },
   {
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
@@ -365,13 +372,6 @@
    "gan": 190.7,
    "neta": 55.98,
    "mediana": 0.197
-  },
-  {
-   "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "n": 117,
-   "gan": 612.27,
-   "neta": 225.16,
-   "mediana": 0.485
   }
  ],
  "porHora": [
@@ -661,127 +661,127 @@
   },
   {
    "h": 1796590800000,
-   "n": 24
+   "n": 356
   }
  ],
  "recientes": [
   {
-   "inicio": 1796589855474,
-   "titulo": "ADO Den Haag vs. SBV Excelsior",
-   "dur": 1389.328,
-   "gan": 0.93,
-   "neta": 0.81,
-   "lado": "no"
+   "inicio": 1796591921636,
+   "titulo": "FC Famalicão vs. Académico de Viseu FC - Halftime Result",
+   "dur": 2337.537,
+   "gan": 0.8,
+   "neta": 0.69,
+   "lado": "si"
   },
   {
-   "inicio": 1796591119360,
-   "titulo": "AC Milan vs. Parma Calcio 1913",
-   "dur": 1.094,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796591070628,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 1.201,
-   "gan": 0.81,
-   "neta": 0.47,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796591047097,
-   "titulo": "Grêmio FBPA vs. SE Palmeiras",
-   "dur": 3.022,
-   "gan": 0.63,
-   "neta": 0.37,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796591021911,
-   "titulo": "Girona FC vs. Real Valladolid CF",
-   "dur": 2.437,
-   "gan": 4.2,
+   "inicio": 1796594222412,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.361,
+   "gan": 1.37,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796590997657,
-   "titulo": "Girona FC vs. Real Valladolid CF",
-   "dur": 0.499,
-   "gan": 27.91,
+   "inicio": 1796594217878,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 4.005,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796594215851,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 1.952,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796594129194,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.196,
+   "gan": 0.94,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796590991918,
-   "titulo": "Girona FC vs. Real Valladolid CF",
-   "dur": 0.285,
-   "gan": 1.35,
+   "inicio": 1796594059191,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 8.718,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796594058126,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.751,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796594050171,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 5.671,
+   "gan": 5.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796594023676,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.533,
+   "gan": 1.05,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796590980426,
-   "titulo": "Girona FC vs. Real Valladolid CF",
-   "dur": 1.126,
-   "gan": 1.1,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796590974668,
-   "titulo": "Girona FC vs. Real Valladolid CF",
-   "dur": 1.558,
-   "gan": 66.05,
+   "inicio": 1796594021400,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 2.25,
+   "gan": 0.77,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796590888607,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 1.479,
-   "gan": 1.08,
+   "inicio": 1796594018739,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.104,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796593985936,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.424,
+   "gan": 0.9,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796590887926,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 0.485,
-   "gan": 0.52,
+   "inicio": 1796593982247,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.297,
+   "gan": 1.8,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796590884760,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 2.084,
-   "gan": 1.64,
+   "inicio": 1796593980866,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.956,
+   "gan": 2,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796590869181,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 0.618,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796590866103,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 0.176,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796590864927,
-   "titulo": "Olympique de Marseille vs. OGC Nice",
-   "dur": 0.389,
-   "gan": 0.55,
+   "inicio": 1796593980589,
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "dur": 0.231,
+   "gan": 2.1,
    "neta": 0,
    "lado": "si"
   }
