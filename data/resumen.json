@@ -1,21 +1,21 @@
 {
- "actualizado": 1796594259557,
- "inicio": 1795737154513,
+ "actualizado": 1796597274860,
+ "inicio": 1795770412943,
  "ejecucion": {
-  "inicio": 1796591259171,
-  "fin": 1796594259557,
-  "mensajes": 10851374,
+  "inicio": 1796594274470,
+  "fin": 1796597274860,
+  "mensajes": 9997676,
   "reconexiones": 0,
-  "eventos": 543,
+  "eventos": 525,
   "errores": [],
-  "nuevos": 332,
-  "nuevosRentables": 9,
-  "nuevosNeta": 4.8
+  "nuevos": 74,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.06
  },
- "total": 11363,
- "falsos": 5822,
+ "total": 11295,
+ "falsos": 5825,
  "largos": {
-  "episodios": 15308,
+  "episodios": 15377,
   "eventos": 125,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1005,
   "eventos": 42
  },
- "mediana": 0.461,
+ "mediana": 0.459,
  "captura": [
   {
    "s": 0.5,
-   "n": 5536,
-   "gan": 20096.71,
-   "nNeta": 2347,
-   "neta": 6403.04
+   "n": 5489,
+   "gan": 19015.3,
+   "nNeta": 2308,
+   "neta": 5836.69
   },
   {
    "s": 2,
-   "n": 2656,
-   "gan": 10374.47,
-   "nNeta": 1032,
-   "neta": 2850.38
+   "n": 2631,
+   "gan": 9797.99,
+   "nNeta": 1014,
+   "neta": 2530.26
   },
   {
    "s": 5,
-   "n": 1337,
-   "gan": 5661.07,
-   "nNeta": 372,
-   "neta": 952.87
+   "n": 1329,
+   "gan": 5509.98,
+   "nNeta": 367,
+   "neta": 900.48
   },
   {
    "s": 30,
-   "n": 512,
-   "gan": 2655.37,
+   "n": 511,
+   "gan": 2654.11,
    "nNeta": 114,
    "neta": 143.95
   }
  ],
- "rentables": 4680,
+ "rentables": 4608,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 162,
-   "descartadas": 1068,
-   "neta": 259.56,
-   "dias": 9.5,
-   "semana": 191.16
+   "ops": 169,
+   "descartadas": 1062,
+   "neta": 265.24,
+   "dias": 9.53,
+   "semana": 194.89
   },
   {
    "capital": 1000,
-   "ops": 187,
-   "descartadas": 1068,
-   "neta": 420.96,
-   "dias": 9.5,
-   "semana": 310.04
+   "ops": 196,
+   "descartadas": 1062,
+   "neta": 431.22,
+   "dias": 9.53,
+   "semana": 316.85
   },
   {
    "capital": 2000,
-   "ops": 217,
-   "descartadas": 1068,
-   "neta": 733.4,
-   "dias": 9.5,
-   "semana": 540.14
+   "ops": 232,
+   "descartadas": 1062,
+   "neta": 711.75,
+   "dias": 9.53,
+   "semana": 522.97
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 159.2,
-   "episodios": 6205,
-   "sospechosas": 134,
-   "realistaNeta": 1055.04,
+   "horas": 160,
+   "episodios": 6279,
+   "sospechosas": 135,
+   "realistaNeta": 1056.1,
    "capital": {
     "500": 160.6,
     "1000": 249.39,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 230,
+  "n": 228,
   "top": [
    {
     "inicio": 1796593676729,
@@ -231,16 +231,6 @@
     "ret": 29.4
    },
    {
-    "inicio": 1795774150877,
-    "titulo": "Jong AZ Alkmaar vs. TOP Oss",
-    "lado": "no",
-    "dur": 3.651,
-    "gan": 64.05,
-    "neta": 59.23,
-    "costo": 290.49,
-    "ret": 22
-   },
-   {
     "inicio": 1795883610359,
     "titulo": "Altrincham FC vs. Worthing FC",
     "lado": "si",
@@ -259,42 +249,52 @@
     "neta": 52.18,
     "costo": 330.25,
     "ret": 19
+   },
+   {
+    "inicio": 1796322788490,
+    "titulo": "HNK Rijeka vs. GNK Dinamo Zagreb",
+    "lado": "no",
+    "dur": 3.589,
+    "gan": 61.4,
+    "neta": 56.62,
+    "costo": 342.68,
+    "ret": 17.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11133,
-  "n": 3301,
-  "gan": 11232.91,
-  "nNeta": 1354,
-  "neta": 2463.94
+  "conDato": 11067,
+  "n": 3276,
+  "gan": 10665.65,
+  "nNeta": 1337,
+  "neta": 2174.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2667
+   "n": 2669
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4614
+   "n": 4582
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2717
+   "n": 2687
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 825
+   "n": 818
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 266
+   "n": 265
   },
   {
    "et": "> 5 min",
@@ -312,10 +312,10 @@
   },
   {
    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "n": 297,
-   "gan": 798.67,
-   "neta": 376.43,
-   "mediana": 0.162
+   "n": 329,
+   "gan": 843.95,
+   "neta": 388.71,
+   "mediana": 0.152
   },
   {
    "titulo": "Real Madrid CF vs. Deportivo Alavés",
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796317200000,
-   "n": 19
-  },
   {
    "h": 1796320800000,
    "n": 36
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796590800000,
-   "n": 356
+   "n": 361
+  },
+  {
+   "h": 1796594400000,
+   "n": 69
   }
  ],
  "recientes": [
   {
-   "inicio": 1796591921636,
-   "titulo": "FC Famalicão vs. Académico de Viseu FC - Halftime Result",
-   "dur": 2337.537,
-   "gan": 0.8,
-   "neta": 0.69,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594222412,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.361,
-   "gan": 1.37,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594217878,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 4.005,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594215851,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 1.952,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594129194,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.196,
-   "gan": 0.94,
-   "neta": 0,
+   "inicio": 1796596288510,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.234,
+   "gan": 0.51,
+   "neta": 0.05,
    "lado": "no"
   },
   {
-   "inicio": 1796594059191,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 8.718,
+   "inicio": 1796596287561,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.294,
+   "gan": 3.58,
+   "neta": 2.73,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796596287454,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.069,
+   "gan": 0.62,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796596286851,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.016,
    "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796594058126,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.751,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594050171,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 5.671,
-   "gan": 5.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796594023676,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.533,
-   "gan": 1.05,
+   "inicio": 1796596273830,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 1.981,
+   "gan": 0.72,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796594021400,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 2.25,
-   "gan": 0.77,
+   "inicio": 1796596153943,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 0.421,
+   "gan": 0.69,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796594018739,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.104,
+   "inicio": 1796596095456,
+   "titulo": "Highest temperature in Wellington on December 7?",
+   "dur": 0.014,
+   "gan": 0.52,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796596089874,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 0.05,
    "gan": 0.54,
+   "neta": 0.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796596087776,
+   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
+   "dur": 1.725,
+   "gan": 0.72,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796596015912,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 20.715,
+   "gan": 4.71,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796595955999,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.226,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796595714979,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.049,
+   "gan": 1.06,
+   "neta": 0.32,
    "lado": "no"
   },
   {
-   "inicio": 1796593985936,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.424,
+   "inicio": 1796595702963,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.62,
+   "gan": 0.91,
+   "neta": 0.74,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796595702713,
+   "titulo": "FC Dallas vs. St. Louis City SC",
+   "dur": 0.078,
    "gan": 0.9,
-   "neta": 0,
-   "lado": "si"
+   "neta": 0.2,
+   "lado": "no"
   },
   {
-   "inicio": 1796593982247,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.297,
-   "gan": 1.8,
+   "inicio": 1796595687955,
+   "titulo": "CD Cobresal vs. CSD Colo-Colo",
+   "dur": 0.586,
+   "gan": 1.34,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796593980866,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.956,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796593980589,
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "dur": 0.231,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
