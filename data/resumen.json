@@ -1,84 +1,84 @@
 {
- "actualizado": 1796621420544,
- "inicio": 1795845770512,
+ "actualizado": 1796624439082,
+ "inicio": 1795848814006,
  "ejecucion": {
-  "inicio": 1796618420097,
-  "fin": 1796621420544,
-  "mensajes": 9641729,
+  "inicio": 1796621438696,
+  "fin": 1796624439082,
+  "mensajes": 9382288,
   "reconexiones": 0,
-  "eventos": 517,
+  "eventos": 519,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10736,
- "falsos": 6004,
+ "total": 10709,
+ "falsos": 5998,
  "largos": {
-  "episodios": 15782,
+  "episodios": 15821,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1023,
+  "episodios": 1025,
   "eventos": 39
  },
- "mediana": 0.459,
+ "mediana": 0.461,
  "captura": [
   {
    "s": 0.5,
-   "n": 5220,
-   "gan": 17505.34,
-   "nNeta": 2218,
-   "neta": 5532.13
+   "n": 5214,
+   "gan": 17469.5,
+   "nNeta": 2215,
+   "neta": 5527.22
   },
   {
    "s": 2,
    "n": 2506,
-   "gan": 8723.96,
+   "gan": 8722.18,
    "nNeta": 995,
    "neta": 2405.33
   },
   {
    "s": 5,
    "n": 1237,
-   "gan": 4541.17,
+   "gan": 4539.39,
    "nNeta": 361,
    "neta": 797.42
   },
   {
    "s": 30,
-   "n": 457,
-   "gan": 1807.92,
+   "n": 458,
+   "gan": 1809.76,
    "nNeta": 112,
    "neta": 128.76
   }
  ],
- "rentables": 4383,
+ "rentables": 4374,
  "porCapital": [
   {
    "capital": 500,
    "ops": 162,
-   "descartadas": 1057,
+   "descartadas": 1056,
    "neta": 267.48,
-   "dias": 8.94,
-   "semana": 209.39
+   "dias": 8.98,
+   "semana": 208.57
   },
   {
    "capital": 1000,
    "ops": 182,
-   "descartadas": 1057,
+   "descartadas": 1056,
    "neta": 403.46,
-   "dias": 8.94,
-   "semana": 315.83
+   "dias": 8.98,
+   "semana": 314.6
   },
   {
    "capital": 2000,
    "ops": 211,
-   "descartadas": 1057,
+   "descartadas": 1056,
    "neta": 660.77,
-   "dias": 8.94,
-   "semana": 517.25
+   "dias": 8.98,
+   "semana": 515.24
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 0,
-   "episodios": 0,
+   "horas": 0.8,
+   "episodios": 4,
    "sospechosas": 0,
    "realistaNeta": 0,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 207,
+  "n": 205,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10529,
-  "n": 3125,
-  "gan": 9593.71,
-  "nNeta": 1311,
-  "neta": 2092.59
+  "conDato": 10504,
+  "n": 3124,
+  "gan": 9590.97,
+  "nNeta": 1310,
+  "neta": 2092.53
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2540
+   "n": 2530
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4340
+   "n": 4328
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2593
+   "n": 2588
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 780
+   "n": 779
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 237
+   "n": 238
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796346000000,
-   "n": 5
-  },
   {
    "h": 1796349600000,
    "n": 2
@@ -676,9 +672,45 @@
   {
    "h": 1796616000000,
    "n": 4
+  },
+  {
+   "h": 1796619600000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796623154154,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 1284.545,
+   "gan": 2.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796623148559,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 5.594,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796623069860,
+   "titulo": "Highest temperature in Atlanta on December 7?",
+   "dur": 0.045,
+   "gan": 0.7,
+   "neta": 0.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796622950011,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 71.513,
+   "gan": 1.7,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796616376181,
    "titulo": "CD Guadalajara vs. CF Monterrey",
@@ -765,38 +797,6 @@
    "dur": 0.981,
    "gan": 0.65,
    "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614554621,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.031,
-   "gan": 0.52,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614551832,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.166,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614551740,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.024,
-   "gan": 0.71,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614551711,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.022,
-   "gan": 0.89,
-   "neta": 0.17,
    "lado": "si"
   }
  ]
