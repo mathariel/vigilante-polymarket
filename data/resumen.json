@@ -1,84 +1,84 @@
 {
- "actualizado": 1796624439082,
+ "actualizado": 1796627453989,
  "inicio": 1795848814006,
  "ejecucion": {
-  "inicio": 1796621438696,
-  "fin": 1796624439082,
-  "mensajes": 9382288,
+  "inicio": 1796624453600,
+  "fin": 1796627453989,
+  "mensajes": 10075630,
   "reconexiones": 0,
-  "eventos": 519,
+  "eventos": 511,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 31,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.16
  },
- "total": 10709,
- "falsos": 5998,
+ "total": 10732,
+ "falsos": 6002,
  "largos": {
-  "episodios": 15821,
-  "eventos": 127,
+  "episodios": 15797,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1025,
+  "episodios": 1026,
   "eventos": 39
  },
- "mediana": 0.461,
+ "mediana": 0.458,
  "captura": [
   {
    "s": 0.5,
    "n": 5214,
-   "gan": 17469.5,
-   "nNeta": 2215,
-   "neta": 5527.22
+   "gan": 17470.36,
+   "nNeta": 2216,
+   "neta": 5528.38
   },
   {
    "s": 2,
-   "n": 2506,
-   "gan": 8722.18,
+   "n": 2505,
+   "gan": 8721.85,
    "nNeta": 995,
    "neta": 2405.33
   },
   {
    "s": 5,
-   "n": 1237,
-   "gan": 4539.39,
+   "n": 1235,
+   "gan": 4538.52,
    "nNeta": 361,
    "neta": 797.42
   },
   {
    "s": 30,
-   "n": 458,
-   "gan": 1809.76,
+   "n": 457,
+   "gan": 1809.45,
    "nNeta": 112,
    "neta": 128.76
   }
  ],
- "rentables": 4374,
+ "rentables": 4399,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 162,
+   "ops": 163,
    "descartadas": 1056,
-   "neta": 267.48,
+   "neta": 268.64,
    "dias": 8.98,
-   "semana": 208.57
+   "semana": 209.45
   },
   {
    "capital": 1000,
-   "ops": 182,
+   "ops": 183,
    "descartadas": 1056,
-   "neta": 403.46,
+   "neta": 404.62,
    "dias": 8.98,
-   "semana": 314.6
+   "semana": 315.47
   },
   {
    "capital": 2000,
-   "ops": 211,
+   "ops": 212,
    "descartadas": 1056,
-   "neta": 660.77,
+   "neta": 661.93,
    "dias": 8.98,
-   "semana": 515.24
+   "semana": 516.09
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 0.8,
-   "episodios": 4,
+   "horas": 1.7,
+   "episodios": 36,
    "sospechosas": 0,
-   "realistaNeta": 0,
+   "realistaNeta": 1.16,
    "capital": {
-    "500": 0,
-    "1000": 0,
-    "2000": 0
+    "500": 1.16,
+    "1000": 1.16,
+    "2000": 1.16
    },
    "cumple": false
   }
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10504,
+  "conDato": 10527,
   "n": 3124,
-  "gan": 9590.97,
-  "nNeta": 1310,
-  "neta": 2092.53
+  "gan": 9591.83,
+  "nNeta": 1311,
+  "neta": 2093.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2530
+   "n": 2543
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4328
+   "n": 4340
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2588
+   "n": 2589
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 779
+   "n": 778
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 238
+   "n": 237
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796349600000,
-   "n": 2
-  },
   {
    "h": 1796353200000,
    "n": 22
@@ -676,127 +672,131 @@
   {
    "h": 1796619600000,
    "n": 4
+  },
+  {
+   "h": 1796623200000,
+   "n": 32
   }
  ],
  "recientes": [
   {
-   "inicio": 1796623154154,
+   "inicio": 1796626745080,
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 1284.545,
+   "dur": 2.552,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796624449084,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 2292.355,
    "gan": 2.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796623148559,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 5.594,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796624536177,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.128,
+   "gan": 0.65,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1796623069860,
-   "titulo": "Highest temperature in Atlanta on December 7?",
-   "dur": 0.045,
+   "inicio": 1796624535958,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.215,
+   "gan": 0.52,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624535911,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.03,
    "gan": 0.7,
-   "neta": 0.64,
+   "neta": 0.67,
    "lado": "si"
   },
   {
-   "inicio": 1796622950011,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 71.513,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796616376181,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 1.036,
-   "gan": 1.69,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796616375436,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.744,
-   "gan": 4.43,
-   "neta": 0.94,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796616292255,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.81,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796616255244,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.195,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614567837,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.087,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614559110,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.039,
-   "gan": 0.54,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614559068,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.032,
-   "gan": 0.54,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614556124,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.913,
-   "gan": 0.72,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614556003,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.034,
-   "gan": 0.65,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796614555926,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.039,
+   "inicio": 1796624535604,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.174,
    "gan": 0.59,
-   "neta": 0.03,
+   "neta": 0.56,
    "lado": "si"
   },
   {
-   "inicio": 1796614554674,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.981,
+   "inicio": 1796624535569,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.001,
+   "gan": 0.5,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624531431,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.029,
+   "gan": 0.87,
+   "neta": 0.84,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624530924,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.262,
+   "gan": 0.57,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624530645,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.222,
+   "gan": 0.75,
+   "neta": 0.73,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624529952,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.6,
+   "gan": 0.6,
+   "neta": 0.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624529867,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.008,
+   "gan": 0.86,
+   "neta": 0.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624529775,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.08,
    "gan": 0.65,
-   "neta": 0.09,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624529348,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.42,
+   "gan": 0.7,
+   "neta": 0.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796624529181,
+   "titulo": "Highest temperature in Chengdu on December 7?",
+   "dur": 0.074,
+   "gan": 0.63,
+   "neta": 0.59,
    "lado": "si"
   }
  ]
