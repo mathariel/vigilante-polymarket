@@ -1,21 +1,21 @@
 {
- "actualizado": 1796648586000,
- "inicio": 1795909084389,
+ "actualizado": 1796651612434,
+ "inicio": 1795933269349,
  "ejecucion": {
-  "inicio": 1796645585649,
-  "fin": 1796648586000,
-  "mensajes": 10469127,
-  "reconexiones": 4,
-  "eventos": 532,
+  "inicio": 1796648612200,
+  "fin": 1796651612434,
+  "mensajes": 10187487,
+  "reconexiones": 0,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 6,
+  "nuevos": 7,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8464,
- "falsos": 5657,
+ "total": 7905,
+ "falsos": 6231,
  "largos": {
-  "episodios": 18484,
+  "episodios": 18471,
   "eventos": 126,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 990,
   "eventos": 36
  },
- "mediana": 0.448,
+ "mediana": 0.416,
  "captura": [
   {
    "s": 0.5,
-   "n": 4097,
-   "gan": 13896.73,
-   "nNeta": 1805,
-   "neta": 4542.79
+   "n": 3709,
+   "gan": 13257.31,
+   "nNeta": 1486,
+   "neta": 4287.3
   },
   {
    "s": 2,
-   "n": 1948,
-   "gan": 7101.76,
-   "nNeta": 798,
-   "neta": 2030.1
+   "n": 1671,
+   "gan": 6694,
+   "nNeta": 572,
+   "neta": 1866.43
   },
   {
    "s": 5,
-   "n": 940,
-   "gan": 3748,
-   "nNeta": 282,
-   "neta": 747.34
+   "n": 880,
+   "gan": 3551.81,
+   "nNeta": 263,
+   "neta": 718.56
   },
   {
    "s": 30,
-   "n": 335,
-   "gan": 1391.41,
-   "nNeta": 85,
-   "neta": 102.19
+   "n": 303,
+   "gan": 1283.03,
+   "nNeta": 84,
+   "neta": 101.25
   }
  ],
- "rentables": 3601,
+ "rentables": 3137,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 139,
-   "descartadas": 851,
-   "neta": 233.61,
-   "dias": 8.28,
-   "semana": 197.53
+   "ops": 128,
+   "descartadas": 546,
+   "neta": 225.23,
+   "dias": 8.04,
+   "semana": 196.12
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 851,
-   "neta": 345.35,
-   "dias": 8.28,
-   "semana": 292.02
+   "ops": 149,
+   "descartadas": 546,
+   "neta": 336.37,
+   "dias": 8.04,
+   "semana": 292.9
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 851,
-   "neta": 514.43,
-   "dias": 8.28,
-   "semana": 434.99
+   "ops": 163,
+   "descartadas": 546,
+   "neta": 512.18,
+   "dias": 8.04,
+   "semana": 445.99
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 7.5,
-   "episodios": 68,
+   "horas": 8.3,
+   "episodios": 75,
    "sospechosas": 1,
    "realistaNeta": 26.62,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 165,
+  "n": 156,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,52 +278,45 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8299,
-  "n": 2438,
-  "gan": 7666.25,
-  "nNeta": 1059,
-  "neta": 1712.22
+  "conDato": 7749,
+  "n": 2071,
+  "gan": 7167.22,
+  "nNeta": 749,
+  "neta": 1554.11
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2049
+   "n": 2003
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3400
+   "n": 3229
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2052
+   "n": 1770
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 605
+   "n": 577
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 175
+   "n": 166
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 160
+   "n": 137
   }
  ],
  "porEvento": [
-  {
-   "titulo": "3rd largest private company end of November?",
-   "n": 419,
-   "gan": 271.19,
-   "neta": 183.19,
-   "mediana": 2.073
-  },
   {
    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
    "n": 329,
@@ -386,13 +379,16 @@
    "gan": 137.52,
    "neta": 11.47,
    "mediana": 0.514
+  },
+  {
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "n": 90,
+   "gan": 113.03,
+   "neta": 16.78,
+   "mediana": 0.175
   }
  ],
  "porHora": [
-  {
-   "h": 1796382000000,
-   "n": 5
-  },
   {
    "h": 1796385600000,
    "n": 9
@@ -676,9 +672,69 @@
   {
    "h": 1796644800000,
    "n": 6
+  },
+  {
+   "h": 1796648400000,
+   "n": 7
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796651253623,
+   "titulo": "Prachuap FC vs. BG Pathum United",
+   "dur": 0.735,
+   "gan": 0.82,
+   "neta": 0.7,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796651253540,
+   "titulo": "Prachuap FC vs. BG Pathum United",
+   "dur": 0.042,
+   "gan": 0.87,
+   "neta": 0.74,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796650910994,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.191,
+   "gan": 0.58,
+   "neta": 0.27,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796649380761,
+   "titulo": "OFK Beograd vs. FK Cukaricki Belgrade",
+   "dur": 1.441,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796649211901,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.711,
+   "gan": 0.85,
+   "neta": 0.44,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796649211784,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.027,
+   "gan": 0.57,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796648708739,
+   "titulo": "Highest temperature in NYC on December 7?",
+   "dur": 0.034,
+   "gan": 1.5,
+   "neta": 1.04,
+   "lado": "si"
+  },
   {
    "inicio": 1796647999598,
    "titulo": "Highest temperature in NYC on December 7?",
@@ -742,62 +798,6 @@
    "gan": 42.62,
    "neta": 23.86,
    "lado": "si"
-  },
-  {
-   "inicio": 1796642291305,
-   "titulo": "FK Zorya Luhansk vs. FK Kudrivka",
-   "dur": 1.405,
-   "gan": 1.24,
-   "neta": 0.43,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796641778461,
-   "titulo": "Araz Nakhchivan PFK vs. Qarabag FK",
-   "dur": 0.093,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796641777656,
-   "titulo": "Araz Nakhchivan PFK vs. Qarabag FK",
-   "dur": 0.111,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796639605118,
-   "titulo": "Fed Decision in December?",
-   "dur": 3.78,
-   "gan": 6.83,
-   "neta": 2.75,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796637832182,
-   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
-   "dur": 1043.659,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796636806016,
-   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
-   "dur": 989.275,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796636722720,
-   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
-   "dur": 2.484,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
