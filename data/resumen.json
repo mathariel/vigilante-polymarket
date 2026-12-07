@@ -1,84 +1,84 @@
 {
- "actualizado": 1796654627921,
- "inicio": 1795957053159,
+ "actualizado": 1796657642875,
+ "inicio": 1795963382682,
  "ejecucion": {
-  "inicio": 1796651627558,
-  "fin": 1796654627921,
-  "mensajes": 9170035,
-  "reconexiones": 0,
-  "eventos": 540,
+  "inicio": 1796654642535,
+  "fin": 1796657642875,
+  "mensajes": 10737919,
+  "reconexiones": 1,
+  "eventos": 559,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 4,
-  "nuevosNeta": 0.64
+  "nuevos": 275,
+  "nuevosRentables": 27,
+  "nuevosNeta": 50.57
  },
- "total": 7710,
- "falsos": 6173,
+ "total": 7631,
+ "falsos": 6183,
  "largos": {
-  "episodios": 18721,
-  "eventos": 124,
+  "episodios": 18803,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 995,
+  "episodios": 984,
   "eventos": 36
  },
- "mediana": 0.413,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3603,
-   "gan": 12645.04,
-   "nNeta": 1455,
-   "neta": 3988.58
+   "n": 3505,
+   "gan": 11917.41,
+   "nNeta": 1440,
+   "neta": 3761.7
   },
   {
    "s": 2,
-   "n": 1619,
-   "gan": 6254.25,
-   "nNeta": 560,
-   "neta": 1619.07
+   "n": 1582,
+   "gan": 5804.03,
+   "nNeta": 562,
+   "neta": 1477.71
   },
   {
    "s": 5,
-   "n": 854,
-   "gan": 3500.09,
-   "nNeta": 258,
-   "neta": 709.92
+   "n": 822,
+   "gan": 3257.77,
+   "nNeta": 253,
+   "neta": 705.71
   },
   {
    "s": 30,
-   "n": 294,
-   "gan": 1264.12,
+   "n": 284,
+   "gan": 1172.88,
    "nNeta": 82,
    "neta": 94.59
   }
  ],
- "rentables": 3080,
+ "rentables": 3183,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 543,
-   "neta": 218.95,
-   "dias": 8,
-   "semana": 191.58
+   "ops": 131,
+   "descartadas": 541,
+   "neta": 221.52,
+   "dias": 7.93,
+   "semana": 195.49
   },
   {
    "capital": 1000,
-   "ops": 150,
-   "descartadas": 543,
-   "neta": 345.83,
-   "dias": 8,
-   "semana": 302.59
+   "ops": 152,
+   "descartadas": 541,
+   "neta": 340.15,
+   "dias": 7.93,
+   "semana": 300.18
   },
   {
    "capital": 2000,
-   "ops": 164,
-   "descartadas": 543,
-   "neta": 481.33,
-   "dias": 8,
-   "semana": 421.16
+   "ops": 165,
+   "descartadas": 541,
+   "neta": 491.72,
+   "dias": 7.93,
+   "semana": 433.93
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 9.2,
-   "episodios": 87,
+   "horas": 10,
+   "episodios": 362,
    "sospechosas": 1,
-   "realistaNeta": 27.26,
+   "realistaNeta": 77.83,
    "capital": {
-    "500": 18.36,
-    "1000": 23.87,
-    "2000": 23.87
+    "500": 23.9,
+    "1000": 40.95,
+    "2000": 50.44
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 151,
+  "n": 147,
   "top": [
    {
     "inicio": 1796593676729,
@@ -203,16 +203,6 @@
     "neta": 211.75,
     "costo": 2002.86,
     "ret": 12.1
-   },
-   {
-    "inicio": 1795967296849,
-    "titulo": "US Sassuolo Calcio vs. SSC Napoli",
-    "lado": "si",
-    "dur": 2.081,
-    "gan": 204.39,
-    "neta": 164.79,
-    "costo": 1412.94,
-    "ret": 14.5
    },
    {
     "inicio": 1796539177575,
@@ -273,47 +263,57 @@
     "neta": 45.1,
     "costo": 261.39,
     "ret": 18.6
+   },
+   {
+    "inicio": 1796040969565,
+    "titulo": "FK Kudrivka vs. FK Kharkiv",
+    "lado": "si",
+    "dur": 0.297,
+    "gan": 35.77,
+    "neta": 29.4,
+    "costo": 305.29,
+    "ret": 11.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7559,
-  "n": 2012,
-  "gan": 6698.01,
-  "nNeta": 734,
-  "neta": 1300.91
+  "conDato": 7484,
+  "n": 1966,
+  "gan": 6365.12,
+  "nNeta": 738,
+  "neta": 1305.82
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1978
+   "n": 2000
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3141
+   "n": 3118
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1714
+   "n": 1668
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 560
+   "n": 538
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 163
+   "n": 164
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 131
+   "n": 120
   }
  ],
  "porEvento": [
@@ -325,18 +325,25 @@
    "mediana": 0.152
   },
   {
-   "titulo": "Arsenal FC vs. Manchester City FC",
-   "n": 196,
-   "gan": 810.45,
-   "neta": 371.86,
-   "mediana": 0.182
-  },
-  {
    "titulo": "FC Imabari vs. Ōita Trinita",
    "n": 191,
    "gan": 164.76,
    "neta": 20.08,
    "mediana": 1.22
+  },
+  {
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "n": 187,
+   "gan": 491.16,
+   "neta": 168.17,
+   "mediana": 0.161
+  },
+  {
+   "titulo": "Arsenal FC vs. Manchester City FC",
+   "n": 173,
+   "gan": 712.26,
+   "neta": 365.92,
+   "mediana": 0.173
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -379,20 +386,9 @@
    "gan": 137.52,
    "neta": 11.47,
    "mediana": 0.514
-  },
-  {
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "n": 90,
-   "gan": 113.03,
-   "neta": 16.78,
-   "mediana": 0.175
   }
  ],
  "porHora": [
-  {
-   "h": 1796389200000,
-   "n": 73
-  },
   {
    "h": 1796392800000,
    "n": 41
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796652000000,
-   "n": 10
+   "n": 194
+  },
+  {
+   "h": 1796655600000,
+   "n": 91
   }
  ],
  "recientes": [
   {
-   "inicio": 1796654623647,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 0.028,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796654619121,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 0.486,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796654617406,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 1.649,
-   "gan": 0.51,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796654595263,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 22.065,
-   "gan": 9.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796654591627,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 0.696,
-   "gan": 15.37,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796654589846,
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "dur": 0.235,
-   "gan": 9.88,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796653536435,
+   "inicio": 1796657473493,
    "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.263,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796653112964,
-   "titulo": "Pakhtakor vs. Tractor Tabriz",
-   "dur": 0.818,
-   "gan": 3.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796652954412,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 2.611,
-   "gan": 0.75,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796652810488,
-   "titulo": "Pakhtakor vs. Tractor Tabriz",
-   "dur": 2.92,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796651707721,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 1.101,
-   "gan": 1.3,
-   "neta": 0.78,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796651702719,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.296,
-   "gan": 0.72,
-   "neta": 0.5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796651253623,
-   "titulo": "Prachuap FC vs. BG Pathum United",
-   "dur": 0.735,
-   "gan": 0.82,
-   "neta": 0.7,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796651253540,
-   "titulo": "Prachuap FC vs. BG Pathum United",
-   "dur": 0.042,
-   "gan": 0.87,
-   "neta": 0.74,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796650910994,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.191,
+   "dur": 0.706,
    "gan": 0.58,
    "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657472990,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.37,
+   "gan": 0.79,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657464158,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.374,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657459916,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 2.082,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657434416,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.184,
+   "gan": 2.18,
+   "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1796657419515,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.014,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657418725,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.625,
+   "gan": 2.83,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657416074,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.082,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657415793,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.232,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657413699,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.865,
+   "gan": 0.59,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657413616,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.048,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657412869,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.737,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657412522,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.3,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657411013,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 1.028,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796657410878,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.028,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
