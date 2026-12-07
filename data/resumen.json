@@ -1,50 +1,50 @@
 {
- "actualizado": 1796675775985,
- "inicio": 1795984538875,
+ "actualizado": 1796678791164,
+ "inicio": 1795987538895,
  "ejecucion": {
-  "inicio": 1796672775706,
-  "fin": 1796675775985,
-  "mensajes": 11074635,
-  "reconexiones": 0,
-  "eventos": 558,
+  "inicio": 1796675790815,
+  "fin": 1796678791164,
+  "mensajes": 10334242,
+  "reconexiones": 1,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 122,
-  "nuevosRentables": 8,
-  "nuevosNeta": 11.29
+  "nuevos": 18,
+  "nuevosRentables": 5,
+  "nuevosNeta": 14.14
  },
- "total": 7521,
- "falsos": 6130,
+ "total": 7463,
+ "falsos": 6124,
  "largos": {
-  "episodios": 18996,
+  "episodios": 19065,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 982,
-  "eventos": 37
+  "episodios": 983,
+  "eventos": 38
  },
  "mediana": 0.402,
  "captura": [
   {
    "s": 0.5,
-   "n": 3482,
-   "gan": 11517.79,
-   "nNeta": 1447,
-   "neta": 3707.05
+   "n": 3452,
+   "gan": 11444.57,
+   "nNeta": 1432,
+   "neta": 3682.71
   },
   {
    "s": 2,
-   "n": 1582,
-   "gan": 5526.78,
-   "nNeta": 564,
-   "neta": 1453.79
+   "n": 1572,
+   "gan": 5505.24,
+   "nNeta": 557,
+   "neta": 1460.45
   },
   {
    "s": 5,
-   "n": 824,
-   "gan": 3062.85,
-   "nNeta": 255,
-   "neta": 704.48
+   "n": 821,
+   "gan": 3058.4,
+   "nNeta": 253,
+   "neta": 709.45
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 89.13
   }
  ],
- "rentables": 3162,
+ "rentables": 3130,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
-   "descartadas": 541,
-   "neta": 221.7,
-   "dias": 7.96,
-   "semana": 195.01
+   "ops": 134,
+   "descartadas": 536,
+   "neta": 221.37,
+   "dias": 7.98,
+   "semana": 194.25
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 541,
-   "neta": 328.95,
-   "dias": 7.96,
-   "semana": 289.35
+   "ops": 156,
+   "descartadas": 536,
+   "neta": 328.62,
+   "dias": 7.98,
+   "semana": 288.36
   },
   {
    "capital": 2000,
-   "ops": 169,
-   "descartadas": 541,
-   "neta": 454.68,
-   "dias": 7.96,
-   "semana": 399.94
+   "ops": 168,
+   "descartadas": 536,
+   "neta": 454.35,
+   "dias": 7.98,
+   "semana": 398.68
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 15,
-   "episodios": 749,
+   "horas": 15.8,
+   "episodios": 767,
    "sospechosas": 5,
-   "realistaNeta": 130.15,
+   "realistaNeta": 144.29,
    "capital": {
     "500": 36.07,
     "1000": 55.18,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 143,
+  "n": 142,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7378,
-  "n": 1954,
-  "gan": 5955.32,
-  "nNeta": 734,
-  "neta": 1232.4
+  "conDato": 7321,
+  "n": 1941,
+  "gan": 5938.97,
+  "nNeta": 728,
+  "neta": 1242.97
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1937
+   "n": 1927
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3082
+   "n": 3049
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1655
+   "n": 1643
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 546
+   "n": 543
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796410800000,
-   "n": 101
-  },
   {
    "h": 1796414400000,
    "n": 95
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796673600000,
-   "n": 75
+   "n": 85
+  },
+  {
+   "h": 1796677200000,
+   "n": 8
   }
  ],
  "recientes": [
   {
-   "inicio": 1796675630840,
+   "inicio": 1796678788270,
    "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 3.104,
-   "gan": 0.8,
+   "dur": 2.548,
+   "gan": 0.62,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796678774590,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.109,
+   "gan": 1.33,
+   "neta": 0.54,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796678545306,
+   "titulo": "Fed Decision in December?",
+   "dur": 2.574,
+   "gan": 8.33,
+   "neta": 3.84,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796678538630,
+   "titulo": "Fed Decision in December?",
+   "dur": 6.591,
+   "gan": 8.33,
+   "neta": 3.84,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796678536898,
+   "titulo": "Fed Decision in December?",
+   "dur": 1.646,
+   "gan": 9.49,
+   "neta": 4.37,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796678338559,
+   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
+   "dur": 3.424,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796678331976,
+   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
+   "dur": 6.106,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796678174207,
+   "titulo": "Fed Decision in December?",
+   "dur": 15.828,
+   "gan": 5.32,
+   "neta": 2.45,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796676983457,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 0.56,
+   "gan": 0.88,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796675626200,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 3.329,
-   "gan": 1.05,
-   "neta": 0.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675623849,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.832,
-   "gan": 0.86,
+   "inicio": 1796676982121,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 1.275,
+   "gan": 0.88,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796675623077,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.105,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796676898122,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 1.11,
+   "gan": 0.98,
+   "neta": 0.08,
+   "lado": "si"
   },
   {
-   "inicio": 1796675622046,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.12,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796676897640,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 0.408,
+   "gan": 2.04,
+   "neta": 0.56,
+   "lado": "si"
   },
   {
-   "inicio": 1796675621807,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.081,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796676896235,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 1.35,
+   "gan": 7.64,
+   "neta": 1.34,
+   "lado": "si"
   },
   {
-   "inicio": 1796675619092,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 2.642,
-   "gan": 0.92,
-   "neta": 0.09,
-   "lado": "no"
+   "inicio": 1796676813836,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 0.094,
+   "gan": 1.39,
+   "neta": 0.07,
+   "lado": "si"
   },
   {
-   "inicio": 1796675617180,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.884,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675616433,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.082,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675606666,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.64,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675604826,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 1.823,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675600222,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.077,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675594433,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 3.421,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675594292,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.092,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796675593892,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 0.24,
-   "gan": 0.59,
+   "inicio": 1796676556394,
+   "titulo": "FC Alverca vs. Moreirense FC",
+   "dur": 1.296,
+   "gan": 1.32,
    "neta": 0,
    "lado": "no"
   }
