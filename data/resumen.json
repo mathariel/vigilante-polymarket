@@ -1,84 +1,84 @@
 {
- "actualizado": 1796606325065,
- "inicio": 1795788463917,
+ "actualizado": 1796609345862,
+ "inicio": 1795794547191,
  "ejecucion": {
-  "inicio": 1796603324695,
-  "fin": 1796606325065,
-  "mensajes": 8715180,
+  "inicio": 1796606345571,
+  "fin": 1796609345862,
+  "mensajes": 8811724,
   "reconexiones": 0,
-  "eventos": 513,
+  "eventos": 517,
   "errores": [],
-  "nuevos": 137,
-  "nuevosRentables": 8,
-  "nuevosNeta": 15.8
+  "nuevos": 19,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.35
  },
- "total": 11259,
- "falsos": 5699,
+ "total": 11219,
+ "falsos": 5680,
  "largos": {
-  "episodios": 15547,
+  "episodios": 15610,
   "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1007,
+  "episodios": 1009,
   "eventos": 43
  },
- "mediana": 0.456,
+ "mediana": 0.453,
  "captura": [
   {
    "s": 0.5,
-   "n": 5464,
-   "gan": 18815.22,
-   "nNeta": 2288,
-   "neta": 5676.62
+   "n": 5435,
+   "gan": 18232.21,
+   "nNeta": 2284,
+   "neta": 5664.55
   },
   {
    "s": 2,
-   "n": 2614,
-   "gan": 9673.77,
-   "nNeta": 1013,
-   "neta": 2434.51
+   "n": 2596,
+   "gan": 9135.47,
+   "nNeta": 1012,
+   "neta": 2431.4
   },
   {
    "s": 5,
-   "n": 1303,
-   "gan": 5394.21,
+   "n": 1289,
+   "gan": 4872.79,
    "nNeta": 369,
    "neta": 810.99
   },
   {
    "s": 30,
-   "n": 493,
-   "gan": 2603.74,
+   "n": 484,
+   "gan": 2085.03,
    "nNeta": 114,
    "neta": 133.26
   }
  ],
- "rentables": 4544,
+ "rentables": 4543,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 170,
-   "descartadas": 1066,
-   "neta": 278.87,
-   "dias": 9.37,
-   "semana": 208.25
+   "ops": 168,
+   "descartadas": 1069,
+   "neta": 276.6,
+   "dias": 9.34,
+   "semana": 207.27
   },
   {
    "capital": 1000,
-   "ops": 195,
-   "descartadas": 1066,
-   "neta": 426.49,
-   "dias": 9.37,
-   "semana": 318.49
+   "ops": 193,
+   "descartadas": 1069,
+   "neta": 423.16,
+   "dias": 9.34,
+   "semana": 317.09
   },
   {
    "capital": 2000,
-   "ops": 224,
-   "descartadas": 1066,
-   "neta": 688.66,
-   "dias": 9.37,
-   "semana": 514.27
+   "ops": 223,
+   "descartadas": 1069,
+   "neta": 685.55,
+   "dias": 9.34,
+   "semana": 513.7
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 162.5,
-   "episodios": 6435,
+   "horas": 163.3,
+   "episodios": 6454,
    "sospechosas": 136,
-   "realistaNeta": 1073.72,
+   "realistaNeta": 1074.07,
    "capital": {
     "500": 176.2,
     "1000": 264.99,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 219,
+  "n": 217,
   "top": [
    {
     "inicio": 1796593676729,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11040,
-  "n": 3254,
-  "gan": 10614.65,
-  "nNeta": 1333,
-  "neta": 2151.04
+  "conDato": 11002,
+  "n": 3237,
+  "gan": 10074.91,
+  "nNeta": 1335,
+  "neta": 2148.28
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2662
+   "n": 2660
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4569
+   "n": 4553
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2698
+   "n": 2690
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 810
+   "n": 805
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 259
+   "n": 254
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 234
+   "n": 230
   }
  ],
  "porEvento": [
@@ -661,129 +661,129 @@
   },
   {
    "h": 1796605200000,
-   "n": 98
+   "n": 117
   }
  ],
  "recientes": [
   {
-   "inicio": 1796605855285,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 0.1,
-   "gan": 5.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605822423,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 5.14,
-   "gan": 1.88,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796605812442,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 4.371,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796605805911,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.477,
-   "gan": 1.84,
-   "neta": 0.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605796142,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.015,
-   "gan": 1.42,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605795881,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.14,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605794829,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.105,
-   "gan": 0.69,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605767811,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.954,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605748838,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 1.041,
-   "gan": 1.4,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796605736108,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.376,
+   "inicio": 1796607758600,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 1.094,
    "gan": 0.5,
-   "neta": 0,
+   "neta": 0.2,
    "lado": "si"
   },
   {
-   "inicio": 1796605735846,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.09,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796605728379,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.136,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796605668425,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 0.36,
-   "gan": 0.83,
-   "neta": 0.13,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605665825,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 0.541,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796605664821,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "inicio": 1796607758311,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
    "dur": 0.209,
-   "gan": 0.66,
+   "gan": 1.74,
+   "neta": 0.86,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607730755,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.545,
+   "gan": 0.53,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607730679,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.014,
+   "gan": 0.76,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607730520,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.153,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607730493,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.016,
+   "gan": 0.91,
+   "neta": 0.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607730383,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.064,
+   "gan": 0.81,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729985,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.355,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729818,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.114,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729788,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.022,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729580,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.205,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729459,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.016,
+   "gan": 0.73,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729364,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.049,
+   "gan": 0.61,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729190,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.126,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796607729057,
+   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
+   "dur": 0.026,
+   "gan": 0.66,
+   "neta": 0.01,
+   "lado": "si"
   }
  ]
 }
