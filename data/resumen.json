@@ -1,84 +1,84 @@
 {
- "actualizado": 1796645567275,
+ "actualizado": 1796648586000,
  "inicio": 1795909084389,
  "ejecucion": {
-  "inicio": 1796642566908,
-  "fin": 1796645567275,
-  "mensajes": 10287214,
-  "reconexiones": 3,
-  "eventos": 551,
+  "inicio": 1796645585649,
+  "fin": 1796648586000,
+  "mensajes": 10469127,
+  "reconexiones": 4,
+  "eventos": 532,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 22.71
+  "nuevos": 6,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9018,
- "falsos": 5345,
+ "total": 8464,
+ "falsos": 5657,
  "largos": {
-  "episodios": 18243,
-  "eventos": 127,
+  "episodios": 18484,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 988,
+  "episodios": 990,
   "eventos": 36
  },
- "mediana": 0.456,
+ "mediana": 0.448,
  "captura": [
   {
    "s": 0.5,
-   "n": 4380,
-   "gan": 14848.9,
-   "nNeta": 1919,
-   "neta": 4890.21
+   "n": 4097,
+   "gan": 13896.73,
+   "nNeta": 1805,
+   "neta": 4542.79
   },
   {
    "s": 2,
-   "n": 2100,
-   "gan": 7685.91,
-   "nNeta": 861,
-   "neta": 2295.36
+   "n": 1948,
+   "gan": 7101.76,
+   "nNeta": 798,
+   "neta": 2030.1
   },
   {
    "s": 5,
-   "n": 1012,
-   "gan": 3953.59,
-   "nNeta": 293,
-   "neta": 761.4
+   "n": 940,
+   "gan": 3748,
+   "nNeta": 282,
+   "neta": 747.34
   },
   {
    "s": 30,
-   "n": 386,
-   "gan": 1528.62,
-   "nNeta": 90,
-   "neta": 105.18
+   "n": 335,
+   "gan": 1391.41,
+   "nNeta": 85,
+   "neta": 102.19
   }
  ],
- "rentables": 3797,
+ "rentables": 3601,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 144,
-   "descartadas": 936,
-   "neta": 262.39,
-   "dias": 8.5,
-   "semana": 216.19
+   "ops": 139,
+   "descartadas": 851,
+   "neta": 233.61,
+   "dias": 8.28,
+   "semana": 197.53
   },
   {
    "capital": 1000,
-   "ops": 164,
-   "descartadas": 936,
-   "neta": 394.18,
-   "dias": 8.5,
-   "semana": 324.77
+   "ops": 157,
+   "descartadas": 851,
+   "neta": 345.35,
+   "dias": 8.28,
+   "semana": 292.02
   },
   {
    "capital": 2000,
-   "ops": 180,
-   "descartadas": 936,
-   "neta": 600.24,
-   "dias": 8.5,
-   "semana": 494.56
+   "ops": 173,
+   "descartadas": 851,
+   "neta": 514.43,
+   "dias": 8.28,
+   "semana": 434.99
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 6.7,
-   "episodios": 62,
-   "sospechosas": 0,
+   "horas": 7.5,
+   "episodios": 68,
+   "sospechosas": 1,
    "realistaNeta": 26.62,
    "capital": {
     "500": 18.36,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 172,
+  "n": 165,
   "top": [
    {
     "inicio": 1796593676729,
@@ -215,16 +215,6 @@
     "ret": 14.5
    },
    {
-    "inicio": 1795917976255,
-    "titulo": "Independiente Santa Fe vs. Atlético Nacional",
-    "lado": "si",
-    "dur": 2.143,
-    "gan": 85.59,
-    "neta": 67.24,
-    "costo": 605.38,
-    "ret": 14.1
-   },
-   {
     "inicio": 1796539177575,
     "titulo": "Sydney FC vs. Melbourne Victory FC - Halftime Result",
     "lado": "si",
@@ -245,16 +235,6 @@
     "ret": 17.9
    },
    {
-    "inicio": 1795914704422,
-    "titulo": "CSD Colo-Colo vs. CD La Serena",
-    "lado": "no",
-    "dur": 0.268,
-    "gan": 60.89,
-    "neta": 54.37,
-    "costo": 553.11,
-    "ret": 11
-   },
-   {
     "inicio": 1796259331323,
     "titulo": "New England Revolution vs. Philadelphia Union - Halftime Result",
     "lado": "si",
@@ -273,55 +253,75 @@
     "neta": 53.9,
     "costo": 248.94,
     "ret": 22.1
+   },
+   {
+    "inicio": 1796043275562,
+    "titulo": "FK Kudrivka vs. FK Kharkiv",
+    "lado": "si",
+    "dur": 3.299,
+    "gan": 48.82,
+    "neta": 43.83,
+    "costo": 281.18,
+    "ret": 17.4
+   },
+   {
+    "inicio": 1796247826023,
+    "titulo": "VfL Bochum vs. FC Augsburg",
+    "lado": "no",
+    "dur": 1.061,
+    "gan": 48.61,
+    "neta": 45.1,
+    "costo": 261.39,
+    "ret": 18.6
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8846,
-  "n": 2633,
-  "gan": 8242.59,
-  "nNeta": 1151,
-  "neta": 1952.31
+  "conDato": 8299,
+  "n": 2438,
+  "gan": 7666.25,
+  "nNeta": 1059,
+  "neta": 1712.22
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2180
+   "n": 2049
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3605
+   "n": 3400
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2197
+   "n": 2052
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 626
+   "n": 605
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 175
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 193
+   "n": 160
   }
  ],
  "porEvento": [
   {
    "titulo": "3rd largest private company end of November?",
-   "n": 514,
-   "gan": 334.18,
-   "neta": 225.34,
+   "n": 419,
+   "gan": 271.19,
+   "neta": 183.19,
    "mediana": 2.073
   },
   {
@@ -374,25 +374,21 @@
    "mediana": 0.197
   },
   {
-   "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "n": 115,
-   "gan": 564.21,
-   "neta": 225.16,
-   "mediana": 0.419
-  },
-  {
    "titulo": "Fed decisions (Sep–Dec)",
    "n": 111,
    "gan": 93.02,
    "neta": 73.55,
    "mediana": 5.959
+  },
+  {
+   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
+   "n": 97,
+   "gan": 137.52,
+   "neta": 11.47,
+   "mediana": 0.514
   }
  ],
  "porHora": [
-  {
-   "h": 1796378400000,
-   "n": 2
-  },
   {
    "h": 1796382000000,
    "n": 5
@@ -676,9 +672,61 @@
   {
    "h": 1796641200000,
    "n": 5
+  },
+  {
+   "h": 1796644800000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796647999598,
+   "titulo": "Highest temperature in NYC on December 7?",
+   "dur": 0.038,
+   "gan": 1.88,
+   "neta": 1.79,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796647578758,
+   "titulo": "RNK Veres Rivne vs. FK Livyi Bereh",
+   "dur": 0.5,
+   "gan": 1.26,
+   "neta": 0.94,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796647578345,
+   "titulo": "RNK Veres Rivne vs. FK Livyi Bereh",
+   "dur": 0.4,
+   "gan": 10.21,
+   "neta": 9.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796646424510,
+   "titulo": "Pakhtakor vs. Tractor Tabriz",
+   "dur": 2.362,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796646030063,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.787,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796646029701,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.017,
+   "gan": 0.54,
+   "neta": 0.08,
+   "lado": "no"
+  },
   {
    "inicio": 1796644723665,
    "titulo": "Highest temperature in Mexico City on December 8?",
@@ -750,54 +798,6 @@
    "gan": 1,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796636706644,
-   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
-   "dur": 7.468,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796635821752,
-   "titulo": "Highest temperature in Shanghai on December 8?",
-   "dur": 0.062,
-   "gan": 0.62,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796633509916,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 1076.054,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796630479553,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 3006.168,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796632173803,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 423.729,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796631975797,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.022,
-   "gan": 1.5,
-   "neta": 1.11,
-   "lado": "si"
   }
  ]
 }
