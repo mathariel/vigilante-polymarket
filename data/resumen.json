@@ -1,21 +1,21 @@
 {
- "actualizado": 1796660667791,
- "inicio": 1795972307792,
+ "actualizado": 1796663688943,
+ "inicio": 1795978513108,
  "ejecucion": {
-  "inicio": 1796657667559,
-  "fin": 1796660667791,
-  "mensajes": 10665939,
+  "inicio": 1796660688609,
+  "fin": 1796663688943,
+  "mensajes": 10567851,
   "reconexiones": 0,
-  "eventos": 565,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 4,
-  "nuevosNeta": 4.22
+  "nuevos": 63,
+  "nuevosRentables": 8,
+  "nuevosNeta": 16.4
  },
- "total": 7363,
- "falsos": 6116,
+ "total": 7418,
+ "falsos": 6138,
  "largos": {
-  "episodios": 19143,
+  "episodios": 19069,
   "eventos": 122,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 982,
   "eventos": 36
  },
- "mediana": 0.404,
+ "mediana": 0.403,
  "captura": [
   {
    "s": 0.5,
-   "n": 3406,
-   "gan": 11245.49,
-   "nNeta": 1402,
-   "neta": 3595.22
+   "n": 3430,
+   "gan": 11287.74,
+   "nNeta": 1420,
+   "neta": 3620.01
   },
   {
    "s": 2,
-   "n": 1552,
-   "gan": 5461.46,
-   "nNeta": 555,
-   "neta": 1430.5
+   "n": 1564,
+   "gan": 5481.62,
+   "nNeta": 563,
+   "neta": 1446.9
   },
   {
    "s": 5,
-   "n": 806,
-   "gan": 3041.14,
-   "nNeta": 253,
-   "neta": 706.21
+   "n": 811,
+   "gan": 3053.48,
+   "nNeta": 256,
+   "neta": 711.81
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 93.06
   }
  ],
- "rentables": 3088,
+ "rentables": 3109,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 535,
-   "neta": 216.31,
-   "dias": 7.86,
-   "semana": 192.54
+   "ops": 129,
+   "descartadas": 542,
+   "neta": 216.91,
+   "dias": 7.89,
+   "semana": 192.35
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 535,
-   "neta": 330.73,
-   "dias": 7.86,
-   "semana": 294.39
+   "ops": 153,
+   "descartadas": 542,
+   "neta": 331.32,
+   "dias": 7.89,
+   "semana": 293.81
   },
   {
    "capital": 2000,
-   "ops": 164,
-   "descartadas": 535,
-   "neta": 456.45,
-   "dias": 7.86,
-   "semana": 406.3
+   "ops": 165,
+   "descartadas": 542,
+   "neta": 457.05,
+   "dias": 7.89,
+   "semana": 405.31
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 10.8,
-   "episodios": 374,
+   "horas": 11.7,
+   "episodios": 437,
    "sospechosas": 1,
-   "realistaNeta": 82.05,
+   "realistaNeta": 98.45,
    "capital": {
-    "500": 23.9,
-    "1000": 40.95,
-    "2000": 50.44
+    "500": 24.5,
+    "1000": 41.54,
+    "2000": 51.04
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7223,
-  "n": 1921,
-  "gan": 5895.47,
-  "nNeta": 723,
-  "neta": 1204.85
+  "conDato": 7278,
+  "n": 1933,
+  "gan": 5915.63,
+  "nNeta": 731,
+  "neta": 1221.25
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1904
+   "n": 1923
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3007
+   "n": 3027
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1623
+   "n": 1634
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 533
+   "n": 538
   },
   {
    "et": "30 s–5 min",
@@ -333,10 +333,10 @@
   },
   {
    "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "n": 187,
-   "gan": 491.16,
-   "neta": 168.17,
-   "mediana": 0.161
+   "n": 189,
+   "gan": 496.01,
+   "neta": 171.99,
+   "mediana": 0.165
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796396400000,
-   "n": 11
-  },
   {
    "h": 1796400000000,
    "n": 22
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796659200000,
-   "n": 9
+   "n": 59
+  },
+  {
+   "h": 1796662800000,
+   "n": 13
   }
  ],
  "recientes": [
   {
-   "inicio": 1796660574619,
-   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
-   "dur": 0.235,
-   "gan": 10.6,
-   "neta": 5.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660405815,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.275,
-   "gan": 0.58,
-   "neta": 0.28,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660402515,
-   "titulo": "Fed Decision in December?",
-   "dur": 3.203,
-   "gan": 1.71,
-   "neta": 0.82,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660395939,
-   "titulo": "Fed Decision in December?",
-   "dur": 6.48,
-   "gan": 2.18,
-   "neta": 1.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660368757,
-   "titulo": "Fed Decision in December?",
-   "dur": 19.104,
-   "gan": 6.86,
-   "neta": 3.29,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660337711,
-   "titulo": "Safa vs. Neftchi Baku PFC",
-   "dur": 0.408,
-   "gan": 3.42,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796660259970,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.421,
-   "gan": 2.02,
-   "neta": 0.97,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796659766018,
-   "titulo": "Kasımpaşa SK vs. Göztepe SK",
-   "dur": 161.624,
-   "gan": 1.2,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796659336544,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 7.647,
+   "inicio": 1796663488593,
+   "titulo": "Al Wasl FC vs. Al-Ittihad Club",
+   "dur": 4.732,
    "gan": 0.5,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796659021865,
-   "titulo": "Highest temperature in Helsinki on December 8?",
-   "dur": 0.045,
-   "gan": 0.54,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796658856857,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 2.178,
-   "gan": 0.61,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796658200630,
-   "titulo": "Burgos CF vs. Cádiz CF - Halftime Result",
-   "dur": 0.583,
-   "gan": 3.02,
-   "neta": 1.59,
+   "inicio": 1796663487121,
+   "titulo": "Al Wasl FC vs. Al-Ittihad Club",
+   "dur": 1.465,
+   "gan": 2.49,
+   "neta": 0.86,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796663448244,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 3.318,
+   "gan": 0.6,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796663400984,
+   "titulo": "Al Qadsiah vs. Al-Shamal",
+   "dur": 5.99,
+   "gan": 1.89,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796657473493,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.706,
-   "gan": 0.58,
+   "inicio": 1796663399318,
+   "titulo": "Al Qadsiah vs. Al-Shamal",
+   "dur": 0.97,
+   "gan": 0.64,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796663395958,
+   "titulo": "Al Qadsiah vs. Al-Shamal",
+   "dur": 3.355,
+   "gan": 0.54,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796663389070,
+   "titulo": "Al Qadsiah vs. Al-Shamal",
+   "dur": 6.877,
+   "gan": 0.89,
    "neta": 0.27,
    "lado": "si"
   },
   {
-   "inicio": 1796657472990,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.37,
-   "gan": 0.79,
-   "neta": 0.39,
+   "inicio": 1796663381650,
+   "titulo": "Al Qadsiah vs. Al-Shamal",
+   "dur": 0.072,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796663193825,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 3.284,
+   "gan": 1.44,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796663190469,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 1.12,
+   "gan": 0.71,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796663093594,
+   "titulo": "Al Wasl FC vs. Al-Ittihad Club",
+   "dur": 0.463,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796657464158,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.374,
-   "gan": 0.79,
+   "inicio": 1796662920634,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 3.288,
+   "gan": 2.6,
+   "neta": 0.97,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796662866513,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 3.314,
+   "gan": 6.6,
+   "neta": 5.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796662544572,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 1.232,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796662363357,
+   "titulo": "Burgos CF vs. Cádiz CF",
+   "dur": 0.151,
+   "gan": 1.02,
    "neta": 0,
    "lado": "si"
   }
