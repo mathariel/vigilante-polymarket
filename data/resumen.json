@@ -1,55 +1,55 @@
 {
- "actualizado": 1796672760167,
- "inicio": 1795981526931,
+ "actualizado": 1796675775985,
+ "inicio": 1795984538875,
  "ejecucion": {
-  "inicio": 1796669759934,
-  "fin": 1796672760167,
-  "mensajes": 10751185,
+  "inicio": 1796672775706,
+  "fin": 1796675775985,
+  "mensajes": 11074635,
   "reconexiones": 0,
-  "eventos": 545,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 103,
-  "nuevosRentables": 5,
-  "nuevosNeta": 12.61
+  "nuevos": 122,
+  "nuevosRentables": 8,
+  "nuevosNeta": 11.29
  },
- "total": 7516,
- "falsos": 6135,
+ "total": 7521,
+ "falsos": 6130,
  "largos": {
-  "episodios": 18990,
+  "episodios": 18996,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 983,
+  "episodios": 982,
   "eventos": 37
  },
  "mediana": 0.402,
  "captura": [
   {
    "s": 0.5,
-   "n": 3475,
-   "gan": 11498.54,
-   "nNeta": 1442,
-   "neta": 3673.96
+   "n": 3482,
+   "gan": 11517.79,
+   "nNeta": 1447,
+   "neta": 3707.05
   },
   {
    "s": 2,
-   "n": 1581,
-   "gan": 5515.69,
-   "nNeta": 566,
-   "neta": 1449.19
+   "n": 1582,
+   "gan": 5526.78,
+   "nNeta": 564,
+   "neta": 1453.79
   },
   {
    "s": 5,
-   "n": 820,
-   "gan": 3061.91,
+   "n": 824,
+   "gan": 3062.85,
    "nNeta": 255,
-   "neta": 707.88
+   "neta": 704.48
   },
   {
    "s": 30,
-   "n": 276,
-   "gan": 968.11,
+   "n": 278,
+   "gan": 971.42,
    "nNeta": 80,
    "neta": 89.13
   }
@@ -58,27 +58,27 @@
  "porCapital": [
   {
    "capital": 500,
-   "ops": 134,
-   "descartadas": 546,
-   "neta": 225.23,
+   "ops": 135,
+   "descartadas": 541,
+   "neta": 221.7,
    "dias": 7.96,
-   "semana": 198.19
+   "semana": 195.01
   },
   {
    "capital": 1000,
-   "ops": 154,
-   "descartadas": 546,
-   "neta": 330.41,
+   "ops": 157,
+   "descartadas": 541,
+   "neta": 328.95,
    "dias": 7.96,
-   "semana": 290.74
+   "semana": 289.35
   },
   {
    "capital": 2000,
-   "ops": 166,
-   "descartadas": 546,
-   "neta": 456.14,
+   "ops": 169,
+   "descartadas": 541,
+   "neta": 454.68,
    "dias": 7.96,
-   "semana": 401.37
+   "semana": 399.94
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 14.2,
-   "episodios": 627,
-   "sospechosas": 1,
-   "realistaNeta": 118.86,
+   "horas": 15,
+   "episodios": 749,
+   "sospechosas": 5,
+   "realistaNeta": 130.15,
    "capital": {
-    "500": 34.54,
-    "1000": 51.58,
-    "2000": 61.08
+    "500": 36.07,
+    "1000": 55.18,
+    "2000": 64.68
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 140,
+  "n": 143,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7376,
+  "conDato": 7378,
   "n": 1954,
-  "gan": 5947.47,
-  "nNeta": 736,
-  "neta": 1229.5
+  "gan": 5955.32,
+  "nNeta": 734,
+  "neta": 1232.4
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1948
+   "n": 1937
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3069
+   "n": 3082
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1656
+   "n": 1655
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 544
+   "n": 546
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 165
+   "n": 167
   },
   {
    "et": "> 5 min",
@@ -374,25 +374,21 @@
    "mediana": 5.471
   },
   {
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "n": 97,
+   "gan": 100.76,
+   "neta": 30.97,
+   "mediana": 0.208
+  },
+  {
    "titulo": "CF Cruz Azul vs. Club León FC",
    "n": 90,
    "gan": 113.03,
    "neta": 16.78,
    "mediana": 0.175
-  },
-  {
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "n": 84,
-   "gan": 133.86,
-   "neta": 0.55,
-   "mediana": 0.209
   }
  ],
  "porHora": [
-  {
-   "h": 1796407200000,
-   "n": 48
-  },
   {
    "h": 1796410800000,
    "n": 101
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796670000000,
-   "n": 102
+   "n": 149
+  },
+  {
+   "h": 1796673600000,
+   "n": 75
   }
  ],
  "recientes": [
   {
-   "inicio": 1796672752397,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 3.766,
-   "gan": 0.74,
+   "inicio": 1796675630840,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 3.104,
+   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672744050,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 8.081,
-   "gan": 0.73,
+   "inicio": 1796675626200,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 3.329,
+   "gan": 1.05,
+   "neta": 0.51,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796675623849,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.832,
+   "gan": 0.86,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672743623,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.148,
-   "gan": 0.73,
+   "inicio": 1796675623077,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.105,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672743576,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.001,
-   "gan": 0.62,
+   "inicio": 1796675622046,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.12,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672742156,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.018,
-   "gan": 0.73,
+   "inicio": 1796675621807,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.081,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672740433,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 1.052,
-   "gan": 0.62,
+   "inicio": 1796675619092,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 2.642,
+   "gan": 0.92,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796675617180,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.884,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672739162,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.02,
-   "gan": 0.62,
+   "inicio": 1796675616433,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.082,
+   "gan": 1.09,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672736622,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.054,
-   "gan": 0.62,
+   "inicio": 1796675606666,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.64,
+   "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672729944,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 1.933,
-   "gan": 0.62,
+   "inicio": 1796675604826,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 1.823,
+   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672728155,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 1.721,
-   "gan": 0.57,
+   "inicio": 1796675600222,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.077,
+   "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672726522,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.663,
-   "gan": 0.77,
+   "inicio": 1796675594433,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 3.421,
+   "gan": 1.05,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672725486,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.954,
-   "gan": 0.77,
+   "inicio": 1796675594292,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.092,
+   "gan": 1.05,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796672725046,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.13,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796672696415,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 28.516,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796672669624,
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 25.403,
-   "gan": 0.82,
+   "inicio": 1796675593892,
+   "titulo": "Hibernian FC vs. Rangers FC",
+   "dur": 0.24,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   }
