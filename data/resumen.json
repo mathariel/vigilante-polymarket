@@ -1,84 +1,84 @@
 {
- "actualizado": 1796666713863,
+ "actualizado": 1796669732499,
  "inicio": 1795981526931,
  "ejecucion": {
-  "inicio": 1796663713617,
-  "fin": 1796666713863,
-  "mensajes": 11124123,
+  "inicio": 1796666732152,
+  "fin": 1796669732499,
+  "mensajes": 11992786,
   "reconexiones": 0,
-  "eventos": 547,
+  "eventos": 550,
   "errores": [],
-  "nuevos": 42,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 45,
+  "nuevosRentables": 6,
+  "nuevosNeta": 7.8
  },
- "total": 7452,
- "falsos": 6143,
+ "total": 7487,
+ "falsos": 6132,
  "largos": {
-  "episodios": 19037,
+  "episodios": 19016,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 982,
-  "eventos": 36
+  "episodios": 984,
+  "eventos": 37
  },
- "mediana": 0.402,
+ "mediana": 0.403,
  "captura": [
   {
    "s": 0.5,
-   "n": 3442,
-   "gan": 11339.19,
-   "nNeta": 1420,
-   "neta": 3626.96
+   "n": 3463,
+   "gan": 11414.21,
+   "nNeta": 1432,
+   "neta": 3655.95
   },
   {
    "s": 2,
-   "n": 1569,
-   "gan": 5485.24,
-   "nNeta": 562,
-   "neta": 1442.97
+   "n": 1576,
+   "gan": 5514.04,
+   "nNeta": 565,
+   "neta": 1449.81
   },
   {
    "s": 5,
-   "n": 814,
-   "gan": 3051.28,
+   "n": 817,
+   "gan": 3062.08,
    "nNeta": 255,
    "neta": 707.88
   },
   {
    "s": 30,
-   "n": 274,
-   "gan": 964.98,
+   "n": 275,
+   "gan": 967.43,
    "nNeta": 80,
    "neta": 89.13
   }
  ],
- "rentables": 3122,
+ "rentables": 3145,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 541,
-   "neta": 213.27,
-   "dias": 7.92,
-   "semana": 188.43
+   "ops": 130,
+   "descartadas": 544,
+   "neta": 213.89,
+   "dias": 7.95,
+   "semana": 188.41
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 541,
-   "neta": 327.39,
-   "dias": 7.92,
-   "semana": 289.27
+   "ops": 154,
+   "descartadas": 544,
+   "neta": 328.01,
+   "dias": 7.95,
+   "semana": 288.94
   },
   {
    "capital": 2000,
-   "ops": 164,
-   "descartadas": 541,
-   "neta": 453.12,
-   "dias": 7.92,
-   "semana": 400.36
+   "ops": 166,
+   "descartadas": 544,
+   "neta": 453.74,
+   "dias": 7.95,
+   "semana": 399.69
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 12.5,
-   "episodios": 479,
+   "horas": 13.3,
+   "episodios": 524,
    "sospechosas": 1,
-   "realistaNeta": 98.45,
+   "realistaNeta": 106.25,
    "capital": {
-    "500": 24.5,
-    "1000": 41.54,
-    "2000": 51.04
+    "500": 25.12,
+    "1000": 42.16,
+    "2000": 51.66
    },
    "cumple": true
   }
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7312,
-  "n": 1937,
-  "gan": 5916.56,
-  "nNeta": 729,
-  "neta": 1216.28
+  "conDato": 7347,
+  "n": 1947,
+  "gan": 5946.11,
+  "nNeta": 734,
+  "neta": 1223.98
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1939
+   "n": 1944
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3038
+   "n": 3054
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1638
+   "n": 1649
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 540
+   "n": 542
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 163
+   "n": 164
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796400000000,
-   "n": 22
-  },
   {
    "h": 1796403600000,
    "n": 101
@@ -676,127 +672,131 @@
   {
    "h": 1796662800000,
    "n": 55
+  },
+  {
+   "h": 1796666400000,
+   "n": 45
   }
  ],
  "recientes": [
   {
-   "inicio": 1796665891532,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.022,
-   "gan": 0.53,
-   "neta": 0.45,
-   "lado": "si"
+   "inicio": 1796669728239,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 0.062,
+   "gan": 7.83,
+   "neta": 5.66,
+   "lado": "no"
   },
   {
-   "inicio": 1796665879707,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.01,
-   "gan": 0.53,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665866598,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.006,
-   "gan": 0.55,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665859290,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.084,
-   "gan": 0.53,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665855786,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.555,
-   "gan": 30.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665854388,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.234,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665854189,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.013,
+   "inicio": 1796669727064,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.904,
    "gan": 0.5,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796665782226,
+   "inicio": 1796669726228,
    "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 51.605,
-   "gan": 0.7,
+   "dur": 0.561,
+   "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796665745580,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 2.404,
-   "gan": 5.2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796665708519,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 37.147,
-   "gan": 0.95,
+   "inicio": 1796669724926,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.147,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796665741750,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 3.316,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796669722923,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 0.259,
+   "gan": 1.02,
+   "neta": 0.15,
+   "lado": "no"
   },
   {
-   "inicio": 1796665740566,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.032,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796669628884,
+   "titulo": "Córdoba CF vs. UD Las Palmas",
+   "dur": 0.638,
+   "gan": 17.45,
+   "neta": 8.51,
+   "lado": "no"
   },
   {
-   "inicio": 1796665739366,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.792,
-   "gan": 1.38,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796669628833,
+   "titulo": "Córdoba CF vs. UD Las Palmas",
+   "dur": 0.03,
+   "gan": 0.58,
+   "neta": 0.18,
+   "lado": "no"
   },
   {
-   "inicio": 1796665730023,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 0.375,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796669579968,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 2.122,
+   "gan": 7.51,
+   "neta": 5.7,
+   "lado": "no"
   },
   {
-   "inicio": 1796665728718,
-   "titulo": "Venezia FC vs. US Sassuolo Calcio",
-   "dur": 1.293,
-   "gan": 0.55,
-   "neta": 0,
+   "inicio": 1796669507748,
+   "titulo": "Córdoba CF vs. UD Las Palmas",
+   "dur": 0.133,
+   "gan": 0.67,
+   "neta": 0.44,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669507158,
+   "titulo": "Córdoba CF vs. UD Las Palmas",
+   "dur": 0.122,
+   "gan": 0.67,
+   "neta": 0.44,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669388333,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 0.014,
+   "gan": 0.74,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669386872,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 0.274,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669386109,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 0.059,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669384278,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 1.378,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796669354433,
+   "titulo": "HNK Rijeka vs. NK Lokomotiva Zagreb",
+   "dur": 1.99,
+   "gan": 0.54,
+   "neta": 0.28,
    "lado": "si"
   }
  ]
