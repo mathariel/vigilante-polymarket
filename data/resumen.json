@@ -1,84 +1,84 @@
 {
- "actualizado": 1796636508290,
+ "actualizado": 1796639523691,
  "inicio": 1795851741488,
  "ejecucion": {
-  "inicio": 1796633507879,
-  "fin": 1796636508290,
-  "mensajes": 10048580,
-  "reconexiones": 5,
-  "eventos": 540,
+  "inicio": 1796636523278,
+  "fin": 1796639523691,
+  "mensajes": 10438091,
+  "reconexiones": 3,
+  "eventos": 526,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10717,
- "falsos": 6004,
+ "total": 10614,
+ "falsos": 5959,
  "largos": {
-  "episodios": 15823,
-  "eventos": 130,
+  "episodios": 15975,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1035,
+  "episodios": 1037,
   "eventos": 39
  },
- "mediana": 0.46,
+ "mediana": 0.461,
  "captura": [
   {
    "s": 0.5,
-   "n": 5214,
-   "gan": 17469.74,
-   "nNeta": 2214,
-   "neta": 5526.63
+   "n": 5166,
+   "gan": 17364.14,
+   "nNeta": 2198,
+   "neta": 5520.98
   },
   {
    "s": 2,
-   "n": 2509,
-   "gan": 8725.31,
-   "nNeta": 993,
-   "neta": 2403.58
+   "n": 2477,
+   "gan": 8646.94,
+   "nNeta": 979,
+   "neta": 2398.42
   },
   {
    "s": 5,
-   "n": 1239,
-   "gan": 4542.39,
-   "nNeta": 360,
-   "neta": 796.61
+   "n": 1224,
+   "gan": 4486.6,
+   "nNeta": 355,
+   "neta": 794.5
   },
   {
    "s": 30,
-   "n": 463,
-   "gan": 1815.7,
-   "nNeta": 112,
-   "neta": 128.76
+   "n": 457,
+   "gan": 1770.5,
+   "nNeta": 110,
+   "neta": 128.72
   }
  ],
- "rentables": 4402,
+ "rentables": 4364,
  "porCapital": [
   {
    "capital": 500,
    "ops": 156,
-   "descartadas": 1056,
+   "descartadas": 1041,
    "neta": 266.63,
-   "dias": 9.08,
-   "semana": 205.48
+   "dias": 9.05,
+   "semana": 206.3
   },
   {
    "capital": 1000,
    "ops": 181,
-   "descartadas": 1056,
+   "descartadas": 1041,
    "neta": 402.87,
-   "dias": 9.08,
-   "semana": 310.48
+   "dias": 9.05,
+   "semana": 311.72
   },
   {
    "capital": 2000,
    "ops": 210,
-   "descartadas": 1056,
+   "descartadas": 1041,
    "neta": 660.18,
-   "dias": 9.08,
-   "semana": 508.78
+   "dias": 9.05,
+   "semana": 510.81
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 4.2,
-   "episodios": 52,
+   "horas": 5,
+   "episodios": 56,
    "sospechosas": 0,
    "realistaNeta": 1.16,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 205,
+  "n": 202,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10512,
-  "n": 3128,
-  "gan": 9595.29,
-  "nNeta": 1309,
-  "neta": 2091.94
+  "conDato": 10412,
+  "n": 3092,
+  "gan": 9513.46,
+  "nNeta": 1294,
+  "neta": 2086.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2538
+   "n": 2515
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4326
+   "n": 4283
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2589
+   "n": 2567
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 776
+   "n": 767
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 239
+   "n": 236
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 224
+   "n": 221
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796371200000,
-   "n": 5
-  },
   {
    "h": 1796374800000,
    "n": 8
@@ -675,10 +671,46 @@
   },
   {
    "h": 1796634000000,
+   "n": 4
+  },
+  {
+   "h": 1796637600000,
    "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796637832182,
+   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
+   "dur": 1043.659,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796636806016,
+   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
+   "dur": 989.275,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796636722720,
+   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
+   "dur": 2.484,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796636706644,
+   "titulo": "Jong PSV Eindhoven vs. De Graafschap",
+   "dur": 7.468,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796635821752,
    "titulo": "Highest temperature in Shanghai on December 8?",
@@ -765,38 +797,6 @@
    "dur": 0.305,
    "gan": 0.57,
    "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796627922849,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.251,
-   "gan": 0.55,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796627922656,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.191,
-   "gan": 0.55,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796627922455,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.199,
-   "gan": 0.55,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796627922159,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.292,
-   "gan": 0.55,
-   "neta": 0.27,
    "lado": "si"
   }
  ]
