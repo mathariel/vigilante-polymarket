@@ -1,84 +1,84 @@
 {
- "actualizado": 1796651612434,
- "inicio": 1795933269349,
+ "actualizado": 1796654627921,
+ "inicio": 1795957053159,
  "ejecucion": {
-  "inicio": 1796648612200,
-  "fin": 1796651612434,
-  "mensajes": 10187487,
+  "inicio": 1796651627558,
+  "fin": 1796654627921,
+  "mensajes": 9170035,
   "reconexiones": 0,
-  "eventos": 555,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 7,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 12,
+  "nuevosRentables": 4,
+  "nuevosNeta": 0.64
  },
- "total": 7905,
- "falsos": 6231,
+ "total": 7710,
+ "falsos": 6173,
  "largos": {
-  "episodios": 18471,
-  "eventos": 126,
+  "episodios": 18721,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 990,
+  "episodios": 995,
   "eventos": 36
  },
- "mediana": 0.416,
+ "mediana": 0.413,
  "captura": [
   {
    "s": 0.5,
-   "n": 3709,
-   "gan": 13257.31,
-   "nNeta": 1486,
-   "neta": 4287.3
+   "n": 3603,
+   "gan": 12645.04,
+   "nNeta": 1455,
+   "neta": 3988.58
   },
   {
    "s": 2,
-   "n": 1671,
-   "gan": 6694,
-   "nNeta": 572,
-   "neta": 1866.43
+   "n": 1619,
+   "gan": 6254.25,
+   "nNeta": 560,
+   "neta": 1619.07
   },
   {
    "s": 5,
-   "n": 880,
-   "gan": 3551.81,
-   "nNeta": 263,
-   "neta": 718.56
+   "n": 854,
+   "gan": 3500.09,
+   "nNeta": 258,
+   "neta": 709.92
   },
   {
    "s": 30,
-   "n": 303,
-   "gan": 1283.03,
-   "nNeta": 84,
-   "neta": 101.25
+   "n": 294,
+   "gan": 1264.12,
+   "nNeta": 82,
+   "neta": 94.59
   }
  ],
- "rentables": 3137,
+ "rentables": 3080,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
-   "descartadas": 546,
-   "neta": 225.23,
-   "dias": 8.04,
-   "semana": 196.12
+   "descartadas": 543,
+   "neta": 218.95,
+   "dias": 8,
+   "semana": 191.58
   },
   {
    "capital": 1000,
-   "ops": 149,
-   "descartadas": 546,
-   "neta": 336.37,
-   "dias": 8.04,
-   "semana": 292.9
+   "ops": 150,
+   "descartadas": 543,
+   "neta": 345.83,
+   "dias": 8,
+   "semana": 302.59
   },
   {
    "capital": 2000,
-   "ops": 163,
-   "descartadas": 546,
-   "neta": 512.18,
-   "dias": 8.04,
-   "semana": 445.99
+   "ops": 164,
+   "descartadas": 543,
+   "neta": 481.33,
+   "dias": 8,
+   "semana": 421.16
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 8.3,
-   "episodios": 75,
+   "horas": 9.2,
+   "episodios": 87,
    "sospechosas": 1,
-   "realistaNeta": 26.62,
+   "realistaNeta": 27.26,
    "capital": {
     "500": 18.36,
     "1000": 23.87,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 156,
+  "n": 151,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7749,
-  "n": 2071,
-  "gan": 7167.22,
-  "nNeta": 749,
-  "neta": 1554.11
+  "conDato": 7559,
+  "n": 2012,
+  "gan": 6698.01,
+  "nNeta": 734,
+  "neta": 1300.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2003
+   "n": 1978
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3229
+   "n": 3141
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1770
+   "n": 1714
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 577
+   "n": 560
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 166
+   "n": 163
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 137
+   "n": 131
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796385600000,
-   "n": 9
-  },
   {
    "h": 1796389200000,
    "n": 73
@@ -675,10 +671,110 @@
   },
   {
    "h": 1796648400000,
-   "n": 7
+   "n": 9
+  },
+  {
+   "h": 1796652000000,
+   "n": 10
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796654623647,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 0.028,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796654619121,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 0.486,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796654617406,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 1.649,
+   "gan": 0.51,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796654595263,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 22.065,
+   "gan": 9.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796654591627,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 0.696,
+   "gan": 15.37,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796654589846,
+   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
+   "dur": 0.235,
+   "gan": 9.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796653536435,
+   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.263,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796653112964,
+   "titulo": "Pakhtakor vs. Tractor Tabriz",
+   "dur": 0.818,
+   "gan": 3.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796652954412,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 2.611,
+   "gan": 0.75,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796652810488,
+   "titulo": "Pakhtakor vs. Tractor Tabriz",
+   "dur": 2.92,
+   "gan": 1.13,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796651707721,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 1.101,
+   "gan": 1.3,
+   "neta": 0.78,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796651702719,
+   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
+   "dur": 0.296,
+   "gan": 0.72,
+   "neta": 0.5,
+   "lado": "no"
+  },
   {
    "inicio": 1796651253623,
    "titulo": "Prachuap FC vs. BG Pathum United",
@@ -702,102 +798,6 @@
    "gan": 0.58,
    "neta": 0.27,
    "lado": "no"
-  },
-  {
-   "inicio": 1796649380761,
-   "titulo": "OFK Beograd vs. FK Cukaricki Belgrade",
-   "dur": 1.441,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796649211901,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.711,
-   "gan": 0.85,
-   "neta": 0.44,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796649211784,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.027,
-   "gan": 0.57,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796648708739,
-   "titulo": "Highest temperature in NYC on December 7?",
-   "dur": 0.034,
-   "gan": 1.5,
-   "neta": 1.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796647999598,
-   "titulo": "Highest temperature in NYC on December 7?",
-   "dur": 0.038,
-   "gan": 1.88,
-   "neta": 1.79,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796647578758,
-   "titulo": "RNK Veres Rivne vs. FK Livyi Bereh",
-   "dur": 0.5,
-   "gan": 1.26,
-   "neta": 0.94,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796647578345,
-   "titulo": "RNK Veres Rivne vs. FK Livyi Bereh",
-   "dur": 0.4,
-   "gan": 10.21,
-   "neta": 9.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796646424510,
-   "titulo": "Pakhtakor vs. Tractor Tabriz",
-   "dur": 2.362,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796646030063,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.787,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796646029701,
-   "titulo": "FK Radnicki Nis vs. FK IMT Novi Beograd",
-   "dur": 0.017,
-   "gan": 0.54,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796644723665,
-   "titulo": "Highest temperature in Mexico City on December 8?",
-   "dur": 0.034,
-   "gan": 0.65,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796643570325,
-   "titulo": "Araz Nakhchivan PFK vs. Qarabag FK",
-   "dur": 22,
-   "gan": 42.62,
-   "neta": 23.86,
-   "lado": "si"
   }
  ]
 }
