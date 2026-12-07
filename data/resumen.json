@@ -1,26 +1,26 @@
 {
- "actualizado": 1796681805073,
+ "actualizado": 1796684831685,
  "inicio": 1795987538895,
  "ejecucion": {
-  "inicio": 1796678804738,
-  "fin": 1796681805073,
-  "mensajes": 10487947,
+  "inicio": 1796681831444,
+  "fin": 1796684831685,
+  "mensajes": 8812037,
   "reconexiones": 0,
-  "eventos": 533,
+  "eventos": 542,
   "errores": [],
-  "nuevos": 23,
-  "nuevosRentables": 5,
-  "nuevosNeta": 6.31
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7485,
- "falsos": 6126,
+ "total": 7488,
+ "falsos": 6125,
  "largos": {
-  "episodios": 19045,
+  "episodios": 19046,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 984,
+  "episodios": 985,
   "eventos": 39
  },
  "mediana": 0.402,
@@ -54,31 +54,31 @@
    "neta": 92.62
   }
  ],
- "rentables": 3143,
+ "rentables": 3146,
  "porCapital": [
   {
    "capital": 500,
    "ops": 134,
    "descartadas": 541,
    "neta": 221.37,
-   "dias": 7.98,
-   "semana": 194.09
+   "dias": 8.02,
+   "semana": 193.24
   },
   {
    "capital": 1000,
    "ops": 156,
    "descartadas": 541,
    "neta": 328.62,
-   "dias": 7.98,
-   "semana": 288.12
+   "dias": 8.02,
+   "semana": 286.86
   },
   {
    "capital": 2000,
    "ops": 168,
    "descartadas": 541,
    "neta": 454.35,
-   "dias": 7.98,
-   "semana": 398.35
+   "dias": 8.02,
+   "semana": 396.61
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 16.7,
-   "episodios": 790,
+   "horas": 17.5,
+   "episodios": 793,
    "sospechosas": 7,
    "realistaNeta": 150.6,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7341,
+  "conDato": 7344,
   "n": 1948,
   "gan": 5957.24,
   "nNeta": 733,
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1931
+   "n": 1933
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3058
+   "n": 3059
   },
   {
    "et": "1–5 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796414400000,
-   "n": 95
-  },
   {
    "h": 1796418000000,
    "n": 105
@@ -676,9 +672,37 @@
   {
    "h": 1796677200000,
    "n": 31
+  },
+  {
+   "h": 1796680800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796684323906,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.013,
+   "gan": 0.5,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796682709728,
+   "titulo": "Highest temperature in Shanghai on December 8?",
+   "dur": 0.033,
+   "gan": 2.01,
+   "neta": 1.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796682002910,
+   "titulo": "Highest temperature in Helsinki on December 8?",
+   "dur": 0.144,
+   "gan": 1.03,
+   "neta": 0.98,
+   "lado": "si"
+  },
   {
    "inicio": 1796680604130,
    "titulo": "Lowest temperature in Hong Kong on December 8?",
@@ -774,30 +798,6 @@
    "gan": 0.55,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796679122565,
-   "titulo": "FC Alverca vs. Moreirense FC",
-   "dur": 0.81,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796679122244,
-   "titulo": "FC Alverca vs. Moreirense FC",
-   "dur": 0.098,
-   "gan": 0.61,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796679121210,
-   "titulo": "FC Alverca vs. Moreirense FC",
-   "dur": 0.369,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
