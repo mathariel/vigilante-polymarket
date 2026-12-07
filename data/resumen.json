@@ -1,84 +1,84 @@
 {
- "actualizado": 1796633486084,
+ "actualizado": 1796636508290,
  "inicio": 1795851741488,
  "ejecucion": {
-  "inicio": 1796630485718,
-  "fin": 1796633486084,
-  "mensajes": 9175896,
-  "reconexiones": 0,
-  "eventos": 520,
+  "inicio": 1796633507879,
+  "fin": 1796636508290,
+  "mensajes": 10048580,
+  "reconexiones": 5,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10722,
- "falsos": 6003,
+ "total": 10717,
+ "falsos": 6004,
  "largos": {
-  "episodios": 15817,
-  "eventos": 129,
+  "episodios": 15823,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1029,
+  "episodios": 1035,
   "eventos": 39
  },
- "mediana": 0.459,
+ "mediana": 0.46,
  "captura": [
   {
    "s": 0.5,
-   "n": 5213,
-   "gan": 17469.15,
+   "n": 5214,
+   "gan": 17469.74,
    "nNeta": 2214,
    "neta": 5526.63
   },
   {
    "s": 2,
-   "n": 2508,
-   "gan": 8724.72,
+   "n": 2509,
+   "gan": 8725.31,
    "nNeta": 993,
    "neta": 2403.58
   },
   {
    "s": 5,
-   "n": 1238,
-   "gan": 4541.8,
+   "n": 1239,
+   "gan": 4542.39,
    "nNeta": 360,
    "neta": 796.61
   },
   {
    "s": 30,
-   "n": 462,
-   "gan": 1815.11,
+   "n": 463,
+   "gan": 1815.7,
    "nNeta": 112,
    "neta": 128.76
   }
  ],
- "rentables": 4405,
+ "rentables": 4402,
  "porCapital": [
   {
    "capital": 500,
    "ops": 156,
    "descartadas": 1056,
    "neta": 266.63,
-   "dias": 9.05,
-   "semana": 206.28
+   "dias": 9.08,
+   "semana": 205.48
   },
   {
    "capital": 1000,
    "ops": 181,
    "descartadas": 1056,
    "neta": 402.87,
-   "dias": 9.05,
-   "semana": 311.68
+   "dias": 9.08,
+   "semana": 310.48
   },
   {
    "capital": 2000,
    "ops": 210,
    "descartadas": 1056,
    "neta": 660.18,
-   "dias": 9.05,
-   "semana": 510.75
+   "dias": 9.08,
+   "semana": 508.78
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 3.3,
-   "episodios": 50,
+   "horas": 4.2,
+   "episodios": 52,
    "sospechosas": 0,
    "realistaNeta": 1.16,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10517,
-  "n": 3127,
-  "gan": 9594.7,
+  "conDato": 10512,
+  "n": 3128,
+  "gan": 9595.29,
   "nNeta": 1309,
   "neta": 2091.94
  },
@@ -293,7 +293,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4332
+   "n": 4326
   },
   {
    "et": "1–5 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 223
+   "n": 224
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796364000000,
-   "n": 1
-  },
   {
    "h": 1796371200000,
    "n": 5
@@ -675,10 +671,30 @@
   },
   {
    "h": 1796630400000,
-   "n": 8
+   "n": 9
+  },
+  {
+   "h": 1796634000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796635821752,
+   "titulo": "Highest temperature in Shanghai on December 8?",
+   "dur": 0.062,
+   "gan": 0.62,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796633509916,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 1076.054,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796630479553,
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
@@ -782,22 +798,6 @@
    "gan": 0.55,
    "neta": 0.27,
    "lado": "si"
-  },
-  {
-   "inicio": 1796627922131,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.025,
-   "gan": 0.69,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796626745080,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 2.552,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
