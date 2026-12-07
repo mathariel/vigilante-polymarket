@@ -1,84 +1,84 @@
 {
- "actualizado": 1796600296979,
+ "actualizado": 1796603310988,
  "inicio": 1795773433066,
  "ejecucion": {
-  "inicio": 1796597296702,
-  "fin": 1796600296979,
-  "mensajes": 9063086,
+  "inicio": 1796600310596,
+  "fin": 1796603310988,
+  "mensajes": 8496692,
   "reconexiones": 0,
-  "eventos": 516,
+  "eventos": 520,
   "errores": [],
-  "nuevos": 7,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.12
+  "nuevos": 12,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.7
  },
- "total": 11263,
- "falsos": 5831,
+ "total": 11199,
+ "falsos": 5858,
  "largos": {
-  "episodios": 15406,
+  "episodios": 15445,
   "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1006,
-  "eventos": 42
+  "episodios": 1007,
+  "eventos": 43
  },
- "mediana": 0.459,
+ "mediana": 0.454,
  "captura": [
   {
    "s": 0.5,
-   "n": 5478,
-   "gan": 18966.33,
-   "nNeta": 2300,
-   "neta": 5807.63
+   "n": 5432,
+   "gan": 18733.71,
+   "nNeta": 2282,
+   "neta": 5670.77
   },
   {
    "s": 2,
-   "n": 2629,
-   "gan": 9796.11,
-   "nNeta": 1016,
-   "neta": 2530.47
+   "n": 2599,
+   "gan": 9610.18,
+   "nNeta": 1010,
+   "neta": 2423.23
   },
   {
    "s": 5,
-   "n": 1327,
-   "gan": 5508.17,
-   "nNeta": 369,
-   "neta": 900.92
+   "n": 1302,
+   "gan": 5354.56,
+   "nNeta": 366,
+   "neta": 800.12
   },
   {
    "s": 30,
-   "n": 512,
-   "gan": 2654.65,
-   "nNeta": 115,
-   "neta": 144.17
+   "n": 497,
+   "gan": 2619.06,
+   "nNeta": 114,
+   "neta": 133.26
   }
  ],
- "rentables": 4588,
+ "rentables": 4549,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 171,
-   "descartadas": 1064,
-   "neta": 280.08,
-   "dias": 9.55,
-   "semana": 205.38
+   "ops": 169,
+   "descartadas": 1062,
+   "neta": 265.98,
+   "dias": 9.43,
+   "semana": 197.43
   },
   {
    "capital": 1000,
-   "ops": 198,
-   "descartadas": 1064,
-   "neta": 437.88,
-   "dias": 9.55,
-   "semana": 321.09
+   "ops": 196,
+   "descartadas": 1062,
+   "neta": 421.85,
+   "dias": 9.43,
+   "semana": 313.12
   },
   {
    "capital": 2000,
-   "ops": 230,
-   "descartadas": 1064,
-   "neta": 709.34,
-   "dias": 9.55,
-   "semana": 520.14
+   "ops": 225,
+   "descartadas": 1062,
+   "neta": 683.95,
+   "dias": 9.43,
+   "semana": 507.67
   }
  ],
  "maxBloqueoH": 24,
@@ -143,10 +143,10 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 160.8,
-   "episodios": 6286,
+   "horas": 161.7,
+   "episodios": 6298,
    "sospechosas": 135,
-   "realistaNeta": 1057.22,
+   "realistaNeta": 1057.92,
    "capital": {
     "500": 161.28,
     "1000": 250.07,
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 222,
+  "n": 220,
   "top": [
    {
     "inicio": 1796593676729,
@@ -199,16 +199,6 @@
     "neta": 164.79,
     "costo": 1412.94,
     "ret": 14.5
-   },
-   {
-    "inicio": 1795776824106,
-    "titulo": "Jong Ajax Amsterdam vs. Heracles Almelo",
-    "lado": "no",
-    "dur": 7.29,
-    "gan": 101.79,
-    "neta": 89.91,
-    "costo": 899.29,
-    "ret": 11.3
    },
    {
     "inicio": 1795917976255,
@@ -259,47 +249,57 @@
     "neta": 56.62,
     "costo": 342.68,
     "ret": 17.9
+   },
+   {
+    "inicio": 1795914704422,
+    "titulo": "CSD Colo-Colo vs. CD La Serena",
+    "lado": "no",
+    "dur": 0.268,
+    "gan": 60.89,
+    "neta": 54.37,
+    "costo": 553.11,
+    "ret": 11
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11041,
-  "n": 3273,
-  "gan": 10661.1,
-  "nNeta": 1337,
-  "neta": 2171.18
+  "conDato": 10979,
+  "n": 3241,
+  "gan": 10562.56,
+  "nNeta": 1330,
+  "neta": 2145.81
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2655
+   "n": 2645
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4569
+   "n": 4550
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2684
+   "n": 2674
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 815
+   "n": 805
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 266
+   "n": 262
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 246
+   "n": 235
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796324400000,
-   "n": 13
-  },
   {
    "h": 1796328000000,
    "n": 66
@@ -661,10 +657,110 @@
   },
   {
    "h": 1796598000000,
-   "n": 2
+   "n": 8
+  },
+  {
+   "h": 1796601600000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796602795051,
+   "titulo": "Vancouver Whitecaps FC vs. San Jose Earthquakes",
+   "dur": 0.214,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796602410118,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 1.446,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796602403068,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 3.872,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796602398335,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 4.089,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796602394769,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.203,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601613152,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.11,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601176393,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 2.992,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601176219,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.038,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601166021,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 2.403,
+   "gan": 2.33,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601162981,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 3.004,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796601145929,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.762,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796600731699,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.912,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796598092580,
    "titulo": "Dozen eggs price in November?",
@@ -687,102 +783,6 @@
    "dur": 0.019,
    "gan": 0.57,
    "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796597661220,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 0.854,
-   "gan": 2.44,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796597638260,
-   "titulo": "CA River Plate vs. CA Independiente",
-   "dur": 1.762,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796597486789,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 2.093,
-   "gan": 0.98,
-   "neta": 0.69,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796597399290,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 0.159,
-   "gan": 0.79,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796596288510,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.234,
-   "gan": 0.51,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796596287561,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.294,
-   "gan": 3.58,
-   "neta": 2.73,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796596287454,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.069,
-   "gan": 0.62,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796596286851,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 0.016,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796596273830,
-   "titulo": "FC Dallas vs. St. Louis City SC",
-   "dur": 1.981,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796596153943,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 0.421,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796596095456,
-   "titulo": "Highest temperature in Wellington on December 7?",
-   "dur": 0.014,
-   "gan": 0.52,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796596089874,
-   "titulo": "CF Universidad de Chile vs. CD Unión La Calera",
-   "dur": 0.05,
-   "gan": 0.54,
-   "neta": 0.36,
    "lado": "si"
   }
  ]
