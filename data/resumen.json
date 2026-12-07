@@ -1,84 +1,84 @@
 {
- "actualizado": 1796669732499,
+ "actualizado": 1796672760167,
  "inicio": 1795981526931,
  "ejecucion": {
-  "inicio": 1796666732152,
-  "fin": 1796669732499,
-  "mensajes": 11992786,
+  "inicio": 1796669759934,
+  "fin": 1796672760167,
+  "mensajes": 10751185,
   "reconexiones": 0,
-  "eventos": 550,
+  "eventos": 545,
   "errores": [],
-  "nuevos": 45,
-  "nuevosRentables": 6,
-  "nuevosNeta": 7.8
+  "nuevos": 103,
+  "nuevosRentables": 5,
+  "nuevosNeta": 12.61
  },
- "total": 7487,
- "falsos": 6132,
+ "total": 7516,
+ "falsos": 6135,
  "largos": {
-  "episodios": 19016,
+  "episodios": 18990,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 984,
+  "episodios": 983,
   "eventos": 37
  },
- "mediana": 0.403,
+ "mediana": 0.402,
  "captura": [
   {
    "s": 0.5,
-   "n": 3463,
-   "gan": 11414.21,
-   "nNeta": 1432,
-   "neta": 3655.95
+   "n": 3475,
+   "gan": 11498.54,
+   "nNeta": 1442,
+   "neta": 3673.96
   },
   {
    "s": 2,
-   "n": 1576,
-   "gan": 5514.04,
-   "nNeta": 565,
-   "neta": 1449.81
+   "n": 1581,
+   "gan": 5515.69,
+   "nNeta": 566,
+   "neta": 1449.19
   },
   {
    "s": 5,
-   "n": 817,
-   "gan": 3062.08,
+   "n": 820,
+   "gan": 3061.91,
    "nNeta": 255,
    "neta": 707.88
   },
   {
    "s": 30,
-   "n": 275,
-   "gan": 967.43,
+   "n": 276,
+   "gan": 968.11,
    "nNeta": 80,
    "neta": 89.13
   }
  ],
- "rentables": 3145,
+ "rentables": 3162,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 544,
-   "neta": 213.89,
-   "dias": 7.95,
-   "semana": 188.41
+   "ops": 134,
+   "descartadas": 546,
+   "neta": 225.23,
+   "dias": 7.96,
+   "semana": 198.19
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 544,
-   "neta": 328.01,
-   "dias": 7.95,
-   "semana": 288.94
+   "descartadas": 546,
+   "neta": 330.41,
+   "dias": 7.96,
+   "semana": 290.74
   },
   {
    "capital": 2000,
    "ops": 166,
-   "descartadas": 544,
-   "neta": 453.74,
-   "dias": 7.95,
-   "semana": 399.69
+   "descartadas": 546,
+   "neta": 456.14,
+   "dias": 7.96,
+   "semana": 401.37
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 13.3,
-   "episodios": 524,
+   "horas": 14.2,
+   "episodios": 627,
    "sospechosas": 1,
-   "realistaNeta": 106.25,
+   "realistaNeta": 118.86,
    "capital": {
-    "500": 25.12,
-    "1000": 42.16,
-    "2000": 51.66
+    "500": 34.54,
+    "1000": 51.58,
+    "2000": 61.08
    },
    "cumple": true
   }
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7347,
-  "n": 1947,
-  "gan": 5946.11,
-  "nNeta": 734,
-  "neta": 1223.98
+  "conDato": 7376,
+  "n": 1954,
+  "gan": 5947.47,
+  "nNeta": 736,
+  "neta": 1229.5
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1944
+   "n": 1948
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3054
+   "n": 3069
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1649
+   "n": 1656
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 542
+   "n": 544
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 164
+   "n": 165
   },
   {
    "et": "> 5 min",
@@ -374,25 +374,21 @@
    "mediana": 5.471
   },
   {
-   "titulo": "Real Sociedad de Fútbol vs. Sevilla FC",
-   "n": 97,
-   "gan": 137.52,
-   "neta": 11.47,
-   "mediana": 0.514
-  },
-  {
    "titulo": "CF Cruz Azul vs. Club León FC",
    "n": 90,
    "gan": 113.03,
    "neta": 16.78,
    "mediana": 0.175
+  },
+  {
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "n": 84,
+   "gan": 133.86,
+   "neta": 0.55,
+   "mediana": 0.209
   }
  ],
  "porHora": [
-  {
-   "h": 1796403600000,
-   "n": 101
-  },
   {
    "h": 1796407200000,
    "n": 48
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796666400000,
-   "n": 45
+   "n": 46
+  },
+  {
+   "h": 1796670000000,
+   "n": 102
   }
  ],
  "recientes": [
   {
-   "inicio": 1796669728239,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.062,
-   "gan": 7.83,
-   "neta": 5.66,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669727064,
+   "inicio": 1796672752397,
    "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.904,
-   "gan": 0.5,
+   "dur": 3.766,
+   "gan": 0.74,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796669726228,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.561,
-   "gan": 0.89,
+   "inicio": 1796672744050,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 8.081,
+   "gan": 0.73,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796669724926,
+   "inicio": 1796672743623,
    "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "dur": 0.147,
+   "dur": 0.148,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672743576,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.001,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672742156,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.018,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672740433,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 1.052,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672739162,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.02,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672736622,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.054,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672729944,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 1.933,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672728155,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 1.721,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672726522,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.663,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672725486,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.954,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672725046,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 0.13,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672696415,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 28.516,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796672669624,
+   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+   "dur": 25.403,
    "gan": 0.82,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796669722923,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.259,
-   "gan": 1.02,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669628884,
-   "titulo": "Córdoba CF vs. UD Las Palmas",
-   "dur": 0.638,
-   "gan": 17.45,
-   "neta": 8.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669628833,
-   "titulo": "Córdoba CF vs. UD Las Palmas",
-   "dur": 0.03,
-   "gan": 0.58,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669579968,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 2.122,
-   "gan": 7.51,
-   "neta": 5.7,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669507748,
-   "titulo": "Córdoba CF vs. UD Las Palmas",
-   "dur": 0.133,
-   "gan": 0.67,
-   "neta": 0.44,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669507158,
-   "titulo": "Córdoba CF vs. UD Las Palmas",
-   "dur": 0.122,
-   "gan": 0.67,
-   "neta": 0.44,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669388333,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.014,
-   "gan": 0.74,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669386872,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.274,
-   "gan": 0.52,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669386109,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 0.059,
-   "gan": 0.52,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669384278,
-   "titulo": "Sindarov vs. Gukesh: Game 11",
-   "dur": 1.378,
-   "gan": 0.52,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796669354433,
-   "titulo": "HNK Rijeka vs. NK Lokomotiva Zagreb",
-   "dur": 1.99,
-   "gan": 0.54,
-   "neta": 0.28,
-   "lado": "si"
   }
  ]
 }
