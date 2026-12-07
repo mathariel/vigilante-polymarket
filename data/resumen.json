@@ -1,21 +1,21 @@
 {
- "actualizado": 1796603310988,
- "inicio": 1795773433066,
+ "actualizado": 1796606325065,
+ "inicio": 1795788463917,
  "ejecucion": {
-  "inicio": 1796600310596,
-  "fin": 1796603310988,
-  "mensajes": 8496692,
+  "inicio": 1796603324695,
+  "fin": 1796606325065,
+  "mensajes": 8715180,
   "reconexiones": 0,
-  "eventos": 520,
+  "eventos": 513,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.7
+  "nuevos": 137,
+  "nuevosRentables": 8,
+  "nuevosNeta": 15.8
  },
- "total": 11199,
- "falsos": 5858,
+ "total": 11259,
+ "falsos": 5699,
  "largos": {
-  "episodios": 15445,
+  "episodios": 15547,
   "eventos": 126,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 1007,
   "eventos": 43
  },
- "mediana": 0.454,
+ "mediana": 0.456,
  "captura": [
   {
    "s": 0.5,
-   "n": 5432,
-   "gan": 18733.71,
-   "nNeta": 2282,
-   "neta": 5670.77
+   "n": 5464,
+   "gan": 18815.22,
+   "nNeta": 2288,
+   "neta": 5676.62
   },
   {
    "s": 2,
-   "n": 2599,
-   "gan": 9610.18,
-   "nNeta": 1010,
-   "neta": 2423.23
+   "n": 2614,
+   "gan": 9673.77,
+   "nNeta": 1013,
+   "neta": 2434.51
   },
   {
    "s": 5,
-   "n": 1302,
-   "gan": 5354.56,
-   "nNeta": 366,
-   "neta": 800.12
+   "n": 1303,
+   "gan": 5394.21,
+   "nNeta": 369,
+   "neta": 810.99
   },
   {
    "s": 30,
-   "n": 497,
-   "gan": 2619.06,
+   "n": 493,
+   "gan": 2603.74,
    "nNeta": 114,
    "neta": 133.26
   }
  ],
- "rentables": 4549,
+ "rentables": 4544,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 169,
-   "descartadas": 1062,
-   "neta": 265.98,
-   "dias": 9.43,
-   "semana": 197.43
+   "ops": 170,
+   "descartadas": 1066,
+   "neta": 278.87,
+   "dias": 9.37,
+   "semana": 208.25
   },
   {
    "capital": 1000,
-   "ops": 196,
-   "descartadas": 1062,
-   "neta": 421.85,
-   "dias": 9.43,
-   "semana": 313.12
+   "ops": 195,
+   "descartadas": 1066,
+   "neta": 426.49,
+   "dias": 9.37,
+   "semana": 318.49
   },
   {
    "capital": 2000,
-   "ops": 225,
-   "descartadas": 1062,
-   "neta": 683.95,
-   "dias": 9.43,
-   "semana": 507.67
+   "ops": 224,
+   "descartadas": 1066,
+   "neta": 688.66,
+   "dias": 9.37,
+   "semana": 514.27
   }
  ],
  "maxBloqueoH": 24,
@@ -143,14 +143,14 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 161.7,
-   "episodios": 6298,
-   "sospechosas": 135,
-   "realistaNeta": 1057.92,
+   "horas": 162.5,
+   "episodios": 6435,
+   "sospechosas": 136,
+   "realistaNeta": 1073.72,
    "capital": {
-    "500": 161.28,
-    "1000": 250.07,
-    "2000": 366.3
+    "500": 176.2,
+    "1000": 264.99,
+    "2000": 381.22
    },
    "cumple": true
   }
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 220,
+  "n": 219,
   "top": [
    {
     "inicio": 1796593676729,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10979,
-  "n": 3241,
-  "gan": 10562.56,
-  "nNeta": 1330,
-  "neta": 2145.81
+  "conDato": 11040,
+  "n": 3254,
+  "gan": 10614.65,
+  "nNeta": 1333,
+  "neta": 2151.04
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2645
+   "n": 2662
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4550
+   "n": 4569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2674
+   "n": 2698
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 805
+   "n": 810
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 262
+   "n": 259
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 235
+   "n": 234
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796328000000,
-   "n": 66
-  },
   {
    "h": 1796331600000,
    "n": 20
@@ -661,129 +657,133 @@
   },
   {
    "h": 1796601600000,
-   "n": 6
+   "n": 45
+  },
+  {
+   "h": 1796605200000,
+   "n": 98
   }
  ],
  "recientes": [
   {
-   "inicio": 1796602795051,
-   "titulo": "Vancouver Whitecaps FC vs. San Jose Earthquakes",
-   "dur": 0.214,
-   "gan": 0.53,
+   "inicio": 1796605855285,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 0.1,
+   "gan": 5.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796602410118,
+   "inicio": 1796605822423,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 5.14,
+   "gan": 1.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796605812442,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 4.371,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796605805911,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 1.446,
-   "gan": 0.8,
+   "dur": 0.477,
+   "gan": 1.84,
+   "neta": 0.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796605796142,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.015,
+   "gan": 1.42,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796605795881,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.14,
+   "gan": 1.47,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796602403068,
+   "inicio": 1796605794829,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 3.872,
-   "gan": 0.9,
+   "dur": 0.105,
+   "gan": 0.69,
+   "neta": 0.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796605767811,
+   "titulo": "Independiente Medellín vs. Atlético Nacional",
+   "dur": 0.954,
+   "gan": 0.71,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796602398335,
+   "inicio": 1796605748838,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 4.089,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
+   "dur": 1.041,
+   "gan": 1.4,
+   "neta": 0.44,
+   "lado": "si"
   },
   {
-   "inicio": 1796602394769,
+   "inicio": 1796605736108,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.203,
-   "gan": 0.7,
+   "dur": 0.376,
+   "gan": 0.5,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796601613152,
+   "inicio": 1796605735846,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.11,
+   "dur": 0.09,
    "gan": 0.52,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796601176393,
+   "inicio": 1796605728379,
    "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 2.992,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796601176219,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.038,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796601166021,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 2.403,
-   "gan": 2.33,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796601162981,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 3.004,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796601145929,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.762,
-   "gan": 0.51,
+   "dur": 0.136,
+   "gan": 0.77,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796600731699,
-   "titulo": "Independiente Medellín vs. Atlético Nacional",
-   "dur": 0.912,
-   "gan": 0.51,
+   "inicio": 1796605668425,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 0.36,
+   "gan": 0.83,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796605665825,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 0.541,
+   "gan": 0.62,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796598092580,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 61.442,
-   "gan": 0.54,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796598067049,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 5.516,
-   "gan": 0.55,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796597825490,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.019,
-   "gan": 0.57,
-   "neta": 0.27,
-   "lado": "si"
+   "inicio": 1796605664821,
+   "titulo": "CA Rosario Central vs. CA Boca Juniors",
+   "dur": 0.209,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
