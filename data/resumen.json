@@ -1,84 +1,84 @@
 {
- "actualizado": 1796612359655,
- "inicio": 1795800570178,
+ "actualizado": 1796615374252,
+ "inicio": 1795806620283,
  "ejecucion": {
-  "inicio": 1796609359338,
-  "fin": 1796612359655,
-  "mensajes": 9172917,
+  "inicio": 1796612373905,
+  "fin": 1796615374252,
+  "mensajes": 9074473,
   "reconexiones": 0,
-  "eventos": 511,
+  "eventos": 510,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.62
+  "nuevos": 19,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11159,
- "falsos": 5680,
+ "total": 10769,
+ "falsos": 6010,
  "largos": {
-  "episodios": 15677,
+  "episodios": 15741,
   "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 1008,
-  "eventos": 40
+  "episodios": 1010,
+  "eventos": 38
  },
- "mediana": 0.45,
+ "mediana": 0.458,
  "captura": [
   {
    "s": 0.5,
-   "n": 5401,
-   "gan": 18149.94,
-   "nNeta": 2266,
-   "neta": 5635.4
+   "n": 5234,
+   "gan": 17552.86,
+   "nNeta": 2224,
+   "neta": 5556.37
   },
   {
    "s": 2,
-   "n": 2581,
-   "gan": 9114,
-   "nNeta": 1007,
-   "neta": 2422.64
+   "n": 2513,
+   "gan": 8735.69,
+   "nNeta": 996,
+   "neta": 2405.4
   },
   {
    "s": 5,
-   "n": 1276,
-   "gan": 4857.11,
-   "nNeta": 366,
-   "neta": 804.57
+   "n": 1242,
+   "gan": 4550.98,
+   "nNeta": 361,
+   "neta": 797.42
   },
   {
    "s": 30,
-   "n": 473,
-   "gan": 2077.65,
-   "nNeta": 114,
-   "neta": 133.26
+   "n": 461,
+   "gan": 1816.87,
+   "nNeta": 112,
+   "neta": 128.76
   }
  ],
- "rentables": 4503,
+ "rentables": 4402,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 165,
-   "descartadas": 1068,
-   "neta": 268.22,
-   "dias": 9.3,
-   "semana": 201.8
+   "ops": 162,
+   "descartadas": 1059,
+   "neta": 265.42,
+   "dias": 8.94,
+   "semana": 207.72
   },
   {
    "capital": 1000,
-   "ops": 189,
-   "descartadas": 1068,
-   "neta": 412.07,
-   "dias": 9.3,
-   "semana": 310.03
+   "ops": 183,
+   "descartadas": 1059,
+   "neta": 404,
+   "dias": 8.94,
+   "semana": 316.18
   },
   {
    "capital": 2000,
-   "ops": 218,
-   "descartadas": 1068,
-   "neta": 672.05,
-   "dias": 9.3,
-   "semana": 505.64
+   "ops": 212,
+   "descartadas": 1059,
+   "neta": 661.34,
+   "dias": 8.94,
+   "semana": 517.58
   }
  ],
  "maxBloqueoH": 24,
@@ -143,8 +143,8 @@
   {
    "lunes": "2026-11-30",
    "dias": 7,
-   "horas": 164.2,
-   "episodios": 6468,
+   "horas": 165,
+   "episodios": 6487,
    "sospechosas": 136,
    "realistaNeta": 1074.69,
    "capital": {
@@ -158,7 +158,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 215,
+  "n": 209,
   "top": [
    {
     "inicio": 1796593676729,
@@ -264,42 +264,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10944,
-  "n": 3222,
-  "gan": 10044.53,
-  "nNeta": 1329,
-  "neta": 2134.62
+  "conDato": 10560,
+  "n": 3135,
+  "gan": 9631.97,
+  "nNeta": 1314,
+  "neta": 2115.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2647
+   "n": 2551
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4527
+   "n": 4349
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2682
+   "n": 2601
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 803
+   "n": 781
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 249
+   "n": 239
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 224
+   "n": 222
   }
  ],
  "porEvento": [
@@ -375,10 +375,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796335200000,
-   "n": 2
-  },
   {
    "h": 1796338800000,
    "n": 8
@@ -662,127 +658,131 @@
   {
    "h": 1796608800000,
    "n": 14
+  },
+  {
+   "h": 1796612400000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1796610741941,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.951,
-   "gan": 0.89,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796610467096,
+   "inicio": 1796614567837,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.325,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796610421024,
-   "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.385,
-   "gan": 0.5,
+   "dur": 0.087,
+   "gan": 0.64,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796610420863,
+   "inicio": 1796614559110,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.158,
-   "gan": 0.5,
-   "neta": 0,
+   "dur": 0.039,
+   "gan": 0.54,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1796610420780,
+   "inicio": 1796614559068,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.046,
-   "gan": 0.5,
-   "neta": 0,
+   "dur": 0.032,
+   "gan": 0.54,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1796610420688,
+   "inicio": 1796614556124,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.063,
-   "gan": 0.5,
-   "neta": 0,
+   "dur": 0.913,
+   "gan": 0.72,
+   "neta": 0.29,
    "lado": "si"
   },
   {
-   "inicio": 1796610417528,
+   "inicio": 1796614556003,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.431,
-   "gan": 0.5,
-   "neta": 0,
+   "dur": 0.034,
+   "gan": 0.65,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1796610412662,
+   "inicio": 1796614555926,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.388,
-   "gan": 0.68,
-   "neta": 0,
+   "dur": 0.039,
+   "gan": 0.59,
+   "neta": 0.03,
    "lado": "si"
   },
   {
-   "inicio": 1796610381607,
+   "inicio": 1796614554674,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.981,
+   "gan": 0.65,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796614554621,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.031,
+   "gan": 0.52,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796614551832,
    "titulo": "CD Guadalajara vs. CF Monterrey",
    "dur": 0.166,
-   "gan": 0.72,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796610359274,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 1.045,
-   "gan": 0.67,
+   "gan": 0.81,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796610354812,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 1.581,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796609972380,
-   "titulo": "CA Rosario Central vs. CA Boca Juniors",
-   "dur": 1.813,
-   "gan": 1.11,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796609791349,
+   "inicio": 1796614551740,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 0.78,
-   "gan": 1.18,
-   "neta": 0,
+   "dur": 0.024,
+   "gan": 0.71,
+   "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1796609778567,
+   "inicio": 1796614551711,
    "titulo": "CD Guadalajara vs. CF Monterrey",
-   "dur": 12.749,
-   "gan": 4,
-   "neta": 0,
+   "dur": 0.022,
+   "gan": 0.89,
+   "neta": 0.17,
    "lado": "si"
   },
   {
-   "inicio": 1796607758600,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 1.094,
-   "gan": 0.5,
-   "neta": 0.2,
+   "inicio": 1796614551687,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.02,
+   "gan": 0.89,
+   "neta": 0.17,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796614551651,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.022,
+   "gan": 0.85,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796614551620,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.022,
+   "gan": 1.27,
+   "neta": 0.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796614551588,
+   "titulo": "CD Guadalajara vs. CF Monterrey",
+   "dur": 0.02,
+   "gan": 0.84,
+   "neta": 0,
    "lado": "si"
   }
  ]
