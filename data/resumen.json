@@ -1,84 +1,84 @@
 {
- "actualizado": 1796657642875,
- "inicio": 1795963382682,
+ "actualizado": 1796660667791,
+ "inicio": 1795972307792,
  "ejecucion": {
-  "inicio": 1796654642535,
-  "fin": 1796657642875,
-  "mensajes": 10737919,
-  "reconexiones": 1,
-  "eventos": 559,
+  "inicio": 1796657667559,
+  "fin": 1796660667791,
+  "mensajes": 10665939,
+  "reconexiones": 0,
+  "eventos": 565,
   "errores": [],
-  "nuevos": 275,
-  "nuevosRentables": 27,
-  "nuevosNeta": 50.57
+  "nuevos": 12,
+  "nuevosRentables": 4,
+  "nuevosNeta": 4.22
  },
- "total": 7631,
- "falsos": 6183,
+ "total": 7363,
+ "falsos": 6116,
  "largos": {
-  "episodios": 18803,
-  "eventos": 123,
+  "episodios": 19143,
+  "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 984,
+  "episodios": 982,
   "eventos": 36
  },
- "mediana": 0.399,
+ "mediana": 0.404,
  "captura": [
   {
    "s": 0.5,
-   "n": 3505,
-   "gan": 11917.41,
-   "nNeta": 1440,
-   "neta": 3761.7
+   "n": 3406,
+   "gan": 11245.49,
+   "nNeta": 1402,
+   "neta": 3595.22
   },
   {
    "s": 2,
-   "n": 1582,
-   "gan": 5804.03,
-   "nNeta": 562,
-   "neta": 1477.71
+   "n": 1552,
+   "gan": 5461.46,
+   "nNeta": 555,
+   "neta": 1430.5
   },
   {
    "s": 5,
-   "n": 822,
-   "gan": 3257.77,
+   "n": 806,
+   "gan": 3041.14,
    "nNeta": 253,
-   "neta": 705.71
+   "neta": 706.21
   },
   {
    "s": 30,
-   "n": 284,
-   "gan": 1172.88,
-   "nNeta": 82,
-   "neta": 94.59
+   "n": 273,
+   "gan": 969.61,
+   "nNeta": 81,
+   "neta": 93.06
   }
  ],
- "rentables": 3183,
+ "rentables": 3088,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 541,
-   "neta": 221.52,
-   "dias": 7.93,
-   "semana": 195.49
+   "ops": 128,
+   "descartadas": 535,
+   "neta": 216.31,
+   "dias": 7.86,
+   "semana": 192.54
   },
   {
    "capital": 1000,
    "ops": 152,
-   "descartadas": 541,
-   "neta": 340.15,
-   "dias": 7.93,
-   "semana": 300.18
+   "descartadas": 535,
+   "neta": 330.73,
+   "dias": 7.86,
+   "semana": 294.39
   },
   {
    "capital": 2000,
-   "ops": 165,
-   "descartadas": 541,
-   "neta": 491.72,
-   "dias": 7.93,
-   "semana": 433.93
+   "ops": 164,
+   "descartadas": 535,
+   "neta": 456.45,
+   "dias": 7.86,
+   "semana": 406.3
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 10,
-   "episodios": 362,
+   "horas": 10.8,
+   "episodios": 374,
    "sospechosas": 1,
-   "realistaNeta": 77.83,
+   "realistaNeta": 82.05,
    "capital": {
     "500": 23.9,
     "1000": 40.95,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 147,
+  "n": 140,
   "top": [
    {
     "inicio": 1796593676729,
@@ -183,16 +183,6 @@
     "neta": 324.05,
     "costo": 3107.48,
     "ret": 12
-   },
-   {
-    "inicio": 1795976807121,
-    "titulo": "Arsenal FC vs. Manchester City FC",
-    "lado": "si",
-    "dur": 0.454,
-    "gan": 250.77,
-    "neta": 224.08,
-    "costo": 959.48,
-    "ret": 26.1
    },
    {
     "inicio": 1796557058801,
@@ -273,47 +263,57 @@
     "neta": 29.4,
     "costo": 305.29,
     "ret": 11.7
+   },
+   {
+    "inicio": 1796593308084,
+    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+    "lado": "si",
+    "dur": 0.203,
+    "gan": 33.33,
+    "neta": 26.03,
+    "costo": 230.34,
+    "ret": 14.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7484,
-  "n": 1966,
-  "gan": 6365.12,
-  "nNeta": 738,
-  "neta": 1305.82
+  "conDato": 7223,
+  "n": 1921,
+  "gan": 5895.47,
+  "nNeta": 723,
+  "neta": 1204.85
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2000
+   "n": 1904
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3118
+   "n": 3007
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1668
+   "n": 1623
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 538
+   "n": 533
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 164
+   "n": 162
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 120
+   "n": 111
   }
  ],
  "porEvento": [
@@ -337,13 +337,6 @@
    "gan": 491.16,
    "neta": 168.17,
    "mediana": 0.161
-  },
-  {
-   "titulo": "Arsenal FC vs. Manchester City FC",
-   "n": 173,
-   "gan": 712.26,
-   "neta": 365.92,
-   "mediana": 0.173
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -386,13 +379,16 @@
    "gan": 137.52,
    "neta": 11.47,
    "mediana": 0.514
+  },
+  {
+   "titulo": "CF Cruz Azul vs. Club León FC",
+   "n": 90,
+   "gan": 113.03,
+   "neta": 16.78,
+   "mediana": 0.175
   }
  ],
  "porHora": [
-  {
-   "h": 1796392800000,
-   "n": 41
-  },
   {
    "h": 1796396400000,
    "n": 11
@@ -675,10 +671,110 @@
   },
   {
    "h": 1796655600000,
-   "n": 91
+   "n": 94
+  },
+  {
+   "h": 1796659200000,
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796660574619,
+   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
+   "dur": 0.235,
+   "gan": 10.6,
+   "neta": 5.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660405815,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.275,
+   "gan": 0.58,
+   "neta": 0.28,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660402515,
+   "titulo": "Fed Decision in December?",
+   "dur": 3.203,
+   "gan": 1.71,
+   "neta": 0.82,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660395939,
+   "titulo": "Fed Decision in December?",
+   "dur": 6.48,
+   "gan": 2.18,
+   "neta": 1.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660368757,
+   "titulo": "Fed Decision in December?",
+   "dur": 19.104,
+   "gan": 6.86,
+   "neta": 3.29,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660337711,
+   "titulo": "Safa vs. Neftchi Baku PFC",
+   "dur": 0.408,
+   "gan": 3.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796660259970,
+   "titulo": "Fed Decision in December?",
+   "dur": 0.421,
+   "gan": 2.02,
+   "neta": 0.97,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796659766018,
+   "titulo": "Kasımpaşa SK vs. Göztepe SK",
+   "dur": 161.624,
+   "gan": 1.2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796659336544,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 7.647,
+   "gan": 0.5,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796659021865,
+   "titulo": "Highest temperature in Helsinki on December 8?",
+   "dur": 0.045,
+   "gan": 0.54,
+   "neta": 0.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796658856857,
+   "titulo": "Sindarov vs. Gukesh: Game 11",
+   "dur": 2.178,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796658200630,
+   "titulo": "Burgos CF vs. Cádiz CF - Halftime Result",
+   "dur": 0.583,
+   "gan": 3.02,
+   "neta": 1.59,
+   "lado": "si"
+  },
   {
    "inicio": 1796657473493,
    "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
@@ -700,102 +796,6 @@
    "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
    "dur": 0.374,
    "gan": 0.79,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657459916,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 2.082,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657434416,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.184,
-   "gan": 2.18,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796657419515,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.014,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657418725,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.625,
-   "gan": 2.83,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657416074,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.082,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657415793,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.232,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657413699,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.865,
-   "gan": 0.59,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657413616,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.048,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657412869,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.737,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657412522,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.3,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657411013,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 1.028,
-   "gan": 1.36,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796657410878,
-   "titulo": "Abha Saudi Club vs. Al Kholood Saudi Club",
-   "dur": 0.028,
-   "gan": 0.98,
    "neta": 0,
    "lado": "si"
   }
