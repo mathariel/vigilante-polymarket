@@ -1,48 +1,48 @@
 {
- "actualizado": 1796684831685,
+ "actualizado": 1796687851844,
  "inicio": 1795987538895,
  "ejecucion": {
-  "inicio": 1796681831444,
-  "fin": 1796684831685,
-  "mensajes": 8812037,
+  "inicio": 1796684851532,
+  "fin": 1796687851844,
+  "mensajes": 8747852,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 126,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 7488,
- "falsos": 6125,
+ "total": 7614,
+ "falsos": 6131,
  "largos": {
-  "episodios": 19046,
+  "episodios": 18919,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 985,
+  "episodios": 984,
   "eventos": 39
  },
- "mediana": 0.402,
+ "mediana": 0.4,
  "captura": [
   {
    "s": 0.5,
-   "n": 3466,
-   "gan": 11473.47,
+   "n": 3506,
+   "gan": 11498.64,
    "nNeta": 1443,
    "neta": 3693.83
   },
   {
    "s": 2,
-   "n": 1578,
-   "gan": 5521.83,
+   "n": 1596,
+   "gan": 5532.8,
    "nNeta": 561,
    "neta": 1466.51
   },
   {
    "s": 5,
-   "n": 825,
-   "gan": 3073.77,
+   "n": 839,
+   "gan": 3082.47,
    "nNeta": 256,
    "neta": 715.41
   },
@@ -61,24 +61,24 @@
    "ops": 134,
    "descartadas": 541,
    "neta": 221.37,
-   "dias": 8.02,
-   "semana": 193.24
+   "dias": 8.05,
+   "semana": 192.4
   },
   {
    "capital": 1000,
    "ops": 156,
    "descartadas": 541,
    "neta": 328.62,
-   "dias": 8.02,
-   "semana": 286.86
+   "dias": 8.05,
+   "semana": 285.61
   },
   {
    "capital": 2000,
    "ops": 168,
    "descartadas": 541,
    "neta": 454.35,
-   "dias": 8.02,
-   "semana": 396.61
+   "dias": 8.05,
+   "semana": 394.88
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 17.5,
-   "episodios": 793,
+   "horas": 18.3,
+   "episodios": 919,
    "sospechosas": 7,
    "realistaNeta": 150.6,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7344,
-  "n": 1948,
-  "gan": 5957.24,
+  "conDato": 7470,
+  "n": 1968,
+  "gan": 5969.27,
   "nNeta": 733,
   "neta": 1249.28
  },
@@ -288,22 +288,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1933
+   "n": 1936
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3059
+   "n": 3156
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1648
+   "n": 1660
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 546
+   "n": 560
   },
   {
    "et": "30 s–5 min",
@@ -353,6 +353,13 @@
    "mediana": 0.185
   },
   {
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "n": 128,
+   "gan": 84.21,
+   "neta": 0,
+   "mediana": 0.337
+  },
+  {
    "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
    "n": 124,
    "gan": 96.78,
@@ -379,20 +386,9 @@
    "gan": 100.76,
    "neta": 30.97,
    "mediana": 0.208
-  },
-  {
-   "titulo": "CF Cruz Azul vs. Club León FC",
-   "n": 90,
-   "gan": 113.03,
-   "neta": 16.78,
-   "mediana": 0.175
   }
  ],
  "porHora": [
-  {
-   "h": 1796418000000,
-   "n": 105
-  },
   {
    "h": 1796421600000,
    "n": 109
@@ -676,128 +672,132 @@
   {
    "h": 1796680800000,
    "n": 3
+  },
+  {
+   "h": 1796684400000,
+   "n": 126
   }
  ],
  "recientes": [
   {
-   "inicio": 1796684323906,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.013,
-   "gan": 0.5,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796682709728,
-   "titulo": "Highest temperature in Shanghai on December 8?",
-   "dur": 0.033,
-   "gan": 2.01,
-   "neta": 1.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796682002910,
-   "titulo": "Highest temperature in Helsinki on December 8?",
-   "dur": 0.144,
-   "gan": 1.03,
-   "neta": 0.98,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796680604130,
-   "titulo": "Lowest temperature in Hong Kong on December 8?",
-   "dur": 0.03,
-   "gan": 3.87,
-   "neta": 3.8,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796680575314,
-   "titulo": "Highest temperature in Helsinki on December 8?",
-   "dur": 0.856,
-   "gan": 1.11,
-   "neta": 1.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796680544385,
-   "titulo": "FC Alverca vs. Moreirense FC",
-   "dur": 0.757,
-   "gan": 0.52,
+   "inicio": 1796687078027,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.169,
+   "gan": 0.53,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796679675387,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 0.057,
-   "gan": 1.58,
-   "neta": 0.84,
    "lado": "si"
   },
   {
-   "inicio": 1796679675250,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 0.136,
-   "gan": 1.2,
-   "neta": 0.43,
+   "inicio": 1796687051879,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.292,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796679674957,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 0.159,
-   "gan": 1.23,
-   "neta": 0.43,
+   "inicio": 1796687033724,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.407,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796679465396,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 3.071,
-   "gan": 0.54,
+   "inicio": 1796687020397,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.626,
+   "gan": 0.53,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796679412823,
-   "titulo": "Hibernian FC vs. Rangers FC",
-   "dur": 1.036,
-   "gan": 0.94,
-   "neta": 0.76,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796679363756,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 20.924,
-   "gan": 1.04,
+   "inicio": 1796687019575,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.318,
+   "gan": 0.53,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796679350345,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 13.146,
-   "gan": 2.48,
-   "neta": 1.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796679312112,
-   "titulo": "Fed Decision in December?",
-   "dur": 37.317,
-   "gan": 8.28,
-   "neta": 3.98,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796679335048,
-   "titulo": "ACF Fiorentina vs. Cagliari Calcio",
-   "dur": 0.117,
-   "gan": 0.55,
+   "inicio": 1796686992560,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.289,
+   "gan": 0.53,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686983212,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.316,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686975305,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.308,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686973384,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.583,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686961292,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.116,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686960644,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.438,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686850831,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.172,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686849998,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.337,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686775885,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.287,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796686771101,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.431,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
