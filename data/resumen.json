@@ -1,84 +1,84 @@
 {
- "actualizado": 1796642549838,
- "inicio": 1795857863230,
+ "actualizado": 1796645567275,
+ "inicio": 1795909084389,
  "ejecucion": {
-  "inicio": 1796639549581,
-  "fin": 1796642549838,
-  "mensajes": 9885540,
-  "reconexiones": 2,
-  "eventos": 544,
+  "inicio": 1796642566908,
+  "fin": 1796645567275,
+  "mensajes": 10287214,
+  "reconexiones": 3,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 4,
+  "nuevos": 2,
   "nuevosRentables": 1,
-  "nuevosNeta": 2.75
+  "nuevosNeta": 22.71
  },
- "total": 9029,
- "falsos": 5341,
+ "total": 9018,
+ "falsos": 5345,
  "largos": {
-  "episodios": 18237,
+  "episodios": 18243,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 984,
+  "episodios": 988,
   "eventos": 36
  },
- "mediana": 0.455,
+ "mediana": 0.456,
  "captura": [
   {
    "s": 0.5,
-   "n": 4384,
-   "gan": 14860.14,
-   "nNeta": 1918,
-   "neta": 4867.5
+   "n": 4380,
+   "gan": 14848.9,
+   "nNeta": 1919,
+   "neta": 4890.21
   },
   {
    "s": 2,
-   "n": 2101,
-   "gan": 7648.84,
-   "nNeta": 860,
-   "neta": 2272.65
+   "n": 2100,
+   "gan": 7685.91,
+   "nNeta": 861,
+   "neta": 2295.36
   },
   {
    "s": 5,
-   "n": 1013,
-   "gan": 3916.52,
-   "nNeta": 292,
-   "neta": 738.69
+   "n": 1012,
+   "gan": 3953.59,
+   "nNeta": 293,
+   "neta": 761.4
   },
   {
    "s": 30,
-   "n": 388,
-   "gan": 1532.07,
+   "n": 386,
+   "gan": 1528.62,
    "nNeta": 90,
    "neta": 105.18
   }
  ],
- "rentables": 3801,
+ "rentables": 3797,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 143,
+   "ops": 144,
    "descartadas": 936,
-   "neta": 245.19,
-   "dias": 8.49,
-   "semana": 202.19
+   "neta": 262.39,
+   "dias": 8.5,
+   "semana": 216.19
   },
   {
    "capital": 1000,
-   "ops": 163,
+   "ops": 164,
    "descartadas": 936,
-   "neta": 371.47,
-   "dias": 8.49,
-   "semana": 306.31
+   "neta": 394.18,
+   "dias": 8.5,
+   "semana": 324.77
   },
   {
    "capital": 2000,
-   "ops": 179,
+   "ops": 180,
    "descartadas": 936,
-   "neta": 577.53,
-   "dias": 8.49,
-   "semana": 476.23
+   "neta": 600.24,
+   "dias": 8.5,
+   "semana": 494.56
   }
  ],
  "maxBloqueoH": 24,
@@ -157,16 +157,16 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 5.8,
-   "episodios": 60,
+   "horas": 6.7,
+   "episodios": 62,
    "sospechosas": 0,
-   "realistaNeta": 3.91,
+   "realistaNeta": 26.62,
    "capital": {
-    "500": 1.16,
-    "1000": 1.16,
-    "2000": 1.16
+    "500": 18.36,
+    "1000": 23.87,
+    "2000": 23.87
    },
-   "cumple": false
+   "cumple": true
   }
  ],
  "criterioSemanal": 10,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8857,
-  "n": 2636,
-  "gan": 8253.28,
-  "nNeta": 1150,
-  "neta": 1929.6
+  "conDato": 8846,
+  "n": 2633,
+  "gan": 8242.59,
+  "nNeta": 1151,
+  "neta": 1952.31
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2185
+   "n": 2180
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3607
+   "n": 3605
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2200
+   "n": 2197
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 625
+   "n": 626
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 195
+   "n": 193
   }
  ],
  "porEvento": [
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "Atlas FC vs. Deportivo Toluca FC",
-   "n": 117,
-   "gan": 612.27,
+   "n": 115,
+   "gan": 564.21,
    "neta": 225.16,
-   "mediana": 0.485
+   "mediana": 0.419
   },
   {
    "titulo": "Fed decisions (Sep–Dec)",
@@ -675,10 +675,26 @@
   },
   {
    "h": 1796641200000,
-   "n": 3
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796644723665,
+   "titulo": "Highest temperature in Mexico City on December 8?",
+   "dur": 0.034,
+   "gan": 0.65,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796643570325,
+   "titulo": "Araz Nakhchivan PFK vs. Qarabag FK",
+   "dur": 22,
+   "gan": 42.62,
+   "neta": 23.86,
+   "lado": "si"
+  },
   {
    "inicio": 1796642291305,
    "titulo": "FK Zorya Luhansk vs. FK Kudrivka",
@@ -782,22 +798,6 @@
    "gan": 1.5,
    "neta": 1.11,
    "lado": "si"
-  },
-  {
-   "inicio": 1796631973975,
-   "titulo": "Elon Musk # tweets December 5 - December 7, 2026?",
-   "dur": 0.07,
-   "gan": 0.95,
-   "neta": 0.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796631054778,
-   "titulo": "Rans Nusantara vs. Barito Putera",
-   "dur": 486.231,
-   "gan": 3.02,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
