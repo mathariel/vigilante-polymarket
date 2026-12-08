@@ -1,21 +1,21 @@
 {
- "actualizado": 1796760249667,
- "inicio": 1796005936055,
+ "actualizado": 1796763268963,
+ "inicio": 1796011627012,
  "ejecucion": {
-  "inicio": 1796757249339,
-  "fin": 1796760249667,
-  "mensajes": 11747611,
+  "inicio": 1796760268618,
+  "fin": 1796763268963,
+  "mensajes": 13089658,
   "reconexiones": 0,
-  "eventos": 567,
+  "eventos": 583,
   "errores": [],
-  "nuevos": 120,
+  "nuevos": 140,
   "nuevosRentables": 3,
-  "nuevosNeta": 0.18
+  "nuevosNeta": 71.06
  },
- "total": 7951,
- "falsos": 6287,
+ "total": 8056,
+ "falsos": 6329,
  "largos": {
-  "episodios": 18563,
+  "episodios": 18421,
   "eventos": 124,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 982,
   "eventos": 42
  },
- "mediana": 0.401,
+ "mediana": 0.405,
  "captura": [
   {
    "s": 0.5,
-   "n": 3667,
-   "gan": 11825.93,
-   "nNeta": 1500,
-   "neta": 3758.68
+   "n": 3735,
+   "gan": 12533.7,
+   "nNeta": 1510,
+   "neta": 4055.4
   },
   {
    "s": 2,
-   "n": 1645,
-   "gan": 5611.91,
-   "nNeta": 577,
-   "neta": 1467.39
+   "n": 1683,
+   "gan": 5843.47,
+   "nNeta": 579,
+   "neta": 1538.22
   },
   {
    "s": 5,
-   "n": 862,
-   "gan": 3118.75,
-   "nNeta": 263,
-   "neta": 713.96
+   "n": 878,
+   "gan": 3278.16,
+   "nNeta": 265,
+   "neta": 784.79
   },
   {
    "s": 30,
-   "n": 287,
-   "gan": 1015.52,
+   "n": 288,
+   "gan": 1022.87,
    "nNeta": 83,
    "neta": 90.97
   }
  ],
- "rentables": 3240,
+ "rentables": 3259,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 141,
-   "descartadas": 561,
-   "neta": 231.05,
-   "dias": 8.64,
-   "semana": 187.14
+   "ops": 142,
+   "descartadas": 562,
+   "neta": 234.92,
+   "dias": 8.67,
+   "semana": 189.7
   },
   {
    "capital": 1000,
-   "ops": 163,
-   "descartadas": 561,
-   "neta": 336.14,
-   "dias": 8.64,
-   "semana": 272.26
+   "ops": 164,
+   "descartadas": 562,
+   "neta": 346.56,
+   "dias": 8.67,
+   "semana": 279.85
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 561,
-   "neta": 458.84,
-   "dias": 8.64,
-   "semana": 371.64
+   "ops": 176,
+   "descartadas": 562,
+   "neta": 482.36,
+   "dias": 8.67,
+   "semana": 389.51
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 38.3,
-   "episodios": 1410,
-   "sospechosas": 12,
-   "realistaNeta": 182.09,
+   "horas": 39.2,
+   "episodios": 1550,
+   "sospechosas": 13,
+   "realistaNeta": 253.15,
    "capital": {
-    "500": 43.41,
-    "1000": 62.52,
-    "2000": 72.02
+    "500": 47.28,
+    "1000": 72.94,
+    "2000": 95.54
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 148,
+  "n": 149,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7803,
-  "n": 2033,
-  "gan": 6083.46,
-  "nNeta": 760,
-  "neta": 1262.51
+  "conDato": 7907,
+  "n": 2075,
+  "gan": 6342.49,
+  "nNeta": 763,
+  "neta": 1333.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2018
+   "n": 2030
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3317
+   "n": 3359
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1731
+   "n": 1766
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 575
+   "n": 590
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 172
+   "n": 173
   },
   {
    "et": "> 5 min",
@@ -675,127 +675,127 @@
   },
   {
    "h": 1796760000000,
-   "n": 1
+   "n": 141
   }
  ],
  "recientes": [
   {
-   "inicio": 1796760105485,
-   "titulo": "West Ham United FC vs. Middlesbrough FC",
-   "dur": 0.072,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796759409489,
-   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
-   "dur": 1.311,
-   "gan": 0.87,
+   "inicio": 1796762808432,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 3.372,
+   "gan": 3.11,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796759406914,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 0.563,
-   "gan": 1.31,
+   "inicio": 1796762808107,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 0.292,
+   "gan": 3.11,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796759406783,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 0.112,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796759406380,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 0.367,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796759403862,
-   "titulo": "Blackburn Rovers FC vs. Norwich City FC",
-   "dur": 0.707,
-   "gan": 0.87,
-   "neta": 0.48,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796759402873,
-   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
-   "dur": 1.164,
-   "gan": 1.07,
-   "neta": 0.25,
    "lado": "si"
   },
   {
-   "inicio": 1796759400962,
-   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
-   "dur": 1.385,
+   "inicio": 1796762807096,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 0.649,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762786335,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 2.999,
+   "gan": 1.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762785475,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 0.138,
+   "gan": 0.51,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762785311,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 0.04,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762780402,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 0.402,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796762769589,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 0.343,
+   "gan": 1.01,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762763305,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 1.592,
+   "gan": 0.6,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762755863,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 0.664,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796762744269,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 3.418,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796762736924,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 0.052,
+   "gan": 3.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796762707212,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 2.244,
    "gan": 0.57,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796758972389,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 0.274,
+   "inicio": 1796762707052,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 0.112,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796762703943,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 3.09,
    "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758972342,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 0.022,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758829791,
-   "titulo": "Ceramica Cleopatra Club vs. El Mokawloon El Arab SC",
-   "dur": 1.618,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758683103,
-   "titulo": "Viking FK vs. Feyenoord Rotterdam",
-   "dur": 0.825,
-   "gan": 0.81,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758681724,
-   "titulo": "Viking FK vs. Feyenoord Rotterdam",
-   "dur": 0.575,
-   "gan": 1.29,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758681703,
-   "titulo": "Viking FK vs. Feyenoord Rotterdam",
-   "dur": 0.015,
-   "gan": 5.45,
-   "neta": 3.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796758678692,
-   "titulo": "Viking FK vs. Feyenoord Rotterdam",
-   "dur": 0.605,
-   "gan": 1.49,
    "neta": 0,
    "lado": "no"
   }
