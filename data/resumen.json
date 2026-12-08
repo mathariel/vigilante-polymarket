@@ -1,21 +1,21 @@
 {
- "actualizado": 1796718013218,
+ "actualizado": 1796721033031,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796715012971,
-  "fin": 1796718013218,
-  "mensajes": 8143210,
-  "reconexiones": 0,
-  "eventos": 554,
+  "inicio": 1796718032722,
+  "fin": 1796721033031,
+  "mensajes": 8908023,
+  "reconexiones": 12,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.93
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7663,
- "falsos": 6202,
+ "total": 7665,
+ "falsos": 6205,
  "largos": {
-  "episodios": 18857,
+  "episodios": 18859,
   "eventos": 126,
   "dias": 7
  },
@@ -28,9 +28,9 @@
   {
    "s": 0.5,
    "n": 3527,
-   "gan": 11537.47,
+   "gan": 11526.79,
    "nNeta": 1457,
-   "neta": 3700.38
+   "neta": 3694.46
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3175,
+ "rentables": 3177,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
    "descartadas": 545,
    "neta": 225.33,
-   "dias": 8.34,
-   "semana": 189.07
+   "dias": 8.37,
+   "semana": 188.34
   },
   {
    "capital": 1000,
    "ops": 160,
    "descartadas": 545,
    "neta": 332.58,
-   "dias": 8.34,
-   "semana": 279.06
+   "dias": 8.37,
+   "semana": 277.98
   },
   {
    "capital": 2000,
    "ops": 172,
    "descartadas": 545,
    "neta": 458.31,
-   "dias": 8.34,
-   "semana": 384.56
+   "dias": 8.37,
+   "semana": 383.07
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 26.7,
-   "episodios": 994,
-   "sospechosas": 7,
+   "horas": 27.5,
+   "episodios": 997,
+   "sospechosas": 8,
    "realistaNeta": 158.78,
    "capital": {
     "500": 40.03,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 144,
+  "n": 145,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7519,
+  "conDato": 7520,
   "n": 1979,
   "gan": 5996.94,
   "nNeta": 741,
@@ -288,17 +288,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1953
+   "n": 1954
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3179
+   "n": 3181
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1662
+   "n": 1661
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796457600000,
-   "n": 11
-  },
   {
    "h": 1796461200000,
    "n": 6
@@ -676,9 +672,37 @@
   {
    "h": 1796713200000,
    "n": 1
+  },
+  {
+   "h": 1796716800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796719921766,
+   "titulo": "Highest temperature in Karachi on December 8?",
+   "dur": 0.03,
+   "gan": 1.8,
+   "neta": 1.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796719299837,
+   "titulo": "Persiba Balikpapan vs. Persis Solo",
+   "dur": 0.969,
+   "gan": 0.6,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796718180834,
+   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
+   "dur": 0.272,
+   "gan": 0.6,
+   "neta": 0.04,
+   "lado": "si"
+  },
   {
    "inicio": 1796715189397,
    "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
@@ -773,30 +797,6 @@
    "dur": 0.035,
    "gan": 0.55,
    "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796701650751,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 87.648,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796701539319,
-   "titulo": "Highest temperature in Mexico City on December 8?",
-   "dur": 1.192,
-   "gan": 0.63,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796701537134,
-   "titulo": "Highest temperature in Mexico City on December 8?",
-   "dur": 0.064,
-   "gan": 0.88,
-   "neta": 0.77,
    "lado": "si"
   }
  ]
