@@ -1,84 +1,84 @@
 {
- "actualizado": 1796763268963,
+ "actualizado": 1796766284614,
  "inicio": 1796011627012,
  "ejecucion": {
-  "inicio": 1796760268618,
-  "fin": 1796763268963,
-  "mensajes": 13089658,
-  "reconexiones": 0,
-  "eventos": 583,
+  "inicio": 1796763284256,
+  "fin": 1796766284614,
+  "mensajes": 13866071,
+  "reconexiones": 4,
+  "eventos": 582,
   "errores": [],
-  "nuevos": 140,
-  "nuevosRentables": 3,
-  "nuevosNeta": 71.06
+  "nuevos": 225,
+  "nuevosRentables": 6,
+  "nuevosNeta": 2.88
  },
- "total": 8056,
- "falsos": 6329,
+ "total": 8246,
+ "falsos": 6373,
  "largos": {
-  "episodios": 18421,
+  "episodios": 18215,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 982,
-  "eventos": 42
+  "episodios": 960,
+  "eventos": 39
  },
- "mediana": 0.405,
+ "mediana": 0.402,
  "captura": [
   {
    "s": 0.5,
-   "n": 3735,
-   "gan": 12533.7,
-   "nNeta": 1510,
-   "neta": 4055.4
+   "n": 3810,
+   "gan": 12734.39,
+   "nNeta": 1519,
+   "neta": 4066.14
   },
   {
    "s": 2,
-   "n": 1683,
-   "gan": 5843.47,
+   "n": 1708,
+   "gan": 5882.02,
    "nNeta": 579,
-   "neta": 1538.22
+   "neta": 1538.51
   },
   {
    "s": 5,
-   "n": 878,
-   "gan": 3278.16,
-   "nNeta": 265,
-   "neta": 784.79
+   "n": 887,
+   "gan": 3294,
+   "nNeta": 264,
+   "neta": 784.89
   },
   {
    "s": 30,
-   "n": 288,
-   "gan": 1022.87,
-   "nNeta": 83,
-   "neta": 90.97
+   "n": 286,
+   "gan": 1010.98,
+   "nNeta": 82,
+   "neta": 90.22
   }
  ],
- "rentables": 3259,
+ "rentables": 3288,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 142,
+   "ops": 140,
    "descartadas": 562,
-   "neta": 234.92,
-   "dias": 8.67,
-   "semana": 189.7
+   "neta": 232.88,
+   "dias": 8.55,
+   "semana": 190.57
   },
   {
    "capital": 1000,
    "ops": 164,
    "descartadas": 562,
-   "neta": 346.56,
-   "dias": 8.67,
-   "semana": 279.85
+   "neta": 343.4,
+   "dias": 8.55,
+   "semana": 281.01
   },
   {
    "capital": 2000,
    "ops": 176,
    "descartadas": 562,
-   "neta": 482.36,
-   "dias": 8.67,
-   "semana": 389.51
+   "neta": 478.1,
+   "dias": 8.55,
+   "semana": 391.24
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 39.2,
-   "episodios": 1550,
-   "sospechosas": 13,
-   "realistaNeta": 253.15,
+   "horas": 40,
+   "episodios": 1775,
+   "sospechosas": 14,
+   "realistaNeta": 256.03,
    "capital": {
-    "500": 47.28,
-    "1000": 72.94,
-    "2000": 95.54
+    "500": 48.92,
+    "1000": 74.58,
+    "2000": 97.18
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7907,
-  "n": 2075,
-  "gan": 6342.49,
+  "conDato": 8097,
+  "n": 2108,
+  "gan": 6384.53,
   "nNeta": 763,
-  "neta": 1333.57
+  "neta": 1329.51
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2030
+   "n": 2083
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3359
+   "n": 3444
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1766
+   "n": 1808
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 590
+   "n": 601
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 115
+   "n": 113
   }
  ],
  "porEvento": [
@@ -367,6 +367,13 @@
    "mediana": 0.337
   },
   {
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "n": 127,
+   "gan": 172.37,
+   "neta": 0.49,
+   "mediana": 0.35
+  },
+  {
    "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
    "n": 124,
    "gan": 96.78,
@@ -379,20 +386,9 @@
    "gan": 190.7,
    "neta": 55.98,
    "mediana": 0.197
-  },
-  {
-   "titulo": "Fed decisions (Sep–Dec)",
-   "n": 115,
-   "gan": 95.16,
-   "neta": 75.36,
-   "mediana": 5.471
   }
  ],
  "porHora": [
-  {
-   "h": 1796504400000,
-   "n": 143
-  },
   {
    "h": 1796508000000,
    "n": 64
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796760000000,
-   "n": 141
+   "n": 147
+  },
+  {
+   "h": 1796763600000,
+   "n": 219
   }
  ],
  "recientes": [
   {
-   "inicio": 1796762808432,
+   "inicio": 1796766284129,
+   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
+   "dur": 0.129,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796766280124,
+   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
+   "dur": 0.019,
+   "gan": 44.68,
+   "neta": 14.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796766279219,
+   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
+   "dur": 0.016,
+   "gan": 0.56,
+   "neta": 0.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796766266737,
+   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
+   "dur": 1.975,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796766257953,
+   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
+   "dur": 1.038,
+   "gan": 9.3,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796766246000,
    "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 3.372,
-   "gan": 3.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762808107,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.292,
-   "gan": 3.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762807096,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.649,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762786335,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 2.999,
-   "gan": 1.9,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762785475,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 0.138,
-   "gan": 0.51,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762785311,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 0.04,
+   "dur": 0.665,
    "gan": 0.64,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762780402,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 0.402,
-   "gan": 0.82,
-   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796762769589,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 0.343,
-   "gan": 1.01,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762763305,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 1.592,
-   "gan": 0.6,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796762755863,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 0.664,
-   "gan": 0.63,
+   "inicio": 1796766153014,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 1.81,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796762744269,
+   "inicio": 1796766146198,
    "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 3.418,
-   "gan": 0.6,
+   "dur": 6.405,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796766145813,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 0.056,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796766102516,
+   "titulo": "West Bromwich Albion FC vs. Cardiff City FC",
+   "dur": 0.137,
+   "gan": 0.99,
+   "neta": 0.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796766061246,
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "dur": 1.967,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796762736924,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.052,
-   "gan": 3.89,
+   "inicio": 1796766062196,
+   "titulo": "Birmingham City FC vs. Watford FC",
+   "dur": 0.049,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796762707212,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 2.244,
-   "gan": 0.57,
+   "inicio": 1796766062047,
+   "titulo": "Birmingham City FC vs. Watford FC",
+   "dur": 0.035,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796762707052,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.112,
-   "gan": 0.52,
+   "inicio": 1796766061963,
+   "titulo": "Birmingham City FC vs. Watford FC",
+   "dur": 0.036,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796762703943,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 3.09,
-   "gan": 0.55,
+   "inicio": 1796766061889,
+   "titulo": "Birmingham City FC vs. Watford FC",
+   "dur": 0.03,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   }
