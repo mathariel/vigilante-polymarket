@@ -1,84 +1,84 @@
 {
- "actualizado": 1796754220565,
- "inicio": 1795999619825,
+ "actualizado": 1796757235939,
+ "inicio": 1796002578735,
  "ejecucion": {
-  "inicio": 1796751220267,
-  "fin": 1796754220565,
-  "mensajes": 10536013,
-  "reconexiones": 1,
-  "eventos": 561,
+  "inicio": 1796754235660,
+  "fin": 1796757235939,
+  "mensajes": 10608130,
+  "reconexiones": 0,
+  "eventos": 566,
   "errores": [],
-  "nuevos": 70,
-  "nuevosRentables": 9,
-  "nuevosNeta": 5.21
+  "nuevos": 76,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.46
  },
- "total": 7820,
- "falsos": 6293,
+ "total": 7874,
+ "falsos": 6290,
  "largos": {
-  "episodios": 18680,
-  "eventos": 126,
+  "episodios": 18636,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 981,
+  "episodios": 979,
   "eventos": 40
  },
- "mediana": 0.403,
+ "mediana": 0.4,
  "captura": [
   {
    "s": 0.5,
-   "n": 3619,
-   "gan": 11795.38,
-   "nNeta": 1494,
-   "neta": 3777.64
+   "n": 3625,
+   "gan": 11761.14,
+   "nNeta": 1491,
+   "neta": 3754.33
   },
   {
    "s": 2,
-   "n": 1637,
-   "gan": 5620.01,
-   "nNeta": 578,
-   "neta": 1475.21
+   "n": 1633,
+   "gan": 5601.15,
+   "nNeta": 574,
+   "neta": 1467.21
   },
   {
    "s": 5,
-   "n": 860,
-   "gan": 3134.26,
-   "nNeta": 265,
-   "neta": 720.16
+   "n": 855,
+   "gan": 3111.63,
+   "nNeta": 261,
+   "neta": 713.81
   },
   {
    "s": 30,
-   "n": 290,
-   "gan": 1024.99,
-   "nNeta": 85,
-   "neta": 93.09
+   "n": 288,
+   "gan": 1016.99,
+   "nNeta": 83,
+   "neta": 90.97
   }
  ],
- "rentables": 3233,
+ "rentables": 3229,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 140,
-   "descartadas": 563,
-   "neta": 230.59,
+   "ops": 141,
+   "descartadas": 558,
+   "neta": 231.05,
    "dias": 8.66,
-   "semana": 186.34
+   "semana": 186.76
   },
   {
    "capital": 1000,
-   "ops": 162,
-   "descartadas": 563,
-   "neta": 335.68,
+   "ops": 163,
+   "descartadas": 558,
+   "neta": 336.14,
    "dias": 8.66,
-   "semana": 271.28
+   "semana": 271.72
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 563,
-   "neta": 458.38,
+   "ops": 175,
+   "descartadas": 558,
+   "neta": 458.84,
    "dias": 8.66,
-   "semana": 370.43
+   "semana": 370.9
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 36.7,
-   "episodios": 1214,
+   "horas": 37.5,
+   "episodios": 1290,
    "sospechosas": 12,
-   "realistaNeta": 181.45,
+   "realistaNeta": 181.91,
    "capital": {
-    "500": 42.95,
-    "1000": 62.06,
-    "2000": 71.56
+    "500": 43.41,
+    "1000": 62.52,
+    "2000": 72.02
    },
    "cumple": true
   }
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7671,
-  "n": 2024,
-  "gan": 6082.19,
-  "nNeta": 761,
-  "neta": 1270.33
+  "conDato": 7725,
+  "n": 2021,
+  "gan": 6063.41,
+  "nNeta": 757,
+  "neta": 1262.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1979
+   "n": 1994
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3251
+   "n": 3290
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1707
+   "n": 1712
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 570
+   "n": 567
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 174
+   "n": 173
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 116
+   "n": 115
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796497200000,
-   "n": 40
-  },
   {
    "h": 1796500800000,
    "n": 84
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796752800000,
-   "n": 33
+   "n": 78
+  },
+  {
+   "h": 1796756400000,
+   "n": 31
   }
  ],
  "recientes": [
   {
-   "inicio": 1796754096204,
+   "inicio": 1796757158057,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 2.737,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796754037057,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.508,
-   "gan": 1.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796754004989,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.89,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753995657,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 3.048,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753990676,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 3.075,
+   "dur": 0.08,
    "gan": 0.51,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796753814183,
+   "inicio": 1796757157563,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.021,
-   "gan": 0.75,
+   "dur": 0.071,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796753813240,
+   "inicio": 1796757113118,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.395,
-   "gan": 1.66,
+   "dur": 0.142,
+   "gan": 0.67,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796753646797,
+   "inicio": 1796757111030,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 4.867,
-   "gan": 0.52,
+   "dur": 0.089,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796753558692,
+   "inicio": 1796757064825,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 1.104,
-   "gan": 0.99,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753514600,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.497,
-   "gan": 0.59,
-   "neta": 0.23,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753494580,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 1.071,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753428691,
-   "titulo": "Viking FK vs. Feyenoord Rotterdam",
-   "dur": 0.113,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796753197819,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 133.364,
-   "gan": 9.87,
-   "neta": 1.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796753179551,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 4.323,
-   "gan": 3.02,
+   "dur": 0.086,
+   "gan": 1.27,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796753152174,
+   "inicio": 1796757003553,
    "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 5.465,
-   "gan": 0.7,
+   "dur": 0.148,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796756997881,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 1.296,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796756978552,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.948,
+   "gan": 1.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756971766,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.474,
+   "gan": 1.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756971619,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.143,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756971304,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.282,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756971087,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.067,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756971062,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.016,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796756938149,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.693,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796756938090,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.016,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   }
