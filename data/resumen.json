@@ -1,21 +1,21 @@
 {
- "actualizado": 1796739139734,
+ "actualizado": 1796742153421,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796736139449,
-  "fin": 1796739139734,
-  "mensajes": 8793461,
+  "inicio": 1796739153152,
+  "fin": 1796742153421,
+  "mensajes": 8647941,
   "reconexiones": 0,
-  "eventos": 575,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 1,
-  "nuevosNeta": 1.42
+  "nuevos": 24,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.23
  },
- "total": 7710,
- "falsos": 6251,
+ "total": 7732,
+ "falsos": 6253,
  "largos": {
-  "episodios": 18807,
+  "episodios": 18788,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.4,
+ "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3552,
-   "gan": 11580.8,
-   "nNeta": 1473,
-   "neta": 3707.36
+   "n": 3566,
+   "gan": 11605.69,
+   "nNeta": 1478,
+   "neta": 3708.09
   },
   {
    "s": 2,
-   "n": 1614,
-   "gan": 5588.73,
-   "nNeta": 573,
-   "neta": 1472.54
+   "n": 1621,
+   "gan": 5594.53,
+   "nNeta": 575,
+   "neta": 1472.37
   },
   {
    "s": 5,
-   "n": 856,
-   "gan": 3128.48,
-   "nNeta": 266,
-   "neta": 719.5
+   "n": 858,
+   "gan": 3129.79,
+   "nNeta": 265,
+   "neta": 718.74
   },
   {
    "s": 30,
-   "n": 288,
-   "gan": 1013.96,
-   "nNeta": 85,
-   "neta": 93.11
+   "n": 289,
+   "gan": 1014.67,
+   "nNeta": 84,
+   "neta": 92.35
   }
  ],
- "rentables": 3202,
+ "rentables": 3212,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 139,
-   "descartadas": 557,
-   "neta": 227.9,
-   "dias": 8.58,
-   "semana": 185.97
+   "ops": 140,
+   "descartadas": 560,
+   "neta": 228.68,
+   "dias": 8.61,
+   "semana": 185.89
   },
   {
    "capital": 1000,
-   "ops": 161,
-   "descartadas": 557,
-   "neta": 334.23,
-   "dias": 8.58,
-   "semana": 272.75
+   "ops": 162,
+   "descartadas": 560,
+   "neta": 334.6,
+   "dias": 8.61,
+   "semana": 271.99
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 557,
-   "neta": 458.67,
-   "dias": 8.58,
-   "semana": 374.3
+   "ops": 174,
+   "descartadas": 560,
+   "neta": 458.46,
+   "dias": 8.61,
+   "semana": 372.67
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 32.5,
-   "episodios": 1059,
+   "horas": 33.3,
+   "episodios": 1083,
    "sospechosas": 9,
-   "realistaNeta": 174.82,
+   "realistaNeta": 176.05,
    "capital": {
-    "500": 41.59,
-    "1000": 60.7,
-    "2000": 70.2
+    "500": 41.89,
+    "1000": 61,
+    "2000": 70.5
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7564,
-  "n": 1996,
-  "gan": 6041.89,
-  "nNeta": 754,
-  "neta": 1267.02
+  "conDato": 7586,
+  "n": 2005,
+  "gan": 6049.05,
+  "nNeta": 758,
+  "neta": 1267.74
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1958
+   "n": 1964
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3204
+   "n": 3209
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1669
+   "n": 1678
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 568
+   "n": 569
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 115
+   "n": 116
   }
  ],
  "porEvento": [
@@ -354,8 +354,8 @@
   },
   {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 131,
-   "gan": 106.2,
+   "n": 132,
+   "gan": 106.78,
    "neta": 0,
    "mediana": 0.337
   },
@@ -675,127 +675,127 @@
   },
   {
    "h": 1796738400000,
-   "n": 5
+   "n": 29
   }
  ],
  "recientes": [
   {
-   "inicio": 1796739015120,
-   "titulo": "Gukesh vs. Sindarov: Game 12",
-   "dur": 1.041,
-   "gan": 1.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796738797742,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 98.247,
-   "gan": 7.33,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796738796480,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 0.187,
-   "gan": 7.33,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796738752821,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 43.508,
-   "gan": 7.33,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796738636983,
-   "titulo": "Bank of Canada Decision in December?",
-   "dur": 2.959,
-   "gan": 1.84,
-   "neta": 1.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796736099329,
+   "inicio": 1796741981326,
    "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.629,
+   "dur": 0.74,
+   "gan": 0.77,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741978763,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 0.418,
+   "gan": 1.03,
+   "neta": 0.26,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741976626,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 2.113,
    "gan": 0.6,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741965478,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 0.051,
+   "gan": 0.56,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741963213,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 2.012,
+   "gan": 0.75,
+   "neta": 0.29,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741961497,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 1.659,
+   "gan": 0.77,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796741956334,
+   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
+   "dur": 0.089,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796736093489,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 1.998,
+   "inicio": 1796740862705,
+   "titulo": "Amarante FC vs. AVS Futebol SAD",
+   "dur": 1.124,
+   "gan": 13.71,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796740817945,
+   "titulo": "Al Shorta SC vs. East Bengal FC",
+   "dur": 3.285,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796740669639,
+   "titulo": "Highest temperature in Tokyo on December 9?",
+   "dur": 1.509,
+   "gan": 3.18,
+   "neta": 2.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796740262529,
+   "titulo": "Highest temperature in Taipei on December 9?",
+   "dur": 0.057,
+   "gan": 1.43,
+   "neta": 1.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796740110348,
+   "titulo": "Gukesh vs. Sindarov: Game 12",
+   "dur": 12.996,
+   "gan": 1.5,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796740031258,
+   "titulo": "Gukesh vs. Sindarov: Game 12",
+   "dur": 0.996,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796739770563,
+   "titulo": "Gukesh vs. Sindarov: Game 12",
+   "dur": 260.597,
    "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796736072998,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 6.2,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796735934332,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 3.426,
-   "gan": 1.22,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796735932220,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 2.083,
-   "gan": 0.51,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796735827367,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.592,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796735757906,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 20.045,
-   "gan": 1.46,
-   "neta": 0.7,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796735757135,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.028,
-   "gan": 2.62,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796735737102,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.067,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796735735992,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.025,
-   "gan": 0.6,
+   "inicio": 1796739544524,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 410.537,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   }
