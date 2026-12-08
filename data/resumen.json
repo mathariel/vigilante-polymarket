@@ -1,21 +1,21 @@
 {
- "actualizado": 1796705939521,
+ "actualizado": 1796708961437,
  "inicio": 1795993580003,
  "ejecucion": {
-  "inicio": 1796702939194,
-  "fin": 1796705939521,
-  "mensajes": 8202383,
+  "inicio": 1796705961191,
+  "fin": 1796708961437,
+  "mensajes": 8965478,
   "reconexiones": 0,
-  "eventos": 543,
+  "eventos": 541,
   "errores": [],
   "nuevos": 3,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevosRentables": 2,
+  "nuevosNeta": 2.29
  },
- "total": 7667,
- "falsos": 6168,
+ "total": 7668,
+ "falsos": 6173,
  "largos": {
-  "episodios": 18863,
+  "episodios": 18862,
   "eventos": 125,
   "dias": 7
  },
@@ -28,16 +28,16 @@
   {
    "s": 0.5,
    "n": 3527,
-   "gan": 11539.21,
+   "gan": 11539.79,
    "nNeta": 1457,
-   "neta": 3701.23
+   "neta": 3702.24
   },
   {
    "s": 2,
-   "n": 1601,
-   "gan": 5552.26,
-   "nNeta": 563,
-   "neta": 1465.4
+   "n": 1600,
+   "gan": 5550.96,
+   "nNeta": 562,
+   "neta": 1464.88
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3179,
+ "rentables": 3180,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
    "descartadas": 545,
    "neta": 224.4,
-   "dias": 8.23,
-   "semana": 190.8
+   "dias": 8.24,
+   "semana": 190.6
   },
   {
    "capital": 1000,
    "ops": 159,
    "descartadas": 545,
    "neta": 331.65,
-   "dias": 8.23,
-   "semana": 281.99
+   "dias": 8.24,
+   "semana": 281.69
   },
   {
    "capital": 2000,
    "ops": 171,
    "descartadas": 545,
    "neta": 457.38,
-   "dias": 8.23,
-   "semana": 388.9
+   "dias": 8.24,
+   "semana": 388.48
   }
  ],
  "maxBloqueoH": 24,
@@ -156,11 +156,11 @@
   },
   {
    "lunes": "2026-12-07",
-   "dias": 1,
-   "horas": 23.3,
-   "episodios": 989,
+   "dias": 2,
+   "horas": 24.2,
+   "episodios": 992,
    "sospechosas": 7,
-   "realistaNeta": 155.56,
+   "realistaNeta": 157.85,
    "capital": {
     "500": 39.1,
     "1000": 58.21,
@@ -278,17 +278,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7523,
+  "conDato": 7524,
   "n": 1978,
-  "gan": 5995.31,
+  "gan": 5995.89,
   "nNeta": 740,
-  "neta": 1252.04
+  "neta": 1253.05
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1954
+   "n": 1955
   },
   {
    "et": "0.1–1 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796446800000,
-   "n": 25
-  },
   {
    "h": 1796450400000,
    "n": 48
@@ -675,10 +671,38 @@
   },
   {
    "h": 1796702400000,
-   "n": 7
+   "n": 8
+  },
+  {
+   "h": 1796706000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796706608096,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 1.708,
+   "gan": 0.54,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796706607070,
+   "titulo": "Dozen eggs price in November?",
+   "dur": 0.016,
+   "gan": 0.54,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796705995616,
+   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
+   "dur": 1.596,
+   "gan": 3.68,
+   "neta": 3.14,
+   "lado": "si"
+  },
   {
    "inicio": 1796705779066,
    "titulo": "Highest temperature in Mexico City on December 8?",
@@ -773,30 +797,6 @@
    "dur": 18.706,
    "gan": 0.52,
    "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796696257682,
-   "titulo": "Highest temperature in Chengdu on December 8?",
-   "dur": 0.058,
-   "gan": 0.72,
-   "neta": 0.7,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796695245370,
-   "titulo": "Highest temperature in Shenzhen on December 8?",
-   "dur": 0.024,
-   "gan": 0.93,
-   "neta": 0.69,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796695237951,
-   "titulo": "Highest temperature in Shenzhen on December 8?",
-   "dur": 0.023,
-   "gan": 0.53,
-   "neta": 0.48,
    "lado": "si"
   }
  ]
