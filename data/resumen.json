@@ -1,84 +1,84 @@
 {
- "actualizado": 1796757235939,
- "inicio": 1796002578735,
+ "actualizado": 1796760249667,
+ "inicio": 1796005936055,
  "ejecucion": {
-  "inicio": 1796754235660,
-  "fin": 1796757235939,
-  "mensajes": 10608130,
+  "inicio": 1796757249339,
+  "fin": 1796760249667,
+  "mensajes": 11747611,
   "reconexiones": 0,
-  "eventos": 566,
+  "eventos": 567,
   "errores": [],
-  "nuevos": 76,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.46
+  "nuevos": 120,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.18
  },
- "total": 7874,
- "falsos": 6290,
+ "total": 7951,
+ "falsos": 6287,
  "largos": {
-  "episodios": 18636,
+  "episodios": 18563,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 979,
-  "eventos": 40
+  "episodios": 982,
+  "eventos": 42
  },
- "mediana": 0.4,
+ "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3625,
-   "gan": 11761.14,
-   "nNeta": 1491,
-   "neta": 3754.33
+   "n": 3667,
+   "gan": 11825.93,
+   "nNeta": 1500,
+   "neta": 3758.68
   },
   {
    "s": 2,
-   "n": 1633,
-   "gan": 5601.15,
-   "nNeta": 574,
-   "neta": 1467.21
+   "n": 1645,
+   "gan": 5611.91,
+   "nNeta": 577,
+   "neta": 1467.39
   },
   {
    "s": 5,
-   "n": 855,
-   "gan": 3111.63,
-   "nNeta": 261,
-   "neta": 713.81
+   "n": 862,
+   "gan": 3118.75,
+   "nNeta": 263,
+   "neta": 713.96
   },
   {
    "s": 30,
-   "n": 288,
-   "gan": 1016.99,
+   "n": 287,
+   "gan": 1015.52,
    "nNeta": 83,
    "neta": 90.97
   }
  ],
- "rentables": 3229,
+ "rentables": 3240,
  "porCapital": [
   {
    "capital": 500,
    "ops": 141,
-   "descartadas": 558,
+   "descartadas": 561,
    "neta": 231.05,
-   "dias": 8.66,
-   "semana": 186.76
+   "dias": 8.64,
+   "semana": 187.14
   },
   {
    "capital": 1000,
    "ops": 163,
-   "descartadas": 558,
+   "descartadas": 561,
    "neta": 336.14,
-   "dias": 8.66,
-   "semana": 271.72
+   "dias": 8.64,
+   "semana": 272.26
   },
   {
    "capital": 2000,
    "ops": 175,
-   "descartadas": 558,
+   "descartadas": 561,
    "neta": 458.84,
-   "dias": 8.66,
-   "semana": 370.9
+   "dias": 8.64,
+   "semana": 371.64
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 37.5,
-   "episodios": 1290,
+   "horas": 38.3,
+   "episodios": 1410,
    "sospechosas": 12,
-   "realistaNeta": 181.91,
+   "realistaNeta": 182.09,
    "capital": {
     "500": 43.41,
     "1000": 62.52,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 149,
+  "n": 148,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7725,
-  "n": 2021,
-  "gan": 6063.41,
-  "nNeta": 757,
-  "neta": 1262.33
+  "conDato": 7803,
+  "n": 2033,
+  "gan": 6083.46,
+  "nNeta": 760,
+  "neta": 1262.51
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1994
+   "n": 2018
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3290
+   "n": 3317
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1712
+   "n": 1731
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 567
+   "n": 575
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 173
+   "n": 172
   },
   {
    "et": "> 5 min",
@@ -337,6 +337,13 @@
    "gan": 497.96,
    "neta": 173.37,
    "mediana": 0.167
+  },
+  {
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "n": 162,
+   "gan": 175.1,
+   "neta": 20.7,
+   "mediana": 0.163
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -379,20 +386,9 @@
    "gan": 95.16,
    "neta": 75.36,
    "mediana": 5.471
-  },
-  {
-   "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-   "n": 97,
-   "gan": 100.76,
-   "neta": 30.97,
-   "mediana": 0.208
   }
  ],
  "porHora": [
-  {
-   "h": 1796500800000,
-   "n": 84
-  },
   {
    "h": 1796504400000,
    "n": 143
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796756400000,
-   "n": 31
+   "n": 150
+  },
+  {
+   "h": 1796760000000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1796757158057,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.08,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796757157563,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.071,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796757113118,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.142,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796757111030,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.089,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796757064825,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.086,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796757003553,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.148,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796756997881,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 1.296,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796756978552,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.948,
-   "gan": 1.02,
+   "inicio": 1796760105485,
+   "titulo": "West Ham United FC vs. Middlesbrough FC",
+   "dur": 0.072,
+   "gan": 1,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796756971766,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.474,
-   "gan": 1.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796756971619,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.143,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796756971304,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.282,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796756971087,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.067,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796756971062,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.016,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796756938149,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.693,
-   "gan": 0.64,
+   "inicio": 1796759409489,
+   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
+   "dur": 1.311,
+   "gan": 0.87,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796756938090,
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "dur": 0.016,
-   "gan": 0.61,
+   "inicio": 1796759406914,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 0.563,
+   "gan": 1.31,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796759406783,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 0.112,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796759406380,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 0.367,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796759403862,
+   "titulo": "Blackburn Rovers FC vs. Norwich City FC",
+   "dur": 0.707,
+   "gan": 0.87,
+   "neta": 0.48,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796759402873,
+   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
+   "dur": 1.164,
+   "gan": 1.07,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796759400962,
+   "titulo": "El Ittihad SC El Iskandary vs. Sharkia ENPPI",
+   "dur": 1.385,
+   "gan": 0.57,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796758972389,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 0.274,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758972342,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 0.022,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758829791,
+   "titulo": "Ceramica Cleopatra Club vs. El Mokawloon El Arab SC",
+   "dur": 1.618,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758683103,
+   "titulo": "Viking FK vs. Feyenoord Rotterdam",
+   "dur": 0.825,
+   "gan": 0.81,
+   "neta": 0.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758681724,
+   "titulo": "Viking FK vs. Feyenoord Rotterdam",
+   "dur": 0.575,
+   "gan": 1.29,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758681703,
+   "titulo": "Viking FK vs. Feyenoord Rotterdam",
+   "dur": 0.015,
+   "gan": 5.45,
+   "neta": 3.95,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796758678692,
+   "titulo": "Viking FK vs. Feyenoord Rotterdam",
+   "dur": 0.605,
+   "gan": 1.49,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
