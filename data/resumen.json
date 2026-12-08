@@ -1,84 +1,84 @@
 {
- "actualizado": 1796702924392,
- "inicio": 1795990492919,
+ "actualizado": 1796705939521,
+ "inicio": 1795993580003,
  "ejecucion": {
-  "inicio": 1796699924055,
-  "fin": 1796702924392,
-  "mensajes": 8125338,
+  "inicio": 1796702939194,
+  "fin": 1796705939521,
+  "mensajes": 8202383,
   "reconexiones": 0,
-  "eventos": 539,
+  "eventos": 543,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.24
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
  "total": 7667,
- "falsos": 6164,
+ "falsos": 6168,
  "largos": {
-  "episodios": 18862,
+  "episodios": 18863,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 983,
-  "eventos": 39
+  "episodios": 984,
+  "eventos": 40
  },
  "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3528,
-   "gan": 11532.68,
+   "n": 3527,
+   "gan": 11539.21,
    "nNeta": 1457,
    "neta": 3701.23
   },
   {
    "s": 2,
    "n": 1601,
-   "gan": 5544.96,
+   "gan": 5552.26,
    "nNeta": 563,
    "neta": 1465.4
   },
   {
    "s": 5,
-   "n": 845,
-   "gan": 3095.58,
+   "n": 846,
+   "gan": 3103.38,
    "nNeta": 259,
    "neta": 716.47
   },
   {
    "s": 30,
-   "n": 282,
-   "gan": 989.69,
+   "n": 283,
+   "gan": 997.49,
    "nNeta": 82,
    "neta": 93.1
   }
  ],
- "rentables": 3177,
+ "rentables": 3179,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
    "descartadas": 545,
    "neta": 224.4,
-   "dias": 8.2,
-   "semana": 191.49
+   "dias": 8.23,
+   "semana": 190.8
   },
   {
    "capital": 1000,
    "ops": 159,
    "descartadas": 545,
    "neta": 331.65,
-   "dias": 8.2,
-   "semana": 283
+   "dias": 8.23,
+   "semana": 281.99
   },
   {
    "capital": 2000,
    "ops": 171,
    "descartadas": 545,
    "neta": 457.38,
-   "dias": 8.2,
-   "semana": 390.29
+   "dias": 8.23,
+   "semana": 388.9
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 22.5,
-   "episodios": 986,
+   "horas": 23.3,
+   "episodios": 989,
    "sospechosas": 7,
    "realistaNeta": 155.56,
    "capital": {
@@ -280,7 +280,7 @@
   "reaccion": 0.5,
   "conDato": 7523,
   "n": 1978,
-  "gan": 5988.01,
+  "gan": 5995.31,
   "nNeta": 740,
   "neta": 1252.04
  },
@@ -288,17 +288,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1953
+   "n": 1954
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3183
+   "n": 3182
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1663
+   "n": 1662
   },
   {
    "et": "5–30 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 111
+   "n": 112
   }
  ],
  "porEvento": [
@@ -675,10 +675,34 @@
   },
   {
    "h": 1796702400000,
-   "n": 4
+   "n": 7
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796705779066,
+   "titulo": "Highest temperature in Mexico City on December 8?",
+   "dur": 0.028,
+   "gan": 0.65,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796702941689,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 1294.223,
+   "gan": 7.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796703886674,
+   "titulo": "Highest temperature in Kuala Lumpur on December 8?",
+   "dur": 0.021,
+   "gan": 0.61,
+   "neta": 0.55,
+   "lado": "si"
+  },
   {
    "inicio": 1796702872921,
    "titulo": "UC Sampdoria vs. Modena FC 2018",
@@ -772,30 +796,6 @@
    "titulo": "Highest temperature in Shenzhen on December 8?",
    "dur": 0.023,
    "gan": 0.53,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796694899373,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 27.93,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796693047920,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 49.053,
-   "gan": 0.64,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796693021656,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.302,
-   "gan": 0.64,
    "neta": 0.48,
    "lado": "si"
   }
