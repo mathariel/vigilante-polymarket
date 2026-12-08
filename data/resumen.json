@@ -1,84 +1,84 @@
 {
- "actualizado": 1796751204459,
- "inicio": 1795996527371,
+ "actualizado": 1796754220565,
+ "inicio": 1795999619825,
  "ejecucion": {
-  "inicio": 1796748204113,
-  "fin": 1796751204459,
-  "mensajes": 9356235,
+  "inicio": 1796751220267,
+  "fin": 1796754220565,
+  "mensajes": 10536013,
   "reconexiones": 1,
-  "eventos": 560,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 45,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.05
+  "nuevos": 70,
+  "nuevosRentables": 9,
+  "nuevosNeta": 5.21
  },
- "total": 7789,
- "falsos": 6274,
+ "total": 7820,
+ "falsos": 6293,
  "largos": {
-  "episodios": 18724,
-  "eventos": 128,
+  "episodios": 18680,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 982,
+  "episodios": 981,
   "eventos": 40
  },
- "mediana": 0.401,
+ "mediana": 0.403,
  "captura": [
   {
    "s": 0.5,
-   "n": 3594,
-   "gan": 11716.31,
-   "nNeta": 1487,
-   "neta": 3755.02
+   "n": 3619,
+   "gan": 11795.38,
+   "nNeta": 1494,
+   "neta": 3777.64
   },
   {
    "s": 2,
-   "n": 1630,
-   "gan": 5606.5,
-   "nNeta": 575,
-   "neta": 1471.42
+   "n": 1637,
+   "gan": 5620.01,
+   "nNeta": 578,
+   "neta": 1475.21
   },
   {
    "s": 5,
-   "n": 862,
-   "gan": 3134.46,
-   "nNeta": 264,
-   "neta": 718.16
+   "n": 860,
+   "gan": 3134.26,
+   "nNeta": 265,
+   "neta": 720.16
   },
   {
    "s": 30,
    "n": 290,
-   "gan": 1016.09,
-   "nNeta": 84,
-   "neta": 91.82
+   "gan": 1024.99,
+   "nNeta": 85,
+   "neta": 93.09
   }
  ],
- "rentables": 3227,
+ "rentables": 3233,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 138,
-   "descartadas": 562,
-   "neta": 229.53,
-   "dias": 8.68,
-   "semana": 185.06
+   "ops": 140,
+   "descartadas": 563,
+   "neta": 230.59,
+   "dias": 8.66,
+   "semana": 186.34
   },
   {
    "capital": 1000,
-   "ops": 160,
-   "descartadas": 562,
-   "neta": 334.62,
-   "dias": 8.68,
-   "semana": 269.8
+   "ops": 162,
+   "descartadas": 563,
+   "neta": 335.68,
+   "dias": 8.66,
+   "semana": 271.28
   },
   {
    "capital": 2000,
-   "ops": 172,
-   "descartadas": 562,
-   "neta": 457.32,
-   "dias": 8.68,
-   "semana": 368.72
+   "ops": 174,
+   "descartadas": 563,
+   "neta": 458.38,
+   "dias": 8.66,
+   "semana": 370.43
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 35.8,
-   "episodios": 1144,
-   "sospechosas": 11,
-   "realistaNeta": 176.24,
+   "horas": 36.7,
+   "episodios": 1214,
+   "sospechosas": 12,
+   "realistaNeta": 181.45,
    "capital": {
-    "500": 41.89,
-    "1000": 61,
-    "2000": 70.5
+    "500": 42.95,
+    "1000": 62.06,
+    "2000": 71.56
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 148,
+  "n": 149,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,11 +278,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7641,
-  "n": 2016,
-  "gan": 6064.95,
-  "nNeta": 758,
-  "neta": 1266.79
+  "conDato": 7671,
+  "n": 2024,
+  "gan": 6082.19,
+  "nNeta": 761,
+  "neta": 1270.33
  },
  "duraciones": [
   {
@@ -293,17 +293,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3234
+   "n": 3251
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1691
+   "n": 1707
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 572
+   "n": 570
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796493600000,
-   "n": 132
-  },
   {
    "h": 1796497200000,
    "n": 40
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796749200000,
-   "n": 44
+   "n": 81
+  },
+  {
+   "h": 1796752800000,
+   "n": 33
   }
  ],
  "recientes": [
   {
-   "inicio": 1796751190939,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 13.177,
-   "gan": 1.68,
+   "inicio": 1796754096204,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 2.737,
+   "gan": 0.63,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796751189702,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.23,
-   "gan": 0.54,
+   "inicio": 1796754037057,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.508,
+   "gan": 1.58,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796751189531,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.053,
-   "gan": 1.05,
+   "inicio": 1796754004989,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.89,
+   "gan": 0.72,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796751187046,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 2.451,
+   "inicio": 1796753995657,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 3.048,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796753990676,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 3.075,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796753814183,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.021,
    "gan": 0.75,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796751185390,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.622,
-   "gan": 0.53,
+   "inicio": 1796753813240,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.395,
+   "gan": 1.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796751185310,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.045,
-   "gan": 0.54,
+   "inicio": 1796753646797,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 4.867,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796751177174,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 7.914,
+   "inicio": 1796753558692,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 1.104,
    "gan": 0.99,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796751174140,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.154,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796753514600,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 0.497,
+   "gan": 0.59,
+   "neta": 0.23,
+   "lado": "no"
   },
   {
-   "inicio": 1796751173154,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.923,
+   "inicio": 1796753494580,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 1.071,
    "gan": 0.52,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796753428691,
+   "titulo": "Viking FK vs. Feyenoord Rotterdam",
+   "dur": 0.113,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796753197819,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 133.364,
+   "gan": 9.87,
+   "neta": 1.27,
    "lado": "si"
   },
   {
-   "inicio": 1796751169447,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 2.687,
-   "gan": 0.55,
+   "inicio": 1796753179551,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 4.323,
+   "gan": 3.02,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796751166924,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.062,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796751163624,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 2.313,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796751162848,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.008,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796751147411,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 15.059,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796751145064,
-   "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 0.026,
-   "gan": 0.51,
+   "inicio": 1796753152174,
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "dur": 5.465,
+   "gan": 0.7,
    "neta": 0,
    "lado": "si"
   }
