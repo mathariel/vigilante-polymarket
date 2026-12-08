@@ -1,84 +1,84 @@
 {
- "actualizado": 1796727064071,
+ "actualizado": 1796730077902,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796724063799,
-  "fin": 1796727064071,
-  "mensajes": 8758801,
-  "reconexiones": 10,
-  "eventos": 558,
+  "inicio": 1796727077567,
+  "fin": 1796730077902,
+  "mensajes": 8855282,
+  "reconexiones": 0,
+  "eventos": 563,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.38
+  "nuevos": 9,
+  "nuevosRentables": 7,
+  "nuevosNeta": 12.52
  },
- "total": 7660,
- "falsos": 6224,
+ "total": 7666,
+ "falsos": 6233,
  "largos": {
-  "episodios": 18858,
-  "eventos": 126,
+  "episodios": 18851,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.399,
+ "mediana": 0.4,
  "captura": [
   {
    "s": 0.5,
-   "n": 3526,
-   "gan": 11525.15,
-   "nNeta": 1456,
-   "neta": 3693.13
+   "n": 3531,
+   "gan": 11545.56,
+   "nNeta": 1462,
+   "neta": 3703.85
   },
   {
    "s": 2,
-   "n": 1600,
-   "gan": 5550.91,
-   "nNeta": 562,
-   "neta": 1464.59
+   "n": 1605,
+   "gan": 5566.96,
+   "nNeta": 567,
+   "neta": 1470.41
   },
   {
    "s": 5,
-   "n": 846,
-   "gan": 3103.33,
-   "nNeta": 259,
-   "neta": 716.18
+   "n": 851,
+   "gan": 3111.05,
+   "nNeta": 264,
+   "neta": 719.03
   },
   {
    "s": 30,
-   "n": 283,
-   "gan": 997.47,
-   "nNeta": 82,
-   "neta": 92.84
+   "n": 286,
+   "gan": 999.27,
+   "nNeta": 85,
+   "neta": 93.44
   }
  ],
- "rentables": 3171,
+ "rentables": 3179,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
-   "descartadas": 545,
+   "descartadas": 551,
    "neta": 226.25,
-   "dias": 8.44,
-   "semana": 187.66
+   "dias": 8.47,
+   "semana": 186.9
   },
   {
    "capital": 1000,
    "ops": 160,
-   "descartadas": 545,
+   "descartadas": 551,
    "neta": 333,
-   "dias": 8.44,
-   "semana": 276.19
+   "dias": 8.47,
+   "semana": 275.08
   },
   {
    "capital": 2000,
    "ops": 172,
-   "descartadas": 545,
+   "descartadas": 551,
    "neta": 458.02,
-   "dias": 8.44,
-   "semana": 379.89
+   "dias": 8.47,
+   "semana": 378.36
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 29.2,
-   "episodios": 1005,
-   "sospechosas": 8,
-   "realistaNeta": 159.16,
+   "horas": 30,
+   "episodios": 1014,
+   "sospechosas": 9,
+   "realistaNeta": 171.68,
    "capital": {
     "500": 40.41,
     "1000": 59.52,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 145,
+  "n": 146,
   "top": [
    {
     "inicio": 1796593676729,
@@ -255,6 +255,16 @@
     "ret": 18.6
    },
    {
+    "inicio": 1796728241711,
+    "titulo": "Swiss National Bank decision in December?",
+    "lado": "si",
+    "dur": 0.32,
+    "gan": 47.65,
+    "neta": 46.23,
+    "costo": 334.35,
+    "ret": 14.3
+   },
+   {
     "inicio": 1796040969565,
     "titulo": "FK Kudrivka vs. FK Kharkiv",
     "lado": "si",
@@ -263,57 +273,47 @@
     "neta": 29.4,
     "costo": 305.29,
     "ret": 11.7
-   },
-   {
-    "inicio": 1796593308084,
-    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-    "lado": "si",
-    "dur": 0.203,
-    "gan": 33.33,
-    "neta": 26.03,
-    "costo": 230.34,
-    "ret": 14.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7515,
-  "n": 1979,
-  "gan": 5996.89,
-  "nNeta": 741,
-  "neta": 1253.69
+  "conDato": 7520,
+  "n": 1985,
+  "gan": 6018.25,
+  "nNeta": 747,
+  "neta": 1264.41
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1947
+   "n": 1948
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3183
+   "n": 3184
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1661
+   "n": 1660
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 563
+   "n": 565
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 171
+   "n": 172
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 112
+   "n": 114
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796468400000,
-   "n": 11
-  },
   {
    "h": 1796472000000,
    "n": 59
@@ -676,9 +672,85 @@
   {
    "h": 1796724000000,
    "n": 5
+  },
+  {
+   "h": 1796727600000,
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796729444734,
+   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
+   "dur": 632.835,
+   "gan": 0.6,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796729398119,
+   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
+   "dur": 45.963,
+   "gan": 0.6,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796728800136,
+   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
+   "dur": 597.576,
+   "gan": 0.6,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796729344655,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 17.433,
+   "gan": 3.29,
+   "neta": 1.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796729329762,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 14.273,
+   "gan": 2.91,
+   "neta": 1.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796729324213,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 4.723,
+   "gan": 30.36,
+   "neta": 17.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796728241711,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 0.32,
+   "gan": 47.65,
+   "neta": 46.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796728240935,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 0.661,
+   "gan": 13.67,
+   "neta": 12.79,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796728240874,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 0.031,
+   "gan": 3.22,
+   "neta": 3.08,
+   "lado": "si"
+  },
   {
    "inicio": 1796726971667,
    "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
@@ -725,78 +797,6 @@
    "dur": 0.03,
    "gan": 0.75,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796723734484,
-   "titulo": "Lowest temperature in London on December 10?",
-   "dur": 0.011,
-   "gan": 0.68,
-   "neta": 0.55,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796723731011,
-   "titulo": "Lowest temperature in London on December 10?",
-   "dur": 0.301,
-   "gan": 0.7,
-   "neta": 0.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796719921766,
-   "titulo": "Highest temperature in Karachi on December 8?",
-   "dur": 0.03,
-   "gan": 1.8,
-   "neta": 1.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796719299837,
-   "titulo": "Persiba Balikpapan vs. Persis Solo",
-   "dur": 0.969,
-   "gan": 0.6,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796718180834,
-   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
-   "dur": 0.272,
-   "gan": 0.6,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796715189397,
-   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
-   "dur": 1.127,
-   "gan": 1.45,
-   "neta": 1.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796710907406,
-   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
-   "dur": 0.048,
-   "gan": 0.84,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796706608096,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 1.708,
-   "gan": 0.54,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796706607070,
-   "titulo": "Dozen eggs price in November?",
-   "dur": 0.016,
-   "gan": 0.54,
-   "neta": 0.34,
    "lado": "si"
   }
  ]
