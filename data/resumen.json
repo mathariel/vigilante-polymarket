@@ -1,21 +1,21 @@
 {
- "actualizado": 1796745170370,
+ "actualizado": 1796748186060,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796742169953,
-  "fin": 1796745170370,
-  "mensajes": 9039503,
+  "inicio": 1796745185729,
+  "fin": 1796748186060,
+  "mensajes": 9068461,
   "reconexiones": 0,
   "eventos": 579,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.14
+  "nuevos": 12,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7734,
- "falsos": 6259,
+ "total": 7746,
+ "falsos": 6269,
  "largos": {
-  "episodios": 18784,
+  "episodios": 18765,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.401,
+ "mediana": 0.4,
  "captura": [
   {
    "s": 0.5,
-   "n": 3566,
-   "gan": 11605.99,
-   "nNeta": 1477,
-   "neta": 3707.09
+   "n": 3570,
+   "gan": 11611.85,
+   "nNeta": 1478,
+   "neta": 3707.9
   },
   {
    "s": 2,
-   "n": 1620,
-   "gan": 5594.29,
+   "n": 1621,
+   "gan": 5595.45,
    "nNeta": 574,
    "neta": 1471.37
   },
   {
    "s": 5,
-   "n": 857,
-   "gan": 3129.17,
+   "n": 858,
+   "gan": 3130.33,
    "nNeta": 264,
    "neta": 718.16
   },
   {
    "s": 30,
-   "n": 288,
-   "gan": 1014.05,
+   "n": 289,
+   "gan": 1015.21,
    "nNeta": 83,
    "neta": 91.77
   }
  ],
- "rentables": 3210,
+ "rentables": 3219,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
    "descartadas": 561,
    "neta": 229.53,
-   "dias": 8.62,
-   "semana": 186.43
+   "dias": 8.65,
+   "semana": 185.68
   },
   {
    "capital": 1000,
    "ops": 160,
    "descartadas": 561,
    "neta": 334.62,
-   "dias": 8.62,
-   "semana": 271.79
+   "dias": 8.65,
+   "semana": 270.69
   },
   {
    "capital": 2000,
    "ops": 172,
    "descartadas": 561,
    "neta": 457.32,
-   "dias": 8.62,
-   "semana": 371.45
+   "dias": 8.65,
+   "semana": 369.95
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 34.2,
-   "episodios": 1087,
-   "sospechosas": 9,
+   "horas": 35,
+   "episodios": 1099,
+   "sospechosas": 10,
    "realistaNeta": 176.19,
    "capital": {
     "500": 41.89,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 146,
+  "n": 147,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7588,
-  "n": 2004,
-  "gan": 6048.81,
+  "conDato": 7599,
+  "n": 2006,
+  "gan": 6052.53,
   "nNeta": 757,
   "neta": 1266.74
  },
@@ -288,17 +288,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1966
+   "n": 1967
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3210
+   "n": 3219
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1678
+   "n": 1679
   },
   {
    "et": "5–30 s",
@@ -308,7 +308,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 172
+   "n": 173
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796486400000,
-   "n": 266
-  },
   {
    "h": 1796490000000,
    "n": 76
@@ -676,9 +672,109 @@
   {
    "h": 1796742000000,
    "n": 4
+  },
+  {
+   "h": 1796745600000,
+   "n": 12
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796748102883,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 1.887,
+   "gan": 2.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796747813788,
+   "titulo": "Gukesh vs. Sindarov: Game 12",
+   "dur": 0.976,
+   "gan": 1.57,
+   "neta": 0.81,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796747803342,
+   "titulo": "Highest temperature in Hong Kong on December 9?",
+   "dur": 0.33,
+   "gan": 1,
+   "neta": 0.89,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796747802917,
+   "titulo": "Highest temperature in Hong Kong on December 9?",
+   "dur": 0.397,
+   "gan": 33.02,
+   "neta": 32.59,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796747695434,
+   "titulo": "Gukesh vs. Sindarov: Game 12",
+   "dur": 44.593,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796747559820,
+   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
+   "dur": 0.335,
+   "gan": 0.9,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796747559528,
+   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
+   "dur": 0.151,
+   "gan": 0.53,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796747518758,
+   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
+   "dur": 0.141,
+   "gan": 2.77,
+   "neta": 2.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796747082755,
+   "titulo": "Highest temperature in London on December 8?",
+   "dur": 0.027,
+   "gan": 1.14,
+   "neta": 0.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796746773717,
+   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
+   "dur": 0.36,
+   "gan": 1.08,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796746587823,
+   "titulo": "National Bank of Egypt Club vs. El Gouna SC",
+   "dur": 0.992,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796746423916,
+   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
+   "dur": 0.235,
+   "gan": 1.36,
+   "neta": 1.05,
+   "lado": "si"
+  },
   {
    "inicio": 1796744066104,
    "titulo": "Tala'ea El Gaish SC vs. Wadi Degla SC",
@@ -701,102 +797,6 @@
    "dur": 0.022,
    "gan": 0.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796742552814,
-   "titulo": "Gukesh vs. Sindarov: Game 12",
-   "dur": 3.67,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741981326,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.74,
-   "gan": 0.77,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741978763,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.418,
-   "gan": 1.03,
-   "neta": 0.26,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741976626,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 2.113,
-   "gan": 0.6,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741965478,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.051,
-   "gan": 0.56,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741963213,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 2.012,
-   "gan": 0.75,
-   "neta": 0.29,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741961497,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 1.659,
-   "gan": 0.77,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796741956334,
-   "titulo": "Isenmulang Kalteng FC vs. Persija Jakarta",
-   "dur": 0.089,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796740862705,
-   "titulo": "Amarante FC vs. AVS Futebol SAD",
-   "dur": 1.124,
-   "gan": 13.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796740817945,
-   "titulo": "Al Shorta SC vs. East Bengal FC",
-   "dur": 3.285,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796740669639,
-   "titulo": "Highest temperature in Tokyo on December 9?",
-   "dur": 1.509,
-   "gan": 3.18,
-   "neta": 2.99,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796740262529,
-   "titulo": "Highest temperature in Taipei on December 9?",
-   "dur": 0.057,
-   "gan": 1.43,
-   "neta": 1.34,
    "lado": "si"
   }
  ]
