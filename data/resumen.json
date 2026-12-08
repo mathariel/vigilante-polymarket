@@ -1,21 +1,21 @@
 {
- "actualizado": 1796696897244,
+ "actualizado": 1796699910438,
  "inicio": 1795990492919,
  "ejecucion": {
-  "inicio": 1796693896897,
-  "fin": 1796696897244,
-  "mensajes": 7331395,
+  "inicio": 1796696910097,
+  "fin": 1796699910438,
+  "mensajes": 7836779,
   "reconexiones": 0,
-  "eventos": 550,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.1
  },
- "total": 7669,
- "falsos": 6150,
+ "total": 7662,
+ "falsos": 6166,
  "largos": {
-  "episodios": 18860,
+  "episodios": 18857,
   "eventos": 124,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3529,
-   "gan": 11525.19,
-   "nNeta": 1457,
-   "neta": 3702.18
+   "n": 3526,
+   "gan": 11523.2,
+   "nNeta": 1456,
+   "neta": 3701.79
   },
   {
    "s": 2,
-   "n": 1602,
-   "gan": 5537.71,
+   "n": 1601,
+   "gan": 5536.97,
    "nNeta": 564,
-   "neta": 1467.5
+   "neta": 1467.2
   },
   {
    "s": 5,
-   "n": 842,
-   "gan": 3084.69,
-   "nNeta": 258,
-   "neta": 716.37
+   "n": 843,
+   "gan": 3085.21,
+   "nNeta": 259,
+   "neta": 716.47
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3175,
+ "rentables": 3173,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
    "descartadas": 546,
    "neta": 223.16,
-   "dias": 8.15,
-   "semana": 191.65
+   "dias": 8.18,
+   "semana": 191.06
   },
   {
    "capital": 1000,
    "ops": 157,
    "descartadas": 546,
    "neta": 330.41,
-   "dias": 8.15,
-   "semana": 283.76
+   "dias": 8.18,
+   "semana": 282.88
   },
   {
    "capital": 2000,
    "ops": 169,
    "descartadas": 546,
    "neta": 456.14,
-   "dias": 8.15,
-   "semana": 391.73
+   "dias": 8.18,
+   "semana": 390.52
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 20.8,
-   "episodios": 977,
+   "horas": 21.7,
+   "episodios": 978,
    "sospechosas": 7,
-   "realistaNeta": 154.22,
+   "realistaNeta": 154.32,
    "capital": {
     "500": 37.86,
     "1000": 56.97,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7525,
-  "n": 1977,
-  "gan": 5979.37,
+  "conDato": 7518,
+  "n": 1976,
+  "gan": 5978.63,
   "nNeta": 739,
-  "neta": 1252.9
+  "neta": 1252.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1953
+   "n": 1950
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3184
+   "n": 3183
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1667
+   "n": 1663
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 562
+   "n": 563
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796436000000,
-   "n": 5
-  },
   {
    "h": 1796443200000,
    "n": 4
@@ -676,9 +672,21 @@
   {
    "h": 1796695200000,
    "n": 3
+  },
+  {
+   "h": 1796698800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796698940757,
+   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
+   "dur": 18.706,
+   "gan": 0.52,
+   "neta": 0.1,
+   "lado": "si"
+  },
   {
    "inicio": 1796696257682,
    "titulo": "Highest temperature in Chengdu on December 8?",
@@ -789,14 +797,6 @@
    "dur": 0.774,
    "gan": 0.56,
    "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796690653722,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 0.016,
-   "gan": 1.07,
-   "neta": 0.61,
    "lado": "si"
   }
  ]
