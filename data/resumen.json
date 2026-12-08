@@ -1,21 +1,21 @@
 {
- "actualizado": 1796730077902,
+ "actualizado": 1796733093405,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796727077567,
-  "fin": 1796730077902,
-  "mensajes": 8855282,
-  "reconexiones": 0,
-  "eventos": 563,
+  "inicio": 1796730093062,
+  "fin": 1796733093405,
+  "mensajes": 9045980,
+  "reconexiones": 11,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 7,
-  "nuevosNeta": 12.52
+  "nuevos": 24,
+  "nuevosRentables": 4,
+  "nuevosNeta": 0.9
  },
- "total": 7666,
- "falsos": 6233,
+ "total": 7690,
+ "falsos": 6235,
  "largos": {
-  "episodios": 18851,
+  "episodios": 18832,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.4,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3531,
-   "gan": 11545.56,
-   "nNeta": 1462,
-   "neta": 3703.85
+   "n": 3539,
+   "gan": 11551.95,
+   "nNeta": 1469,
+   "neta": 3705.08
   },
   {
    "s": 2,
-   "n": 1605,
-   "gan": 5566.96,
-   "nNeta": 567,
-   "neta": 1470.41
+   "n": 1608,
+   "gan": 5569.12,
+   "nNeta": 570,
+   "neta": 1470.83
   },
   {
    "s": 5,
-   "n": 851,
-   "gan": 3111.05,
-   "nNeta": 264,
-   "neta": 719.03
+   "n": 853,
+   "gan": 3112.43,
+   "nNeta": 266,
+   "neta": 719.33
   },
   {
    "s": 30,
-   "n": 286,
-   "gan": 999.27,
-   "nNeta": 85,
-   "neta": 93.44
+   "n": 287,
+   "gan": 999.87,
+   "nNeta": 86,
+   "neta": 93.64
   }
  ],
- "rentables": 3179,
+ "rentables": 3196,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 138,
-   "descartadas": 551,
-   "neta": 226.25,
-   "dias": 8.47,
-   "semana": 186.9
+   "ops": 139,
+   "descartadas": 554,
+   "neta": 226.73,
+   "dias": 8.51,
+   "semana": 186.53
   },
   {
    "capital": 1000,
-   "ops": 160,
-   "descartadas": 551,
-   "neta": 333,
-   "dias": 8.47,
-   "semana": 275.08
+   "ops": 161,
+   "descartadas": 554,
+   "neta": 333.48,
+   "dias": 8.51,
+   "semana": 274.35
   },
   {
    "capital": 2000,
-   "ops": 172,
-   "descartadas": 551,
-   "neta": 458.02,
-   "dias": 8.47,
-   "semana": 378.36
+   "ops": 173,
+   "descartadas": 554,
+   "neta": 458.5,
+   "dias": 8.51,
+   "semana": 377.2
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 30,
-   "episodios": 1014,
+   "horas": 30.8,
+   "episodios": 1038,
    "sospechosas": 9,
-   "realistaNeta": 171.68,
+   "realistaNeta": 172.58,
    "capital": {
-    "500": 40.41,
-    "1000": 59.52,
-    "2000": 69.02
+    "500": 40.89,
+    "1000": 60,
+    "2000": 69.5
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7520,
-  "n": 1985,
-  "gan": 6018.25,
-  "nNeta": 747,
-  "neta": 1264.41
+  "conDato": 7544,
+  "n": 1989,
+  "gan": 6021.39,
+  "nNeta": 751,
+  "neta": 1265.31
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1948
+   "n": 1953
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3184
+   "n": 3198
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1660
+   "n": 1663
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 565
+   "n": 566
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 114
+   "n": 115
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796472000000,
-   "n": 59
-  },
   {
    "h": 1796475600000,
    "n": 84
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796727600000,
-   "n": 9
+   "n": 11
+  },
+  {
+   "h": 1796731200000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1796729444734,
-   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
-   "dur": 632.835,
-   "gan": 0.6,
-   "neta": 0.2,
+   "inicio": 1796732204915,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.118,
+   "gan": 0.57,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796729398119,
-   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
-   "dur": 45.963,
-   "gan": 0.6,
-   "neta": 0.2,
+   "inicio": 1796732204907,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.006,
+   "gan": 0.57,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796728800136,
-   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
-   "dur": 597.576,
-   "gan": 0.6,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796729344655,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 17.433,
-   "gan": 3.29,
-   "neta": 1.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796729329762,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 14.273,
-   "gan": 2.91,
-   "neta": 1.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796729324213,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 4.723,
-   "gan": 30.36,
-   "neta": 17.67,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796728241711,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 0.32,
-   "gan": 47.65,
-   "neta": 46.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796728240935,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 0.661,
-   "gan": 13.67,
-   "neta": 12.79,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796728240874,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 0.031,
-   "gan": 3.22,
-   "neta": 3.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796726971667,
-   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
-   "dur": 0.065,
-   "gan": 0.51,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796726742728,
-   "titulo": "Bank of Canada Decision in December?",
-   "dur": 0.305,
-   "gan": 1.12,
-   "neta": 0.66,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796726070802,
-   "titulo": "November Inflation China - Annual",
-   "dur": 93.181,
-   "gan": 0.66,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796724032825,
-   "titulo": "Persiba Balikpapan vs. Persis Solo",
-   "dur": 0.29,
-   "gan": 0.64,
+   "inicio": 1796732178968,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 25.908,
+   "gan": 0.83,
    "neta": 0.1,
    "lado": "si"
   },
   {
-   "inicio": 1796724032309,
-   "titulo": "Persiba Balikpapan vs. Persis Solo",
-   "dur": 0.205,
-   "gan": 0.61,
+   "inicio": 1796732178020,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.802,
+   "gan": 0.52,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732176856,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 1.073,
+   "gan": 0.76,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732176709,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.108,
+   "gan": 0.6,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732176176,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.305,
+   "gan": 0.9,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732176126,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.038,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796723785958,
-   "titulo": "Persiba Balikpapan vs. Persis Solo",
-   "dur": 0.03,
-   "gan": 0.75,
+   "inicio": 1796732175691,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.425,
+   "gan": 0.66,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732175610,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.029,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732170764,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 3.924,
+   "gan": 0.78,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732170568,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.165,
+   "gan": 0.76,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732168416,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.244,
+   "gan": 0.99,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732167656,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.618,
+   "gan": 0.75,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796732167106,
+   "titulo": "Benevento Calcio vs. Calcio Padova",
+   "dur": 0.451,
+   "gan": 0.68,
+   "neta": 0.15,
    "lado": "si"
   }
  ]
