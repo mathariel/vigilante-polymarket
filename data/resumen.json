@@ -1,84 +1,84 @@
 {
- "actualizado": 1796748186060,
+ "actualizado": 1796751204459,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796745185729,
-  "fin": 1796748186060,
-  "mensajes": 9068461,
-  "reconexiones": 0,
-  "eventos": 579,
+  "inicio": 1796748204113,
+  "fin": 1796751204459,
+  "mensajes": 9356235,
+  "reconexiones": 1,
+  "eventos": 560,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 45,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.05
  },
- "total": 7746,
- "falsos": 6269,
+ "total": 7789,
+ "falsos": 6274,
  "largos": {
-  "episodios": 18765,
-  "eventos": 127,
+  "episodios": 18724,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 983,
+  "episodios": 982,
   "eventos": 40
  },
- "mediana": 0.4,
+ "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3570,
-   "gan": 11611.85,
-   "nNeta": 1478,
-   "neta": 3707.9
+   "n": 3594,
+   "gan": 11716.31,
+   "nNeta": 1487,
+   "neta": 3755.02
   },
   {
    "s": 2,
-   "n": 1621,
-   "gan": 5595.45,
-   "nNeta": 574,
-   "neta": 1471.37
+   "n": 1630,
+   "gan": 5606.5,
+   "nNeta": 575,
+   "neta": 1471.42
   },
   {
    "s": 5,
-   "n": 858,
-   "gan": 3130.33,
+   "n": 862,
+   "gan": 3134.46,
    "nNeta": 264,
    "neta": 718.16
   },
   {
    "s": 30,
-   "n": 289,
-   "gan": 1015.21,
-   "nNeta": 83,
-   "neta": 91.77
+   "n": 290,
+   "gan": 1016.09,
+   "nNeta": 84,
+   "neta": 91.82
   }
  ],
- "rentables": 3219,
+ "rentables": 3227,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
-   "descartadas": 561,
+   "descartadas": 562,
    "neta": 229.53,
-   "dias": 8.65,
-   "semana": 185.68
+   "dias": 8.68,
+   "semana": 185.06
   },
   {
    "capital": 1000,
    "ops": 160,
-   "descartadas": 561,
+   "descartadas": 562,
    "neta": 334.62,
-   "dias": 8.65,
-   "semana": 270.69
+   "dias": 8.68,
+   "semana": 269.8
   },
   {
    "capital": 2000,
    "ops": 172,
-   "descartadas": 561,
+   "descartadas": 562,
    "neta": 457.32,
-   "dias": 8.65,
-   "semana": 369.95
+   "dias": 8.68,
+   "semana": 368.72
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 35,
-   "episodios": 1099,
-   "sospechosas": 10,
-   "realistaNeta": 176.19,
+   "horas": 35.8,
+   "episodios": 1144,
+   "sospechosas": 11,
+   "realistaNeta": 176.24,
    "capital": {
     "500": 41.89,
     "1000": 61,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 147,
+  "n": 148,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7599,
-  "n": 2006,
-  "gan": 6052.53,
-  "nNeta": 757,
-  "neta": 1266.74
+  "conDato": 7641,
+  "n": 2016,
+  "gan": 6064.95,
+  "nNeta": 758,
+  "neta": 1266.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1967
+   "n": 1979
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3219
+   "n": 3234
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1679
+   "n": 1691
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 569
+   "n": 572
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 173
+   "n": 174
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796490000000,
-   "n": 76
-  },
   {
    "h": 1796493600000,
    "n": 132
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796745600000,
-   "n": 12
+   "n": 13
+  },
+  {
+   "h": 1796749200000,
+   "n": 44
   }
  ],
  "recientes": [
   {
-   "inicio": 1796748102883,
+   "inicio": 1796751190939,
    "titulo": "Al Gharafa SC vs. Al Nassr Club",
-   "dur": 1.887,
-   "gan": 2.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796747813788,
-   "titulo": "Gukesh vs. Sindarov: Game 12",
-   "dur": 0.976,
-   "gan": 1.57,
-   "neta": 0.81,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796747803342,
-   "titulo": "Highest temperature in Hong Kong on December 9?",
-   "dur": 0.33,
-   "gan": 1,
-   "neta": 0.89,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796747802917,
-   "titulo": "Highest temperature in Hong Kong on December 9?",
-   "dur": 0.397,
-   "gan": 33.02,
-   "neta": 32.59,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796747695434,
-   "titulo": "Gukesh vs. Sindarov: Game 12",
-   "dur": 44.593,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796747559820,
-   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
-   "dur": 0.335,
-   "gan": 0.9,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796747559528,
-   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
-   "dur": 0.151,
-   "gan": 0.53,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796747518758,
-   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
-   "dur": 0.141,
-   "gan": 2.77,
-   "neta": 2.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796747082755,
-   "titulo": "Highest temperature in London on December 8?",
-   "dur": 0.027,
-   "gan": 1.14,
-   "neta": 0.99,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796746773717,
-   "titulo": "Ascoli Calcio 1898 FC vs. SS Juve Stabia",
-   "dur": 0.36,
-   "gan": 1.08,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796746587823,
-   "titulo": "National Bank of Egypt Club vs. El Gouna SC",
-   "dur": 0.992,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796746423916,
-   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
-   "dur": 0.235,
-   "gan": 1.36,
-   "neta": 1.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796744066104,
-   "titulo": "Tala'ea El Gaish SC vs. Wadi Degla SC",
-   "dur": 0.069,
-   "gan": 0.56,
+   "dur": 13.177,
+   "gan": 1.68,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796744057323,
-   "titulo": "Tala'ea El Gaish SC vs. Wadi Degla SC",
-   "dur": 0.729,
+   "inicio": 1796751189702,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.23,
    "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796744041287,
-   "titulo": "Tala'ea El Gaish SC vs. Wadi Degla SC",
-   "dur": 0.022,
-   "gan": 0.5,
+   "inicio": 1796751189531,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.053,
+   "gan": 1.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751187046,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 2.451,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751185390,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.622,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751185310,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.045,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751177174,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 7.914,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751174140,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.154,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751173154,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.923,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751169447,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 2.687,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751166924,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.062,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751163624,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 2.313,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751162848,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.008,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751147411,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 15.059,
+   "gan": 1.07,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796751145064,
+   "titulo": "Al Gharafa SC vs. Al Nassr Club",
+   "dur": 0.026,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   }
