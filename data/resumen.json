@@ -1,84 +1,84 @@
 {
- "actualizado": 1796766284614,
- "inicio": 1796011627012,
+ "actualizado": 1796769299771,
+ "inicio": 1796026751961,
  "ejecucion": {
-  "inicio": 1796763284256,
-  "fin": 1796766284614,
-  "mensajes": 13866071,
-  "reconexiones": 4,
-  "eventos": 582,
+  "inicio": 1796766299385,
+  "fin": 1796769299771,
+  "mensajes": 8855382,
+  "reconexiones": 2,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 225,
-  "nuevosRentables": 6,
-  "nuevosNeta": 2.88
+  "nuevos": 79,
+  "nuevosRentables": 2,
+  "nuevosNeta": 10.57
  },
- "total": 8246,
- "falsos": 6373,
+ "total": 8319,
+ "falsos": 6384,
  "largos": {
-  "episodios": 18215,
+  "episodios": 18140,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 960,
+  "episodios": 958,
   "eventos": 39
  },
- "mediana": 0.402,
+ "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3810,
-   "gan": 12734.39,
-   "nNeta": 1519,
-   "neta": 4066.14
+   "n": 3834,
+   "gan": 12773.94,
+   "nNeta": 1526,
+   "neta": 4080.73
   },
   {
    "s": 2,
-   "n": 1708,
-   "gan": 5882.02,
-   "nNeta": 579,
-   "neta": 1538.51
+   "n": 1713,
+   "gan": 5898.48,
+   "nNeta": 581,
+   "neta": 1549.08
   },
   {
    "s": 5,
-   "n": 887,
-   "gan": 3294,
-   "nNeta": 264,
-   "neta": 784.89
+   "n": 888,
+   "gan": 3305.37,
+   "nNeta": 265,
+   "neta": 794.34
   },
   {
    "s": 30,
    "n": 286,
-   "gan": 1010.98,
-   "nNeta": 82,
-   "neta": 90.22
+   "gan": 1020.26,
+   "nNeta": 83,
+   "neta": 99.67
   }
  ],
- "rentables": 3288,
+ "rentables": 3320,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 140,
+   "ops": 142,
    "descartadas": 562,
-   "neta": 232.88,
-   "dias": 8.55,
-   "semana": 190.57
+   "neta": 234.48,
+   "dias": 8.5,
+   "semana": 193
   },
   {
    "capital": 1000,
-   "ops": 164,
+   "ops": 166,
    "descartadas": 562,
-   "neta": 343.4,
-   "dias": 8.55,
-   "semana": 281.01
+   "neta": 345,
+   "dias": 8.5,
+   "semana": 283.97
   },
   {
    "capital": 2000,
-   "ops": 176,
+   "ops": 178,
    "descartadas": 562,
-   "neta": 478.1,
-   "dias": 8.55,
-   "semana": 391.24
+   "neta": 479.7,
+   "dias": 8.5,
+   "semana": 394.84
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 40,
-   "episodios": 1775,
-   "sospechosas": 14,
-   "realistaNeta": 256.03,
+   "horas": 40.8,
+   "episodios": 1854,
+   "sospechosas": 17,
+   "realistaNeta": 266.6,
    "capital": {
-    "500": 48.92,
-    "1000": 74.58,
-    "2000": 97.18
+    "500": 50.53,
+    "1000": 76.18,
+    "2000": 98.78
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 149,
+  "n": 152,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8097,
-  "n": 2108,
-  "gan": 6384.53,
-  "nNeta": 763,
-  "neta": 1329.51
+  "conDato": 8167,
+  "n": 2116,
+  "gan": 6403.11,
+  "nNeta": 765,
+  "neta": 1340.08
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2083
+   "n": 2109
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3444
+   "n": 3480
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1808
+   "n": 1818
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 601
+   "n": 602
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 173
+   "n": 172
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 113
+   "n": 114
   }
  ],
  "porEvento": [
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "n": 127,
-   "gan": 172.37,
+   "n": 128,
+   "gan": 173.02,
    "neta": 0.49,
-   "mediana": 0.35
+   "mediana": 0.383
   },
   {
    "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796508000000,
-   "n": 64
-  },
   {
    "h": 1796511600000,
    "n": 42
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796763600000,
-   "n": 219
+   "n": 297
+  },
+  {
+   "h": 1796767200000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1796766284129,
-   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "dur": 0.129,
-   "gan": 1.25,
-   "neta": 0,
+   "inicio": 1796766831952,
+   "titulo": "AS Roma vs. Sporting CP",
+   "dur": 2467.436,
+   "gan": 10.56,
+   "neta": 9.45,
    "lado": "no"
   },
   {
-   "inicio": 1796766280124,
-   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "dur": 0.019,
-   "gan": 44.68,
-   "neta": 14.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796766279219,
-   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "dur": 0.016,
-   "gan": 0.56,
-   "neta": 0.38,
+   "inicio": 1796767279991,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 1.118,
+   "gan": 1.17,
+   "neta": 0.66,
    "lado": "si"
   },
   {
-   "inicio": 1796766266737,
-   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "dur": 1.975,
-   "gan": 0.5,
+   "inicio": 1796767085420,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 1.799,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766257953,
-   "titulo": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "dur": 1.038,
-   "gan": 9.3,
+   "inicio": 1796767080538,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 4.812,
+   "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766246000,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.665,
-   "gan": 0.64,
+   "inicio": 1796767015754,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 4.274,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766153014,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 1.81,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796766146198,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 6.405,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796766145813,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 0.056,
+   "inicio": 1796767012701,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 1.722,
    "gan": 0.53,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796766102516,
-   "titulo": "West Bromwich Albion FC vs. Cardiff City FC",
-   "dur": 0.137,
-   "gan": 0.99,
-   "neta": 0.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796766061246,
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "dur": 1.967,
-   "gan": 0.67,
+   "inicio": 1796767010739,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 1.459,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766062196,
-   "titulo": "Birmingham City FC vs. Watford FC",
-   "dur": 0.049,
-   "gan": 0.51,
+   "inicio": 1796767010172,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.197,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766062047,
-   "titulo": "Birmingham City FC vs. Watford FC",
-   "dur": 0.035,
-   "gan": 0.51,
+   "inicio": 1796767009869,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.076,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766061963,
-   "titulo": "Birmingham City FC vs. Watford FC",
-   "dur": 0.036,
-   "gan": 0.51,
+   "inicio": 1796767009563,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.086,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796766061889,
-   "titulo": "Birmingham City FC vs. Watford FC",
-   "dur": 0.03,
-   "gan": 0.51,
+   "inicio": 1796767004244,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 4.98,
+   "gan": 0.55,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796767003069,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.32,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796767001384,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 1.553,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796767001267,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.074,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796766946591,
+   "titulo": "AEK vs. Galatasaray SK",
+   "dur": 0.345,
+   "gan": 1.99,
+   "neta": 1.04,
    "lado": "no"
   }
  ]
