@@ -1,19 +1,19 @@
 {
- "actualizado": 1796721033031,
+ "actualizado": 1796724049094,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796718032722,
-  "fin": 1796721033031,
-  "mensajes": 8908023,
-  "reconexiones": 12,
-  "eventos": 557,
+  "inicio": 1796721048748,
+  "fin": 1796724049094,
+  "mensajes": 8961918,
+  "reconexiones": 0,
+  "eventos": 559,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 5,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 7665,
- "falsos": 6205,
+ "total": 7668,
+ "falsos": 6208,
  "largos": {
   "episodios": 18859,
   "eventos": 126,
@@ -23,7 +23,7 @@
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.399,
+ "mediana": 0.398,
  "captura": [
   {
    "s": 0.5,
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3177,
+ "rentables": 3179,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
    "descartadas": 545,
    "neta": 225.33,
-   "dias": 8.37,
-   "semana": 188.34
+   "dias": 8.41,
+   "semana": 187.56
   },
   {
    "capital": 1000,
    "ops": 160,
    "descartadas": 545,
    "neta": 332.58,
-   "dias": 8.37,
-   "semana": 277.98
+   "dias": 8.41,
+   "semana": 276.83
   },
   {
    "capital": 2000,
    "ops": 172,
    "descartadas": 545,
    "neta": 458.31,
-   "dias": 8.37,
-   "semana": 383.07
+   "dias": 8.41,
+   "semana": 381.48
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 27.5,
-   "episodios": 997,
+   "horas": 28.3,
+   "episodios": 1002,
    "sospechosas": 8,
    "realistaNeta": 158.78,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7520,
+  "conDato": 7523,
   "n": 1979,
   "gan": 5996.94,
   "nNeta": 741,
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1954
+   "n": 1955
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3181
+   "n": 3183
   },
   {
    "et": "1–5 s",
@@ -389,14 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796461200000,
-   "n": 6
-  },
-  {
-   "h": 1796464800000,
-   "n": 21
-  },
   {
    "h": 1796468400000,
    "n": 11
@@ -676,9 +668,57 @@
   {
    "h": 1796716800000,
    "n": 3
+  },
+  {
+   "h": 1796720400000,
+   "n": 3
+  },
+  {
+   "h": 1796724000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796724032825,
+   "titulo": "Persiba Balikpapan vs. Persis Solo",
+   "dur": 0.29,
+   "gan": 0.64,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796724032309,
+   "titulo": "Persiba Balikpapan vs. Persis Solo",
+   "dur": 0.205,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796723785958,
+   "titulo": "Persiba Balikpapan vs. Persis Solo",
+   "dur": 0.03,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796723734484,
+   "titulo": "Lowest temperature in London on December 10?",
+   "dur": 0.011,
+   "gan": 0.68,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796723731011,
+   "titulo": "Lowest temperature in London on December 10?",
+   "dur": 0.301,
+   "gan": 0.7,
+   "neta": 0.57,
+   "lado": "no"
+  },
   {
    "inicio": 1796719921766,
    "titulo": "Highest temperature in Karachi on December 8?",
@@ -758,46 +798,6 @@
    "gan": 7.8,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796703886674,
-   "titulo": "Highest temperature in Kuala Lumpur on December 8?",
-   "dur": 0.021,
-   "gan": 0.61,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796702872921,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 51.137,
-   "gan": 14.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796702788942,
-   "titulo": "Highest temperature in Hong Kong on December 8?",
-   "dur": 0.094,
-   "gan": 1.62,
-   "neta": 1.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796702770159,
-   "titulo": "Highest temperature in Hong Kong on December 8?",
-   "dur": 0.039,
-   "gan": 0.81,
-   "neta": 0.7,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796702747748,
-   "titulo": "Highest temperature in Hong Kong on December 8?",
-   "dur": 0.035,
-   "gan": 0.55,
-   "neta": 0.39,
-   "lado": "si"
   }
  ]
 }
