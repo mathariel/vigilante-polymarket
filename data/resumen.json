@@ -1,26 +1,26 @@
 {
- "actualizado": 1796708961437,
+ "actualizado": 1796711978100,
  "inicio": 1795993580003,
  "ejecucion": {
-  "inicio": 1796705961191,
-  "fin": 1796708961437,
-  "mensajes": 8965478,
+  "inicio": 1796708977738,
+  "fin": 1796711978100,
+  "mensajes": 8873753,
   "reconexiones": 0,
-  "eventos": 541,
+  "eventos": 553,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 2,
-  "nuevosNeta": 2.29
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7668,
- "falsos": 6173,
+ "total": 7666,
+ "falsos": 6177,
  "largos": {
-  "episodios": 18862,
+  "episodios": 18866,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 984,
+  "episodios": 983,
   "eventos": 40
  },
  "mediana": 0.399,
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3180,
+ "rentables": 3178,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
    "descartadas": 545,
    "neta": 224.4,
-   "dias": 8.24,
-   "semana": 190.6
+   "dias": 8.28,
+   "semana": 189.79
   },
   {
    "capital": 1000,
    "ops": 159,
    "descartadas": 545,
    "neta": 331.65,
-   "dias": 8.24,
-   "semana": 281.69
+   "dias": 8.28,
+   "semana": 280.5
   },
   {
    "capital": 2000,
    "ops": 171,
    "descartadas": 545,
    "neta": 457.38,
-   "dias": 8.24,
-   "semana": 388.48
+   "dias": 8.28,
+   "semana": 386.84
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 24.2,
-   "episodios": 992,
+   "horas": 25,
+   "episodios": 993,
    "sospechosas": 7,
    "realistaNeta": 157.85,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7524,
+  "conDato": 7522,
   "n": 1978,
   "gan": 5995.89,
   "nNeta": 740,
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1955
+   "n": 1954
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3182
+   "n": 3181
   },
   {
    "et": "1–5 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796450400000,
-   "n": 48
-  },
   {
    "h": 1796454000000,
    "n": 19
@@ -676,9 +672,21 @@
   {
    "h": 1796706000000,
    "n": 2
+  },
+  {
+   "h": 1796709600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796710907406,
+   "titulo": "Elon Musk # tweets December 1 - December 8, 2026?",
+   "dur": 0.048,
+   "gan": 0.84,
+   "neta": 0.12,
+   "lado": "si"
+  },
   {
    "inicio": 1796706608096,
    "titulo": "Dozen eggs price in November?",
@@ -789,14 +797,6 @@
    "dur": 1.588,
    "gan": 1.06,
    "neta": 0.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796698940757,
-   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "dur": 18.706,
-   "gan": 0.52,
-   "neta": 0.1,
    "lado": "si"
   }
  ]
