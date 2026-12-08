@@ -1,21 +1,21 @@
 {
- "actualizado": 1796724049094,
+ "actualizado": 1796727064071,
  "inicio": 1795996527371,
  "ejecucion": {
-  "inicio": 1796721048748,
-  "fin": 1796724049094,
-  "mensajes": 8961918,
-  "reconexiones": 0,
-  "eventos": 559,
+  "inicio": 1796724063799,
+  "fin": 1796727064071,
+  "mensajes": 8758801,
+  "reconexiones": 10,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.38
  },
- "total": 7668,
- "falsos": 6208,
+ "total": 7660,
+ "falsos": 6224,
  "largos": {
-  "episodios": 18859,
+  "episodios": 18858,
   "eventos": 126,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 983,
   "eventos": 40
  },
- "mediana": 0.398,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3527,
-   "gan": 11526.79,
-   "nNeta": 1457,
-   "neta": 3694.46
+   "n": 3526,
+   "gan": 11525.15,
+   "nNeta": 1456,
+   "neta": 3693.13
   },
   {
    "s": 2,
    "n": 1600,
-   "gan": 5550.96,
+   "gan": 5550.91,
    "nNeta": 562,
-   "neta": 1464.88
+   "neta": 1464.59
   },
   {
    "s": 5,
    "n": 846,
-   "gan": 3103.38,
+   "gan": 3103.33,
    "nNeta": 259,
-   "neta": 716.47
+   "neta": 716.18
   },
   {
    "s": 30,
    "n": 283,
-   "gan": 997.49,
+   "gan": 997.47,
    "nNeta": 82,
-   "neta": 93.1
+   "neta": 92.84
   }
  ],
- "rentables": 3179,
+ "rentables": 3171,
  "porCapital": [
   {
    "capital": 500,
    "ops": 138,
    "descartadas": 545,
-   "neta": 225.33,
-   "dias": 8.41,
-   "semana": 187.56
+   "neta": 226.25,
+   "dias": 8.44,
+   "semana": 187.66
   },
   {
    "capital": 1000,
    "ops": 160,
    "descartadas": 545,
-   "neta": 332.58,
-   "dias": 8.41,
-   "semana": 276.83
+   "neta": 333,
+   "dias": 8.44,
+   "semana": 276.19
   },
   {
    "capital": 2000,
    "ops": 172,
    "descartadas": 545,
-   "neta": 458.31,
-   "dias": 8.41,
-   "semana": 381.48
+   "neta": 458.02,
+   "dias": 8.44,
+   "semana": 379.89
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 28.3,
-   "episodios": 1002,
+   "horas": 29.2,
+   "episodios": 1005,
    "sospechosas": 8,
-   "realistaNeta": 158.78,
+   "realistaNeta": 159.16,
    "capital": {
-    "500": 40.03,
-    "1000": 59.14,
-    "2000": 68.64
+    "500": 40.41,
+    "1000": 59.52,
+    "2000": 69.02
    },
    "cumple": true
   }
@@ -278,17 +278,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7523,
+  "conDato": 7515,
   "n": 1979,
-  "gan": 5996.94,
+  "gan": 5996.89,
   "nNeta": 741,
-  "neta": 1253.98
+  "neta": 1253.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1955
+   "n": 1947
   },
   {
    "et": "0.1–1 s",
@@ -675,10 +675,34 @@
   },
   {
    "h": 1796724000000,
-   "n": 2
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796726971667,
+   "titulo": "\"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office",
+   "dur": 0.065,
+   "gan": 0.51,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796726742728,
+   "titulo": "Bank of Canada Decision in December?",
+   "dur": 0.305,
+   "gan": 1.12,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796726070802,
+   "titulo": "November Inflation China - Annual",
+   "dur": 93.181,
+   "gan": 0.66,
+   "neta": 0.38,
+   "lado": "si"
+  },
   {
    "inicio": 1796724032825,
    "titulo": "Persiba Balikpapan vs. Persis Solo",
@@ -774,30 +798,6 @@
    "gan": 0.54,
    "neta": 0.34,
    "lado": "si"
-  },
-  {
-   "inicio": 1796705995616,
-   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
-   "dur": 1.596,
-   "gan": 3.68,
-   "neta": 3.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796705779066,
-   "titulo": "Highest temperature in Mexico City on December 8?",
-   "dur": 0.028,
-   "gan": 0.65,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796702941689,
-   "titulo": "UC Sampdoria vs. Modena FC 2018",
-   "dur": 1294.223,
-   "gan": 7.8,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
