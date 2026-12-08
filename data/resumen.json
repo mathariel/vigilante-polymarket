@@ -1,22 +1,22 @@
 {
- "actualizado": 1796693882923,
+ "actualizado": 1796696897244,
  "inicio": 1795990492919,
  "ejecucion": {
-  "inicio": 1796690882650,
-  "fin": 1796693882923,
-  "mensajes": 7379454,
+  "inicio": 1796693896897,
+  "fin": 1796696897244,
+  "mensajes": 7331395,
   "reconexiones": 0,
-  "eventos": 544,
+  "eventos": 550,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.8
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7665,
- "falsos": 6147,
+ "total": 7669,
+ "falsos": 6150,
  "largos": {
-  "episodios": 18862,
-  "eventos": 123,
+  "episodios": 18860,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3528,
-   "gan": 11524.25,
+   "n": 3529,
+   "gan": 11525.19,
    "nNeta": 1457,
    "neta": 3702.18
   },
   {
    "s": 2,
-   "n": 1601,
-   "gan": 5536.77,
+   "n": 1602,
+   "gan": 5537.71,
    "nNeta": 564,
    "neta": 1467.5
   },
   {
    "s": 5,
-   "n": 841,
-   "gan": 3083.75,
+   "n": 842,
+   "gan": 3084.69,
    "nNeta": 258,
    "neta": 716.37
   },
@@ -54,31 +54,31 @@
    "neta": 93.1
   }
  ],
- "rentables": 3172,
+ "rentables": 3175,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
    "descartadas": 546,
    "neta": 223.16,
-   "dias": 8.12,
-   "semana": 192.47
+   "dias": 8.15,
+   "semana": 191.65
   },
   {
    "capital": 1000,
    "ops": 157,
    "descartadas": 546,
    "neta": 330.41,
-   "dias": 8.12,
-   "semana": 284.98
+   "dias": 8.15,
+   "semana": 283.76
   },
   {
    "capital": 2000,
    "ops": 169,
    "descartadas": 546,
    "neta": 456.14,
-   "dias": 8.12,
-   "semana": 393.41
+   "dias": 8.15,
+   "semana": 391.73
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 1,
-   "horas": 20,
-   "episodios": 973,
+   "horas": 20.8,
+   "episodios": 977,
    "sospechosas": 7,
    "realistaNeta": 154.22,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7521,
-  "n": 1976,
-  "gan": 5978.43,
+  "conDato": 7525,
+  "n": 1977,
+  "gan": 5979.37,
   "nNeta": 739,
   "neta": 1252.9
  },
@@ -288,7 +288,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 1950
+   "n": 1953
   },
   {
    "et": "0.1–1 s",
@@ -303,7 +303,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 561
+   "n": 562
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796432400000,
-   "n": 4
-  },
   {
    "h": 1796436000000,
    "n": 5
@@ -675,10 +671,46 @@
   },
   {
    "h": 1796691600000,
-   "n": 6
+   "n": 7
+  },
+  {
+   "h": 1796695200000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796696257682,
+   "titulo": "Highest temperature in Chengdu on December 8?",
+   "dur": 0.058,
+   "gan": 0.72,
+   "neta": 0.7,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796695245370,
+   "titulo": "Highest temperature in Shenzhen on December 8?",
+   "dur": 0.024,
+   "gan": 0.93,
+   "neta": 0.69,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796695237951,
+   "titulo": "Highest temperature in Shenzhen on December 8?",
+   "dur": 0.023,
+   "gan": 0.53,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796694899373,
+   "titulo": "UC Sampdoria vs. Modena FC 2018",
+   "dur": 27.93,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796693047920,
    "titulo": "Dozen eggs price in November?",
@@ -765,38 +797,6 @@
    "dur": 0.016,
    "gan": 1.07,
    "neta": 0.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796690460262,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 0.825,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796690459322,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 0.735,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796690457466,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 0.115,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796690454549,
-   "titulo": "Club Blooming vs. Bamin Real Potosí",
-   "dur": 0.807,
-   "gan": 0.59,
-   "neta": 0.07,
    "lado": "si"
   }
  ]
