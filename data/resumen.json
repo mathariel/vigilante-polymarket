@@ -1,48 +1,48 @@
 {
- "actualizado": 1796832659010,
- "inicio": 1796099207678,
+ "actualizado": 1796835676280,
+ "inicio": 1796102211698,
  "ejecucion": {
-  "inicio": 1796829658666,
-  "fin": 1796832659010,
-  "mensajes": 8072921,
-  "reconexiones": 0,
-  "eventos": 565,
+  "inicio": 1796832675946,
+  "fin": 1796835676280,
+  "mensajes": 8203381,
+  "reconexiones": 2,
+  "eventos": 567,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 2,
-  "nuevosNeta": 6.7
+  "nuevos": 9,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8151,
+ "total": 8158,
  "falsos": 6342,
  "largos": {
-  "episodios": 18528,
-  "eventos": 124,
+  "episodios": 18522,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
   "episodios": 880,
   "eventos": 31
  },
- "mediana": 0.394,
+ "mediana": 0.395,
  "captura": [
   {
    "s": 0.5,
-   "n": 3726,
-   "gan": 12563.01,
-   "nNeta": 1505,
-   "neta": 4123.41
+   "n": 3730,
+   "gan": 12565.77,
+   "nNeta": 1504,
+   "neta": 4119.43
   },
   {
    "s": 2,
-   "n": 1639,
-   "gan": 5698.51,
+   "n": 1643,
+   "gan": 5702.82,
    "nNeta": 564,
    "neta": 1522.81
   },
   {
    "s": 5,
-   "n": 849,
-   "gan": 3288.31,
+   "n": 851,
+   "gan": 3290.88,
    "nNeta": 267,
    "neta": 830.4
   },
@@ -54,31 +54,31 @@
    "neta": 139.91
   }
  ],
- "rentables": 3317,
+ "rentables": 3316,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 137,
+   "ops": 136,
    "descartadas": 557,
-   "neta": 225.17,
+   "neta": 221.8,
    "dias": 8.4,
-   "semana": 187.68
+   "semana": 184.8
   },
   {
    "capital": 1000,
-   "ops": 162,
+   "ops": 161,
    "descartadas": 557,
-   "neta": 341.66,
+   "neta": 337.68,
    "dias": 8.4,
-   "semana": 284.78
+   "semana": 281.34
   },
   {
    "capital": 2000,
-   "ops": 169,
+   "ops": 168,
    "descartadas": 557,
-   "neta": 473.09,
+   "neta": 469.11,
    "dias": 8.4,
-   "semana": 394.33
+   "semana": 390.85
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 58.3,
-   "episodios": 2169,
+   "horas": 59.2,
+   "episodios": 2178,
    "sospechosas": 24,
    "realistaNeta": 386.03,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 151,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7999,
-  "n": 2041,
-  "gan": 6246.19,
-  "nNeta": 751,
-  "neta": 1370
+  "conDato": 8007,
+  "n": 2044,
+  "gan": 6246.2,
+  "nNeta": 750,
+  "neta": 1366.02
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2098
+   "n": 2097
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3411
+   "n": 3415
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1769
+   "n": 1771
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 583
+   "n": 585
   },
   {
    "et": "30 s–5 min",
@@ -361,10 +361,10 @@
   },
   {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 132,
-   "gan": 106.78,
+   "n": 136,
+   "gan": 111.6,
    "neta": 0,
-   "mediana": 0.337
+   "mediana": 0.344
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796569200000,
-   "n": 130
-  },
   {
    "h": 1796572800000,
    "n": 144
@@ -676,9 +672,85 @@
   {
    "h": 1796828400000,
    "n": 41
+  },
+  {
+   "h": 1796832000000,
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796834241940,
+   "titulo": "Al Nahda vs. Al Faisaly (JOR)",
+   "dur": 2.177,
+   "gan": 2.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833678432,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 6.227,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833575799,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 7.465,
+   "gan": 1.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833554738,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 3.224,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833554351,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.249,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833365586,
+   "titulo": "Al Rayyan SC vs. Al-Taawoun FC",
+   "dur": 0.299,
+   "gan": 0.54,
+   "neta": 0.35,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796833251601,
+   "titulo": "Al Nahda vs. Al Faisaly (JOR)",
+   "dur": 0.122,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833231768,
+   "titulo": "Al Wahda FC (UAE) vs. PFC Nasaf",
+   "dur": 0.795,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796833230265,
+   "titulo": "Al Wahda FC (UAE) vs. PFC Nasaf",
+   "dur": 0.197,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796830523764,
    "titulo": "Arkadag FK vs. Al Jazira (UAE)",
@@ -724,78 +796,6 @@
    "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
    "dur": 2.516,
    "gan": 1.41,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829967899,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 4.195,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829970373,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.103,
-   "gan": 1.41,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829878055,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.84,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829874779,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.622,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829874577,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.162,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829872291,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.127,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829868693,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.152,
-   "gan": 1.54,
-   "neta": 0.23,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829866728,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.34,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829864897,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.136,
-   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   }
