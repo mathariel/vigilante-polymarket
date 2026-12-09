@@ -1,84 +1,84 @@
 {
- "actualizado": 1796805504893,
- "inicio": 1796044864579,
+ "actualizado": 1796808520095,
+ "inicio": 1796050867549,
  "ejecucion": {
-  "inicio": 1796802504545,
-  "fin": 1796805504893,
-  "mensajes": 8751383,
-  "reconexiones": 0,
-  "eventos": 547,
+  "inicio": 1796805519756,
+  "fin": 1796808520095,
+  "mensajes": 8717259,
+  "reconexiones": 11,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 1,
-  "nuevosNeta": 4.05
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8304,
- "falsos": 6376,
+ "total": 8282,
+ "falsos": 6381,
  "largos": {
-  "episodios": 18273,
-  "eventos": 122,
+  "episodios": 18298,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 905,
-  "eventos": 39
+  "episodios": 903,
+  "eventos": 38
  },
- "mediana": 0.399,
+ "mediana": 0.398,
  "captura": [
   {
    "s": 0.5,
-   "n": 3816,
-   "gan": 12791.09,
-   "nNeta": 1531,
-   "neta": 4075.91
+   "n": 3805,
+   "gan": 12690.21,
+   "nNeta": 1527,
+   "neta": 4060.44
   },
   {
    "s": 2,
-   "n": 1692,
-   "gan": 5823.95,
-   "nNeta": 579,
-   "neta": 1506.84
+   "n": 1686,
+   "gan": 5786.48,
+   "nNeta": 578,
+   "neta": 1505.9
   },
   {
    "s": 5,
-   "n": 874,
-   "gan": 3323.95,
+   "n": 871,
+   "gan": 3293.08,
    "nNeta": 268,
    "neta": 813.8
   },
   {
    "s": 30,
-   "n": 275,
-   "gan": 1054.6,
+   "n": 273,
+   "gan": 1032.37,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3354,
+ "rentables": 3346,
  "porCapital": [
   {
    "capital": 500,
    "ops": 146,
-   "descartadas": 568,
+   "descartadas": 566,
    "neta": 231.38,
    "dias": 8.7,
-   "semana": 186.17
+   "semana": 186.07
   },
   {
    "capital": 1000,
    "ops": 167,
-   "descartadas": 568,
+   "descartadas": 566,
    "neta": 335.06,
    "dias": 8.7,
-   "semana": 269.59
+   "semana": 269.44
   },
   {
    "capital": 2000,
    "ops": 174,
-   "descartadas": 568,
+   "descartadas": 566,
    "neta": 464.02,
    "dias": 8.7,
-   "semana": 373.34
+   "semana": 373.15
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 50.8,
-   "episodios": 1967,
+   "horas": 51.7,
+   "episodios": 1969,
    "sospechosas": 22,
    "realistaNeta": 309.74,
    "capital": {
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8152,
-  "n": 2102,
-  "gan": 6408.15,
-  "nNeta": 767,
-  "neta": 1356.49
+  "conDato": 8130,
+  "n": 2094,
+  "gan": 6347.08,
+  "nNeta": 765,
+  "neta": 1350.64
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2119
+   "n": 2116
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3467
+   "n": 3457
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1820
+   "n": 1814
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 599
+   "n": 598
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 165
+   "n": 163
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796547600000,
-   "n": 9
-  },
   {
    "h": 1796551200000,
    "n": 30
@@ -675,10 +671,30 @@
   },
   {
    "h": 1796803200000,
-   "n": 5
+   "n": 6
+  },
+  {
+   "h": 1796806800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796808155666,
+   "titulo": "CD Castellón vs. SD Eibar",
+   "dur": 101.054,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796805882530,
+   "titulo": "Women's Test: South Africa Women vs India Women",
+   "dur": 0.905,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796805492248,
    "titulo": "Arema FC vs. Java United FC",
@@ -782,22 +798,6 @@
    "gan": 0.6,
    "neta": 0.44,
    "lado": "no"
-  },
-  {
-   "inicio": 1796796145781,
-   "titulo": "Highest temperature in Kuala Lumpur on December 9?",
-   "dur": 0.026,
-   "gan": 1.96,
-   "neta": 1.94,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792837661,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 16.619,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
