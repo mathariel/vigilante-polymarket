@@ -1,26 +1,26 @@
 {
- "actualizado": 1796799474297,
+ "actualizado": 1796802489218,
  "inicio": 1796044864579,
  "ejecucion": {
-  "inicio": 1796796473945,
-  "fin": 1796799474297,
-  "mensajes": 8252654,
+  "inicio": 1796799488862,
+  "fin": 1796802489218,
+  "mensajes": 8487985,
   "reconexiones": 0,
-  "eventos": 554,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 5,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.57
  },
- "total": 8314,
- "falsos": 6372,
+ "total": 8318,
+ "falsos": 6368,
  "largos": {
-  "episodios": 18241,
+  "episodios": 18258,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 920,
+  "episodios": 908,
   "eventos": 39
  },
  "mediana": 0.401,
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 3830,
-   "gan": 12837.15,
-   "nNeta": 1535,
-   "neta": 4086.74
+   "gan": 12833.16,
+   "nNeta": 1536,
+   "neta": 4087.31
   },
   {
    "s": 2,
-   "n": 1705,
-   "gan": 5860.29,
+   "n": 1704,
+   "gan": 5855.65,
    "nNeta": 581,
    "neta": 1508.34
   },
   {
    "s": 5,
-   "n": 880,
-   "gan": 3334.04,
+   "n": 879,
+   "gan": 3329.54,
    "nNeta": 267,
    "neta": 809.75
   },
   {
    "s": 30,
-   "n": 278,
-   "gan": 1062.5,
+   "n": 277,
+   "gan": 1058,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3354,
+ "rentables": 3359,
  "porCapital": [
   {
    "capital": 500,
    "ops": 145,
-   "descartadas": 571,
+   "descartadas": 572,
    "neta": 227.33,
-   "dias": 8.73,
-   "semana": 182.28
+   "dias": 8.74,
+   "semana": 182.11
   },
   {
    "capital": 1000,
    "ops": 166,
-   "descartadas": 571,
+   "descartadas": 572,
    "neta": 331.01,
-   "dias": 8.73,
-   "semana": 265.42
+   "dias": 8.74,
+   "semana": 265.16
   },
   {
    "capital": 2000,
    "ops": 173,
-   "descartadas": 571,
+   "descartadas": 572,
    "neta": 459.97,
-   "dias": 8.73,
-   "semana": 368.82
+   "dias": 8.74,
+   "semana": 368.47
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 49.2,
-   "episodios": 1954,
+   "horas": 50,
+   "episodios": 1959,
    "sospechosas": 22,
-   "realistaNeta": 305.12,
+   "realistaNeta": 305.69,
    "capital": {
     "500": 52.86,
     "1000": 78.51,
@@ -278,22 +278,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8160,
+  "conDato": 8164,
   "n": 2113,
-  "gan": 6439.72,
-  "nNeta": 769,
-  "neta": 1356.34
+  "gan": 6435.73,
+  "nNeta": 770,
+  "neta": 1356.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2117
+   "n": 2120
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3468
+   "n": 3470
   },
   {
    "et": "1–5 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 111
+   "n": 110
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796540400000,
-   "n": 216
-  },
   {
    "h": 1796544000000,
    "n": 40
@@ -676,9 +672,53 @@
   {
    "h": 1796796000000,
    "n": 1
+  },
+  {
+   "h": 1796799600000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796802470740,
+   "titulo": "Highest temperature in Chengdu on December 11?",
+   "dur": 0.45,
+   "gan": 0.6,
+   "neta": 0.46,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796802470705,
+   "titulo": "Highest temperature in Chengdu on December 11?",
+   "dur": 0.02,
+   "gan": 0.56,
+   "neta": 0.43,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796800264200,
+   "titulo": "Lowest temperature in London on December 11?",
+   "dur": 0.681,
+   "gan": 1.08,
+   "neta": 0.92,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796800264102,
+   "titulo": "Lowest temperature in London on December 11?",
+   "dur": 0.007,
+   "gan": 0.82,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796800263739,
+   "titulo": "Lowest temperature in London on December 11?",
+   "dur": 0.031,
+   "gan": 0.6,
+   "neta": 0.44,
+   "lado": "no"
+  },
   {
    "inicio": 1796796145781,
    "titulo": "Highest temperature in Kuala Lumpur on December 9?",
@@ -755,46 +795,6 @@
    "inicio": 1796792390158,
    "titulo": "Highest temperature in Shanghai on December 9?",
    "dur": 0.028,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390106,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.025,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390049,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.031,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792389989,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.025,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792389930,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.034,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792389865,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.033,
    "gan": 1.43,
    "neta": 1.38,
    "lado": "si"
