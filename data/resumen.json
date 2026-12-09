@@ -1,84 +1,84 @@
 {
- "actualizado": 1796850761886,
- "inicio": 1796129311178,
+ "actualizado": 1796853779137,
+ "inicio": 1796147027993,
  "ejecucion": {
-  "inicio": 1796847761540,
-  "fin": 1796850761886,
-  "mensajes": 11290827,
-  "reconexiones": 2,
-  "eventos": 574,
+  "inicio": 1796850778842,
+  "fin": 1796853779137,
+  "mensajes": 11781842,
+  "reconexiones": 1,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 46,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.62
+  "nuevos": 84,
+  "nuevosRentables": 5,
+  "nuevosNeta": 4.85
  },
- "total": 8259,
- "falsos": 6380,
+ "total": 8250,
+ "falsos": 6398,
  "largos": {
-  "episodios": 18398,
+  "episodios": 18393,
   "eventos": 121,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 883,
+  "episodios": 884,
   "eventos": 31
  },
- "mediana": 0.389,
+ "mediana": 0.393,
  "captura": [
   {
    "s": 0.5,
-   "n": 3757,
-   "gan": 12557.83,
-   "nNeta": 1499,
-   "neta": 4096.56
+   "n": 3769,
+   "gan": 12530.04,
+   "nNeta": 1502,
+   "neta": 4092.59
   },
   {
    "s": 2,
-   "n": 1646,
-   "gan": 5709.99,
-   "nNeta": 563,
-   "neta": 1529.59
+   "n": 1650,
+   "gan": 5672.53,
+   "nNeta": 561,
+   "neta": 1529.56
   },
   {
    "s": 5,
-   "n": 841,
-   "gan": 3277.35,
-   "nNeta": 263,
-   "neta": 828
+   "n": 845,
+   "gan": 3294.78,
+   "nNeta": 261,
+   "neta": 827.87
   },
   {
    "s": 30,
-   "n": 259,
-   "gan": 1028.34,
+   "n": 260,
+   "gan": 1031.25,
    "nNeta": 85,
    "neta": 139.47
   }
  ],
- "rentables": 3314,
+ "rentables": 3295,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 126,
-   "descartadas": 557,
-   "neta": 213.51,
-   "dias": 8.15,
-   "semana": 183.5
+   "ops": 127,
+   "descartadas": 558,
+   "neta": 213.89,
+   "dias": 8.14,
+   "semana": 183.99
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 557,
-   "neta": 334.39,
-   "dias": 8.15,
-   "semana": 287.38
+   "ops": 153,
+   "descartadas": 558,
+   "neta": 337.44,
+   "dias": 8.14,
+   "semana": 290.26
   },
   {
    "capital": 2000,
-   "ops": 159,
-   "descartadas": 557,
-   "neta": 465.82,
-   "dias": 8.15,
-   "semana": 400.33
+   "ops": 160,
+   "descartadas": 558,
+   "neta": 469.05,
+   "dias": 8.14,
+   "semana": 403.47
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 63.3,
-   "episodios": 2397,
-   "sospechosas": 32,
-   "realistaNeta": 393.58,
+   "horas": 64.2,
+   "episodios": 2481,
+   "sospechosas": 33,
+   "realistaNeta": 398.43,
    "capital": {
-    "500": 59.53,
-    "1000": 106.29,
-    "2000": 132.81
+    "500": 59.91,
+    "1000": 109.34,
+    "2000": 136.04
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8107,
-  "n": 2044,
-  "gan": 6250.62,
-  "nNeta": 741,
-  "neta": 1363.12
+  "conDato": 8097,
+  "n": 2052,
+  "gan": 6226.58,
+  "nNeta": 743,
+  "neta": 1367.35
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2135
+   "n": 2131
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3460
+   "n": 3448
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1800
+   "n": 1803
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 582
+   "n": 585
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 154
+   "n": 155
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796590800000,
-   "n": 361
-  },
   {
    "h": 1796594400000,
    "n": 74
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796850000000,
-   "n": 3
+   "n": 86
+  },
+  {
+   "h": 1796853600000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1796850671483,
-   "titulo": "Granada CF vs. CD Tenerife",
-   "dur": 0.4,
-   "gan": 0.52,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796850344118,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 1.381,
-   "gan": 0.54,
+   "inicio": 1796853716049,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 62.797,
+   "gan": 1.94,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796850319741,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 0.963,
+   "inicio": 1796853462033,
+   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
+   "dur": 0.848,
+   "gan": 0.84,
+   "neta": 0.69,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796853460534,
+   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
+   "dur": 0.728,
+   "gan": 1.77,
+   "neta": 0.78,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796853455338,
+   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
+   "dur": 2.197,
+   "gan": 2.1,
+   "neta": 1.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796853273616,
+   "titulo": "Southampton FC vs. Burnley FC",
+   "dur": 4.795,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796853273530,
+   "titulo": "Southampton FC vs. Burnley FC",
+   "dur": 0.042,
    "gan": 0.55,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796849956202,
-   "titulo": "Yeovil Town FC vs. Wealdstone FC",
-   "dur": 0.639,
-   "gan": 0.58,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796849685857,
-   "titulo": "Derby County FC vs. Bristol City FC",
-   "dur": 0.557,
-   "gan": 0.79,
-   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796849400419,
-   "titulo": "SS Arezzo vs. Cesena FC",
-   "dur": 0.002,
-   "gan": 0.5,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849298815,
+   "inicio": 1796853221793,
    "titulo": "PSV vs. Club Atlético de Madrid",
-   "dur": 0.03,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849298580,
-   "titulo": "PSV vs. Club Atlético de Madrid",
-   "dur": 0.028,
+   "dur": 1.762,
    "gan": 0.5,
-   "neta": 0,
+   "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1796849291014,
-   "titulo": "Arsenal FC vs. Real Madrid CF",
-   "dur": 0.002,
+   "inicio": 1796853018845,
+   "titulo": "Liverpool FC vs. FC Porto",
+   "dur": 0.804,
+   "gan": 0.54,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796853016981,
+   "titulo": "Liverpool FC vs. FC Porto",
+   "dur": 0.657,
    "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796849244075,
-   "titulo": "Arsenal FC vs. Real Madrid CF",
-   "dur": 0.81,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849216118,
-   "titulo": "Liverpool FC vs. FC Porto - Halftime Result",
-   "dur": 0.161,
-   "gan": 18.74,
-   "neta": 15.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849164513,
-   "titulo": "VfB Stuttgart vs. Lille OSC",
-   "dur": 0.926,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849160947,
-   "titulo": "VfB Stuttgart vs. Lille OSC",
-   "dur": 2.125,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796849144156,
-   "titulo": "Palermo FC vs. US Cremonese",
-   "dur": 1.98,
-   "gan": 1.06,
    "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796852969831,
+   "titulo": "Liverpool FC vs. FC Porto",
+   "dur": 0.376,
+   "gan": 4.25,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796852884056,
+   "titulo": "Liverpool FC vs. FC Porto",
+   "dur": 0.052,
+   "gan": 0.75,
+   "neta": 0.05,
    "lado": "no"
   },
   {
-   "inicio": 1796849030884,
-   "titulo": "CD Castellón vs. SD Eibar",
-   "dur": 2.116,
-   "gan": 3.03,
-   "neta": 0.64,
+   "inicio": 1796852846431,
+   "titulo": "LASK Linz vs. Fenerbahçe SK",
+   "dur": 0.146,
+   "gan": 1.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796852846015,
+   "titulo": "LASK Linz vs. Fenerbahçe SK",
+   "dur": 0.313,
+   "gan": 1.33,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796852733358,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 14.279,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796852726381,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 3.382,
+   "gan": 4.95,
+   "neta": 0,
    "lado": "si"
   }
  ]
