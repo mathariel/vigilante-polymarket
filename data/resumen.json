@@ -1,84 +1,84 @@
 {
- "actualizado": 1796781362013,
- "inicio": 1796035508751,
+ "actualizado": 1796784377360,
+ "inicio": 1796038836617,
  "ejecucion": {
-  "inicio": 1796778361676,
-  "fin": 1796781362013,
-  "mensajes": 7209938,
+  "inicio": 1796781377061,
+  "fin": 1796784377360,
+  "mensajes": 7128916,
   "reconexiones": 0,
-  "eventos": 530,
+  "eventos": 529,
   "errores": [],
-  "nuevos": 24,
+  "nuevos": 11,
   "nuevosRentables": 2,
-  "nuevosNeta": 0.19
+  "nuevosNeta": 1.59
  },
- "total": 8321,
- "falsos": 6394,
+ "total": 8283,
+ "falsos": 6374,
  "largos": {
-  "episodios": 18152,
-  "eventos": 124,
+  "episodios": 18215,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 955,
+  "episodios": 954,
   "eventos": 39
  },
- "mediana": 0.401,
+ "mediana": 0.402,
  "captura": [
   {
    "s": 0.5,
-   "n": 3838,
-   "gan": 12885.5,
-   "nNeta": 1528,
-   "neta": 4124.39
+   "n": 3822,
+   "gan": 12871.12,
+   "nNeta": 1530,
+   "neta": 4125.98
   },
   {
    "s": 2,
-   "n": 1707,
-   "gan": 5914.52,
-   "nNeta": 579,
-   "neta": 1558.14
+   "n": 1703,
+   "gan": 5910.8,
+   "nNeta": 580,
+   "neta": 1558.86
   },
   {
    "s": 5,
-   "n": 878,
-   "gan": 3323.48,
-   "nNeta": 263,
-   "neta": 803.45
+   "n": 877,
+   "gan": 3322.51,
+   "nNeta": 264,
+   "neta": 804.17
   },
   {
    "s": 30,
-   "n": 281,
-   "gan": 1057.98,
+   "n": 278,
+   "gan": 1055.3,
    "nNeta": 83,
    "neta": 126.72
   }
  ],
- "rentables": 3326,
+ "rentables": 3329,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 145,
-   "descartadas": 567,
-   "neta": 227.68,
-   "dias": 8.57,
-   "semana": 185.9
+   "ops": 146,
+   "descartadas": 568,
+   "neta": 228.55,
+   "dias": 8.59,
+   "semana": 186.18
   },
   {
    "capital": 1000,
-   "ops": 166,
-   "descartadas": 567,
-   "neta": 331.36,
-   "dias": 8.57,
-   "semana": 270.56
+   "ops": 167,
+   "descartadas": 568,
+   "neta": 332.23,
+   "dias": 8.59,
+   "semana": 270.64
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 567,
-   "neta": 460.32,
-   "dias": 8.57,
-   "semana": 375.85
+   "ops": 174,
+   "descartadas": 568,
+   "neta": 461.19,
+   "dias": 8.59,
+   "semana": 375.69
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 44.2,
-   "episodios": 1904,
+   "horas": 45,
+   "episodios": 1915,
    "sospechosas": 18,
-   "realistaNeta": 296.37,
+   "realistaNeta": 297.96,
    "capital": {
-    "500": 50.53,
-    "1000": 76.18,
-    "2000": 98.78
+    "500": 51.4,
+    "1000": 77.05,
+    "2000": 99.65
    },
    "cumple": true
   }
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8170,
-  "n": 2114,
-  "gan": 6433.28,
-  "nNeta": 765,
-  "neta": 1350.38
+  "conDato": 8132,
+  "n": 2110,
+  "gan": 6429.81,
+  "nNeta": 767,
+  "neta": 1351.97
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2106
+   "n": 2096
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3483
+   "n": 3461
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1830
+   "n": 1825
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 597
+   "n": 599
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 166
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 114
+   "n": 112
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796522400000,
-   "n": 108
-  },
   {
    "h": 1796526000000,
    "n": 118
@@ -675,10 +671,102 @@
   },
   {
    "h": 1796778000000,
-   "n": 40
+   "n": 43
+  },
+  {
+   "h": 1796781600000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796784040091,
+   "titulo": "Millonarios FC vs. AD Cali",
+   "dur": 0.323,
+   "gan": 1.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796783654820,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 9?",
+   "dur": 14.699,
+   "gan": 0.81,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781958283,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 0.296,
+   "gan": 0.64,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796781958218,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 0.06,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796781699741,
+   "titulo": "Highest temperature in Taipei on December 9?",
+   "dur": 0.02,
+   "gan": 0.58,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781697310,
+   "titulo": "Highest temperature in Taipei on December 9?",
+   "dur": 1.646,
+   "gan": 1.32,
+   "neta": 1.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781637988,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 3.367,
+   "gan": 1.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781628637,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 7.58,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781533439,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 3.373,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781533137,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 0.099,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796781488472,
+   "titulo": "América de Cali vs. CA Bucaramanga",
+   "dur": 5.024,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796781357123,
    "titulo": "América de Cali vs. CA Bucaramanga",
@@ -709,94 +797,6 @@
    "dur": 3.573,
    "gan": 0.52,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781274518,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 1.024,
-   "gan": 1.33,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781261932,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 6.054,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781255272,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 1.856,
-   "gan": 9.99,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781243738,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 3.194,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781243320,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.219,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781240995,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 1.991,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781240009,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.946,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781237175,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 1.241,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781232672,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.445,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796781230718,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.223,
-   "gan": 1.42,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796780712699,
-   "titulo": "Elon Musk # tweets December 7 - December 9, 2026?",
-   "dur": 0.025,
-   "gan": 0.52,
-   "neta": 0.12,
    "lado": "si"
   }
  ]
