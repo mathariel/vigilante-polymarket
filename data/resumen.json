@@ -1,26 +1,26 @@
 {
- "actualizado": 1796793443829,
- "inicio": 1796041855223,
+ "actualizado": 1796796459108,
+ "inicio": 1796044864579,
  "ejecucion": {
-  "inicio": 1796790443454,
-  "fin": 1796793443829,
-  "mensajes": 8145660,
-  "reconexiones": 0,
-  "eventos": 537,
+  "inicio": 1796793458785,
+  "fin": 1796796459108,
+  "mensajes": 7569539,
+  "reconexiones": 1,
+  "eventos": 539,
   "errores": [],
-  "nuevos": 24,
-  "nuevosRentables": 1,
-  "nuevosNeta": 1.46
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8313,
- "falsos": 6370,
+ "total": 8314,
+ "falsos": 6371,
  "largos": {
-  "episodios": 18214,
+  "episodios": 18225,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 940,
+  "episodios": 932,
   "eventos": 39
  },
  "mediana": 0.401,
@@ -54,31 +54,31 @@
    "neta": 131.94
   }
  ],
- "rentables": 3353,
+ "rentables": 3354,
  "porCapital": [
   {
    "capital": 500,
    "ops": 145,
    "descartadas": 571,
    "neta": 227.33,
-   "dias": 8.66,
-   "semana": 183.75
+   "dias": 8.7,
+   "semana": 183.01
   },
   {
    "capital": 1000,
    "ops": 166,
    "descartadas": 571,
    "neta": 331.01,
-   "dias": 8.66,
-   "semana": 267.55
+   "dias": 8.7,
+   "semana": 266.48
   },
   {
    "capital": 2000,
    "ops": 173,
    "descartadas": 571,
    "neta": 459.97,
-   "dias": 8.66,
-   "semana": 371.79
+   "dias": 8.7,
+   "semana": 370.3
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 47.5,
-   "episodios": 1953,
-   "sospechosas": 21,
+   "horas": 48.3,
+   "episodios": 1954,
+   "sospechosas": 22,
    "realistaNeta": 305.12,
    "capital": {
     "500": 52.86,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 153,
+  "n": 154,
   "top": [
    {
     "inicio": 1796593676729,
@@ -288,7 +288,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2116
+   "n": 2117
   },
   {
    "et": "0.1–1 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796536800000,
-   "n": 48
-  },
   {
    "h": 1796540400000,
    "n": 216
@@ -676,9 +672,21 @@
   {
    "h": 1796792400000,
    "n": 3
+  },
+  {
+   "h": 1796796000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796796145781,
+   "titulo": "Highest temperature in Kuala Lumpur on December 9?",
+   "dur": 0.026,
+   "gan": 1.96,
+   "neta": 1.94,
+   "lado": "si"
+  },
   {
    "inicio": 1796792837661,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -787,14 +795,6 @@
    "inicio": 1796792389865,
    "titulo": "Highest temperature in Shanghai on December 9?",
    "dur": 0.033,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792389800,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.032,
    "gan": 1.43,
    "neta": 1.38,
    "lado": "si"
