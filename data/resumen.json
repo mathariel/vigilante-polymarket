@@ -1,50 +1,50 @@
 {
- "actualizado": 1796775330628,
- "inicio": 1796032751977,
+ "actualizado": 1796778345255,
+ "inicio": 1796035508751,
  "ejecucion": {
-  "inicio": 1796772330274,
-  "fin": 1796775330628,
-  "mensajes": 7431815,
+  "inicio": 1796775344886,
+  "fin": 1796778345255,
+  "mensajes": 7358835,
   "reconexiones": 0,
-  "eventos": 523,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.69
+  "nuevos": 20,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.14
  },
- "total": 8309,
- "falsos": 6384,
+ "total": 8324,
+ "falsos": 6395,
  "largos": {
-  "episodios": 18161,
-  "eventos": 124,
+  "episodios": 18141,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 958,
-  "eventos": 40
+  "episodios": 957,
+  "eventos": 39
  },
  "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3828,
-   "gan": 12792.15,
-   "nNeta": 1523,
-   "neta": 4091.82
+   "n": 3834,
+   "gan": 12875.27,
+   "nNeta": 1527,
+   "neta": 4125.98
   },
   {
    "s": 2,
-   "n": 1708,
-   "gan": 5915.12,
-   "nNeta": 578,
-   "neta": 1559.46
+   "n": 1710,
+   "gan": 5918.89,
+   "nNeta": 579,
+   "neta": 1559.6
   },
   {
    "s": 5,
-   "n": 883,
-   "gan": 3327.9,
-   "nNeta": 263,
-   "neta": 804.81
+   "n": 884,
+   "gan": 3330.46,
+   "nNeta": 264,
+   "neta": 804.95
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 126.72
   }
  ],
- "rentables": 3314,
+ "rentables": 3323,
  "porCapital": [
   {
    "capital": 500,
    "ops": 146,
-   "descartadas": 564,
+   "descartadas": 565,
    "neta": 229.18,
-   "dias": 8.55,
-   "semana": 187.53
+   "dias": 8.56,
+   "semana": 187.43
   },
   {
    "capital": 1000,
    "ops": 167,
-   "descartadas": 564,
+   "descartadas": 565,
    "neta": 332.86,
-   "dias": 8.55,
-   "semana": 272.37
+   "dias": 8.56,
+   "semana": 272.22
   },
   {
    "capital": 2000,
    "ops": 174,
-   "descartadas": 564,
+   "descartadas": 565,
    "neta": 461.82,
-   "dias": 8.55,
-   "semana": 377.9
+   "dias": 8.56,
+   "semana": 377.68
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 42.5,
-   "episodios": 1860,
-   "sospechosas": 17,
-   "realistaNeta": 296.04,
+   "horas": 43.3,
+   "episodios": 1880,
+   "sospechosas": 18,
+   "realistaNeta": 296.18,
    "capital": {
     "500": 50.53,
     "1000": 76.18,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8157,
-  "n": 2112,
-  "gan": 6421.58,
-  "nNeta": 763,
-  "neta": 1351.55
+  "conDato": 8171,
+  "n": 2114,
+  "gan": 6425.35,
+  "nNeta": 764,
+  "neta": 1351.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2106
+   "n": 2107
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3478
+   "n": 3488
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1818
+   "n": 1821
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 599
+   "n": 600
   },
   {
    "et": "30 s–5 min",
@@ -389,14 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796515200000,
-   "n": 19
-  },
-  {
-   "h": 1796518800000,
-   "n": 21
-  },
   {
    "h": 1796522400000,
    "n": 108
@@ -676,128 +668,136 @@
   {
    "h": 1796770800000,
    "n": 6
+  },
+  {
+   "h": 1796774400000,
+   "n": 4
+  },
+  {
+   "h": 1796778000000,
+   "n": 16
   }
  ],
  "recientes": [
   {
-   "inicio": 1796773682870,
+   "inicio": 1796778247718,
    "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
-   "dur": 2.96,
-   "gan": 0.75,
-   "neta": 0,
+   "dur": 0.198,
+   "gan": 0.52,
+   "neta": 0.28,
    "lado": "no"
   },
   {
-   "inicio": 1796772624121,
-   "titulo": "Fed Decision in December?",
-   "dur": 2.243,
-   "gan": 2,
-   "neta": 1.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796772539799,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.242,
-   "gan": 1,
-   "neta": 0.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796772332650,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.873,
-   "gan": 1.83,
-   "neta": 1.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796771962516,
-   "titulo": "Fed Decision in December?",
-   "dur": 338.817,
-   "gan": 46.58,
-   "neta": 27.76,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796772055086,
-   "titulo": "Real Cartagena FC vs. Envigado FC - Halftime Result",
-   "dur": 0.158,
-   "gan": 0.82,
-   "neta": 0.67,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796766831952,
-   "titulo": "AS Roma vs. Sporting CP",
-   "dur": 2467.436,
-   "gan": 10.56,
-   "neta": 9.45,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796767279991,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 1.118,
-   "gan": 1.17,
-   "neta": 0.66,
+   "inicio": 1796778230668,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.232,
+   "gan": 4.67,
+   "neta": 2.29,
    "lado": "si"
   },
   {
-   "inicio": 1796767085420,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 1.799,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796778211208,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.225,
+   "gan": 1.96,
+   "neta": 0.13,
+   "lado": "si"
   },
   {
-   "inicio": 1796767080538,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 4.812,
-   "gan": 1.01,
+   "inicio": 1796778209380,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.551,
+   "gan": 0.67,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796767015754,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 4.274,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796778197809,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.802,
+   "gan": 15.66,
+   "neta": 7.97,
+   "lado": "si"
   },
   {
-   "inicio": 1796767012701,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 1.722,
+   "inicio": 1796778196209,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.231,
+   "gan": 0.57,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778195637,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.429,
+   "gan": 2.45,
+   "neta": 1.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778188324,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 6.992,
+   "gan": 2.25,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778166623,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 1.197,
    "gan": 0.53,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796767010739,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 1.459,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796778165732,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.473,
+   "gan": 7.52,
+   "neta": 0.73,
+   "lado": "si"
   },
   {
-   "inicio": 1796767010172,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 0.197,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796778083127,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.089,
+   "gan": 0.52,
+   "neta": 0.06,
+   "lado": "si"
   },
   {
-   "inicio": 1796767009869,
-   "titulo": "AEK vs. Galatasaray SK",
-   "dur": 0.076,
-   "gan": 0.53,
+   "inicio": 1796778068150,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.324,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778063767,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.25,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778062613,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.514,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796778061963,
+   "titulo": "Club Universitario de Deportes vs. Club Alianza Lima",
+   "dur": 0.62,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
