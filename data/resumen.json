@@ -1,84 +1,84 @@
 {
- "actualizado": 1796841710180,
+ "actualizado": 1796844730088,
  "inicio": 1796109767130,
  "ejecucion": {
-  "inicio": 1796838709836,
-  "fin": 1796841710180,
-  "mensajes": 9714335,
-  "reconexiones": 4,
-  "eventos": 557,
+  "inicio": 1796841729696,
+  "fin": 1796844730088,
+  "mensajes": 10113501,
+  "reconexiones": 1,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 6,
+  "nuevos": 42,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8210,
- "falsos": 6348,
+ "total": 8224,
+ "falsos": 6365,
  "largos": {
-  "episodios": 18469,
-  "eventos": 125,
+  "episodios": 18440,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 880,
+  "episodios": 881,
   "eventos": 31
  },
  "mediana": 0.389,
  "captura": [
   {
    "s": 0.5,
-   "n": 3739,
-   "gan": 12576.05,
-   "nNeta": 1506,
-   "neta": 4121.68
+   "n": 3740,
+   "gan": 12586.87,
+   "nNeta": 1501,
+   "neta": 4120.73
   },
   {
    "s": 2,
-   "n": 1650,
-   "gan": 5709.53,
-   "nNeta": 565,
-   "neta": 1523.06
+   "n": 1644,
+   "gan": 5703.3,
+   "nNeta": 564,
+   "neta": 1526.81
   },
   {
    "s": 5,
-   "n": 855,
-   "gan": 3294.62,
-   "nNeta": 267,
-   "neta": 830.4
+   "n": 847,
+   "gan": 3281.21,
+   "nNeta": 265,
+   "neta": 829.54
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 1038.83,
-   "nNeta": 86,
-   "neta": 139.91
+   "n": 262,
+   "gan": 1031.32,
+   "nNeta": 85,
+   "neta": 139.47
   }
  ],
- "rentables": 3320,
+ "rentables": 3311,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 137,
-   "descartadas": 558,
-   "neta": 222.11,
-   "dias": 8.43,
-   "semana": 184.37
+   "ops": 130,
+   "descartadas": 557,
+   "neta": 216.16,
+   "dias": 8.4,
+   "semana": 180.1
   },
   {
    "capital": 1000,
-   "ops": 162,
-   "descartadas": 558,
-   "neta": 339.68,
-   "dias": 8.43,
-   "semana": 281.97
+   "ops": 155,
+   "descartadas": 557,
+   "neta": 333.73,
+   "dias": 8.4,
+   "semana": 278.06
   },
   {
    "capital": 2000,
-   "ops": 169,
-   "descartadas": 558,
-   "neta": 471.11,
-   "dias": 8.43,
-   "semana": 391.07
+   "ops": 162,
+   "descartadas": 557,
+   "neta": 465.16,
+   "dias": 8.4,
+   "semana": 387.57
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 60.8,
-   "episodios": 2232,
-   "sospechosas": 24,
+   "horas": 61.7,
+   "episodios": 2274,
+   "sospechosas": 28,
    "realistaNeta": 388.28,
    "capital": {
     "500": 58.81,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 151,
+  "n": 154,
   "top": [
    {
     "inicio": 1796593676729,
@@ -225,16 +225,6 @@
     "ret": 15.1
    },
    {
-    "inicio": 1796115062426,
-    "titulo": "Highest temperature in Munich on December 1?",
-    "lado": "si",
-    "dur": 0.108,
-    "gan": 55.1,
-    "neta": 53.9,
-    "costo": 248.94,
-    "ret": 22.1
-   },
-   {
     "inicio": 1796247826023,
     "titulo": "VfL Bochum vs. FC Augsburg",
     "lado": "no",
@@ -273,47 +263,57 @@
     "neta": 32.59,
     "costo": 167.31,
     "ret": 19.7
+   },
+   {
+    "inicio": 1796247825120,
+    "titulo": "VfL Bochum vs. FC Augsburg",
+    "lado": "no",
+    "dur": 0.116,
+    "gan": 32.32,
+    "neta": 29.66,
+    "costo": 197.68,
+    "ret": 16.3
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8059,
-  "n": 2052,
-  "gan": 6255.93,
-  "nNeta": 752,
-  "neta": 1368.27
+  "conDato": 8070,
+  "n": 2039,
+  "gan": 6238.74,
+  "nNeta": 744,
+  "neta": 1361.88
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2135
+   "n": 2134
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3421
+   "n": 3442
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1775
+   "n": 1777
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 588
+   "n": 585
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 159
+   "n": 156
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 106
   }
  ],
  "porEvento": [
@@ -353,18 +353,18 @@
    "mediana": 0.084
   },
   {
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "n": 155,
+   "gan": 124.79,
+   "neta": 0.5,
+   "mediana": 0.35
+  },
+  {
    "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
    "n": 138,
    "gan": 195.98,
    "neta": 47.71,
    "mediana": 0.185
-  },
-  {
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 136,
-   "gan": 111.6,
-   "neta": 0,
-   "mediana": 0.344
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796580000000,
-   "n": 92
-  },
   {
    "h": 1796583600000,
    "n": 24
@@ -676,128 +672,132 @@
   {
    "h": 1796839200000,
    "n": 3
+  },
+  {
+   "h": 1796842800000,
+   "n": 42
   }
  ],
  "recientes": [
   {
-   "inicio": 1796841406203,
-   "titulo": "SS Arezzo vs. Cesena FC",
-   "dur": 97.092,
-   "gan": 0.69,
+   "inicio": 1796844122311,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+   "dur": 0.318,
+   "gan": 24.09,
+   "neta": 22.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796844119313,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+   "dur": 2.968,
+   "gan": 7.96,
+   "neta": 7.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796844118859,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+   "dur": 0.399,
+   "gan": 2.6,
+   "neta": 2.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796844118638,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+   "dur": 0.191,
+   "gan": 11.37,
+   "neta": 10.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796844103461,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.607,
+   "gan": 0.86,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796840382243,
-   "titulo": "CSD Mixco vs. CSD Municipal",
-   "dur": 0.281,
-   "gan": 12.75,
-   "neta": 5.56,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796839208832,
-   "titulo": "Lowest temperature in Hong Kong on December 11?",
-   "dur": 0.341,
-   "gan": 1.06,
-   "neta": 0.92,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838900044,
+   "inicio": 1796843974527,
    "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 3.507,
-   "gan": 1.1,
+   "dur": 0.075,
+   "gan": 1.48,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843893161,
+   "titulo": "Palermo FC vs. US Cremonese",
+   "dur": 2.837,
+   "gan": 9.06,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843549614,
+   "titulo": "Zamalek SC vs. El Masry SC",
+   "dur": 0.801,
+   "gan": 14.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843543409,
+   "titulo": "Zamalek SC vs. El Masry SC",
+   "dur": 0.674,
+   "gan": 1.43,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843542116,
+   "titulo": "Zamalek SC vs. El Masry SC",
+   "dur": 0.322,
+   "gan": 1.94,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843530322,
+   "titulo": "Zamalek SC vs. El Masry SC",
+   "dur": 0.95,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843529928,
+   "titulo": "Zamalek SC vs. El Masry SC",
+   "dur": 0.265,
+   "gan": 2.89,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796843526888,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.35,
+   "gan": 0.87,
+   "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1796838885014,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 7.537,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796843525662,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+   "dur": 0.862,
+   "gan": 0.6,
+   "neta": 0.29,
+   "lado": "si"
   },
   {
-   "inicio": 1796838872036,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 12.915,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565551,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 11.665,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565485,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.058,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565420,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.025,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565335,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.044,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565251,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.051,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565168,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.051,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565089,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.038,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838565002,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.037,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796838564916,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.046,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796843524626,
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "dur": 0.408,
+   "gan": 0.51,
+   "neta": 0.23,
+   "lado": "si"
   }
  ]
 }
