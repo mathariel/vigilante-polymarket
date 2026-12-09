@@ -1,84 +1,84 @@
 {
- "actualizado": 1796808520095,
- "inicio": 1796050867549,
+ "actualizado": 1796811537747,
+ "inicio": 1796053921615,
  "ejecucion": {
-  "inicio": 1796805519756,
-  "fin": 1796808520095,
-  "mensajes": 8717259,
-  "reconexiones": 11,
-  "eventos": 554,
+  "inicio": 1796808537402,
+  "fin": 1796811537747,
+  "mensajes": 8355800,
+  "reconexiones": 5,
+  "eventos": 552,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8282,
- "falsos": 6381,
+ "total": 8250,
+ "falsos": 6380,
  "largos": {
-  "episodios": 18298,
+  "episodios": 18338,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 903,
+  "episodios": 902,
   "eventos": 38
  },
- "mediana": 0.398,
+ "mediana": 0.397,
  "captura": [
   {
    "s": 0.5,
-   "n": 3805,
-   "gan": 12690.21,
-   "nNeta": 1527,
-   "neta": 4060.44
+   "n": 3787,
+   "gan": 12660.63,
+   "nNeta": 1522,
+   "neta": 4057.08
   },
   {
    "s": 2,
-   "n": 1686,
-   "gan": 5786.48,
-   "nNeta": 578,
-   "neta": 1505.9
+   "n": 1671,
+   "gan": 5762.32,
+   "nNeta": 574,
+   "neta": 1501.99
   },
   {
    "s": 5,
-   "n": 871,
-   "gan": 3293.08,
-   "nNeta": 268,
-   "neta": 813.8
+   "n": 860,
+   "gan": 3276.37,
+   "nNeta": 266,
+   "neta": 811.62
   },
   {
    "s": 30,
-   "n": 273,
-   "gan": 1032.37,
+   "n": 271,
+   "gan": 1030.82,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3346,
+ "rentables": 3334,
  "porCapital": [
   {
    "capital": 500,
    "ops": 146,
-   "descartadas": 566,
+   "descartadas": 562,
    "neta": 231.38,
-   "dias": 8.7,
-   "semana": 186.07
+   "dias": 8.71,
+   "semana": 185.94
   },
   {
    "capital": 1000,
    "ops": 167,
-   "descartadas": 566,
+   "descartadas": 562,
    "neta": 335.06,
-   "dias": 8.7,
-   "semana": 269.44
+   "dias": 8.71,
+   "semana": 269.26
   },
   {
    "capital": 2000,
    "ops": 174,
-   "descartadas": 566,
+   "descartadas": 562,
    "neta": 464.02,
-   "dias": 8.7,
-   "semana": 373.15
+   "dias": 8.71,
+   "semana": 372.89
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 51.7,
-   "episodios": 1969,
+   "horas": 52.5,
+   "episodios": 1973,
    "sospechosas": 22,
    "realistaNeta": 309.74,
    "capital": {
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8130,
-  "n": 2094,
-  "gan": 6347.08,
-  "nNeta": 765,
-  "neta": 1350.64
+  "conDato": 8098,
+  "n": 2079,
+  "gan": 6322.92,
+  "nNeta": 761,
+  "neta": 1346.73
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2116
+   "n": 2114
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3457
+   "n": 3444
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1814
+   "n": 1808
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 598
+   "n": 589
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 163
+   "n": 161
   },
   {
    "et": "> 5 min",
@@ -675,10 +675,42 @@
   },
   {
    "h": 1796806800000,
-   "n": 1
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796809861984,
+   "titulo": "Arema FC vs. Java United FC",
+   "dur": 0.705,
+   "gan": 0.66,
+   "neta": 0.45,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796809543360,
+   "titulo": "Arema FC vs. Java United FC",
+   "dur": 0.001,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796809543284,
+   "titulo": "Arema FC vs. Java United FC",
+   "dur": 0.05,
+   "gan": 15.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796809543202,
+   "titulo": "Arema FC vs. Java United FC",
+   "dur": 0.03,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796808155666,
    "titulo": "CD Castellón vs. SD Eibar",
@@ -765,38 +797,6 @@
    "dur": 0.45,
    "gan": 0.6,
    "neta": 0.46,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796802470705,
-   "titulo": "Highest temperature in Chengdu on December 11?",
-   "dur": 0.02,
-   "gan": 0.56,
-   "neta": 0.43,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796800264200,
-   "titulo": "Lowest temperature in London on December 11?",
-   "dur": 0.681,
-   "gan": 1.08,
-   "neta": 0.92,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796800264102,
-   "titulo": "Lowest temperature in London on December 11?",
-   "dur": 0.007,
-   "gan": 0.82,
-   "neta": 0.66,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796800263739,
-   "titulo": "Lowest temperature in London on December 11?",
-   "dur": 0.031,
-   "gan": 0.6,
-   "neta": 0.44,
    "lado": "no"
   }
  ]
