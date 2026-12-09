@@ -1,21 +1,21 @@
 {
- "actualizado": 1796829641411,
- "inicio": 1796087142730,
+ "actualizado": 1796832659010,
+ "inicio": 1796099207678,
  "ejecucion": {
-  "inicio": 1796826641089,
-  "fin": 1796829641411,
-  "mensajes": 9125228,
-  "reconexiones": 1,
-  "eventos": 584,
+  "inicio": 1796829658666,
+  "fin": 1796832659010,
+  "mensajes": 8072921,
+  "reconexiones": 0,
+  "eventos": 565,
   "errores": [],
-  "nuevos": 58,
+  "nuevos": 15,
   "nuevosRentables": 2,
-  "nuevosNeta": 16.46
+  "nuevosNeta": 6.7
  },
- "total": 8140,
- "falsos": 6340,
+ "total": 8151,
+ "falsos": 6342,
  "largos": {
-  "episodios": 18539,
+  "episodios": 18528,
   "eventos": 124,
   "dias": 7
  },
@@ -23,19 +23,19 @@
   "episodios": 880,
   "eventos": 31
  },
- "mediana": 0.393,
+ "mediana": 0.394,
  "captura": [
   {
    "s": 0.5,
-   "n": 3718,
-   "gan": 12542.6,
-   "nNeta": 1502,
-   "neta": 4116.61
+   "n": 3726,
+   "gan": 12563.01,
+   "nNeta": 1505,
+   "neta": 4123.41
   },
   {
    "s": 2,
-   "n": 1637,
-   "gan": 5694.95,
+   "n": 1639,
+   "gan": 5698.51,
    "nNeta": 564,
    "neta": 1522.81
   },
@@ -54,31 +54,31 @@
    "neta": 139.91
   }
  ],
- "rentables": 3316,
+ "rentables": 3317,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 136,
-   "descartadas": 556,
-   "neta": 224.4,
-   "dias": 8.42,
-   "semana": 186.56
+   "ops": 137,
+   "descartadas": 557,
+   "neta": 225.17,
+   "dias": 8.4,
+   "semana": 187.68
   },
   {
    "capital": 1000,
-   "ops": 161,
-   "descartadas": 556,
-   "neta": 339.3,
-   "dias": 8.42,
-   "semana": 282.08
+   "ops": 162,
+   "descartadas": 557,
+   "neta": 341.66,
+   "dias": 8.4,
+   "semana": 284.78
   },
   {
    "capital": 2000,
-   "ops": 168,
-   "descartadas": 556,
-   "neta": 466.81,
-   "dias": 8.42,
-   "semana": 388.1
+   "ops": 169,
+   "descartadas": 557,
+   "neta": 473.09,
+   "dias": 8.4,
+   "semana": 394.33
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 57.5,
-   "episodios": 2154,
+   "horas": 58.3,
+   "episodios": 2169,
    "sospechosas": 24,
-   "realistaNeta": 379.33,
+   "realistaNeta": 386.03,
    "capital": {
-    "500": 57.73,
-    "1000": 97.9,
-    "2000": 120.5
+    "500": 58.5,
+    "1000": 100.26,
+    "2000": 126.78
    },
    "cumple": true
   }
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7988,
-  "n": 2037,
-  "gan": 6228.29,
-  "nNeta": 749,
-  "neta": 1363.3
+  "conDato": 7999,
+  "n": 2041,
+  "gan": 6246.19,
+  "nNeta": 751,
+  "neta": 1370
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2099
+   "n": 2098
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3404
+   "n": 3411
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1764
+   "n": 1769
   },
   {
    "et": "5–30 s",
@@ -675,127 +675,127 @@
   },
   {
    "h": 1796828400000,
-   "n": 26
+   "n": 41
   }
  ],
  "recientes": [
   {
-   "inicio": 1796829607191,
+   "inicio": 1796830523764,
    "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.561,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796829606946,
-   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
-   "dur": 0.133,
-   "gan": 0.91,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796829211951,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.072,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796829208991,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.649,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796828804583,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.457,
-   "gan": 0.7,
-   "neta": 0.56,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796828764143,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.236,
-   "gan": 1,
-   "neta": 0.62,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796828643812,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.24,
-   "gan": 1,
-   "neta": 0.62,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796828637426,
-   "titulo": "Fed Decision in December?",
-   "dur": 0.236,
-   "gan": 0.68,
+   "dur": 1.653,
+   "gan": 0.9,
    "neta": 0.42,
    "lado": "no"
   },
   {
-   "inicio": 1796828617566,
+   "inicio": 1796830427395,
    "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.056,
-   "gan": 0.51,
+   "dur": 0.971,
+   "gan": 0.6,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796830275761,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.444,
+   "gan": 1.17,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796830271592,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 1.221,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796828596066,
-   "titulo": "Fed Decision in December?",
-   "dur": 6.208,
-   "gan": 4.12,
-   "neta": 2.53,
+   "inicio": 1796830061180,
+   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
+   "dur": 1.53,
+   "gan": 15.48,
+   "neta": 7.07,
    "lado": "no"
   },
   {
-   "inicio": 1796828523733,
+   "inicio": 1796829971404,
    "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 3.402,
+   "dur": 2.516,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796829967899,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 4.195,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796829970373,
+   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
+   "dur": 0.103,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796829878055,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.84,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796829874779,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.622,
    "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796828523539,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.097,
+   "inicio": 1796829874577,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.162,
    "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796828523224,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.196,
-   "gan": 0.62,
+   "inicio": 1796829872291,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.127,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796828521221,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 1.775,
-   "gan": 0.62,
+   "inicio": 1796829868693,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.152,
+   "gan": 1.54,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796829866728,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.34,
+   "gan": 0.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796828520704,
-   "titulo": "Gol Gohar Sirjan FC vs. Al-Muharraq SC",
-   "dur": 0.297,
-   "gan": 0.62,
+   "inicio": 1796829864897,
+   "titulo": "Arkadag FK vs. Al Jazira (UAE)",
+   "dur": 0.136,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   }
