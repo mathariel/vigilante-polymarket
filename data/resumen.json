@@ -1,84 +1,84 @@
 {
- "actualizado": 1796844730088,
- "inicio": 1796109767130,
+ "actualizado": 1796847746354,
+ "inicio": 1796117294527,
  "ejecucion": {
-  "inicio": 1796841729696,
-  "fin": 1796844730088,
-  "mensajes": 10113501,
+  "inicio": 1796844746045,
+  "fin": 1796847746354,
+  "mensajes": 11993670,
   "reconexiones": 1,
-  "eventos": 547,
+  "eventos": 565,
   "errores": [],
-  "nuevos": 42,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 77,
+  "nuevosRentables": 5,
+  "nuevosNeta": 4.68
  },
- "total": 8224,
- "falsos": 6365,
+ "total": 8266,
+ "falsos": 6386,
  "largos": {
-  "episodios": 18440,
-  "eventos": 124,
+  "episodios": 18380,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 881,
+  "episodios": 882,
   "eventos": 31
  },
  "mediana": 0.389,
  "captura": [
   {
    "s": 0.5,
-   "n": 3740,
-   "gan": 12586.87,
-   "nNeta": 1501,
-   "neta": 4120.73
+   "n": 3758,
+   "gan": 12618.35,
+   "nNeta": 1506,
+   "neta": 4125.58
   },
   {
    "s": 2,
-   "n": 1644,
-   "gan": 5703.3,
-   "nNeta": 564,
-   "neta": 1526.81
+   "n": 1650,
+   "gan": 5720.16,
+   "nNeta": 567,
+   "neta": 1529.95
   },
   {
    "s": 5,
-   "n": 847,
-   "gan": 3281.21,
-   "nNeta": 265,
-   "neta": 829.54
+   "n": 841,
+   "gan": 3275.13,
+   "nNeta": 263,
+   "neta": 828
   },
   {
    "s": 30,
-   "n": 262,
-   "gan": 1031.32,
+   "n": 261,
+   "gan": 1029.9,
    "nNeta": 85,
    "neta": 139.47
   }
  ],
- "rentables": 3311,
+ "rentables": 3325,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 557,
-   "neta": 216.16,
-   "dias": 8.4,
-   "semana": 180.1
+   "ops": 129,
+   "descartadas": 559,
+   "neta": 215.05,
+   "dias": 8.29,
+   "semana": 181.62
   },
   {
    "capital": 1000,
    "ops": 155,
-   "descartadas": 557,
-   "neta": 333.73,
-   "dias": 8.4,
-   "semana": 278.06
+   "descartadas": 559,
+   "neta": 335.93,
+   "dias": 8.29,
+   "semana": 283.7
   },
   {
    "capital": 2000,
    "ops": 162,
-   "descartadas": 557,
-   "neta": 465.16,
-   "dias": 8.4,
-   "semana": 387.57
+   "descartadas": 559,
+   "neta": 467.36,
+   "dias": 8.29,
+   "semana": 394.7
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 61.7,
-   "episodios": 2274,
+   "horas": 62.5,
+   "episodios": 2351,
    "sospechosas": 28,
-   "realistaNeta": 388.28,
+   "realistaNeta": 392.96,
    "capital": {
-    "500": 58.81,
-    "1000": 102.26,
-    "2000": 128.78
+    "500": 59.53,
+    "1000": 106.29,
+    "2000": 132.81
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 152,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8070,
-  "n": 2039,
-  "gan": 6238.74,
-  "nNeta": 744,
-  "neta": 1361.88
+  "conDato": 8114,
+  "n": 2048,
+  "gan": 6260.95,
+  "nNeta": 746,
+  "neta": 1364.21
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2134
+   "n": 2144
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3442
+   "n": 3456
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1777
+   "n": 1801
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 585
+   "n": 580
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 156
+   "n": 155
   },
   {
    "et": "> 5 min",
@@ -354,10 +354,10 @@
   },
   {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 155,
-   "gan": 124.79,
-   "neta": 0.5,
-   "mediana": 0.35
+   "n": 158,
+   "gan": 126.75,
+   "neta": 1.26,
+   "mediana": 0.361
   },
   {
    "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796583600000,
-   "n": 24
-  },
   {
    "h": 1796587200000,
    "n": 52
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796842800000,
-   "n": 42
+   "n": 68
+  },
+  {
+   "h": 1796846400000,
+   "n": 51
   }
  ],
  "recientes": [
   {
-   "inicio": 1796844122311,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-   "dur": 0.318,
-   "gan": 24.09,
-   "neta": 22.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796844119313,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-   "dur": 2.968,
-   "gan": 7.96,
-   "neta": 7.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796844118859,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-   "dur": 0.399,
-   "gan": 2.6,
-   "neta": 2.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796844118638,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-   "dur": 0.191,
-   "gan": 11.37,
-   "neta": 10.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796844103461,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 0.607,
-   "gan": 0.86,
+   "inicio": 1796847687195,
+   "titulo": "Lincoln City FC vs. Stoke City FC",
+   "dur": 0.621,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796843974527,
-   "titulo": "Real Betis Balompié vs. Como 1907",
-   "dur": 0.075,
-   "gan": 1.48,
+   "inicio": 1796847687108,
+   "titulo": "Lincoln City FC vs. Stoke City FC",
+   "dur": 0.086,
+   "gan": 0.53,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796847625875,
+   "titulo": "FC Andorra vs. RCD Mallorca",
+   "dur": 2.185,
+   "gan": 3.65,
+   "neta": 2.32,
    "lado": "si"
   },
   {
-   "inicio": 1796843893161,
-   "titulo": "Palermo FC vs. US Cremonese",
-   "dur": 2.837,
-   "gan": 9.06,
-   "neta": 0,
+   "inicio": 1796847624410,
+   "titulo": "FC Andorra vs. RCD Mallorca",
+   "dur": 0.434,
+   "gan": 1.54,
+   "neta": 0.62,
    "lado": "si"
   },
   {
-   "inicio": 1796843549614,
-   "titulo": "Zamalek SC vs. El Masry SC",
-   "dur": 0.801,
-   "gan": 14.69,
+   "inicio": 1796847559777,
+   "titulo": "Arsenal FC vs. Real Madrid CF",
+   "dur": 1.044,
+   "gan": 0.59,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796847554650,
+   "titulo": "Arsenal FC vs. Real Madrid CF - Halftime Result",
+   "dur": 0.691,
+   "gan": 0.7,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1796843543409,
-   "titulo": "Zamalek SC vs. El Masry SC",
-   "dur": 0.674,
-   "gan": 1.43,
+   "inicio": 1796847541646,
+   "titulo": "Arsenal FC vs. Real Madrid CF",
+   "dur": 0.775,
+   "gan": 0.75,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796843542116,
-   "titulo": "Zamalek SC vs. El Masry SC",
-   "dur": 0.322,
-   "gan": 1.94,
+   "inicio": 1796847535041,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 1.102,
+   "gan": 0.91,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796843530322,
-   "titulo": "Zamalek SC vs. El Masry SC",
-   "dur": 0.95,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796847515500,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 2.224,
+   "gan": 0.84,
+   "neta": 0.06,
+   "lado": "no"
   },
   {
-   "inicio": 1796843529928,
-   "titulo": "Zamalek SC vs. El Masry SC",
-   "dur": 0.265,
-   "gan": 2.89,
+   "inicio": 1796847512399,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.127,
+   "gan": 0.52,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1796843526888,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 0.35,
-   "gan": 0.87,
+   "inicio": 1796847510222,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.986,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796847508711,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.019,
+   "gan": 0.58,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796847507584,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.16,
+   "gan": 0.73,
    "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1796843525662,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-   "dur": 0.862,
-   "gan": 0.6,
-   "neta": 0.29,
-   "lado": "si"
+   "inicio": 1796847498599,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.101,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796843524626,
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "dur": 0.408,
-   "gan": 0.51,
-   "neta": 0.23,
-   "lado": "si"
+   "inicio": 1796847498093,
+   "titulo": "PSV vs. Club Atlético de Madrid",
+   "dur": 0.058,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
