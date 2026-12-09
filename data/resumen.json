@@ -1,84 +1,84 @@
 {
- "actualizado": 1796814561211,
- "inicio": 1796056875099,
+ "actualizado": 1796817577993,
+ "inicio": 1796059867301,
  "ejecucion": {
-  "inicio": 1796811560967,
-  "fin": 1796814561211,
-  "mensajes": 8468767,
-  "reconexiones": 1,
-  "eventos": 568,
+  "inicio": 1796814577647,
+  "fin": 1796817577993,
+  "mensajes": 8259155,
+  "reconexiones": 0,
+  "eventos": 567,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 13,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.37
  },
- "total": 8174,
- "falsos": 6365,
+ "total": 8144,
+ "falsos": 6354,
  "largos": {
-  "episodios": 18436,
+  "episodios": 18486,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 900,
+  "episodios": 897,
   "eventos": 38
  },
- "mediana": 0.398,
+ "mediana": 0.396,
  "captura": [
   {
    "s": 0.5,
-   "n": 3755,
-   "gan": 12623.86,
-   "nNeta": 1514,
-   "neta": 4052.41
+   "n": 3732,
+   "gan": 12557.33,
+   "nNeta": 1509,
+   "neta": 4044.14
   },
   {
    "s": 2,
-   "n": 1657,
-   "gan": 5745.22,
-   "nNeta": 568,
-   "neta": 1498.34
+   "n": 1646,
+   "gan": 5712.63,
+   "nNeta": 565,
+   "neta": 1494.75
   },
   {
    "s": 5,
-   "n": 854,
-   "gan": 3270.74,
-   "nNeta": 264,
-   "neta": 810.38
+   "n": 852,
+   "gan": 3264.26,
+   "nNeta": 265,
+   "neta": 809.65
   },
   {
    "s": 30,
-   "n": 271,
-   "gan": 1030.82,
+   "n": 269,
+   "gan": 1029.59,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3317,
+ "rentables": 3312,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 144,
-   "descartadas": 558,
-   "neta": 230.25,
+   "ops": 143,
+   "descartadas": 555,
+   "neta": 229.98,
    "dias": 8.7,
-   "semana": 185.17
+   "semana": 184.99
   },
   {
    "capital": 1000,
-   "ops": 165,
-   "descartadas": 558,
-   "neta": 333.93,
+   "ops": 164,
+   "descartadas": 555,
+   "neta": 333.41,
    "dias": 8.7,
-   "semana": 268.55
+   "semana": 268.18
   },
   {
    "capital": 2000,
    "ops": 172,
-   "descartadas": 558,
-   "neta": 462.89,
+   "descartadas": 555,
+   "neta": 462.9,
    "dias": 8.7,
-   "semana": 372.26
+   "semana": 372.34
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 53.3,
-   "episodios": 1973,
+   "horas": 54.2,
+   "episodios": 1986,
    "sospechosas": 22,
-   "realistaNeta": 309.74,
+   "realistaNeta": 310.11,
    "capital": {
-    "500": 56.91,
-    "1000": 82.56,
-    "2000": 105.16
+    "500": 57.06,
+    "1000": 82.71,
+    "2000": 105.31
    },
    "cumple": true
   }
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8023,
-  "n": 2060,
-  "gan": 6302.12,
-  "nNeta": 755,
-  "neta": 1343.08
+  "conDato": 7993,
+  "n": 2046,
+  "gan": 6265.59,
+  "nNeta": 752,
+  "neta": 1339.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2094
+   "n": 2089
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3410
+   "n": 3407
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1792
+   "n": 1772
   },
   {
    "et": "5–30 s",
@@ -308,12 +308,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 160
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 110
+   "n": 109
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796551200000,
-   "n": 30
-  },
   {
    "h": 1796554800000,
    "n": 47
@@ -676,9 +672,117 @@
   {
    "h": 1796806800000,
    "n": 5
+  },
+  {
+   "h": 1796814000000,
+   "n": 13
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796816274923,
+   "titulo": "Odisha FC vs. FC Goa",
+   "dur": 0.219,
+   "gan": 0.66,
+   "neta": 0.36,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815762090,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.824,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815761435,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.413,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815760962,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.195,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815760428,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.434,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815757077,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.389,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815620678,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.802,
+   "gan": 1.43,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796815030123,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 12.322,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796815029947,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.164,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796815029888,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.01,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796814942997,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 6.029,
+   "gan": 0.68,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796814893843,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 2.313,
+   "gan": 0.51,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796814881069,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 12.612,
+   "gan": 1.16,
+   "neta": 0.17,
+   "lado": "si"
+  },
   {
    "inicio": 1796809861984,
    "titulo": "Arema FC vs. Java United FC",
@@ -693,110 +797,6 @@
    "dur": 0.001,
    "gan": 0.51,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796809543284,
-   "titulo": "Arema FC vs. Java United FC",
-   "dur": 0.05,
-   "gan": 15.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796809543202,
-   "titulo": "Arema FC vs. Java United FC",
-   "dur": 0.03,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796808155666,
-   "titulo": "CD Castellón vs. SD Eibar",
-   "dur": 101.054,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796805882530,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 0.905,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796805492248,
-   "titulo": "Arema FC vs. Java United FC",
-   "dur": 6.976,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796805434344,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.351,
-   "gan": 0.71,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796805433839,
-   "titulo": "Fed decisions (Sep–Dec)",
-   "dur": 0.247,
-   "gan": 1.5,
-   "neta": 1.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796804543636,
-   "titulo": "FC Andorra vs. RCD Mallorca",
-   "dur": 1.983,
-   "gan": 2.42,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796804530292,
-   "titulo": "FC Andorra vs. RCD Mallorca",
-   "dur": 1.842,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796803104183,
-   "titulo": "Highest temperature in Hong Kong on December 10?",
-   "dur": 0.136,
-   "gan": 0.61,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796802712192,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 0.176,
-   "gan": 1.13,
-   "neta": 0.9,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796802704857,
-   "titulo": "Swiss National Bank decision in December?",
-   "dur": 6.397,
-   "gan": 5.14,
-   "neta": 4.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796802470740,
-   "titulo": "Highest temperature in Chengdu on December 11?",
-   "dur": 0.45,
-   "gan": 0.6,
-   "neta": 0.46,
    "lado": "no"
   }
  ]
