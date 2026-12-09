@@ -1,84 +1,84 @@
 {
- "actualizado": 1796817577993,
- "inicio": 1796059867301,
+ "actualizado": 1796820592815,
+ "inicio": 1796062958565,
  "ejecucion": {
-  "inicio": 1796814577647,
-  "fin": 1796817577993,
-  "mensajes": 8259155,
+  "inicio": 1796817592464,
+  "fin": 1796820592815,
+  "mensajes": 8650140,
   "reconexiones": 0,
-  "eventos": 567,
+  "eventos": 577,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.37
+  "nuevos": 65,
+  "nuevosRentables": 8,
+  "nuevosNeta": 15.56
  },
- "total": 8144,
- "falsos": 6354,
+ "total": 8096,
+ "falsos": 6333,
  "largos": {
-  "episodios": 18486,
+  "episodios": 18571,
   "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 897,
-  "eventos": 38
+  "episodios": 887,
+  "eventos": 33
  },
- "mediana": 0.396,
+ "mediana": 0.397,
  "captura": [
   {
    "s": 0.5,
-   "n": 3732,
-   "gan": 12557.33,
-   "nNeta": 1509,
-   "neta": 4044.14
+   "n": 3708,
+   "gan": 12555.41,
+   "nNeta": 1508,
+   "neta": 4103.76
   },
   {
    "s": 2,
-   "n": 1646,
-   "gan": 5712.63,
-   "nNeta": 565,
-   "neta": 1494.75
+   "n": 1633,
+   "gan": 5688.31,
+   "nNeta": 566,
+   "neta": 1503.84
   },
   {
    "s": 5,
-   "n": 852,
-   "gan": 3264.26,
+   "n": 845,
+   "gan": 3255.36,
    "nNeta": 265,
-   "neta": 809.65
+   "neta": 806.88
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 1029.59,
+   "n": 265,
+   "gan": 1027.25,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3312,
+ "rentables": 3315,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 143,
-   "descartadas": 555,
-   "neta": 229.98,
-   "dias": 8.7,
-   "semana": 184.99
+   "ops": 138,
+   "descartadas": 553,
+   "neta": 227.73,
+   "dias": 8.65,
+   "semana": 184.37
   },
   {
    "capital": 1000,
-   "ops": 164,
-   "descartadas": 555,
-   "neta": 333.41,
-   "dias": 8.7,
-   "semana": 268.18
+   "ops": 165,
+   "descartadas": 553,
+   "neta": 345.34,
+   "dias": 8.65,
+   "semana": 279.58
   },
   {
    "capital": 2000,
    "ops": 172,
-   "descartadas": 555,
-   "neta": 462.9,
-   "dias": 8.7,
-   "semana": 372.34
+   "descartadas": 553,
+   "neta": 472.85,
+   "dias": 8.65,
+   "semana": 382.82
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 54.2,
-   "episodios": 1986,
-   "sospechosas": 22,
-   "realistaNeta": 310.11,
+   "horas": 55,
+   "episodios": 2051,
+   "sospechosas": 24,
+   "realistaNeta": 325.67,
    "capital": {
-    "500": 57.06,
-    "1000": 82.71,
-    "2000": 105.31
+    "500": 57.73,
+    "1000": 97.22,
+    "2000": 119.82
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 151,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7993,
-  "n": 2046,
-  "gan": 6265.59,
-  "nNeta": 752,
-  "neta": 1339.49
+  "conDato": 7943,
+  "n": 2030,
+  "gan": 6230.38,
+  "nNeta": 750,
+  "neta": 1346.73
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2089
+   "n": 2082
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3407
+   "n": 3387
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1772
+   "n": 1758
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 583
+   "n": 580
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 160
+   "n": 158
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 109
+   "n": 107
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796554800000,
-   "n": 47
-  },
   {
    "h": 1796558400000,
    "n": 33
@@ -676,127 +672,131 @@
   {
    "h": 1796814000000,
    "n": 13
+  },
+  {
+   "h": 1796817600000,
+   "n": 65
   }
  ],
  "recientes": [
   {
-   "inicio": 1796816274923,
+   "inicio": 1796820522397,
    "titulo": "Odisha FC vs. FC Goa",
-   "dur": 0.219,
-   "gan": 0.66,
-   "neta": 0.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815762090,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.824,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815761435,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.413,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815760962,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.195,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815760428,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.434,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815757077,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.389,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815620678,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.802,
-   "gan": 1.43,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796815030123,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 12.322,
-   "gan": 0.59,
+   "dur": 0.721,
+   "gan": 1.88,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796815029947,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.164,
-   "gan": 0.57,
+   "inicio": 1796820509091,
+   "titulo": "Odisha FC vs. FC Goa",
+   "dur": 1.039,
+   "gan": 1.86,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796815029888,
+   "inicio": 1796819869679,
    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 0.01,
-   "gan": 0.58,
+   "dur": 0.509,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796814942997,
+   "inicio": 1796819868160,
    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 6.029,
+   "dur": 1.508,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796819857457,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 10.692,
+   "gan": 0.91,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796819852597,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 4.83,
    "gan": 0.68,
-   "neta": 0.15,
+   "neta": 0.21,
    "lado": "si"
   },
   {
-   "inicio": 1796814893843,
+   "inicio": 1796819852312,
    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 2.313,
-   "gan": 0.51,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796814881069,
-   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-   "dur": 12.612,
-   "gan": 1.16,
-   "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796809861984,
-   "titulo": "Arema FC vs. Java United FC",
-   "dur": 0.705,
-   "gan": 0.66,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796809543360,
-   "titulo": "Arema FC vs. Java United FC",
-   "dur": 0.001,
-   "gan": 0.51,
+   "dur": 0.152,
+   "gan": 0.89,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796819766981,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.122,
+   "gan": 0.92,
+   "neta": 0.22,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819766373,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.4,
+   "gan": 1.81,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819762487,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.098,
+   "gan": 0.5,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819761085,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.65,
+   "gan": 2.65,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819759852,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.988,
+   "gan": 1.3,
+   "neta": 0.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819738268,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.079,
+   "gan": 0.84,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819738126,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.107,
+   "gan": 0.84,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796819737468,
+   "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+   "dur": 0.617,
+   "gan": 0.56,
+   "neta": 0.04,
    "lado": "no"
   }
  ]
