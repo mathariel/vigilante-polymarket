@@ -1,84 +1,84 @@
 {
- "actualizado": 1796802489218,
+ "actualizado": 1796805504893,
  "inicio": 1796044864579,
  "ejecucion": {
-  "inicio": 1796799488862,
-  "fin": 1796802489218,
-  "mensajes": 8487985,
+  "inicio": 1796802504545,
+  "fin": 1796805504893,
+  "mensajes": 8751383,
   "reconexiones": 0,
-  "eventos": 548,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 8,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.57
+  "nuevosNeta": 4.05
  },
- "total": 8318,
- "falsos": 6368,
+ "total": 8304,
+ "falsos": 6376,
  "largos": {
-  "episodios": 18258,
+  "episodios": 18273,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 908,
+  "episodios": 905,
   "eventos": 39
  },
- "mediana": 0.401,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3830,
-   "gan": 12833.16,
-   "nNeta": 1536,
-   "neta": 4087.31
+   "n": 3816,
+   "gan": 12791.09,
+   "nNeta": 1531,
+   "neta": 4075.91
   },
   {
    "s": 2,
-   "n": 1704,
-   "gan": 5855.65,
-   "nNeta": 581,
-   "neta": 1508.34
+   "n": 1692,
+   "gan": 5823.95,
+   "nNeta": 579,
+   "neta": 1506.84
   },
   {
    "s": 5,
-   "n": 879,
-   "gan": 3329.54,
-   "nNeta": 267,
-   "neta": 809.75
+   "n": 874,
+   "gan": 3323.95,
+   "nNeta": 268,
+   "neta": 813.8
   },
   {
    "s": 30,
-   "n": 277,
-   "gan": 1058,
+   "n": 275,
+   "gan": 1054.6,
    "nNeta": 84,
    "neta": 131.94
   }
  ],
- "rentables": 3359,
+ "rentables": 3354,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 145,
-   "descartadas": 572,
-   "neta": 227.33,
-   "dias": 8.74,
-   "semana": 182.11
+   "ops": 146,
+   "descartadas": 568,
+   "neta": 231.38,
+   "dias": 8.7,
+   "semana": 186.17
   },
   {
    "capital": 1000,
-   "ops": 166,
-   "descartadas": 572,
-   "neta": 331.01,
-   "dias": 8.74,
-   "semana": 265.16
+   "ops": 167,
+   "descartadas": 568,
+   "neta": 335.06,
+   "dias": 8.7,
+   "semana": 269.59
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 572,
-   "neta": 459.97,
-   "dias": 8.74,
-   "semana": 368.47
+   "ops": 174,
+   "descartadas": 568,
+   "neta": 464.02,
+   "dias": 8.7,
+   "semana": 373.34
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 50,
-   "episodios": 1959,
+   "horas": 50.8,
+   "episodios": 1967,
    "sospechosas": 22,
-   "realistaNeta": 305.69,
+   "realistaNeta": 309.74,
    "capital": {
-    "500": 52.86,
-    "1000": 78.51,
-    "2000": 101.11
+    "500": 56.91,
+    "1000": 82.56,
+    "2000": 105.16
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 152,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8164,
-  "n": 2113,
-  "gan": 6435.73,
-  "nNeta": 770,
-  "neta": 1356.91
+  "conDato": 8152,
+  "n": 2102,
+  "gan": 6408.15,
+  "nNeta": 767,
+  "neta": 1356.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2120
+   "n": 2119
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3470
+   "n": 3467
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1825
+   "n": 1820
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 602
+   "n": 599
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 165
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796544000000,
-   "n": 40
-  },
   {
    "h": 1796547600000,
    "n": 9
@@ -675,10 +671,78 @@
   },
   {
    "h": 1796799600000,
+   "n": 8
+  },
+  {
+   "h": 1796803200000,
    "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796805492248,
+   "titulo": "Arema FC vs. Java United FC",
+   "dur": 6.976,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796805434344,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 0.351,
+   "gan": 0.71,
+   "neta": 0.68,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796805433839,
+   "titulo": "Fed decisions (Sep–Dec)",
+   "dur": 0.247,
+   "gan": 1.5,
+   "neta": 1.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796804543636,
+   "titulo": "FC Andorra vs. RCD Mallorca",
+   "dur": 1.983,
+   "gan": 2.42,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796804530292,
+   "titulo": "FC Andorra vs. RCD Mallorca",
+   "dur": 1.842,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796803104183,
+   "titulo": "Highest temperature in Hong Kong on December 10?",
+   "dur": 0.136,
+   "gan": 0.61,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796802712192,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 0.176,
+   "gan": 1.13,
+   "neta": 0.9,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796802704857,
+   "titulo": "Swiss National Bank decision in December?",
+   "dur": 6.397,
+   "gan": 5.14,
+   "neta": 4.32,
+   "lado": "si"
+  },
   {
    "inicio": 1796802470740,
    "titulo": "Highest temperature in Chengdu on December 11?",
@@ -733,70 +797,6 @@
    "dur": 16.619,
    "gan": 1.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792836360,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.14,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792832992,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.169,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390501,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.288,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390396,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.055,
-   "gan": 1.37,
-   "neta": 1.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390325,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.028,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390268,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.031,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390211,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.03,
-   "gan": 1.43,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796792390158,
-   "titulo": "Highest temperature in Shanghai on December 9?",
-   "dur": 0.028,
-   "gan": 1.43,
-   "neta": 1.38,
    "lado": "si"
   }
  ]
