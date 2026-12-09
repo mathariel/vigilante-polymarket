@@ -1,26 +1,26 @@
 {
- "actualizado": 1796787398074,
+ "actualizado": 1796790426527,
  "inicio": 1796041855223,
  "ejecucion": {
-  "inicio": 1796784397723,
-  "fin": 1796787398074,
-  "mensajes": 7868027,
+  "inicio": 1796787426268,
+  "fin": 1796790426527,
+  "mensajes": 7576357,
   "reconexiones": 0,
-  "eventos": 527,
+  "eventos": 528,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.48
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 5.22
  },
  "total": 8290,
  "falsos": 6380,
  "largos": {
-  "episodios": 18205,
-  "eventos": 125,
+  "episodios": 18209,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 954,
+  "episodios": 953,
   "eventos": 39
  },
  "mediana": 0.402,
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 3826,
-   "gan": 12816.31,
-   "nNeta": 1531,
-   "neta": 4069.79
+   "gan": 12823.51,
+   "nNeta": 1532,
+   "neta": 4075.01
   },
   {
    "s": 2,
    "n": 1704,
-   "gan": 5851.59,
-   "nNeta": 580,
-   "neta": 1503.12
+   "gan": 5858.79,
+   "nNeta": 581,
+   "neta": 1508.34
   },
   {
    "s": 5,
    "n": 879,
-   "gan": 3325.34,
-   "nNeta": 266,
-   "neta": 804.53
+   "gan": 3332.54,
+   "nNeta": 267,
+   "neta": 809.75
   },
   {
    "s": 30,
    "n": 278,
-   "gan": 1055.3,
-   "nNeta": 83,
-   "neta": 126.72
+   "gan": 1062.5,
+   "nNeta": 84,
+   "neta": 131.94
   }
  ],
- "rentables": 3332,
+ "rentables": 3333,
  "porCapital": [
   {
    "capital": 500,
    "ops": 144,
-   "descartadas": 570,
+   "descartadas": 571,
    "neta": 225.87,
    "dias": 8.63,
-   "semana": 183.25
+   "semana": 183.26
   },
   {
    "capital": 1000,
    "ops": 165,
-   "descartadas": 570,
+   "descartadas": 571,
    "neta": 329.55,
    "dias": 8.63,
-   "semana": 267.37
+   "semana": 267.38
   },
   {
    "capital": 2000,
    "ops": 172,
-   "descartadas": 570,
+   "descartadas": 571,
    "neta": 458.51,
    "dias": 8.63,
-   "semana": 372
+   "semana": 372.01
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 2,
-   "horas": 45.8,
-   "episodios": 1928,
+   "horas": 46.7,
+   "episodios": 1929,
    "sospechosas": 19,
-   "realistaNeta": 298.44,
+   "realistaNeta": 303.66,
    "capital": {
     "500": 51.4,
     "1000": 77.05,
@@ -280,9 +280,9 @@
   "reaccion": 0.5,
   "conDato": 8139,
   "n": 2111,
-  "gan": 6429.42,
-  "nNeta": 767,
-  "neta": 1349.66
+  "gan": 6436.62,
+  "nNeta": 768,
+  "neta": 1354.88
  },
  "duraciones": [
   {
@@ -308,12 +308,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 166
+   "n": 167
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 112
+   "n": 111
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796529600000,
-   "n": 38
-  },
   {
    "h": 1796533200000,
    "n": 40
@@ -676,9 +672,21 @@
   {
    "h": 1796785200000,
    "n": 12
+  },
+  {
+   "h": 1796788800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796789154361,
+   "titulo": "Fed Decision in December?",
+   "dur": 44.84,
+   "gan": 8.22,
+   "neta": 5.22,
+   "lado": "si"
+  },
   {
    "inicio": 1796787078316,
    "titulo": "Highest temperature in Chengdu on December 9?",
@@ -789,14 +797,6 @@
    "dur": 0.323,
    "gan": 1.05,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796783654820,
-   "titulo": "Highest temperature in Seoul (Incheon) on December 9?",
-   "dur": 14.699,
-   "gan": 0.81,
-   "neta": 0.72,
    "lado": "si"
   }
  ]
