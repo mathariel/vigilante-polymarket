@@ -1,48 +1,48 @@
 {
- "actualizado": 1796790426527,
+ "actualizado": 1796793443829,
  "inicio": 1796041855223,
  "ejecucion": {
-  "inicio": 1796787426268,
-  "fin": 1796790426527,
-  "mensajes": 7576357,
+  "inicio": 1796790443454,
+  "fin": 1796793443829,
+  "mensajes": 8145660,
   "reconexiones": 0,
-  "eventos": 528,
+  "eventos": 537,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 24,
   "nuevosRentables": 1,
-  "nuevosNeta": 5.22
+  "nuevosNeta": 1.46
  },
- "total": 8290,
- "falsos": 6380,
+ "total": 8313,
+ "falsos": 6370,
  "largos": {
-  "episodios": 18209,
-  "eventos": 124,
+  "episodios": 18214,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 953,
+  "episodios": 940,
   "eventos": 39
  },
- "mediana": 0.402,
+ "mediana": 0.401,
  "captura": [
   {
    "s": 0.5,
-   "n": 3826,
-   "gan": 12823.51,
-   "nNeta": 1532,
-   "neta": 4075.01
+   "n": 3830,
+   "gan": 12837.15,
+   "nNeta": 1535,
+   "neta": 4086.74
   },
   {
    "s": 2,
-   "n": 1704,
-   "gan": 5858.79,
+   "n": 1705,
+   "gan": 5860.29,
    "nNeta": 581,
    "neta": 1508.34
   },
   {
    "s": 5,
-   "n": 879,
-   "gan": 3332.54,
+   "n": 880,
+   "gan": 3334.04,
    "nNeta": 267,
    "neta": 809.75
   },
@@ -54,31 +54,31 @@
    "neta": 131.94
   }
  ],
- "rentables": 3333,
+ "rentables": 3353,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 144,
+   "ops": 145,
    "descartadas": 571,
-   "neta": 225.87,
-   "dias": 8.63,
-   "semana": 183.26
+   "neta": 227.33,
+   "dias": 8.66,
+   "semana": 183.75
   },
   {
    "capital": 1000,
-   "ops": 165,
+   "ops": 166,
    "descartadas": 571,
-   "neta": 329.55,
-   "dias": 8.63,
-   "semana": 267.38
+   "neta": 331.01,
+   "dias": 8.66,
+   "semana": 267.55
   },
   {
    "capital": 2000,
-   "ops": 172,
+   "ops": 173,
    "descartadas": 571,
-   "neta": 458.51,
-   "dias": 8.63,
-   "semana": 372.01
+   "neta": 459.97,
+   "dias": 8.66,
+   "semana": 371.79
   }
  ],
  "maxBloqueoH": 24,
@@ -156,15 +156,15 @@
   },
   {
    "lunes": "2026-12-07",
-   "dias": 2,
-   "horas": 46.7,
-   "episodios": 1929,
-   "sospechosas": 19,
-   "realistaNeta": 303.66,
+   "dias": 3,
+   "horas": 47.5,
+   "episodios": 1953,
+   "sospechosas": 21,
+   "realistaNeta": 305.12,
    "capital": {
-    "500": 51.4,
-    "1000": 77.05,
-    "2000": 99.65
+    "500": 52.86,
+    "1000": 78.51,
+    "2000": 101.11
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 151,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,22 +278,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8139,
-  "n": 2111,
-  "gan": 6436.62,
-  "nNeta": 768,
-  "neta": 1354.88
+  "conDato": 8160,
+  "n": 2113,
+  "gan": 6439.72,
+  "nNeta": 769,
+  "neta": 1356.34
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2099
+   "n": 2116
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3463
+   "n": 3468
   },
   {
    "et": "1–5 s",
@@ -303,7 +303,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 601
+   "n": 602
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796533200000,
-   "n": 40
-  },
   {
    "h": 1796536800000,
    "n": 48
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796788800000,
-   "n": 1
+   "n": 22
+  },
+  {
+   "h": 1796792400000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1796789154361,
-   "titulo": "Fed Decision in December?",
-   "dur": 44.84,
-   "gan": 8.22,
-   "neta": 5.22,
+   "inicio": 1796792837661,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 16.619,
+   "gan": 1.5,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796787078316,
-   "titulo": "Highest temperature in Chengdu on December 9?",
-   "dur": 0.06,
-   "gan": 0.68,
-   "neta": 0.57,
+   "inicio": 1796792836360,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.14,
+   "gan": 1.5,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796786432469,
+   "inicio": 1796792832992,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.169,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796792390501,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.288,
+   "gan": 1.43,
+   "neta": 1.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796792390396,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.055,
+   "gan": 1.37,
+   "neta": 1.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796792390325,
    "titulo": "Highest temperature in Shanghai on December 9?",
    "dur": 0.028,
-   "gan": 1.08,
-   "neta": 1.03,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796786040659,
-   "titulo": "Millonarios FC vs. AD Cali",
-   "dur": 0.941,
-   "gan": 0.51,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796786037565,
-   "titulo": "Millonarios FC vs. AD Cali",
-   "dur": 1.126,
-   "gan": 1,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796786022265,
-   "titulo": "Millonarios FC vs. AD Cali",
-   "dur": 0.814,
-   "gan": 1.51,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796786008792,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.284,
-   "gan": 0.68,
-   "neta": 0.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796785990863,
-   "titulo": "Millonarios FC vs. AD Cali",
-   "dur": 3.282,
-   "gan": 0.6,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796785298407,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 13.541,
-   "gan": 2.08,
-   "neta": 0.05,
+   "inicio": 1796792390268,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.031,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796785292862,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 2.943,
-   "gan": 0.58,
-   "neta": 0,
+   "inicio": 1796792390211,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.03,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796785291820,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.711,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1796792390158,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.028,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796785289915,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.52,
-   "gan": 0.74,
-   "neta": 0,
+   "inicio": 1796792390106,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.025,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796785279454,
-   "titulo": "América de Cali vs. CA Bucaramanga",
-   "dur": 0.078,
-   "gan": 0.55,
-   "neta": 0,
+   "inicio": 1796792390049,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.031,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796784862878,
-   "titulo": "Elon Musk # tweets December 7 - December 9, 2026?",
-   "dur": 6.068,
-   "gan": 0.75,
-   "neta": 0.31,
+   "inicio": 1796792389989,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.025,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   },
   {
-   "inicio": 1796784040091,
-   "titulo": "Millonarios FC vs. AD Cali",
-   "dur": 0.323,
-   "gan": 1.05,
-   "neta": 0,
+   "inicio": 1796792389930,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.034,
+   "gan": 1.43,
+   "neta": 1.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796792389865,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.033,
+   "gan": 1.43,
+   "neta": 1.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796792389800,
+   "titulo": "Highest temperature in Shanghai on December 9?",
+   "dur": 0.032,
+   "gan": 1.43,
+   "neta": 1.38,
    "lado": "si"
   }
  ]
