@@ -1,50 +1,50 @@
 {
- "actualizado": 1796886953367,
- "inicio": 1796156512225,
+ "actualizado": 1796889970704,
+ "inicio": 1796159530513,
  "ejecucion": {
-  "inicio": 1796883953008,
-  "fin": 1796886953367,
-  "mensajes": 7577983,
+  "inicio": 1796886970428,
+  "fin": 1796889970704,
+  "mensajes": 7436025,
   "reconexiones": 1,
-  "eventos": 522,
+  "eventos": 531,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.83
  },
- "total": 8241,
+ "total": 8229,
  "falsos": 6353,
  "largos": {
-  "episodios": 18494,
-  "eventos": 122,
+  "episodios": 18510,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 884,
+  "episodios": 886,
   "eventos": 31
  },
  "mediana": 0.397,
  "captura": [
   {
    "s": 0.5,
-   "n": 3782,
-   "gan": 12420.42,
+   "n": 3774,
+   "gan": 12402.84,
    "nNeta": 1535,
-   "neta": 4085.44
+   "neta": 4078.82
   },
   {
    "s": 2,
-   "n": 1676,
-   "gan": 5669.08,
-   "nNeta": 590,
-   "neta": 1549.12
+   "n": 1672,
+   "gan": 5664.32,
+   "nNeta": 591,
+   "neta": 1549.95
   },
   {
    "s": 5,
-   "n": 852,
-   "gan": 3290.43,
-   "nNeta": 270,
-   "neta": 840.57
+   "n": 850,
+   "gan": 3287.31,
+   "nNeta": 271,
+   "neta": 841.4
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 143.85
   }
  ],
- "rentables": 3332,
+ "rentables": 3331,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 124,
+   "ops": 125,
    "descartadas": 613,
-   "neta": 211.71,
-   "dias": 8.41,
-   "semana": 176.14
+   "neta": 212.54,
+   "dias": 8.44,
+   "semana": 176.34
   },
   {
    "capital": 1000,
-   "ops": 150,
+   "ops": 151,
    "descartadas": 613,
-   "neta": 335.26,
-   "dias": 8.41,
-   "semana": 278.93
+   "neta": 336.09,
+   "dias": 8.44,
+   "semana": 278.84
   },
   {
    "capital": 2000,
-   "ops": 157,
+   "ops": 158,
    "descartadas": 613,
-   "neta": 466.87,
-   "dias": 8.41,
-   "semana": 388.42
+   "neta": 467.7,
+   "dias": 8.44,
+   "semana": 388.03
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 72.5,
-   "episodios": 2594,
+   "horas": 73.3,
+   "episodios": 2597,
    "sospechosas": 33,
-   "realistaNeta": 441.64,
+   "realistaNeta": 442.47,
    "capital": {
-    "500": 59.91,
-    "1000": 109.34,
-    "2000": 136.04
+    "500": 60.74,
+    "1000": 110.17,
+    "2000": 136.87
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 147,
+  "n": 146,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8094,
-  "n": 2099,
-  "gan": 6245.33,
-  "nNeta": 795,
-  "neta": 1407.4
+  "conDato": 8083,
+  "n": 2095,
+  "gan": 6240.57,
+  "nNeta": 796,
+  "neta": 1408.23
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2128
+   "n": 2126
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3406
+   "n": 3400
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1833
+   "n": 1831
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 588
+   "n": 586
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796619600000,
-   "n": 4
-  },
   {
    "h": 1796623200000,
    "n": 32
@@ -676,9 +672,37 @@
   {
    "h": 1796882400000,
    "n": 1
+  },
+  {
+   "h": 1796886000000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796889196621,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 1.497,
+   "gan": 12.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796887916381,
+   "titulo": "Highest temperature in Lucknow on December 10?",
+   "dur": 12.322,
+   "gan": 0.89,
+   "neta": 0.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796887811180,
+   "titulo": "Highest temperature in Lucknow on December 10?",
+   "dur": 0.026,
+   "gan": 1.42,
+   "neta": 1.37,
+   "lado": "si"
+  },
   {
    "inicio": 1796883085249,
    "titulo": "Highest temperature in Beijing on December 10?",
@@ -773,30 +797,6 @@
    "dur": 0.195,
    "gan": 0.65,
    "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879904595,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 0.191,
-   "gan": 0.7,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879901203,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 3.384,
-   "gan": 0.6,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879891092,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 6.203,
-   "gan": 0.79,
-   "neta": 0.62,
    "lado": "si"
   }
  ]
