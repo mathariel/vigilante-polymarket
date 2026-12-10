@@ -1,84 +1,84 @@
 {
- "actualizado": 1796938252891,
- "inicio": 1796192707097,
+ "actualizado": 1796941273978,
+ "inicio": 1796201757596,
  "ejecucion": {
-  "inicio": 1796935252534,
-  "fin": 1796938252891,
-  "mensajes": 12903302,
+  "inicio": 1796938273710,
+  "fin": 1796941273978,
+  "mensajes": 11989546,
   "reconexiones": 0,
-  "eventos": 593,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 87,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.16
+  "nuevos": 141,
+  "nuevosRentables": 6,
+  "nuevosNeta": 2.54
  },
- "total": 8705,
- "falsos": 6262,
+ "total": 8846,
+ "falsos": 6279,
  "largos": {
-  "episodios": 18107,
-  "eventos": 127,
+  "episodios": 17959,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
   "episodios": 995,
   "eventos": 32
  },
- "mediana": 0.4,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 4012,
-   "gan": 13068.65,
-   "nNeta": 1598,
-   "neta": 4157.25
+   "n": 4071,
+   "gan": 13131.29,
+   "nNeta": 1612,
+   "neta": 4163.81
   },
   {
    "s": 2,
-   "n": 1769,
-   "gan": 6039.52,
-   "nNeta": 597,
-   "neta": 1554.92
+   "n": 1787,
+   "gan": 6057.71,
+   "nNeta": 600,
+   "neta": 1555.82
   },
   {
    "s": 5,
-   "n": 901,
-   "gan": 3547.04,
+   "n": 906,
+   "gan": 3556.2,
    "nNeta": 268,
    "neta": 839.68
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 1061.12,
+   "n": 270,
+   "gan": 1063.12,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3469,
+ "rentables": 3502,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 125,
-   "descartadas": 622,
-   "neta": 219.24,
-   "dias": 8.51,
-   "semana": 180.35
+   "ops": 126,
+   "descartadas": 627,
+   "neta": 220.09,
+   "dias": 8.54,
+   "semana": 180.31
   },
   {
    "capital": 1000,
-   "ops": 154,
-   "descartadas": 622,
-   "neta": 345.71,
-   "dias": 8.51,
-   "semana": 284.39
+   "ops": 155,
+   "descartadas": 627,
+   "neta": 346.56,
+   "dias": 8.54,
+   "semana": 283.92
   },
   {
    "capital": 2000,
-   "ops": 161,
-   "descartadas": 622,
-   "neta": 477.32,
-   "dias": 8.51,
-   "semana": 392.65
+   "ops": 162,
+   "descartadas": 627,
+   "neta": 478.17,
+   "dias": 8.54,
+   "semana": 391.74
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 86.7,
-   "episodios": 3210,
+   "horas": 87.5,
+   "episodios": 3351,
    "sospechosas": 42,
-   "realistaNeta": 468.98,
+   "realistaNeta": 471.52,
    "capital": {
-    "500": 72.48,
-    "1000": 124.83,
-    "2000": 151.53
+    "500": 73.33,
+    "1000": 125.68,
+    "2000": 152.38
    },
    "cumple": true
   }
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8560,
-  "n": 2214,
-  "gan": 6648.41,
-  "nNeta": 808,
-  "neta": 1422.07
+  "conDato": 8701,
+  "n": 2242,
+  "gan": 6682.9,
+  "nNeta": 814,
+  "neta": 1424.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2227
+   "n": 2278
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3598
+   "n": 3649
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1957
+   "n": 1991
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 632
+   "n": 636
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 162
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796670000000,
-   "n": 149
-  },
   {
    "h": 1796673600000,
    "n": 85
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796936400000,
-   "n": 79
+   "n": 213
+  },
+  {
+   "h": 1796940000000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1796938218526,
-   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 0.006,
-   "gan": 0.76,
+   "inicio": 1796941166813,
+   "titulo": "Highest temperature in Paris on December 11?",
+   "dur": 0.199,
+   "gan": 0.54,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796941166516,
+   "titulo": "Highest temperature in Paris on December 11?",
+   "dur": 0.036,
+   "gan": 0.86,
+   "neta": 0.8,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796941166236,
+   "titulo": "Highest temperature in Paris on December 11?",
+   "dur": 0.028,
+   "gan": 1.36,
+   "neta": 1.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796940106384,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 83.441,
+   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796938189792,
-   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 1.453,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796940010509,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.054,
+   "gan": 0.65,
+   "neta": 0.29,
+   "lado": "no"
   },
   {
-   "inicio": 1796938188337,
-   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 0.624,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796940008529,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 1.062,
+   "gan": 1.46,
+   "neta": 0.66,
+   "lado": "no"
   },
   {
-   "inicio": 1796938181502,
-   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
-   "dur": 1.865,
-   "gan": 0.56,
+   "inicio": 1796940004698,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.057,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796938171745,
-   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
-   "dur": 2.779,
+   "inicio": 1796939988841,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.202,
+   "gan": 0.62,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796939988760,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.016,
+   "gan": 0.5,
+   "neta": 0.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796939847135,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 2.159,
+   "gan": 0.54,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796939822362,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.918,
    "gan": 0.53,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796938140458,
-   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
-   "dur": 0.507,
-   "gan": 1.1,
-   "neta": 0.19,
    "lado": "no"
   },
   {
-   "inicio": 1796937917923,
-   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 0.105,
-   "gan": 0.61,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796937917192,
-   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 0.471,
-   "gan": 1.39,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796937860845,
+   "inicio": 1796939813983,
    "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 5.795,
-   "gan": 1.67,
+   "dur": 2.69,
+   "gan": 1.05,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796939801379,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 1.443,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796937860789,
+   "inicio": 1796939786956,
    "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.032,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796937855627,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 2.955,
+   "dur": 5.247,
    "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796937843027,
+   "inicio": 1796939786899,
    "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 6.481,
-   "gan": 1.22,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796937842981,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.029,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796937791988,
-   "titulo": "K. Sint-Truidense VV vs. AFC Ajax",
-   "dur": 0.24,
-   "gan": 0.6,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796937790644,
-   "titulo": "K. Sint-Truidense VV vs. AFC Ajax",
-   "dur": 0.94,
-   "gan": 0.59,
+   "dur": 0.022,
+   "gan": 0.64,
    "neta": 0,
    "lado": "no"
   }
