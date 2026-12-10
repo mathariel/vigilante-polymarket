@@ -1,21 +1,21 @@
 {
- "actualizado": 1796877907396,
+ "actualizado": 1796880921163,
  "inicio": 1796153482591,
  "ejecucion": {
-  "inicio": 1796874907038,
-  "fin": 1796877907396,
-  "mensajes": 6866538,
+  "inicio": 1796877920861,
+  "fin": 1796880921163,
+  "mensajes": 7234815,
   "reconexiones": 0,
-  "eventos": 522,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 83,
+  "nuevosRentables": 59,
+  "nuevosNeta": 43.2
  },
- "total": 8229,
- "falsos": 6390,
+ "total": 8270,
+ "falsos": 6380,
  "largos": {
-  "episodios": 18453,
+  "episodios": 18427,
   "eventos": 122,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 884,
   "eventos": 31
  },
- "mediana": 0.393,
+ "mediana": 0.398,
  "captura": [
   {
    "s": 0.5,
-   "n": 3757,
-   "gan": 12476.54,
-   "nNeta": 1494,
-   "neta": 4086.6
+   "n": 3797,
+   "gan": 12475.81,
+   "nNeta": 1541,
+   "neta": 4104.12
   },
   {
    "s": 2,
-   "n": 1652,
-   "gan": 5669.83,
-   "nNeta": 561,
-   "neta": 1529.22
+   "n": 1681,
+   "gan": 5687.27,
+   "nNeta": 591,
+   "neta": 1549.38
   },
   {
    "s": 5,
-   "n": 846,
-   "gan": 3291.55,
-   "nNeta": 262,
-   "neta": 827.88
+   "n": 854,
+   "gan": 3301.56,
+   "nNeta": 271,
+   "neta": 840.83
   },
   {
    "s": 30,
-   "n": 261,
-   "gan": 1034.16,
-   "nNeta": 85,
-   "neta": 139.47
+   "n": 264,
+   "gan": 1039.04,
+   "nNeta": 88,
+   "neta": 143.85
   }
  ],
- "rentables": 3279,
+ "rentables": 3338,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 127,
-   "descartadas": 558,
-   "neta": 213.89,
+   "ops": 124,
+   "descartadas": 614,
+   "neta": 211.71,
    "dias": 8.36,
-   "semana": 179.02
+   "semana": 177.23
   },
   {
    "capital": 1000,
-   "ops": 153,
-   "descartadas": 558,
-   "neta": 337.44,
+   "ops": 150,
+   "descartadas": 614,
+   "neta": 335.26,
    "dias": 8.36,
-   "semana": 282.43
+   "semana": 280.65
   },
   {
    "capital": 2000,
-   "ops": 160,
-   "descartadas": 558,
-   "neta": 469.05,
+   "ops": 157,
+   "descartadas": 614,
+   "neta": 466.87,
    "dias": 8.36,
-   "semana": 392.59
+   "semana": 390.83
   }
  ],
  "maxBloqueoH": 24,
@@ -156,11 +156,11 @@
   },
   {
    "lunes": "2026-12-07",
-   "dias": 3,
-   "horas": 70,
-   "episodios": 2506,
+   "dias": 4,
+   "horas": 70.8,
+   "episodios": 2589,
    "sospechosas": 33,
-   "realistaNeta": 398.44,
+   "realistaNeta": 441.64,
    "capital": {
     "500": 59.91,
     "1000": 109.34,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 153,
+  "n": 149,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8076,
-  "n": 2054,
-  "gan": 6224.21,
-  "nNeta": 743,
-  "neta": 1367.01
+  "conDato": 8121,
+  "n": 2104,
+  "gan": 6263.52,
+  "nNeta": 796,
+  "neta": 1407.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2124
+   "n": 2131
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3439
+   "n": 3424
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1797
+   "n": 1838
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 585
+   "n": 590
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 155
+   "n": 158
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796612400000,
-   "n": 19
-  },
   {
    "h": 1796616000000,
    "n": 4
@@ -676,127 +672,131 @@
   {
    "h": 1796871600000,
    "n": 3
+  },
+  {
+   "h": 1796878800000,
+   "n": 83
   }
  ],
  "recientes": [
   {
-   "inicio": 1796873607959,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 6.164,
-   "gan": 4.93,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796873482251,
-   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 0.893,
-   "gan": 1.34,
-   "neta": 0.03,
+   "inicio": 1796879937196,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 1.997,
+   "gan": 0.58,
+   "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1796872120658,
-   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 0.1,
-   "gan": 0.53,
-   "neta": 0,
+   "inicio": 1796879928168,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 6.347,
+   "gan": 1.29,
+   "neta": 1.11,
    "lado": "si"
   },
   {
-   "inicio": 1796868240118,
-   "titulo": "Highest temperature in Helsinki on December 11?",
-   "dur": 0.026,
-   "gan": 1.45,
-   "neta": 1.04,
+   "inicio": 1796879926998,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 1.166,
+   "gan": 0.54,
+   "neta": 0.39,
    "lado": "si"
   },
   {
-   "inicio": 1796867698230,
-   "titulo": "Lowest temperature in Hong Kong on December 11?",
-   "dur": 0.029,
-   "gan": 1.64,
-   "neta": 0.86,
-   "lado": "no"
+   "inicio": 1796879910696,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 10.49,
+   "gan": 0.6,
+   "neta": 0.47,
+   "lado": "si"
   },
   {
-   "inicio": 1796867153794,
-   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
-   "dur": 0.477,
-   "gan": 2.01,
+   "inicio": 1796879905197,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 1.699,
+   "gan": 0.65,
    "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796865510212,
-   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
-   "dur": 1.759,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796865398455,
-   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
-   "dur": 0.156,
-   "gan": 1.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796864388503,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.181,
-   "gan": 0.88,
-   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796864388135,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.037,
-   "gan": 0.5,
-   "neta": 0,
+   "inicio": 1796879904995,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 0.192,
+   "gan": 0.65,
+   "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796864386055,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 2.057,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1796879904796,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 0.195,
+   "gan": 0.65,
+   "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796864376282,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 9.73,
-   "gan": 1.3,
-   "neta": 0,
+   "inicio": 1796879904595,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 0.191,
+   "gan": 0.7,
+   "neta": 0.57,
    "lado": "si"
   },
   {
-   "inicio": 1796864356874,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.239,
-   "gan": 0.57,
-   "neta": 0.01,
+   "inicio": 1796879901203,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 3.384,
+   "gan": 0.6,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1796864356385,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.41,
-   "gan": 0.62,
-   "neta": 0.04,
+   "inicio": 1796879891092,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 6.203,
+   "gan": 0.79,
+   "neta": 0.62,
    "lado": "si"
   },
   {
-   "inicio": 1796864343961,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.155,
-   "gan": 0.68,
-   "neta": 0,
+   "inicio": 1796879886896,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 4.093,
+   "gan": 0.89,
+   "neta": 0.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796879872266,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 9.676,
+   "gan": 1.24,
+   "neta": 1.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796879872248,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 0.013,
+   "gan": 0.64,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796879847672,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 15.315,
+   "gan": 0.8,
+   "neta": 0.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796879844996,
+   "titulo": "# of views of next MrBeast Gaming video on week 1?",
+   "dur": 0.003,
+   "gan": 0.55,
+   "neta": 0.44,
    "lado": "si"
   }
  ]
