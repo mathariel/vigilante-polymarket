@@ -1,21 +1,21 @@
 {
- "actualizado": 1796871876666,
+ "actualizado": 1796874890882,
  "inicio": 1796150474156,
  "ejecucion": {
-  "inicio": 1796868876333,
-  "fin": 1796871876666,
-  "mensajes": 6921944,
+  "inicio": 1796871890544,
+  "fin": 1796874890882,
+  "mensajes": 7441036,
   "reconexiones": 0,
-  "eventos": 515,
+  "eventos": 512,
   "errores": [],
-  "nuevos": 31,
-  "nuevosRentables": 5,
-  "nuevosNeta": 8.3
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.01
  },
- "total": 8259,
- "falsos": 6388,
+ "total": 8234,
+ "falsos": 6390,
  "largos": {
-  "episodios": 18419,
+  "episodios": 18443,
   "eventos": 122,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3771,
-   "gan": 12562.62,
-   "nNeta": 1503,
-   "neta": 4093.23
+   "n": 3760,
+   "gan": 12491.46,
+   "nNeta": 1495,
+   "neta": 4089.42
   },
   {
    "s": 2,
-   "n": 1658,
-   "gan": 5751.68,
-   "nNeta": 565,
-   "neta": 1537.51
+   "n": 1653,
+   "gan": 5674.95,
+   "nNeta": 561,
+   "neta": 1529.22
   },
   {
    "s": 5,
-   "n": 849,
-   "gan": 3359.09,
-   "nNeta": 263,
-   "neta": 828.45
+   "n": 847,
+   "gan": 3296.67,
+   "nNeta": 262,
+   "neta": 827.88
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 139.47
   }
  ],
- "rentables": 3303,
+ "rentables": 3281,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 560,
-   "neta": 215.13,
-   "dias": 8.3,
-   "semana": 181.42
+   "ops": 127,
+   "descartadas": 558,
+   "neta": 213.89,
+   "dias": 8.35,
+   "semana": 179.4
   },
   {
    "capital": 1000,
-   "ops": 155,
-   "descartadas": 560,
-   "neta": 343.6,
-   "dias": 8.3,
-   "semana": 289.75
+   "ops": 153,
+   "descartadas": 558,
+   "neta": 337.44,
+   "dias": 8.35,
+   "semana": 283.03
   },
   {
    "capital": 2000,
-   "ops": 162,
-   "descartadas": 560,
-   "neta": 476.65,
-   "dias": 8.3,
-   "semana": 401.95
+   "ops": 160,
+   "descartadas": 558,
+   "neta": 469.05,
+   "dias": 8.35,
+   "semana": 393.42
   }
  ],
  "maxBloqueoH": 24,
@@ -158,13 +158,13 @@
    "lunes": "2026-12-07",
    "dias": 3,
    "horas": 69.2,
-   "episodios": 2534,
-   "sospechosas": 34,
-   "realistaNeta": 406.73,
+   "episodios": 2506,
+   "sospechosas": 33,
+   "realistaNeta": 398.44,
    "capital": {
-    "500": 61.15,
-    "1000": 115.5,
-    "2000": 143.64
+    "500": 59.91,
+    "1000": 109.34,
+    "2000": 136.04
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8105,
-  "n": 2062,
-  "gan": 6307.66,
-  "nNeta": 747,
-  "neta": 1375.3
+  "conDato": 8081,
+  "n": 2055,
+  "gan": 6229.33,
+  "nNeta": 743,
+  "neta": 1367.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2128
+   "n": 2125
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3454
+   "n": 3441
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1804
+   "n": 1798
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 588
+   "n": 586
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796608800000,
-   "n": 14
-  },
   {
    "h": 1796612400000,
    "n": 19
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796868000000,
-   "n": 32
+   "n": 1
+  },
+  {
+   "h": 1796871600000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1796870078335,
+   "inicio": 1796873607959,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 6.164,
+   "gan": 4.93,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796873482251,
    "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 23.931,
-   "gan": 2.47,
+   "dur": 0.893,
+   "gan": 1.34,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796872120658,
+   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
+   "dur": 0.1,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796870078184,
-   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 0.046,
+   "inicio": 1796868240118,
+   "titulo": "Highest temperature in Helsinki on December 11?",
+   "dur": 0.026,
+   "gan": 1.45,
+   "neta": 1.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796867698230,
+   "titulo": "Lowest temperature in Hong Kong on December 11?",
+   "dur": 0.029,
+   "gan": 1.64,
+   "neta": 0.86,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796867153794,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 0.477,
+   "gan": 2.01,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796865510212,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 1.759,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796865398455,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 0.156,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796864388503,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.181,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864388135,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.037,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864386055,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 2.057,
    "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796870058692,
-   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 12.381,
-   "gan": 31.54,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796870036837,
-   "titulo": "LD Alajuelense vs. Deportivo Saprissa",
-   "dur": 19.329,
-   "gan": 32.46,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869620619,
+   "inicio": 1796864376282,
    "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 1.971,
-   "gan": 0.52,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796869620503,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.028,
-   "gan": 0.59,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796869617566,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 1.665,
-   "gan": 1.02,
+   "dur": 9.73,
+   "gan": 1.3,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796869599156,
+   "inicio": 1796864356874,
    "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.003,
+   "dur": 0.239,
+   "gan": 0.57,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864356385,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.41,
+   "gan": 0.62,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864343961,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.155,
    "gan": 0.68,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869584344,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.33,
-   "gan": 3.73,
-   "neta": 2.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869584026,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.148,
-   "gan": 2.16,
-   "neta": 1.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869581999,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.183,
-   "gan": 0.55,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869581864,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": -0.003,
-   "gan": 0.6,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869580886,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.868,
-   "gan": 0.73,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869580786,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.068,
-   "gan": 0.54,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796869579785,
-   "titulo": "Atlético Nacional vs. Once Caldas",
-   "dur": 0.163,
-   "gan": 0.74,
-   "neta": 0.16,
    "lado": "si"
   }
  ]
