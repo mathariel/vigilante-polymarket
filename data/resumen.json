@@ -1,21 +1,21 @@
 {
- "actualizado": 1796941273978,
+ "actualizado": 1796944298379,
  "inicio": 1796201757596,
  "ejecucion": {
-  "inicio": 1796938273710,
-  "fin": 1796941273978,
-  "mensajes": 11989546,
-  "reconexiones": 0,
-  "eventos": 557,
+  "inicio": 1796941298119,
+  "fin": 1796944298379,
+  "mensajes": 8442741,
+  "reconexiones": 6,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 141,
-  "nuevosRentables": 6,
-  "nuevosNeta": 2.54
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8846,
- "falsos": 6279,
+ "total": 8849,
+ "falsos": 6281,
  "largos": {
-  "episodios": 17959,
+  "episodios": 17966,
   "eventos": 128,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4071,
-   "gan": 13131.29,
-   "nNeta": 1612,
-   "neta": 4163.81
+   "n": 4072,
+   "gan": 13132.4,
+   "nNeta": 1613,
+   "neta": 4164.82
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 142.93
   }
  ],
- "rentables": 3502,
+ "rentables": 3505,
  "porCapital": [
   {
    "capital": 500,
    "ops": 126,
    "descartadas": 627,
    "neta": 220.09,
-   "dias": 8.54,
-   "semana": 180.31
+   "dias": 8.58,
+   "semana": 179.57
   },
   {
    "capital": 1000,
    "ops": 155,
    "descartadas": 627,
    "neta": 346.56,
-   "dias": 8.54,
-   "semana": 283.92
+   "dias": 8.58,
+   "semana": 282.76
   },
   {
    "capital": 2000,
    "ops": 162,
    "descartadas": 627,
    "neta": 478.17,
-   "dias": 8.54,
-   "semana": 391.74
+   "dias": 8.58,
+   "semana": 390.14
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 87.5,
-   "episodios": 3351,
-   "sospechosas": 42,
+   "horas": 88.3,
+   "episodios": 3354,
+   "sospechosas": 43,
    "realistaNeta": 471.52,
    "capital": {
     "500": 73.33,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 145,
+  "n": 146,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8701,
+  "conDato": 8703,
   "n": 2242,
   "gan": 6682.9,
   "nNeta": 814,
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2278
+   "n": 2279
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3649
+   "n": 3651
   },
   {
    "et": "1–5 s",
@@ -675,10 +675,34 @@
   },
   {
    "h": 1796940000000,
-   "n": 7
+   "n": 10
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796942989408,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.017,
+   "gan": 1.24,
+   "neta": 1.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796942216300,
+   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
+   "dur": 0.257,
+   "gan": 4.25,
+   "neta": 1.93,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796941654171,
+   "titulo": "CSD Xelajú MC vs. Antigua GFC",
+   "dur": 0.637,
+   "gan": 1.11,
+   "neta": 1.01,
+   "lado": "no"
+  },
   {
    "inicio": 1796941166813,
    "titulo": "Highest temperature in Paris on December 11?",
@@ -773,30 +797,6 @@
    "dur": 2.69,
    "gan": 1.05,
    "neta": 0.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796939801379,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 1.443,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796939786956,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 5.247,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796939786899,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.022,
-   "gan": 0.64,
-   "neta": 0,
    "lado": "no"
   }
  ]
