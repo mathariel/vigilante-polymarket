@@ -1,22 +1,22 @@
 {
- "actualizado": 1796920152825,
- "inicio": 1796180633611,
+ "actualizado": 1796923168464,
+ "inicio": 1796183614653,
  "ejecucion": {
-  "inicio": 1796917152536,
-  "fin": 1796920152825,
-  "mensajes": 8689001,
+  "inicio": 1796920168168,
+  "fin": 1796923168464,
+  "mensajes": 9406767,
   "reconexiones": 0,
-  "eventos": 561,
+  "eventos": 572,
   "errores": [],
-  "nuevos": 26,
-  "nuevosRentables": 5,
-  "nuevosNeta": 2.34
+  "nuevos": 4,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.39
  },
- "total": 8318,
- "falsos": 6313,
+ "total": 8322,
+ "falsos": 6314,
  "largos": {
-  "episodios": 18413,
-  "eventos": 127,
+  "episodios": 18411,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3809,
-   "gan": 12493.81,
-   "nNeta": 1520,
-   "neta": 4066.07
+   "n": 3812,
+   "gan": 12496.14,
+   "nNeta": 1523,
+   "neta": 4066.47
   },
   {
    "s": 2,
-   "n": 1686,
-   "gan": 5708.14,
-   "nNeta": 580,
-   "neta": 1545.09
+   "n": 1688,
+   "gan": 5709.95,
+   "nNeta": 582,
+   "neta": 1545.48
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 142.93
   }
  ],
- "rentables": 3336,
+ "rentables": 3339,
  "porCapital": [
   {
    "capital": 500,
    "ops": 121,
-   "descartadas": 604,
+   "descartadas": 606,
    "neta": 212.75,
-   "dias": 8.51,
-   "semana": 175.01
+   "dias": 8.54,
+   "semana": 174.3
   },
   {
    "capital": 1000,
    "ops": 147,
-   "descartadas": 604,
+   "descartadas": 606,
    "neta": 336.3,
-   "dias": 8.51,
-   "semana": 276.65
+   "dias": 8.54,
+   "semana": 275.52
   },
   {
    "capital": 2000,
    "ops": 154,
-   "descartadas": 604,
+   "descartadas": 606,
    "neta": 467.91,
-   "dias": 8.51,
-   "semana": 384.91
+   "dias": 8.54,
+   "semana": 383.34
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 81.7,
-   "episodios": 2794,
+   "horas": 82.5,
+   "episodios": 2798,
    "sospechosas": 39,
-   "realistaNeta": 449.23,
+   "realistaNeta": 449.62,
    "capital": {
     "500": 64.07,
     "1000": 113.5,
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8169,
-  "n": 2109,
-  "gan": 6287.79,
-  "nNeta": 783,
-  "neta": 1404.24
+  "conDato": 8173,
+  "n": 2111,
+  "gan": 6289.6,
+  "nNeta": 785,
+  "neta": 1404.63
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2143
+   "n": 2144
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3442
+   "n": 3443
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1850
+   "n": 1852
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796652000000,
-   "n": 194
-  },
   {
    "h": 1796655600000,
    "n": 94
@@ -675,10 +671,46 @@
   },
   {
    "h": 1796918400000,
-   "n": 15
+   "n": 17
+  },
+  {
+   "h": 1796922000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796922984639,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 0.067,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796922963893,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 2.499,
+   "gan": 0.87,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796921177016,
+   "titulo": "Montakhab Suez Petrojet vs. Pyramids FC",
+   "dur": 3.963,
+   "gan": 0.74,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796920420100,
+   "titulo": "Asyut Petroleum SC vs. ZED FC",
+   "dur": 0.606,
+   "gan": 0.52,
+   "neta": 0.01,
+   "lado": "no"
+  },
   {
    "inicio": 1796919996199,
    "titulo": "Asyut Petroleum SC vs. ZED FC",
@@ -765,38 +797,6 @@
    "dur": 0.241,
    "gan": 0.74,
    "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796919153654,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.246,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919145879,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 5.164,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919066109,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.365,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796918594055,
-   "titulo": "Sindarov vs. Gukesh: Game 13",
-   "dur": 0.129,
-   "gan": 0.76,
-   "neta": 0.05,
    "lado": "no"
   }
  ]
