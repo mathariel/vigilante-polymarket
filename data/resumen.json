@@ -1,84 +1,84 @@
 {
- "actualizado": 1796932216445,
- "inicio": 1796183614653,
+ "actualizado": 1796935232801,
+ "inicio": 1796186661594,
  "ejecucion": {
-  "inicio": 1796929216164,
-  "fin": 1796932216445,
-  "mensajes": 14116487,
-  "reconexiones": 5,
-  "eventos": 578,
+  "inicio": 1796932232454,
+  "fin": 1796935232801,
+  "mensajes": 13099508,
+  "reconexiones": 0,
+  "eventos": 595,
   "errores": [],
-  "nuevos": 138,
-  "nuevosRentables": 10,
-  "nuevosNeta": 12.4
+  "nuevos": 71,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.95
  },
- "total": 8573,
- "falsos": 6222,
+ "total": 8625,
+ "falsos": 6262,
  "largos": {
-  "episodios": 18263,
+  "episodios": 18177,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 993,
+  "episodios": 994,
   "eventos": 32
  },
  "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 3948,
-   "gan": 12817.35,
-   "nNeta": 1575,
-   "neta": 4119.73
+   "n": 3974,
+   "gan": 12937.05,
+   "nNeta": 1588,
+   "neta": 4118.03
   },
   {
    "s": 2,
-   "n": 1745,
-   "gan": 5856.44,
-   "nNeta": 593,
-   "neta": 1552.98
+   "n": 1752,
+   "gan": 5978.07,
+   "nNeta": 594,
+   "neta": 1554.65
   },
   {
    "s": 5,
-   "n": 890,
-   "gan": 3401.93,
+   "n": 894,
+   "gan": 3506.63,
    "nNeta": 266,
    "neta": 839.43
   },
   {
    "s": 30,
-   "n": 273,
-   "gan": 1058.91,
+   "n": 270,
+   "gan": 1053.99,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3435,
+ "rentables": 3447,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 126,
-   "descartadas": 615,
-   "neta": 220.16,
-   "dias": 8.62,
-   "semana": 178.83
+   "ops": 125,
+   "descartadas": 618,
+   "neta": 219.24,
+   "dias": 8.59,
+   "semana": 178.65
   },
   {
    "capital": 1000,
    "ops": 153,
-   "descartadas": 615,
-   "neta": 345.68,
-   "dias": 8.62,
-   "semana": 280.78
+   "descartadas": 618,
+   "neta": 344.95,
+   "dias": 8.59,
+   "semana": 281.08
   },
   {
    "capital": 2000,
    "ops": 160,
-   "descartadas": 615,
-   "neta": 477.29,
-   "dias": 8.62,
-   "semana": 387.68
+   "descartadas": 618,
+   "neta": 476.56,
+   "dias": 8.59,
+   "semana": 388.32
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 85,
-   "episodios": 3052,
+   "horas": 85.8,
+   "episodios": 3123,
    "sospechosas": 41,
-   "realistaNeta": 465.87,
+   "realistaNeta": 467.82,
    "capital": {
     "500": 72.48,
-    "1000": 123.88,
-    "2000": 150.58
+    "1000": 124.07,
+    "2000": 150.77
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 150,
+  "n": 144,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8423,
-  "n": 2181,
-  "gan": 6459.63,
-  "nNeta": 800,
-  "neta": 1419.88
+  "conDato": 8481,
+  "n": 2190,
+  "gan": 6581.42,
+  "nNeta": 803,
+  "neta": 1420.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2195
+   "n": 2205
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3545
+   "n": 3569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1921
+   "n": 1935
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 617
+   "n": 624
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 163
+   "n": 160
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796662800000,
-   "n": 55
-  },
   {
    "h": 1796666400000,
    "n": 46
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796929200000,
-   "n": 138
+   "n": 142
+  },
+  {
+   "h": 1796932800000,
+   "n": 67
   }
  ],
  "recientes": [
   {
-   "inicio": 1796932178271,
-   "titulo": "Ghazl El Mahalla SC vs. El Ahly SC",
-   "dur": 1.03,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796931687604,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 1.562,
-   "gan": 1.17,
-   "neta": 0.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931676781,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 1.759,
-   "gan": 0.7,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931675113,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 1.562,
-   "gan": 0.65,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931585481,
-   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
-   "dur": 0.036,
-   "gan": 0.59,
-   "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931529605,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 0.813,
-   "gan": 1.43,
-   "neta": 0.53,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796931505479,
-   "titulo": "Ghazl El Mahalla SC vs. El Ahly SC",
-   "dur": 0.036,
-   "gan": 0.67,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796931443864,
-   "titulo": "SK Iberia 1999 vs. FK Crvena zvezda",
-   "dur": 0.916,
-   "gan": 0.64,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931366167,
-   "titulo": "Olympique de Marseille vs. RC Celta de Vigo",
-   "dur": 0.285,
-   "gan": 0.5,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931353654,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 0.046,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931353602,
-   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
-   "dur": 0.034,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931321783,
-   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
-   "dur": 0.994,
-   "gan": 0.59,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931321297,
-   "titulo": "AS Omónoia Leukosías vs. Celtic FC",
-   "dur": 0.464,
-   "gan": 1.22,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796931321157,
-   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
-   "dur": 0.414,
+   "inicio": 1796935044922,
+   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
+   "dur": 0.288,
    "gan": 0.8,
-   "neta": 0.35,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796931292794,
-   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
-   "dur": 1.188,
-   "gan": 0.88,
-   "neta": 0.26,
+   "inicio": 1796935044402,
+   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
+   "dur": 0.418,
+   "gan": 0.8,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1796935043962,
+   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
+   "dur": 0.219,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796934977001,
+   "titulo": "AC Milan vs. Sunderland AFC - Halftime Result",
+   "dur": 0.64,
+   "gan": 2.27,
+   "neta": 2.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796934792701,
+   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
+   "dur": 0.027,
+   "gan": 0.55,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796934770114,
+   "titulo": "Bayer 04 Leverkusen vs. Beşiktaş JK",
+   "dur": 0.044,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934754194,
+   "titulo": "Bayer 04 Leverkusen vs. Beşiktaş JK",
+   "dur": 0.655,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796934747035,
+   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
+   "dur": 6.105,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934742375,
+   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
+   "dur": 1.033,
+   "gan": 6.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934698803,
+   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
+   "dur": 0.088,
+   "gan": 2.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934683371,
+   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
+   "dur": 0.13,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934683195,
+   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
+   "dur": 0.062,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934680896,
+   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
+   "dur": 0.044,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934630807,
+   "titulo": "FC Thun vs. KAA Gent",
+   "dur": 0.578,
+   "gan": 2.02,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796934623754,
+   "titulo": "FC Thun vs. KAA Gent",
+   "dur": 6.87,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
