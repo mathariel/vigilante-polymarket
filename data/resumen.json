@@ -1,21 +1,21 @@
 {
- "actualizado": 1796889970704,
+ "actualizado": 1796892985925,
  "inicio": 1796159530513,
  "ejecucion": {
-  "inicio": 1796886970428,
-  "fin": 1796889970704,
-  "mensajes": 7436025,
+  "inicio": 1796889985559,
+  "fin": 1796892985925,
+  "mensajes": 6763666,
   "reconexiones": 1,
-  "eventos": 531,
+  "eventos": 538,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.83
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8229,
- "falsos": 6353,
+ "total": 8207,
+ "falsos": 6370,
  "largos": {
-  "episodios": 18510,
+  "episodios": 18521,
   "eventos": 124,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 886,
   "eventos": 31
  },
- "mediana": 0.397,
+ "mediana": 0.396,
  "captura": [
   {
    "s": 0.5,
-   "n": 3774,
-   "gan": 12402.84,
-   "nNeta": 1535,
-   "neta": 4078.82
+   "n": 3760,
+   "gan": 12382.32,
+   "nNeta": 1523,
+   "neta": 4073.02
   },
   {
    "s": 2,
-   "n": 1672,
-   "gan": 5664.32,
-   "nNeta": 591,
-   "neta": 1549.95
+   "n": 1667,
+   "gan": 5652.59,
+   "nNeta": 588,
+   "neta": 1548.54
   },
   {
    "s": 5,
-   "n": 850,
-   "gan": 3287.31,
-   "nNeta": 271,
-   "neta": 841.4
+   "n": 848,
+   "gan": 3286.05,
+   "nNeta": 269,
+   "neta": 840.39
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 143.85
   }
  ],
- "rentables": 3331,
+ "rentables": 3313,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 125,
-   "descartadas": 613,
-   "neta": 212.54,
-   "dias": 8.44,
-   "semana": 176.34
+   "ops": 121,
+   "descartadas": 612,
+   "neta": 211.02,
+   "dias": 8.47,
+   "semana": 174.46
   },
   {
    "capital": 1000,
-   "ops": 151,
-   "descartadas": 613,
-   "neta": 336.09,
-   "dias": 8.44,
-   "semana": 278.84
+   "ops": 147,
+   "descartadas": 612,
+   "neta": 334.57,
+   "dias": 8.47,
+   "semana": 276.61
   },
   {
    "capital": 2000,
-   "ops": 158,
-   "descartadas": 613,
-   "neta": 467.7,
-   "dias": 8.44,
-   "semana": 388.03
+   "ops": 154,
+   "descartadas": 612,
+   "neta": 466.18,
+   "dias": 8.47,
+   "semana": 385.42
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 73.3,
-   "episodios": 2597,
+   "horas": 74.2,
+   "episodios": 2598,
    "sospechosas": 33,
    "realistaNeta": 442.47,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 146,
+  "n": 145,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8083,
-  "n": 2095,
-  "gan": 6240.57,
-  "nNeta": 796,
-  "neta": 1408.23
+  "conDato": 8062,
+  "n": 2088,
+  "gan": 6227.19,
+  "nNeta": 791,
+  "neta": 1406.31
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2126
+   "n": 2124
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3400
+   "n": 3389
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1831
+   "n": 1824
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 586
+   "n": 584
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796623200000,
-   "n": 32
-  },
   {
    "h": 1796626800000,
    "n": 6
@@ -676,9 +672,21 @@
   {
    "h": 1796886000000,
    "n": 3
+  },
+  {
+   "h": 1796889600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796891667629,
+   "titulo": "Highest temperature in Moscow on December 10?",
+   "dur": 0.105,
+   "gan": 0.61,
+   "neta": 0.57,
+   "lado": "si"
+  },
   {
    "inicio": 1796889196621,
    "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
@@ -787,14 +795,6 @@
    "inicio": 1796879904995,
    "titulo": "# of views of next MrBeast Gaming video on week 1?",
    "dur": 0.192,
-   "gan": 0.65,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879904796,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 0.195,
    "gan": 0.65,
    "neta": 0.52,
    "lado": "si"
