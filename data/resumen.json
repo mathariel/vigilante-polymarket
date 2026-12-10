@@ -1,21 +1,21 @@
 {
- "actualizado": 1796862831084,
+ "actualizado": 1796865846564,
  "inicio": 1796150474156,
  "ejecucion": {
-  "inicio": 1796859830740,
-  "fin": 1796862831084,
-  "mensajes": 7310082,
+  "inicio": 1796862846270,
+  "fin": 1796865846564,
+  "mensajes": 7924508,
   "reconexiones": 0,
-  "eventos": 524,
+  "eventos": 521,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 16,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8241,
- "falsos": 6392,
+ "total": 8248,
+ "falsos": 6387,
  "largos": {
-  "episodios": 18419,
+  "episodios": 18422,
   "eventos": 122,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 884,
   "eventos": 31
  },
- "mediana": 0.392,
+ "mediana": 0.393,
  "captura": [
   {
    "s": 0.5,
-   "n": 3765,
-   "gan": 12514.94,
-   "nNeta": 1498,
-   "neta": 4085.88
+   "n": 3767,
+   "gan": 12502.7,
+   "nNeta": 1497,
+   "neta": 4085.82
   },
   {
    "s": 2,
-   "n": 1651,
-   "gan": 5675.44,
+   "n": 1653,
+   "gan": 5671.2,
    "nNeta": 561,
    "neta": 1529.56
   },
   {
    "s": 5,
    "n": 846,
-   "gan": 3297.69,
+   "gan": 3291.74,
    "nNeta": 261,
    "neta": 827.87
   },
@@ -54,31 +54,31 @@
    "neta": 139.47
   }
  ],
- "rentables": 3290,
+ "rentables": 3286,
  "porCapital": [
   {
    "capital": 500,
    "ops": 127,
    "descartadas": 558,
    "neta": 213.89,
-   "dias": 8.23,
-   "semana": 181.85
+   "dias": 8.26,
+   "semana": 181.28
   },
   {
    "capital": 1000,
    "ops": 153,
    "descartadas": 558,
    "neta": 337.44,
-   "dias": 8.23,
-   "semana": 286.88
+   "dias": 8.26,
+   "semana": 286
   },
   {
    "capital": 2000,
    "ops": 160,
    "descartadas": 558,
    "neta": 469.05,
-   "dias": 8.23,
-   "semana": 398.77
+   "dias": 8.26,
+   "semana": 397.54
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 3,
-   "horas": 66.7,
-   "episodios": 2484,
+   "horas": 67.5,
+   "episodios": 2500,
    "sospechosas": 33,
    "realistaNeta": 398.43,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8088,
-  "n": 2053,
-  "gan": 6229.49,
+  "conDato": 8095,
+  "n": 2056,
+  "gan": 6226.58,
   "nNeta": 743,
   "neta": 1367.35
  },
@@ -288,17 +288,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2131
+   "n": 2132
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3441
+   "n": 3443
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1800
+   "n": 1804
   },
   {
    "et": "5–30 s",
@@ -389,14 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796598000000,
-   "n": 8
-  },
-  {
-   "h": 1796601600000,
-   "n": 45
-  },
   {
    "h": 1796605200000,
    "n": 117
@@ -676,128 +668,136 @@
   {
    "h": 1796857200000,
    "n": 2
+  },
+  {
+   "h": 1796860800000,
+   "n": 14
+  },
+  {
+   "h": 1796864400000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1796859861233,
+   "inicio": 1796865510212,
    "titulo": "Independiente Santa Fe vs. Independiente Medellín",
-   "dur": 0.385,
-   "gan": 2.69,
+   "dur": 1.759,
+   "gan": 0.83,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796857822638,
-   "titulo": "CD Antofagasta vs. San Luis de Quillota",
-   "dur": 0.923,
-   "gan": 1,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796853736068,
-   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
-   "dur": 1082.435,
-   "gan": 2.91,
+   "inicio": 1796865398455,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 0.156,
+   "gan": 1.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796853716049,
-   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
-   "dur": 62.797,
-   "gan": 1.94,
+   "inicio": 1796864388503,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.181,
+   "gan": 0.88,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796853462033,
-   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
-   "dur": 0.848,
-   "gan": 0.84,
-   "neta": 0.69,
    "lado": "si"
   },
   {
-   "inicio": 1796853460534,
-   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
-   "dur": 0.728,
-   "gan": 1.77,
-   "neta": 0.78,
+   "inicio": 1796864388135,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.037,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796853455338,
-   "titulo": "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
-   "dur": 2.197,
-   "gan": 2.1,
-   "neta": 1.24,
+   "inicio": 1796864386055,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 2.057,
+   "gan": 0.52,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796853273616,
-   "titulo": "Southampton FC vs. Burnley FC",
-   "dur": 4.795,
+   "inicio": 1796864376282,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 9.73,
+   "gan": 1.3,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864356874,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.239,
+   "gan": 0.57,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864356385,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.41,
+   "gan": 0.62,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864343961,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.155,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864334888,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.365,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864313862,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 0.398,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864298442,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 0.118,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796864286484,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 2.564,
    "gan": 0.78,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796853273530,
-   "titulo": "Southampton FC vs. Burnley FC",
-   "dur": 0.042,
-   "gan": 0.55,
+   "inicio": 1796863748476,
+   "titulo": "Independiente Santa Fe vs. Independiente Medellín",
+   "dur": 0.279,
+   "gan": 0.71,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796853221793,
-   "titulo": "PSV vs. Club Atlético de Madrid",
-   "dur": 1.762,
-   "gan": 0.5,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796853018845,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 0.804,
-   "gan": 0.54,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796853016981,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 0.657,
-   "gan": 0.57,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796852969831,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 0.376,
-   "gan": 4.25,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796852884056,
-   "titulo": "Liverpool FC vs. FC Porto",
-   "dur": 0.052,
-   "gan": 0.75,
-   "neta": 0.05,
+   "inicio": 1796863611316,
+   "titulo": "Atlético Nacional vs. Once Caldas",
+   "dur": 1.221,
+   "gan": 1.7,
+   "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1796852846431,
-   "titulo": "LASK Linz vs. Fenerbahçe SK",
-   "dur": 0.146,
-   "gan": 1.61,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
