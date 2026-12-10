@@ -1,21 +1,21 @@
 {
- "actualizado": 1796880921163,
- "inicio": 1796153482591,
+ "actualizado": 1796883936937,
+ "inicio": 1796156512225,
  "ejecucion": {
-  "inicio": 1796877920861,
-  "fin": 1796880921163,
-  "mensajes": 7234815,
+  "inicio": 1796880936575,
+  "fin": 1796883936937,
+  "mensajes": 7098621,
   "reconexiones": 0,
-  "eventos": 527,
+  "eventos": 522,
   "errores": [],
-  "nuevos": 83,
-  "nuevosRentables": 59,
-  "nuevosNeta": 43.2
+  "nuevos": 5,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8270,
- "falsos": 6380,
+ "total": 8273,
+ "falsos": 6377,
  "largos": {
-  "episodios": 18427,
+  "episodios": 18432,
   "eventos": 122,
   "dias": 7
  },
@@ -23,12 +23,12 @@
   "episodios": 884,
   "eventos": 31
  },
- "mediana": 0.398,
+ "mediana": 0.397,
  "captura": [
   {
    "s": 0.5,
-   "n": 3797,
-   "gan": 12475.81,
+   "n": 3796,
+   "gan": 12470.66,
    "nNeta": 1541,
    "neta": 4104.12
   },
@@ -54,31 +54,31 @@
    "neta": 143.85
   }
  ],
- "rentables": 3338,
+ "rentables": 3343,
  "porCapital": [
   {
    "capital": 500,
    "ops": 124,
    "descartadas": 614,
    "neta": 211.71,
-   "dias": 8.36,
-   "semana": 177.23
+   "dias": 8.39,
+   "semana": 176.6
   },
   {
    "capital": 1000,
    "ops": 150,
    "descartadas": 614,
    "neta": 335.26,
-   "dias": 8.36,
-   "semana": 280.65
+   "dias": 8.39,
+   "semana": 279.66
   },
   {
    "capital": 2000,
    "ops": 157,
    "descartadas": 614,
    "neta": 466.87,
-   "dias": 8.36,
-   "semana": 390.83
+   "dias": 8.39,
+   "semana": 389.44
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 70.8,
-   "episodios": 2589,
+   "horas": 71.7,
+   "episodios": 2594,
    "sospechosas": 33,
    "realistaNeta": 441.64,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8121,
+  "conDato": 8124,
   "n": 2104,
   "gan": 6263.52,
   "nNeta": 796,
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2131
+   "n": 2135
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3424
+   "n": 3423
   },
   {
    "et": "1–5 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796616000000,
-   "n": 4
-  },
   {
    "h": 1796619600000,
    "n": 4
@@ -675,10 +671,54 @@
   },
   {
    "h": 1796878800000,
-   "n": 83
+   "n": 87
+  },
+  {
+   "h": 1796882400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796883085249,
+   "titulo": "Highest temperature in Beijing on December 10?",
+   "dur": 0.025,
+   "gan": 0.5,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796881656137,
+   "titulo": "Highest temperature in Chengdu on December 10?",
+   "dur": 0.044,
+   "gan": 0.59,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796880980544,
+   "titulo": "Highest temperature in Hong Kong on December 10?",
+   "dur": 0.016,
+   "gan": 1.39,
+   "neta": 1.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796880980507,
+   "titulo": "Highest temperature in Hong Kong on December 10?",
+   "dur": 0.001,
+   "gan": 0.65,
+   "neta": 0.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796880980467,
+   "titulo": "Highest temperature in Hong Kong on December 10?",
+   "dur": 0.023,
+   "gan": 3.29,
+   "neta": 3.17,
+   "lado": "si"
+  },
   {
    "inicio": 1796879937196,
    "titulo": "# of views of next MrBeast Gaming video on week 1?",
@@ -757,46 +797,6 @@
    "dur": 6.203,
    "gan": 0.79,
    "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879886896,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 4.093,
-   "gan": 0.89,
-   "neta": 0.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879872266,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 9.676,
-   "gan": 1.24,
-   "neta": 1.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879872248,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 0.013,
-   "gan": 0.64,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879847672,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 15.315,
-   "gan": 0.8,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879844996,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 0.003,
-   "gan": 0.55,
-   "neta": 0.44,
    "lado": "si"
   }
  ]
