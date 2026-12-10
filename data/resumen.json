@@ -1,84 +1,84 @@
 {
- "actualizado": 1796923168464,
+ "actualizado": 1796926183396,
  "inicio": 1796183614653,
  "ejecucion": {
-  "inicio": 1796920168168,
-  "fin": 1796923168464,
-  "mensajes": 9406767,
-  "reconexiones": 0,
-  "eventos": 572,
+  "inicio": 1796923183104,
+  "fin": 1796926183396,
+  "mensajes": 12377278,
+  "reconexiones": 1,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 4,
+  "nuevos": 45,
   "nuevosRentables": 2,
-  "nuevosNeta": 0.39
+  "nuevosNeta": 1.12
  },
- "total": 8322,
- "falsos": 6314,
+ "total": 8365,
+ "falsos": 6304,
  "largos": {
-  "episodios": 18411,
-  "eventos": 128,
+  "episodios": 18381,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 990,
-  "eventos": 31
+  "episodios": 992,
+  "eventos": 32
  },
  "mediana": 0.396,
  "captura": [
   {
    "s": 0.5,
-   "n": 3812,
-   "gan": 12496.14,
-   "nNeta": 1523,
-   "neta": 4066.47
+   "n": 3829,
+   "gan": 12521.9,
+   "nNeta": 1528,
+   "neta": 4069.05
   },
   {
    "s": 2,
-   "n": 1688,
-   "gan": 5709.95,
-   "nNeta": 582,
-   "neta": 1545.48
+   "n": 1698,
+   "gan": 5723.21,
+   "nNeta": 583,
+   "neta": 1545.81
   },
   {
    "s": 5,
-   "n": 861,
-   "gan": 3324.62,
+   "n": 866,
+   "gan": 3328.14,
    "nNeta": 262,
    "neta": 835.8
   },
   {
    "s": 30,
-   "n": 270,
-   "gan": 1056.53,
+   "n": 271,
+   "gan": 1057.41,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3339,
+ "rentables": 3354,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 121,
-   "descartadas": 606,
-   "neta": 212.75,
-   "dias": 8.54,
-   "semana": 174.3
+   "ops": 120,
+   "descartadas": 608,
+   "neta": 211.75,
+   "dias": 8.55,
+   "semana": 173.4
   },
   {
    "capital": 1000,
-   "ops": 147,
-   "descartadas": 606,
-   "neta": 336.3,
-   "dias": 8.54,
-   "semana": 275.52
+   "ops": 146,
+   "descartadas": 608,
+   "neta": 335.3,
+   "dias": 8.55,
+   "semana": 274.58
   },
   {
    "capital": 2000,
-   "ops": 154,
-   "descartadas": 606,
-   "neta": 467.91,
-   "dias": 8.54,
-   "semana": 383.34
+   "ops": 153,
+   "descartadas": 608,
+   "neta": 466.91,
+   "dias": 8.55,
+   "semana": 382.35
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 82.5,
-   "episodios": 2798,
+   "horas": 83.3,
+   "episodios": 2843,
    "sospechosas": 39,
-   "realistaNeta": 449.62,
+   "realistaNeta": 450.74,
    "capital": {
     "500": 64.07,
     "1000": 113.5,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8173,
-  "n": 2111,
-  "gan": 6289.6,
-  "nNeta": 785,
-  "neta": 1404.63
+  "conDato": 8216,
+  "n": 2121,
+  "gan": 6303.41,
+  "nNeta": 786,
+  "neta": 1404.75
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2144
+   "n": 2151
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3443
+   "n": 3464
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1852
+   "n": 1862
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 591
+   "n": 595
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 109
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796655600000,
-   "n": 94
-  },
   {
    "h": 1796659200000,
    "n": 59
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796922000000,
-   "n": 2
+   "n": 36
+  },
+  {
+   "h": 1796925600000,
+   "n": 11
   }
  ],
  "recientes": [
   {
-   "inicio": 1796922984639,
-   "titulo": "Sindarov vs. Gukesh: Game 13",
-   "dur": 0.067,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796922963893,
-   "titulo": "Sindarov vs. Gukesh: Game 13",
-   "dur": 2.499,
-   "gan": 0.87,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796921177016,
-   "titulo": "Montakhab Suez Petrojet vs. Pyramids FC",
-   "dur": 3.963,
-   "gan": 0.74,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796920420100,
-   "titulo": "Asyut Petroleum SC vs. ZED FC",
-   "dur": 0.606,
-   "gan": 0.52,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796919996199,
-   "titulo": "Asyut Petroleum SC vs. ZED FC",
-   "dur": 0.508,
-   "gan": 0.98,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796919563428,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 163.422,
-   "gan": 0.59,
+   "inicio": 1796924035045,
+   "titulo": "Stade Rennais FC 1901 vs. AS Monaco FC",
+   "dur": 2148.062,
+   "gan": 0.88,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796919676330,
-   "titulo": "Asyut Petroleum SC vs. ZED FC",
-   "dur": 1.465,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919472721,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.366,
-   "gan": 1.26,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919462175,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 8.85,
-   "gan": 0.64,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919453693,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 8.457,
-   "gan": 0.64,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919452996,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.547,
-   "gan": 1.19,
+   "inicio": 1796926169009,
+   "titulo": "NK Celje vs. Olympiakós SFP",
+   "dur": 0.867,
+   "gan": 0.66,
    "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919449603,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 2.898,
-   "gan": 3.43,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919435819,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 2.702,
-   "gan": 2.12,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919385054,
-   "titulo": "Highest temperature in Hong Kong on December 11?",
-   "dur": 0.087,
-   "gan": 0.6,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796919346837,
-   "titulo": "Lowest temperature in London on December 12?",
-   "dur": 0.241,
-   "gan": 0.74,
-   "neta": 0.52,
    "lado": "no"
+  },
+  {
+   "inicio": 1796926059111,
+   "titulo": "Getafe CF vs. Inter Club d'Escaldes",
+   "dur": 0.319,
+   "gan": 2.5,
+   "neta": 1.34,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796926058288,
+   "titulo": "Getafe CF vs. Inter Club d'Escaldes",
+   "dur": 0.247,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796926057301,
+   "titulo": "Getafe CF vs. Inter Club d'Escaldes",
+   "dur": 0.046,
+   "gan": 2.2,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796926056707,
+   "titulo": "Getafe CF vs. Inter Club d'Escaldes",
+   "dur": 0.264,
+   "gan": 1.19,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796926042245,
+   "titulo": "Olympique de Marseille vs. RC Celta de Vigo",
+   "dur": 4.391,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925881698,
+   "titulo": "SC Freiburg vs. Panathinaikós AO",
+   "dur": 6.134,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925871584,
+   "titulo": "SC Freiburg vs. Panathinaikós AO",
+   "dur": 8.88,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925674501,
+   "titulo": "Stade Rennais FC 1901 vs. GNK Dinamo Zagreb",
+   "dur": 0.482,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796925669547,
+   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
+   "dur": 0.161,
+   "gan": 1.1,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925669431,
+   "titulo": "Jagiellonia Białystok vs. Crystal Palace FC",
+   "dur": 0.026,
+   "gan": 0.54,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925489485,
+   "titulo": "AS Omónoia Leukosías vs. Celtic FC",
+   "dur": 2.275,
+   "gan": 6.97,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925485009,
+   "titulo": "AS Omónoia Leukosías vs. Celtic FC",
+   "dur": 0.139,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796925474804,
+   "titulo": "AS Omónoia Leukosías vs. Celtic FC",
+   "dur": 0.479,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
