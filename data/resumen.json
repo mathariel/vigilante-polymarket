@@ -1,21 +1,21 @@
 {
- "actualizado": 1796911092149,
- "inicio": 1796168585439,
+ "actualizado": 1796914109343,
+ "inicio": 1796177631526,
  "ejecucion": {
-  "inicio": 1796908091811,
-  "fin": 1796911092149,
-  "mensajes": 8331049,
+  "inicio": 1796911108972,
+  "fin": 1796914109343,
+  "mensajes": 7147188,
   "reconexiones": 0,
-  "eventos": 585,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.33
+  "nuevos": 70,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.78
  },
- "total": 8205,
- "falsos": 6370,
+ "total": 8272,
+ "falsos": 6315,
  "largos": {
-  "episodios": 18459,
+  "episodios": 18451,
   "eventos": 126,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3754,
-   "gan": 12380.14,
-   "nNeta": 1499,
-   "neta": 4038.65
+   "n": 3783,
+   "gan": 12469.7,
+   "nNeta": 1509,
+   "neta": 4073.2
   },
   {
    "s": 2,
-   "n": 1660,
-   "gan": 5665.63,
-   "nNeta": 573,
-   "neta": 1541.25
+   "n": 1672,
+   "gan": 5686.39,
+   "nNeta": 575,
+   "neta": 1542.01
   },
   {
    "s": 5,
-   "n": 846,
-   "gan": 3301.11,
-   "nNeta": 258,
-   "neta": 834.9
+   "n": 852,
+   "gan": 3316.72,
+   "nNeta": 260,
+   "neta": 835.66
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 1051.96,
+   "n": 269,
+   "gan": 1055.53,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3280,
+ "rentables": 3313,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 120,
-   "descartadas": 597,
-   "neta": 210.38,
-   "dias": 8.45,
-   "semana": 174.23
+   "ops": 121,
+   "descartadas": 599,
+   "neta": 211.4,
+   "dias": 8.46,
+   "semana": 174.93
   },
   {
    "capital": 1000,
-   "ops": 146,
-   "descartadas": 597,
-   "neta": 333.93,
-   "dias": 8.45,
-   "semana": 276.54
+   "ops": 147,
+   "descartadas": 599,
+   "neta": 334.95,
+   "dias": 8.46,
+   "semana": 277.17
   },
   {
    "capital": 2000,
-   "ops": 153,
-   "descartadas": 597,
-   "neta": 465.54,
-   "dias": 8.45,
-   "semana": 385.54
+   "ops": 154,
+   "descartadas": 599,
+   "neta": 466.56,
+   "dias": 8.46,
+   "semana": 386.08
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 79.2,
-   "episodios": 2676,
-   "sospechosas": 33,
-   "realistaNeta": 442.8,
+   "horas": 80,
+   "episodios": 2746,
+   "sospechosas": 35,
+   "realistaNeta": 444.58,
    "capital": {
-    "500": 60.74,
-    "1000": 110.17,
-    "2000": 136.87
+    "500": 61.76,
+    "1000": 111.19,
+    "2000": 137.89
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 144,
+  "n": 146,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8061,
-  "n": 2081,
-  "gan": 6241.68,
-  "nNeta": 775,
-  "neta": 1398.77
+  "conDato": 8126,
+  "n": 2095,
+  "gan": 6265.1,
+  "nNeta": 778,
+  "neta": 1400.55
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2118
+   "n": 2135
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3400
+   "n": 3426
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1819
+   "n": 1837
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 579
+   "n": 583
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 159
+   "n": 161
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796641200000,
-   "n": 5
-  },
   {
    "h": 1796644800000,
    "n": 6
@@ -676,128 +672,132 @@
   {
    "h": 1796907600000,
    "n": 65
+  },
+  {
+   "h": 1796911200000,
+   "n": 70
   }
  ],
  "recientes": [
   {
-   "inicio": 1796910722890,
-   "titulo": "Cong An Ha Noi FC vs. PKR Svay Rieng",
-   "dur": 0.118,
-   "gan": 1.97,
+   "inicio": 1796913963017,
+   "titulo": "NVIDIA 10-Q filing and NVDA move on Dec. 10?",
+   "dur": 2.476,
+   "gan": 1,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796908732898,
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 5.934,
-   "gan": 2.91,
-   "neta": 0.33,
-   "lado": "si"
+   "inicio": 1796913582606,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 1.218,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1796908732028,
+   "inicio": 1796913549740,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 32.834,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796913273991,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 1.04,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796913238252,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 3.455,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796913237402,
+   "titulo": "Sindarov vs. Gukesh: Game 13",
+   "dur": 0.725,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796913031460,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.865,
+   "dur": 0.292,
    "gan": 0.54,
-   "neta": 0,
+   "neta": 0.48,
    "lado": "si"
   },
   {
-   "inicio": 1796908705661,
+   "inicio": 1796913031197,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 2.931,
-   "gan": 1.32,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796908701330,
-   "titulo": "Kerala Blasters FC vs. SC Delhi",
-   "dur": 0.611,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796908700909,
-   "titulo": "Kerala Blasters FC vs. SC Delhi",
-   "dur": 0.265,
+   "dur": 0.159,
    "gan": 0.68,
-   "neta": 0,
+   "neta": 0.58,
    "lado": "si"
   },
   {
-   "inicio": 1796908695481,
+   "inicio": 1796913030899,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.951,
-   "gan": 0.67,
-   "neta": 0,
+   "dur": 0.278,
+   "gan": 3.44,
+   "neta": 2.96,
    "lado": "si"
   },
   {
-   "inicio": 1796908693244,
+   "inicio": 1796913026404,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 2.175,
-   "gan": 1.34,
-   "neta": 0,
+   "dur": 0.218,
+   "gan": 0.83,
+   "neta": 0.4,
    "lado": "si"
   },
   {
-   "inicio": 1796908678150,
+   "inicio": 1796913024710,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 15.084,
-   "gan": 0.69,
-   "neta": 0,
+   "dur": 0.239,
+   "gan": 0.83,
+   "neta": 0.4,
    "lado": "si"
   },
   {
-   "inicio": 1796908676625,
+   "inicio": 1796913024297,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.513,
-   "gan": 0.58,
-   "neta": 0,
+   "dur": 0.312,
+   "gan": 0.83,
+   "neta": 0.4,
    "lado": "si"
   },
   {
-   "inicio": 1796908676549,
+   "inicio": 1796913019461,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.01,
-   "gan": 0.5,
-   "neta": 0,
+   "dur": 0.083,
+   "gan": 0.81,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1796908669463,
+   "inicio": 1796913016541,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 7.086,
-   "gan": 1.73,
-   "neta": 0,
-   "lado": "si"
+   "dur": 1.061,
+   "gan": 0.98,
+   "neta": 0.59,
+   "lado": "no"
   },
   {
-   "inicio": 1796908669279,
+   "inicio": 1796913005675,
    "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.126,
-   "gan": 0.88,
+   "dur": 5.121,
+   "gan": 0.64,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796908668937,
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.141,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796908668643,
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "dur": 0.135,
-   "gan": 0.88,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
