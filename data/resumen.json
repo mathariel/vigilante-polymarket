@@ -1,84 +1,84 @@
 {
- "actualizado": 1796917133841,
+ "actualizado": 1796920152825,
  "inicio": 1796180633611,
  "ejecucion": {
-  "inicio": 1796914133602,
-  "fin": 1796917133841,
-  "mensajes": 8368256,
+  "inicio": 1796917152536,
+  "fin": 1796920152825,
+  "mensajes": 8689001,
   "reconexiones": 0,
-  "eventos": 565,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 22,
-  "nuevosRentables": 1,
-  "nuevosNeta": 2.31
+  "nuevos": 26,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2.34
  },
- "total": 8294,
- "falsos": 6312,
+ "total": 8318,
+ "falsos": 6313,
  "largos": {
-  "episodios": 18435,
-  "eventos": 126,
+  "episodios": 18413,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
   "episodios": 990,
   "eventos": 31
  },
- "mediana": 0.395,
+ "mediana": 0.396,
  "captura": [
   {
    "s": 0.5,
-   "n": 3796,
-   "gan": 12486.52,
-   "nNeta": 1512,
-   "neta": 4076.24
+   "n": 3809,
+   "gan": 12493.81,
+   "nNeta": 1520,
+   "neta": 4066.07
   },
   {
    "s": 2,
-   "n": 1679,
-   "gan": 5696.66,
-   "nNeta": 576,
-   "neta": 1544.32
+   "n": 1686,
+   "gan": 5708.14,
+   "nNeta": 580,
+   "neta": 1545.09
   },
   {
    "s": 5,
-   "n": 856,
-   "gan": 3318.81,
-   "nNeta": 260,
-   "neta": 835.66
+   "n": 861,
+   "gan": 3324.62,
+   "nNeta": 262,
+   "neta": 835.8
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 1055.53,
+   "n": 270,
+   "gan": 1056.53,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3324,
+ "rentables": 3336,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 122,
-   "descartadas": 599,
-   "neta": 213.71,
-   "dias": 8.49,
-   "semana": 176.12
+   "ops": 121,
+   "descartadas": 604,
+   "neta": 212.75,
+   "dias": 8.51,
+   "semana": 175.01
   },
   {
    "capital": 1000,
-   "ops": 148,
-   "descartadas": 599,
-   "neta": 337.26,
-   "dias": 8.49,
-   "semana": 277.93
+   "ops": 147,
+   "descartadas": 604,
+   "neta": 336.3,
+   "dias": 8.51,
+   "semana": 276.65
   },
   {
    "capital": 2000,
-   "ops": 155,
-   "descartadas": 599,
-   "neta": 468.87,
-   "dias": 8.49,
-   "semana": 386.39
+   "ops": 154,
+   "descartadas": 604,
+   "neta": 467.91,
+   "dias": 8.51,
+   "semana": 384.91
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 80.8,
-   "episodios": 2768,
+   "horas": 81.7,
+   "episodios": 2794,
    "sospechosas": 39,
-   "realistaNeta": 446.89,
+   "realistaNeta": 449.23,
    "capital": {
     "500": 64.07,
     "1000": 113.5,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 150,
+  "n": 149,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8144,
-  "n": 2102,
-  "gan": 6275.37,
-  "nNeta": 779,
-  "neta": 1402.86
+  "conDato": 8169,
+  "n": 2109,
+  "gan": 6287.79,
+  "nNeta": 783,
+  "neta": 1404.24
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2140
+   "n": 2143
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3432
+   "n": 3442
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1844
+   "n": 1850
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 587
+   "n": 591
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 162
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796648400000,
-   "n": 9
-  },
   {
    "h": 1796652000000,
    "n": 194
@@ -675,129 +671,133 @@
   },
   {
    "h": 1796914800000,
-   "n": 22
+   "n": 33
+  },
+  {
+   "h": 1796918400000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1796917043649,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 1.482,
-   "gan": 6.65,
-   "neta": 1.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917040432,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 2.246,
-   "gan": 6.48,
-   "neta": 2.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917038706,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 0.398,
-   "gan": 0.66,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917036658,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 0.039,
-   "gan": 0.65,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917036432,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 0.144,
-   "gan": 0.65,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917034478,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 1.318,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796917011384,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 4.709,
+   "inicio": 1796919996199,
+   "titulo": "Asyut Petroleum SC vs. ZED FC",
+   "dur": 0.508,
    "gan": 0.98,
+   "neta": 0.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796919563428,
+   "titulo": "Qairat FK vs. Universitatea Craiova CS",
+   "dur": 163.422,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796919676330,
+   "titulo": "Asyut Petroleum SC vs. ZED FC",
+   "dur": 1.465,
+   "gan": 1.07,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796916991396,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 0.707,
-   "gan": 0.68,
-   "neta": 0,
+   "inicio": 1796919472721,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 0.366,
+   "gan": 1.26,
+   "neta": 0.27,
    "lado": "si"
   },
   {
-   "inicio": 1796916991103,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 0.008,
-   "gan": 0.57,
+   "inicio": 1796919462175,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 8.85,
+   "gan": 0.64,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796919453693,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 8.457,
+   "gan": 0.64,
    "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1796916650441,
+   "inicio": 1796919452996,
    "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.527,
-   "gan": 0.61,
-   "neta": 0.03,
+   "dur": 0.547,
+   "gan": 1.19,
+   "neta": 0.04,
    "lado": "si"
   },
   {
-   "inicio": 1796916053469,
+   "inicio": 1796919449603,
    "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.296,
-   "gan": 2.47,
-   "neta": 1.82,
+   "dur": 2.898,
+   "gan": 3.43,
+   "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1796916053174,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club - Halftime Result",
-   "dur": 0.433,
-   "gan": 0.55,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796916052892,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club - Halftime Result",
-   "dur": 0.011,
-   "gan": 7.06,
-   "neta": 5.97,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796916031737,
+   "inicio": 1796919435819,
    "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 0.03,
-   "gan": 0.64,
+   "dur": 2.702,
+   "gan": 2.12,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796919385054,
+   "titulo": "Highest temperature in Hong Kong on December 11?",
+   "dur": 0.087,
+   "gan": 0.6,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796919346837,
+   "titulo": "Lowest temperature in London on December 12?",
+   "dur": 0.241,
+   "gan": 0.74,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796919153654,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 0.246,
+   "gan": 0.82,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796914953005,
+   "inicio": 1796919145879,
+   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
+   "dur": 5.164,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796919066109,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.365,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796918594055,
    "titulo": "Sindarov vs. Gukesh: Game 13",
-   "dur": 11.104,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.129,
+   "gan": 0.76,
+   "neta": 0.05,
+   "lado": "no"
   }
  ]
 }
