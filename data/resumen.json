@@ -1,21 +1,21 @@
 {
- "actualizado": 1796908075928,
+ "actualizado": 1796911092149,
  "inicio": 1796168585439,
  "ejecucion": {
-  "inicio": 1796905075587,
-  "fin": 1796908075928,
-  "mensajes": 8604949,
+  "inicio": 1796908091811,
+  "fin": 1796911092149,
+  "mensajes": 8331049,
   "reconexiones": 0,
-  "eventos": 567,
+  "eventos": 585,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 65,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.33
  },
- "total": 8168,
- "falsos": 6364,
+ "total": 8205,
+ "falsos": 6370,
  "largos": {
-  "episodios": 18498,
+  "episodios": 18459,
   "eventos": 126,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 990,
   "eventos": 31
  },
- "mediana": 0.398,
+ "mediana": 0.395,
  "captura": [
   {
    "s": 0.5,
-   "n": 3750,
-   "gan": 12357.32,
-   "nNeta": 1511,
-   "neta": 4044.47
+   "n": 3754,
+   "gan": 12380.14,
+   "nNeta": 1499,
+   "neta": 4038.65
   },
   {
    "s": 2,
-   "n": 1668,
-   "gan": 5663.53,
-   "nNeta": 585,
-   "neta": 1546.9
+   "n": 1660,
+   "gan": 5665.63,
+   "nNeta": 573,
+   "neta": 1541.25
   },
   {
    "s": 5,
-   "n": 853,
-   "gan": 3300.59,
-   "nNeta": 268,
-   "neta": 839.63
+   "n": 846,
+   "gan": 3301.11,
+   "nNeta": 258,
+   "neta": 834.9
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 1053.2,
-   "nNeta": 88,
-   "neta": 143.85
+   "n": 267,
+   "gan": 1051.96,
+   "nNeta": 86,
+   "neta": 142.93
   }
  ],
- "rentables": 3289,
+ "rentables": 3280,
  "porCapital": [
   {
    "capital": 500,
    "ops": 120,
-   "descartadas": 609,
+   "descartadas": 597,
    "neta": 210.38,
-   "dias": 8.51,
-   "semana": 173.02
+   "dias": 8.45,
+   "semana": 174.23
   },
   {
    "capital": 1000,
    "ops": 146,
-   "descartadas": 609,
+   "descartadas": 597,
    "neta": 333.93,
-   "dias": 8.51,
-   "semana": 274.63
+   "dias": 8.45,
+   "semana": 276.54
   },
   {
    "capital": 2000,
    "ops": 153,
-   "descartadas": 609,
+   "descartadas": 597,
    "neta": 465.54,
-   "dias": 8.51,
-   "semana": 382.86
+   "dias": 8.45,
+   "semana": 385.54
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 78.3,
-   "episodios": 2611,
+   "horas": 79.2,
+   "episodios": 2676,
    "sospechosas": 33,
-   "realistaNeta": 442.47,
+   "realistaNeta": 442.8,
    "capital": {
     "500": 60.74,
     "1000": 110.17,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8024,
-  "n": 2086,
-  "gan": 6235.67,
-  "nNeta": 787,
-  "neta": 1404.42
+  "conDato": 8061,
+  "n": 2081,
+  "gan": 6241.68,
+  "nNeta": 775,
+  "neta": 1398.77
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2106
+   "n": 2118
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3370
+   "n": 3400
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1817
+   "n": 1819
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 584
+   "n": 579
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 159
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796637600000,
-   "n": 2
-  },
   {
    "h": 1796641200000,
    "n": 5
@@ -676,128 +672,132 @@
   {
    "h": 1796904000000,
    "n": 6
+  },
+  {
+   "h": 1796907600000,
+   "n": 65
   }
  ],
  "recientes": [
   {
-   "inicio": 1796907335663,
-   "titulo": "Persijap Jepara vs. Persita Tangerang",
-   "dur": 32.605,
-   "gan": 1.78,
+   "inicio": 1796910722890,
+   "titulo": "Cong An Ha Noi FC vs. PKR Svay Rieng",
+   "dur": 0.118,
+   "gan": 1.97,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796907125916,
-   "titulo": "Lion City Sailors FC vs. Persib Bandung",
-   "dur": 0.81,
-   "gan": 8.87,
+   "inicio": 1796908732898,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 5.934,
+   "gan": 2.91,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796908732028,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.865,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796906817527,
-   "titulo": "Persijap Jepara vs. Persita Tangerang",
-   "dur": 12.671,
-   "gan": 1.92,
+   "inicio": 1796908705661,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 2.931,
+   "gan": 1.32,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796905472314,
-   "titulo": "Highest temperature in Cape Town on December 10?",
-   "dur": 0.023,
-   "gan": 0.84,
-   "neta": 0.77,
    "lado": "si"
   },
   {
-   "inicio": 1796904701520,
-   "titulo": "Johor Darul Ta'zim vs. Shan United - Halftime Result",
-   "dur": 1.473,
+   "inicio": 1796908701330,
+   "titulo": "Kerala Blasters FC vs. SC Delhi",
+   "dur": 0.611,
    "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796904575427,
-   "titulo": "Lion City Sailors FC vs. Persib Bandung",
-   "dur": 0.816,
+   "inicio": 1796908700909,
+   "titulo": "Kerala Blasters FC vs. SC Delhi",
+   "dur": 0.265,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796908695481,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.951,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796908693244,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 2.175,
    "gan": 1.34,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796899164533,
-   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
-   "dur": 2344.787,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796899027555,
-   "titulo": "Sport Lisboa e Benfica vs. OFI",
-   "dur": 159.351,
-   "gan": 5.11,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796896033067,
-   "titulo": "Sport Lisboa e Benfica vs. OFI",
-   "dur": 2998.043,
-   "gan": 5.15,
+   "inicio": 1796908678150,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 15.084,
+   "gan": 0.69,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796896036242,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 80.854,
+   "inicio": 1796908676625,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.513,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796908676549,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.01,
    "gan": 0.5,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1796895082204,
-   "titulo": "Qairat FK vs. Universitatea Craiova CS",
-   "dur": 918.502,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796894806085,
-   "titulo": "Sport Lisboa e Benfica vs. OFI",
-   "dur": 1194.621,
-   "gan": 5.21,
+   "inicio": 1796908669463,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 7.086,
+   "gan": 1.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796895712473,
-   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
-   "dur": 16.415,
-   "gan": 2.82,
+   "inicio": 1796908669279,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.126,
+   "gan": 0.88,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796891667629,
-   "titulo": "Highest temperature in Moscow on December 10?",
-   "dur": 0.105,
-   "gan": 0.61,
-   "neta": 0.57,
    "lado": "si"
   },
   {
-   "inicio": 1796889196621,
-   "titulo": "Al Faisaly Saudi Club vs. Al Khaleej Saudi Club",
-   "dur": 1.497,
-   "gan": 12.04,
+   "inicio": 1796908668937,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.141,
+   "gan": 0.88,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1796908668643,
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "dur": 0.135,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
