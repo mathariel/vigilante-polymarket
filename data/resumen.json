@@ -1,84 +1,84 @@
 {
- "actualizado": 1796935232801,
- "inicio": 1796186661594,
+ "actualizado": 1796938252891,
+ "inicio": 1796192707097,
  "ejecucion": {
-  "inicio": 1796932232454,
-  "fin": 1796935232801,
-  "mensajes": 13099508,
+  "inicio": 1796935252534,
+  "fin": 1796938252891,
+  "mensajes": 12903302,
   "reconexiones": 0,
-  "eventos": 595,
+  "eventos": 593,
   "errores": [],
-  "nuevos": 71,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.95
+  "nuevos": 87,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.16
  },
- "total": 8625,
+ "total": 8705,
  "falsos": 6262,
  "largos": {
-  "episodios": 18177,
+  "episodios": 18107,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 994,
+  "episodios": 995,
   "eventos": 32
  },
- "mediana": 0.399,
+ "mediana": 0.4,
  "captura": [
   {
    "s": 0.5,
-   "n": 3974,
-   "gan": 12937.05,
-   "nNeta": 1588,
-   "neta": 4118.03
+   "n": 4012,
+   "gan": 13068.65,
+   "nNeta": 1598,
+   "neta": 4157.25
   },
   {
    "s": 2,
-   "n": 1752,
-   "gan": 5978.07,
-   "nNeta": 594,
-   "neta": 1554.65
+   "n": 1769,
+   "gan": 6039.52,
+   "nNeta": 597,
+   "neta": 1554.92
   },
   {
    "s": 5,
-   "n": 894,
-   "gan": 3506.63,
-   "nNeta": 266,
-   "neta": 839.43
+   "n": 901,
+   "gan": 3547.04,
+   "nNeta": 268,
+   "neta": 839.68
   },
   {
    "s": 30,
-   "n": 270,
-   "gan": 1053.99,
+   "n": 269,
+   "gan": 1061.12,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3447,
+ "rentables": 3469,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
-   "descartadas": 618,
+   "descartadas": 622,
    "neta": 219.24,
-   "dias": 8.59,
-   "semana": 178.65
+   "dias": 8.51,
+   "semana": 180.35
   },
   {
    "capital": 1000,
-   "ops": 153,
-   "descartadas": 618,
-   "neta": 344.95,
-   "dias": 8.59,
-   "semana": 281.08
+   "ops": 154,
+   "descartadas": 622,
+   "neta": 345.71,
+   "dias": 8.51,
+   "semana": 284.39
   },
   {
    "capital": 2000,
-   "ops": 160,
-   "descartadas": 618,
-   "neta": 476.56,
-   "dias": 8.59,
-   "semana": 388.32
+   "ops": 161,
+   "descartadas": 622,
+   "neta": 477.32,
+   "dias": 8.51,
+   "semana": 392.65
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 85.8,
-   "episodios": 3123,
-   "sospechosas": 41,
-   "realistaNeta": 467.82,
+   "horas": 86.7,
+   "episodios": 3210,
+   "sospechosas": 42,
+   "realistaNeta": 468.98,
    "capital": {
     "500": 72.48,
-    "1000": 124.07,
-    "2000": 150.77
+    "1000": 124.83,
+    "2000": 151.53
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 144,
+  "n": 145,
   "top": [
    {
     "inicio": 1796593676729,
@@ -245,6 +245,16 @@
     "ret": 14.3
    },
    {
+    "inicio": 1796937435333,
+    "titulo": "KF Egnatia Rrogozhinë vs. FK Kauno Žalgiris",
+    "lado": "no",
+    "dur": 1.037,
+    "gan": 35.47,
+    "neta": 34,
+    "costo": 152.53,
+    "ret": 23.3
+   },
+   {
     "inicio": 1796593308084,
     "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
     "lado": "si",
@@ -263,57 +273,47 @@
     "neta": 32.59,
     "costo": 167.31,
     "ret": 19.7
-   },
-   {
-    "inicio": 1796247825120,
-    "titulo": "VfL Bochum vs. FC Augsburg",
-    "lado": "no",
-    "dur": 0.116,
-    "gan": 32.32,
-    "neta": 29.66,
-    "costo": 197.68,
-    "ret": 16.3
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8481,
-  "n": 2190,
-  "gan": 6581.42,
-  "nNeta": 803,
-  "neta": 1420.91
+  "conDato": 8560,
+  "n": 2214,
+  "gan": 6648.41,
+  "nNeta": 808,
+  "neta": 1422.07
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2205
+   "n": 2227
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3569
+   "n": 3598
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1935
+   "n": 1957
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 624
+   "n": 632
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 160
+   "n": 161
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 110
+   "n": 108
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796666400000,
-   "n": 46
-  },
   {
    "h": 1796670000000,
    "n": 149
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796932800000,
-   "n": 67
+   "n": 75
+  },
+  {
+   "h": 1796936400000,
+   "n": 79
   }
  ],
  "recientes": [
   {
-   "inicio": 1796935044922,
-   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
-   "dur": 0.288,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796935044402,
-   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
-   "dur": 0.418,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796935043962,
-   "titulo": "KKS Lech Poznań vs. Ferencvárosi TC",
-   "dur": 0.219,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796934977001,
-   "titulo": "AC Milan vs. Sunderland AFC - Halftime Result",
-   "dur": 0.64,
-   "gan": 2.27,
-   "neta": 2.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796934792701,
-   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
-   "dur": 0.027,
-   "gan": 0.55,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796934770114,
-   "titulo": "Bayer 04 Leverkusen vs. Beşiktaş JK",
-   "dur": 0.044,
-   "gan": 0.57,
+   "inicio": 1796938218526,
+   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
+   "dur": 0.006,
+   "gan": 0.76,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934754194,
-   "titulo": "Bayer 04 Leverkusen vs. Beşiktaş JK",
-   "dur": 0.655,
-   "gan": 0.5,
+   "inicio": 1796938189792,
+   "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
+   "dur": 1.453,
+   "gan": 2,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796934747035,
+   "inicio": 1796938188337,
    "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 6.105,
+   "dur": 0.624,
+   "gan": 1.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796938181502,
+   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
+   "dur": 1.865,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796938171745,
+   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
+   "dur": 2.779,
    "gan": 0.53,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796938140458,
+   "titulo": "PFK Levski Sofia vs. Lillestrøm SK",
+   "dur": 0.507,
+   "gan": 1.1,
+   "neta": 0.19,
    "lado": "no"
   },
   {
-   "inicio": 1796934742375,
+   "inicio": 1796937917923,
    "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 1.033,
-   "gan": 6.21,
-   "neta": 0,
-   "lado": "no"
+   "dur": 0.105,
+   "gan": 0.61,
+   "neta": 0.27,
+   "lado": "si"
   },
   {
-   "inicio": 1796934698803,
+   "inicio": 1796937917192,
    "titulo": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "dur": 0.088,
-   "gan": 2.78,
+   "dur": 0.471,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796937860845,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 5.795,
+   "gan": 1.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934683371,
-   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
-   "dur": 0.13,
+   "inicio": 1796937860789,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.032,
    "gan": 0.63,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934683195,
-   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
-   "dur": 0.062,
-   "gan": 0.63,
+   "inicio": 1796937855627,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 2.955,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934680896,
-   "titulo": "Olympique Lyonnais vs. RU Saint-Gilloise",
-   "dur": 0.044,
-   "gan": 0.63,
+   "inicio": 1796937843027,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 6.481,
+   "gan": 1.22,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934630807,
-   "titulo": "FC Thun vs. KAA Gent",
-   "dur": 0.578,
-   "gan": 2.02,
-   "neta": 0.09,
+   "inicio": 1796937842981,
+   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
+   "dur": 0.029,
+   "gan": 1.55,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796934623754,
-   "titulo": "FC Thun vs. KAA Gent",
-   "dur": 6.87,
-   "gan": 0.51,
+   "inicio": 1796937791988,
+   "titulo": "K. Sint-Truidense VV vs. AFC Ajax",
+   "dur": 0.24,
+   "gan": 0.6,
+   "neta": 0.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796937790644,
+   "titulo": "K. Sint-Truidense VV vs. AFC Ajax",
+   "dur": 0.94,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   }
