@@ -1,84 +1,84 @@
 {
- "actualizado": 1796899031354,
- "inicio": 1796159530513,
+ "actualizado": 1796902047034,
+ "inicio": 1796162542009,
  "ejecucion": {
-  "inicio": 1796896031108,
-  "fin": 1796899031354,
-  "mensajes": 7129602,
+  "inicio": 1796899046748,
+  "fin": 1796902047034,
+  "mensajes": 8131745,
   "reconexiones": 0,
-  "eventos": 545,
+  "eventos": 550,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8166,
- "falsos": 6365,
+ "total": 8163,
+ "falsos": 6338,
  "largos": {
-  "episodios": 18576,
+  "episodios": 18518,
   "eventos": 126,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 894,
+  "episodios": 990,
   "eventos": 31
  },
  "mediana": 0.397,
  "captura": [
   {
    "s": 0.5,
-   "n": 3747,
-   "gan": 12345.07,
+   "n": 3746,
+   "gan": 12344.75,
    "nNeta": 1510,
    "neta": 4044.35
   },
   {
    "s": 2,
    "n": 1666,
-   "gan": 5659.13,
+   "gan": 5660.15,
    "nNeta": 585,
    "neta": 1546.9
   },
   {
    "s": 5,
    "n": 851,
-   "gan": 3296.19,
+   "gan": 3297.21,
    "nNeta": 268,
    "neta": 839.63
   },
   {
    "s": 30,
    "n": 268,
-   "gan": 1050.4,
+   "gan": 1051.42,
    "nNeta": 88,
    "neta": 143.85
   }
  ],
- "rentables": 3289,
+ "rentables": 3287,
  "porCapital": [
   {
    "capital": 500,
    "ops": 120,
    "descartadas": 609,
    "neta": 210.38,
-   "dias": 8.5,
-   "semana": 173.22
+   "dias": 8.47,
+   "semana": 173.78
   },
   {
    "capital": 1000,
    "ops": 146,
    "descartadas": 609,
    "neta": 333.93,
-   "dias": 8.5,
-   "semana": 274.94
+   "dias": 8.47,
+   "semana": 275.84
   },
   {
    "capital": 2000,
    "ops": 153,
    "descartadas": 609,
    "neta": 465.54,
-   "dias": 8.5,
-   "semana": 383.3
+   "dias": 8.47,
+   "semana": 384.55
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 75.8,
-   "episodios": 2603,
+   "horas": 76.7,
+   "episodios": 2605,
    "sospechosas": 33,
    "realistaNeta": 442.47,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8022,
+  "conDato": 8019,
   "n": 2084,
-  "gan": 6231.27,
+  "gan": 6232.29,
   "nNeta": 787,
   "neta": 1404.42
  },
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2106
+   "n": 2105
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3371
+   "n": 3369
   },
   {
    "et": "1–5 s",
@@ -308,12 +308,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 159
+   "n": 160
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 109
+   "n": 108
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796630400000,
-   "n": 9
-  },
   {
    "h": 1796634000000,
    "n": 4
@@ -676,9 +672,29 @@
   {
    "h": 1796893200000,
    "n": 5
+  },
+  {
+   "h": 1796896800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796899164533,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 2344.787,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796899027555,
+   "titulo": "Sport Lisboa e Benfica vs. OFI",
+   "dur": 159.351,
+   "gan": 5.11,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1796896033067,
    "titulo": "Sport Lisboa e Benfica vs. OFI",
@@ -781,22 +797,6 @@
    "dur": 0.001,
    "gan": 0.65,
    "neta": 0.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796880980467,
-   "titulo": "Highest temperature in Hong Kong on December 10?",
-   "dur": 0.023,
-   "gan": 3.29,
-   "neta": 3.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796879937196,
-   "titulo": "# of views of next MrBeast Gaming video on week 1?",
-   "dur": 1.997,
-   "gan": 0.58,
-   "neta": 0.42,
    "lado": "si"
   }
  ]
