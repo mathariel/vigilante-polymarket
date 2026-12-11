@@ -1,84 +1,84 @@
 {
- "actualizado": 1797004652230,
+ "actualizado": 1797007666119,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797001651958,
-  "fin": 1797004652230,
-  "mensajes": 8248261,
+  "inicio": 1797004665782,
+  "fin": 1797007666119,
+  "mensajes": 8158867,
   "reconexiones": 0,
-  "eventos": 558,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 61,
+  "nuevosRentables": 7,
+  "nuevosNeta": 5.83
  },
- "total": 9040,
- "falsos": 6199,
+ "total": 9098,
+ "falsos": 6165,
  "largos": {
-  "episodios": 18126,
-  "eventos": 130,
+  "episodios": 18146,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 860,
+  "episodios": 823,
   "eventos": 32
  },
- "mediana": 0.384,
+ "mediana": 0.385,
  "captura": [
   {
    "s": 0.5,
-   "n": 4099,
-   "gan": 12941.07,
-   "nNeta": 1654,
-   "neta": 4193.33
+   "n": 4130,
+   "gan": 13029.17,
+   "nNeta": 1666,
+   "neta": 4215.96
   },
   {
    "s": 2,
-   "n": 1805,
-   "gan": 5956.29,
-   "nNeta": 624,
-   "neta": 1590.63
+   "n": 1816,
+   "gan": 5989.22,
+   "nNeta": 630,
+   "neta": 1594.4
   },
   {
    "s": 5,
-   "n": 920,
-   "gan": 3448.64,
-   "nNeta": 282,
-   "neta": 853.79
+   "n": 923,
+   "gan": 3467.91,
+   "nNeta": 285,
+   "neta": 856.98
   },
   {
    "s": 30,
-   "n": 278,
-   "gan": 1067.21,
-   "nNeta": 92,
-   "neta": 146.22
+   "n": 280,
+   "gan": 1085.98,
+   "nNeta": 94,
+   "neta": 149.33
   }
  ],
- "rentables": 3734,
+ "rentables": 3760,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 686,
-   "neta": 229.32,
-   "dias": 8.84,
-   "semana": 181.66
+   "ops": 130,
+   "descartadas": 692,
+   "neta": 230.44,
+   "dias": 8.87,
+   "semana": 181.9
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 686,
-   "neta": 355.79,
-   "dias": 8.84,
-   "semana": 281.85
+   "ops": 159,
+   "descartadas": 692,
+   "neta": 357.85,
+   "dias": 8.87,
+   "semana": 282.47
   },
   {
    "capital": 2000,
-   "ops": 165,
-   "descartadas": 686,
-   "neta": 487.4,
-   "dias": 8.84,
-   "semana": 386.11
+   "ops": 166,
+   "descartadas": 692,
+   "neta": 489.46,
+   "dias": 8.87,
+   "semana": 386.36
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 105,
-   "episodios": 3784,
-   "sospechosas": 66,
-   "realistaNeta": 535.44,
+   "horas": 105.8,
+   "episodios": 3845,
+   "sospechosas": 67,
+   "realistaNeta": 541.27,
    "capital": {
-    "500": 93.76,
-    "1000": 146.11,
-    "2000": 172.81
+    "500": 94.87,
+    "1000": 148.17,
+    "2000": 174.87
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 155,
+  "n": 156,
   "top": [
    {
     "inicio": 1796593676729,
@@ -193,6 +193,16 @@
     "neta": 211.75,
     "costo": 2002.86,
     "ret": 12.1
+   },
+   {
+    "inicio": 1797007622576,
+    "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+    "lado": "no",
+    "dur": 0.141,
+    "gan": 92.69,
+    "neta": 88.83,
+    "costo": 383.31,
+    "ret": 24.2
    },
    {
     "inicio": 1796539177575,
@@ -263,52 +273,42 @@
     "neta": 26.03,
     "costo": 230.34,
     "ret": 14.5
-   },
-   {
-    "inicio": 1796747802917,
-    "titulo": "Highest temperature in Hong Kong on December 9?",
-    "lado": "si",
-    "dur": 0.397,
-    "gan": 33.02,
-    "neta": 32.59,
-    "costo": 167.31,
-    "ret": 19.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8885,
-  "n": 2293,
-  "gan": 6562.5,
-  "nNeta": 876,
-  "neta": 1473.3
+  "conDato": 8942,
+  "n": 2308,
+  "gan": 6603.6,
+  "nNeta": 883,
+  "neta": 1479.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2400
+   "n": 2412
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3703
+   "n": 3724
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1996
+   "n": 2018
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 642
+   "n": 643
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 169
+   "n": 171
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796734800000,
-   "n": 16
-  },
   {
    "h": 1796738400000,
    "n": 29
@@ -676,127 +672,131 @@
   {
    "h": 1797001200000,
    "n": 11
+  },
+  {
+   "h": 1797004800000,
+   "n": 61
   }
  ],
  "recientes": [
   {
-   "inicio": 1797003412702,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
-   "dur": 0.432,
-   "gan": 0.55,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797003089680,
-   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "dur": 0.065,
-   "gan": 1.37,
-   "neta": 1.28,
+   "inicio": 1797007665210,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.575,
+   "gan": 0.52,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797002744932,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
-   "dur": 3.149,
-   "gan": 0.88,
-   "neta": 0.65,
+   "inicio": 1797007663396,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 1.772,
+   "gan": 0.97,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1797001647125,
-   "titulo": "Vancouver Whitecaps FC vs. St. Louis City SC",
-   "dur": 766.916,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796999123095,
-   "titulo": "Vancouver Whitecaps FC vs. St. Louis City SC",
-   "dur": 2513.936,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001448136,
-   "titulo": "Highest temperature in Madrid on December 11?",
-   "dur": 0.09,
-   "gan": 5.09,
-   "neta": 5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797001403408,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 4.816,
-   "gan": 4,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001273355,
+   "inicio": 1797007656684,
    "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.995,
-   "gan": 0.51,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001273326,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.021,
-   "gan": 0.57,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001269607,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 3.69,
-   "gan": 0.87,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001248041,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.116,
-   "gan": 0.56,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797001246646,
-   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.888,
-   "gan": 0.83,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796997412395,
-   "titulo": "Gabala FK vs. FK Kapaz",
-   "dur": 6.687,
+   "dur": 5.918,
    "gan": 0.5,
-   "neta": 0.29,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1796997410328,
-   "titulo": "Gabala FK vs. FK Kapaz",
-   "dur": 0.265,
-   "gan": 0.6,
-   "neta": 0.39,
+   "inicio": 1797007656171,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.469,
+   "gan": 2.45,
+   "neta": 0.12,
    "lado": "si"
   },
   {
-   "inicio": 1796996958391,
-   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "dur": 0.81,
-   "gan": 1.51,
-   "neta": 1.2,
+   "inicio": 1797007655975,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.103,
+   "gan": 0.59,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007655840,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.051,
+   "gan": 0.74,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007650803,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.201,
+   "gan": 1.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007648362,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.29,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007648170,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.022,
+   "gan": 0.66,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007648062,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.097,
+   "gan": 0.55,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007643009,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 3.947,
+   "gan": 0.62,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007641299,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.999,
+   "gan": 1.4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007639890,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.039,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007639580,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.152,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797007628190,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 1.442,
+   "gan": 32.54,
+   "neta": 9.13,
    "lado": "si"
   }
  ]
