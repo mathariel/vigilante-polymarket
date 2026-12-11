@@ -1,84 +1,84 @@
 {
- "actualizado": 1796959391446,
- "inicio": 1796222878807,
+ "actualizado": 1796962417589,
+ "inicio": 1796225896730,
  "ejecucion": {
-  "inicio": 1796956391092,
-  "fin": 1796959391446,
-  "mensajes": 7990406,
+  "inicio": 1796959417354,
+  "fin": 1796962417589,
+  "mensajes": 8834029,
   "reconexiones": 0,
-  "eventos": 532,
+  "eventos": 534,
   "errores": [],
-  "nuevos": 27,
-  "nuevosRentables": 5,
-  "nuevosNeta": 2.5
+  "nuevos": 131,
+  "nuevosRentables": 13,
+  "nuevosNeta": 6.58
  },
- "total": 8930,
- "falsos": 6315,
+ "total": 8952,
+ "falsos": 6297,
  "largos": {
-  "episodios": 17891,
-  "eventos": 129,
+  "episodios": 17901,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 995,
+  "episodios": 989,
   "eventos": 32
  },
- "mediana": 0.396,
+ "mediana": 0.382,
  "captura": [
   {
    "s": 0.5,
-   "n": 4090,
-   "gan": 13108.46,
-   "nNeta": 1644,
-   "neta": 4185.53
+   "n": 4054,
+   "gan": 12860.11,
+   "nNeta": 1636,
+   "neta": 4169.76
   },
   {
    "s": 2,
-   "n": 1794,
-   "gan": 6057.08,
-   "nNeta": 612,
-   "neta": 1571.87
+   "n": 1783,
+   "gan": 5899.22,
+   "nNeta": 617,
+   "neta": 1572.03
   },
   {
    "s": 5,
-   "n": 911,
-   "gan": 3566.93,
-   "nNeta": 275,
-   "neta": 850.27
+   "n": 908,
+   "gan": 3427.04,
+   "nNeta": 280,
+   "neta": 851.85
   },
   {
    "s": 30,
    "n": 273,
-   "gan": 1059.44,
-   "nNeta": 91,
-   "neta": 145.59
+   "gan": 1055.85,
+   "nNeta": 92,
+   "neta": 146.22
   }
  ],
- "rentables": 3628,
+ "rentables": 3690,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 123,
-   "descartadas": 675,
-   "neta": 208.89,
-   "dias": 8.43,
-   "semana": 173.48
+   "ops": 125,
+   "descartadas": 681,
+   "neta": 210.61,
+   "dias": 8.35,
+   "semana": 176.46
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 675,
-   "neta": 335.36,
-   "dias": 8.43,
-   "semana": 278.51
+   "ops": 154,
+   "descartadas": 681,
+   "neta": 337.08,
+   "dias": 8.35,
+   "semana": 282.43
   },
   {
    "capital": 2000,
-   "ops": 159,
-   "descartadas": 675,
-   "neta": 466.97,
-   "dias": 8.43,
-   "semana": 387.81
+   "ops": 161,
+   "descartadas": 681,
+   "neta": 468.69,
+   "dias": 8.35,
+   "semana": 392.7
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 92.5,
-   "episodios": 3552,
-   "sospechosas": 62,
-   "realistaNeta": 508.77,
+   "horas": 93.3,
+   "episodios": 3683,
+   "sospechosas": 63,
+   "realistaNeta": 515.35,
    "capital": {
-    "500": 73.33,
-    "1000": 125.68,
-    "2000": 152.38
+    "500": 75.05,
+    "1000": 127.4,
+    "2000": 154.1
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 161,
+  "n": 152,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8769,
-  "n": 2281,
-  "gan": 6694.94,
-  "nNeta": 859,
-  "neta": 1447.47
+  "conDato": 8800,
+  "n": 2268,
+  "gan": 6504.08,
+  "nNeta": 867,
+  "neta": 1453.21
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2313
+   "n": 2381
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3691
+   "n": 3663
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1993
+   "n": 1979
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 638
+   "n": 635
   },
   {
    "et": "30 s–5 min",
@@ -325,6 +325,13 @@
    "mediana": 0.152
   },
   {
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "n": 276,
+   "gan": 221.31,
+   "neta": 174.6,
+   "mediana": 0.095
+  },
+  {
    "titulo": "FC Imabari vs. Ōita Trinita",
    "n": 191,
    "gan": 164.76,
@@ -337,13 +344,6 @@
    "gan": 497.96,
    "neta": 173.37,
    "mediana": 0.167
-  },
-  {
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 176,
-   "gan": 146.75,
-   "neta": 119.64,
-   "mediana": 0.231
   },
   {
    "titulo": "Villarreal CF vs. Sabah FK",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796691600000,
-   "n": 7
-  },
   {
    "h": 1796695200000,
    "n": 3
@@ -675,127 +671,131 @@
   },
   {
    "h": 1796958000000,
-   "n": 18
+   "n": 129
+  },
+  {
+   "h": 1796961600000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1796959347504,
+   "inicio": 1796962312586,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.038,
+   "dur": 39.75,
    "gan": 0.64,
-   "neta": 0.5,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1796959313239,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.094,
+   "inicio": 1796962261389,
+   "titulo": "Highest temperature in NYC on December 11?",
+   "dur": 0.044,
+   "gan": 0.69,
+   "neta": 0.6,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796962261123,
+   "titulo": "Highest temperature in NYC on December 11?",
+   "dur": 0.053,
+   "gan": 0.86,
+   "neta": 0.77,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796962218727,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 0.133,
    "gan": 0.68,
-   "neta": 0.49,
-   "lado": "si"
+   "neta": 0.09,
+   "lado": "no"
   },
   {
-   "inicio": 1796959276309,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 31.7,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1796962166426,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 5.139,
+   "gan": 0.67,
+   "neta": 0.13,
+   "lado": "no"
   },
   {
-   "inicio": 1796959271485,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 4.341,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959184024,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 4.003,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959140882,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 33.75,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959158721,
+   "inicio": 1796961972287,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.097,
-   "gan": 0.51,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959152535,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 5.567,
+   "dur": 1.055,
    "gan": 0.6,
    "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1796959147244,
+   "inicio": 1796961970973,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 2.21,
+   "dur": 1.249,
    "gan": 0.6,
    "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1796959146661,
+   "inicio": 1796961952123,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.055,
-   "gan": 0.58,
-   "neta": 0.47,
+   "dur": 0.016,
+   "gan": 0.88,
+   "neta": 0.72,
    "lado": "si"
   },
   {
-   "inicio": 1796959144983,
+   "inicio": 1796961952059,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.648,
+   "dur": 0.036,
+   "gan": 0.68,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796961948812,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 3.237,
+   "gan": 0.77,
+   "neta": 0.45,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796961832734,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 0.496,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796961820888,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 9.274,
    "gan": 0.53,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959141822,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.136,
-   "gan": 0.6,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796959140658,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 0.045,
-   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796959136532,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 3.878,
-   "gan": 0.5,
+   "inicio": 1796961819432,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 1.364,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1796959114608,
-   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
-   "dur": 3.284,
-   "gan": 0.5,
+   "inicio": 1796961818596,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 0.44,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796961700104,
+   "titulo": "CF Cruz Azul vs. CD Guadalajara",
+   "dur": 61.004,
+   "gan": 0.74,
    "neta": 0,
    "lado": "si"
   }
