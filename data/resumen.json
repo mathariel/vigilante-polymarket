@@ -1,21 +1,21 @@
 {
- "actualizado": 1797025761430,
+ "actualizado": 1797028781873,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797022761100,
-  "fin": 1797025761430,
-  "mensajes": 11525509,
-  "reconexiones": 1,
-  "eventos": 590,
+  "inicio": 1797025781539,
+  "fin": 1797028781873,
+  "mensajes": 8707975,
+  "reconexiones": 0,
+  "eventos": 539,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 3,
-  "nuevosNeta": 3.78
+  "nuevos": 23,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.24
  },
- "total": 9361,
- "falsos": 5813,
+ "total": 9384,
+ "falsos": 5782,
  "largos": {
-  "episodios": 18330,
+  "episodios": 18342,
   "eventos": 132,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4238,
-   "gan": 13635.76,
-   "nNeta": 1714,
-   "neta": 4680.32
+   "n": 4249,
+   "gan": 13644.05,
+   "nNeta": 1718,
+   "neta": 4680.62
   },
   {
    "s": 2,
-   "n": 1864,
-   "gan": 6516.99,
-   "nNeta": 651,
-   "neta": 2044.07
+   "n": 1867,
+   "gan": 6519.85,
+   "nNeta": 652,
+   "neta": 2044.31
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 151.79
   }
  ],
- "rentables": 3853,
+ "rentables": 3863,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
-   "descartadas": 707,
+   "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.07,
-   "semana": 178.81
+   "dias": 9.11,
+   "semana": 178.13
   },
   {
    "capital": 1000,
    "ops": 163,
-   "descartadas": 707,
+   "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.07,
-   "semana": 510.35
+   "dias": 9.11,
+   "semana": 508.39
   },
   {
    "capital": 2000,
    "ops": 170,
-   "descartadas": 707,
+   "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.07,
-   "semana": 715.56
+   "dias": 9.11,
+   "semana": 712.81
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 110.8,
-   "episodios": 4114,
+   "horas": 111.7,
+   "episodios": 4137,
    "sospechosas": 74,
-   "realistaNeta": 988,
+   "realistaNeta": 988.24,
    "capital": {
     "500": 97.47,
     "1000": 453.12,
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9198,
-  "n": 2361,
-  "gan": 7136.41,
-  "nNeta": 902,
-  "neta": 1923.58
+  "conDato": 9221,
+  "n": 2365,
+  "gan": 7140.1,
+  "nNeta": 903,
+  "neta": 1923.82
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2493
+   "n": 2502
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3834
+   "n": 3841
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2070
+   "n": 2077
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796756400000,
-   "n": 150
-  },
   {
    "h": 1796760000000,
    "n": 147
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797022800000,
-   "n": 20
+   "n": 39
+  },
+  {
+   "h": 1797026400000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1797025509636,
-   "titulo": "Elche CF vs. Sevilla FC",
-   "dur": 0.741,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797025477620,
-   "titulo": "Elche CF vs. Sevilla FC",
-   "dur": 0.973,
-   "gan": 0.95,
-   "neta": 0,
+   "inicio": 1797027933536,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 1.078,
+   "gan": 0.5,
+   "neta": 0.02,
    "lado": "no"
   },
   {
-   "inicio": 1797025032788,
-   "titulo": "Udinese Calcio vs. Frosinone Calcio",
-   "dur": 0.149,
-   "gan": 0.67,
-   "neta": 0,
+   "inicio": 1797027931035,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 1.432,
+   "gan": 0.5,
+   "neta": 0.02,
    "lado": "no"
   },
   {
-   "inicio": 1797024940421,
-   "titulo": "Bangor FC vs. Linfield FC",
-   "dur": 69.482,
-   "gan": 7.73,
-   "neta": 5.86,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797024935433,
-   "titulo": "Bangor FC vs. Linfield FC",
-   "dur": 4.431,
-   "gan": 0.9,
-   "neta": 0.8,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797024934034,
-   "titulo": "Bangor FC vs. Linfield FC",
-   "dur": 1.07,
-   "gan": 0.9,
-   "neta": 0.84,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797024840440,
-   "titulo": "Elche CF vs. Sevilla FC",
-   "dur": 0.612,
-   "gan": 0.62,
-   "neta": 0,
+   "inicio": 1797027924617,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 0.641,
+   "gan": 0.5,
+   "neta": 0.02,
    "lado": "no"
   },
   {
-   "inicio": 1797024829838,
-   "titulo": "Elche CF vs. Sevilla FC",
-   "dur": 0.433,
+   "inicio": 1797026568478,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 2.658,
+   "gan": 1.24,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797026377601,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.959,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797026374707,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 1.365,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797026366587,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.015,
+   "gan": 1.75,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797026348703,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.003,
    "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797024573465,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 1.466,
-   "gan": 0.85,
-   "neta": 0.74,
+   "inicio": 1797026348694,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.006,
+   "gan": 0.75,
+   "neta": 0.12,
    "lado": "no"
   },
   {
-   "inicio": 1797024391016,
-   "titulo": "AJ Auxerre vs. Toulouse FC",
-   "dur": 0.657,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1797026348609,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.066,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "no"
   },
   {
-   "inicio": 1797024178122,
-   "titulo": "AJ Auxerre vs. Toulouse FC",
-   "dur": 0.083,
-   "gan": 0.87,
+   "inicio": 1797026346628,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 1.7,
+   "gan": 0.76,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797024085406,
-   "titulo": "Mushuc Runa SC vs. CD Cuenca",
-   "dur": 4.814,
-   "gan": 1.23,
+   "inicio": 1797026341481,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 2.733,
+   "gan": 0.76,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797024012964,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 0.015,
-   "gan": 0.53,
-   "neta": 0.06,
-   "lado": "si"
+   "inicio": 1797026339758,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.781,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797023967460,
-   "titulo": "Udinese Calcio vs. Frosinone Calcio",
-   "dur": 24.531,
-   "gan": 0.62,
+   "inicio": 1797026339521,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.206,
+   "gan": 0.52,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797023950037,
-   "titulo": "Udinese Calcio vs. Frosinone Calcio",
-   "dur": 14.291,
-   "gan": 2.72,
+   "inicio": 1797026339408,
+   "titulo": "Académico de Viseu FC vs. FC Arouca",
+   "dur": 0.067,
+   "gan": 0.77,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
