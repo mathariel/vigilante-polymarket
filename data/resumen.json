@@ -1,21 +1,21 @@
 {
- "actualizado": 1796950331603,
- "inicio": 1796201757596,
+ "actualizado": 1796953349338,
+ "inicio": 1796204762297,
  "ejecucion": {
-  "inicio": 1796947331328,
-  "fin": 1796950331603,
-  "mensajes": 7564609,
+  "inicio": 1796950349048,
+  "fin": 1796953349338,
+  "mensajes": 7355495,
   "reconexiones": 0,
-  "eventos": 522,
+  "eventos": 529,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 7,
-  "nuevosNeta": 5.42
+  "nuevos": 28,
+  "nuevosRentables": 9,
+  "nuevosNeta": 7.78
  },
- "total": 8867,
- "falsos": 6290,
+ "total": 8856,
+ "falsos": 6288,
  "largos": {
-  "episodios": 17958,
+  "episodios": 17978,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 995,
   "eventos": 32
  },
- "mediana": 0.398,
+ "mediana": 0.399,
  "captura": [
   {
    "s": 0.5,
-   "n": 4079,
-   "gan": 13158.61,
-   "nNeta": 1621,
-   "neta": 4171.88
+   "n": 4074,
+   "gan": 13145.14,
+   "nNeta": 1628,
+   "neta": 4187.97
   },
   {
    "s": 2,
-   "n": 1787,
-   "gan": 6057.59,
-   "nNeta": 601,
-   "neta": 1556.56
+   "n": 1779,
+   "gan": 6043.86,
+   "nNeta": 600,
+   "neta": 1559.1
   },
   {
    "s": 5,
-   "n": 905,
-   "gan": 3555.2,
-   "nNeta": 268,
-   "neta": 839.68
+   "n": 902,
+   "gan": 3551.89,
+   "nNeta": 266,
+   "neta": 839.52
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 1062.12,
+   "n": 268,
+   "gan": 1061.12,
    "nNeta": 86,
    "neta": 142.93
   }
  ],
- "rentables": 3523,
+ "rentables": 3538,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
-   "descartadas": 634,
+   "descartadas": 639,
    "neta": 219.02,
-   "dias": 8.61,
-   "semana": 177.97
+   "dias": 8.58,
+   "semana": 178.72
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 634,
+   "descartadas": 639,
    "neta": 345.49,
-   "dias": 8.61,
-   "semana": 280.74
+   "dias": 8.58,
+   "semana": 281.92
   },
   {
    "capital": 2000,
    "ops": 161,
-   "descartadas": 634,
+   "descartadas": 639,
    "neta": 477.1,
-   "dias": 8.61,
-   "semana": 387.69
+   "dias": 8.58,
+   "semana": 389.31
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 90,
-   "episodios": 3376,
-   "sospechosas": 47,
-   "realistaNeta": 476.94,
+   "horas": 90.8,
+   "episodios": 3404,
+   "sospechosas": 57,
+   "realistaNeta": 484.72,
    "capital": {
     "500": 73.33,
     "1000": 125.68,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 150,
+  "n": 160,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8717,
-  "n": 2247,
-  "gan": 6687.4,
-  "nNeta": 820,
-  "neta": 1428.96
+  "conDato": 8696,
+  "n": 2244,
+  "gan": 6678.42,
+  "nNeta": 825,
+  "neta": 1435.87
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2283
+   "n": 2277
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3660
+   "n": 3663
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1997
+   "n": 1992
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 636
+   "n": 634
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 107
+   "n": 106
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796680800000,
-   "n": 3
-  },
   {
    "h": 1796684400000,
    "n": 126
@@ -676,127 +672,131 @@
   {
    "h": 1796947200000,
    "n": 20
+  },
+  {
+   "h": 1796950800000,
+   "n": 28
   }
  ],
  "recientes": [
   {
-   "inicio": 1796950310678,
+   "inicio": 1796953266642,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.577,
-   "gan": 2.41,
-   "neta": 2.14,
+   "dur": 0.423,
+   "gan": 0.54,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1796950275883,
+   "inicio": 1796953208429,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.183,
-   "gan": 0.87,
-   "neta": 0.73,
+   "dur": 1.031,
+   "gan": 1.3,
+   "neta": 1.1,
    "lado": "si"
   },
   {
-   "inicio": 1796950126656,
+   "inicio": 1796953205596,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.966,
-   "gan": 2.26,
-   "neta": 2.16,
+   "dur": 2.759,
+   "gan": 0.86,
+   "neta": 0.7,
    "lado": "si"
   },
   {
-   "inicio": 1796949894284,
+   "inicio": 1796953204277,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.094,
+   "dur": 1.229,
    "gan": 0.51,
-   "neta": 0.46,
+   "neta": 0.28,
    "lado": "si"
   },
   {
-   "inicio": 1796949880685,
+   "inicio": 1796953204204,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.258,
-   "gan": 0.52,
-   "neta": 0.49,
+   "dur": 0.018,
+   "gan": 0.73,
+   "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796949880599,
+   "inicio": 1796953203942,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.02,
-   "gan": 1.61,
-   "neta": 1.53,
+   "dur": 0.045,
+   "gan": 0.73,
+   "neta": 0.52,
    "lado": "si"
   },
   {
-   "inicio": 1796949339712,
+   "inicio": 1796953203565,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.693,
-   "gan": 0.62,
-   "neta": 0.54,
+   "dur": 0.035,
+   "gan": 0.51,
+   "neta": 0.28,
    "lado": "si"
   },
   {
-   "inicio": 1796949338224,
+   "inicio": 1796953203348,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.179,
-   "gan": 1.33,
-   "neta": 1.25,
+   "dur": 0.168,
+   "gan": 0.72,
+   "neta": 0.48,
    "lado": "si"
   },
   {
-   "inicio": 1796948901198,
+   "inicio": 1796953085322,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.287,
-   "gan": 0.95,
-   "neta": 0.8,
+   "dur": 0.078,
+   "gan": 0.64,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1796948898999,
+   "inicio": 1796952954386,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 2.076,
-   "gan": 0.58,
-   "neta": 0.5,
+   "dur": 0.599,
+   "gan": 1.54,
+   "neta": 1.32,
    "lado": "si"
   },
   {
-   "inicio": 1796948898416,
+   "inicio": 1796952896131,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.107,
+   "dur": 0.724,
+   "gan": 0.72,
+   "neta": 0.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796952754385,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.809,
    "gan": 0.53,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796952745553,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.329,
+   "gan": 0.59,
    "neta": 0.46,
    "lado": "si"
   },
   {
-   "inicio": 1796948897532,
+   "inicio": 1796952649220,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.853,
-   "gan": 0.63,
-   "neta": 0.5,
+   "dur": 3.01,
+   "gan": 1.04,
+   "neta": 0.95,
    "lado": "si"
   },
   {
-   "inicio": 1796948897415,
+   "inicio": 1796952647364,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.064,
-   "gan": 0.58,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796948897316,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.063,
-   "gan": 0.58,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796948865342,
-   "titulo": "Highest temperature in Wellington on December 11?",
-   "dur": 0.235,
-   "gan": 2.89,
-   "neta": 2.74,
+   "dur": 1.565,
+   "gan": 0.9,
+   "neta": 0.86,
    "lado": "si"
   }
  ]
