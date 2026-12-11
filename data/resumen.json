@@ -1,50 +1,50 @@
 {
- "actualizado": 1797010679620,
+ "actualizado": 1797013694486,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797007679259,
-  "fin": 1797010679620,
-  "mensajes": 9287083,
-  "reconexiones": 0,
-  "eventos": 567,
+  "inicio": 1797010694162,
+  "fin": 1797013694486,
+  "mensajes": 10207219,
+  "reconexiones": 1,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.22
+  "nuevos": 26,
+  "nuevosRentables": 3,
+  "nuevosNeta": 2.07
  },
- "total": 9117,
- "falsos": 6166,
+ "total": 9143,
+ "falsos": 6162,
  "largos": {
-  "episodios": 18160,
+  "episodios": 18177,
   "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 793,
+  "episodios": 760,
   "eventos": 32
  },
- "mediana": 0.384,
+ "mediana": 0.386,
  "captura": [
   {
    "s": 0.5,
-   "n": 4137,
-   "gan": 13042.08,
-   "nNeta": 1670,
-   "neta": 4217.14
+   "n": 4156,
+   "gan": 13073.87,
+   "nNeta": 1674,
+   "neta": 4219.31
   },
   {
    "s": 2,
-   "n": 1820,
-   "gan": 5997.02,
-   "nNeta": 632,
-   "neta": 1594.62
+   "n": 1829,
+   "gan": 6013.48,
+   "nNeta": 635,
+   "neta": 1596.69
   },
   {
    "s": 5,
-   "n": 925,
-   "gan": 3471.18,
-   "nNeta": 286,
-   "neta": 857.19
+   "n": 928,
+   "gan": 3481.34,
+   "nNeta": 287,
+   "neta": 858.74
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 149.33
   }
  ],
- "rentables": 3764,
+ "rentables": 3771,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 693,
+   "descartadas": 696,
    "neta": 230.52,
-   "dias": 8.9,
-   "semana": 181.25
+   "dias": 8.94,
+   "semana": 180.54
   },
   {
    "capital": 1000,
    "ops": 160,
-   "descartadas": 693,
+   "descartadas": 696,
    "neta": 358.06,
-   "dias": 8.9,
-   "semana": 281.53
+   "dias": 8.94,
+   "semana": 280.43
   },
   {
    "capital": 2000,
    "ops": 167,
-   "descartadas": 693,
+   "descartadas": 696,
    "neta": 489.67,
-   "dias": 8.9,
-   "semana": 385.01
+   "dias": 8.94,
+   "semana": 383.51
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 106.7,
-   "episodios": 3864,
+   "horas": 107.5,
+   "episodios": 3890,
    "sospechosas": 68,
-   "realistaNeta": 541.49,
+   "realistaNeta": 543.56,
    "capital": {
     "500": 94.96,
     "1000": 148.38,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8960,
-  "n": 2313,
-  "gan": 6611.98,
-  "nNeta": 885,
-  "neta": 1479.35
+  "conDato": 8986,
+  "n": 2325,
+  "gan": 6632.56,
+  "nNeta": 888,
+  "neta": 1481.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2417
+   "n": 2418
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3732
+   "n": 3741
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2022
+   "n": 2035
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 645
+   "n": 648
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796742000000,
-   "n": 4
-  },
   {
    "h": 1796745600000,
    "n": 13
@@ -675,128 +671,132 @@
   },
   {
    "h": 1797008400000,
-   "n": 15
+   "n": 34
+  },
+  {
+   "h": 1797012000000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1797010610179,
-   "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club",
-   "dur": 6.454,
-   "gan": 1.12,
+   "inicio": 1797013463219,
+   "titulo": "Wisla Plock vs. RKS Rakow Czestochowa",
+   "dur": 7.764,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797013456221,
+   "titulo": "Wisla Plock vs. RKS Rakow Czestochowa",
+   "dur": 3.276,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797012966804,
+   "titulo": "Highest temperature in Chongqing on December 12?",
+   "dur": 0.225,
+   "gan": 1.68,
+   "neta": 1.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797012928865,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 0.396,
+   "gan": 0.7,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797012695853,
+   "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club - Halftime Result",
+   "dur": 1.166,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797010582386,
+   "inicio": 1797012104936,
    "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club",
-   "dur": 1.97,
+   "dur": 1.836,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797012101331,
+   "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club",
+   "dur": 0.588,
+   "gan": 6.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797011654765,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 1.787,
+   "gan": 2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797011641278,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 6.04,
+   "gan": 8.94,
+   "neta": 1.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797011637986,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 2.709,
+   "gan": 2.1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797011631154,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 0.757,
    "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797009958389,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.468,
-   "gan": 0.76,
+   "inicio": 1797011595674,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 0.381,
+   "gan": 1.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797009958178,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.029,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009958044,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.098,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009958034,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.009,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009957545,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.469,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009957172,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.095,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009954800,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.104,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009924740,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 1.165,
-   "gan": 2.02,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009922954,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.128,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009916108,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 6.818,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009872236,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.195,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797009465839,
-   "titulo": "Çorum FK vs. Amed Sportif",
-   "dur": 0.171,
-   "gan": 0.5,
+   "inicio": 1797011570060,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 1.503,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797009356135,
-   "titulo": "Antalyaspor vs. Manisa Futbol Kulubu",
-   "dur": 0.264,
-   "gan": 1.3,
-   "neta": 1,
+   "inicio": 1797011566405,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 1.44,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797011486427,
+   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
+   "dur": 0.131,
+   "gan": 0.69,
+   "neta": 0,
    "lado": "si"
   }
  ]
