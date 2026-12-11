@@ -1,26 +1,26 @@
 {
- "actualizado": 1796974490191,
+ "actualizado": 1796977506022,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796971489944,
-  "fin": 1796974490191,
-  "mensajes": 8620097,
+  "inicio": 1796974505692,
+  "fin": 1796977506022,
+  "mensajes": 8759608,
   "reconexiones": 0,
-  "eventos": 540,
+  "eventos": 542,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.59
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8960,
- "falsos": 6255,
+ "total": 8962,
+ "falsos": 6252,
  "largos": {
-  "episodios": 17965,
+  "episodios": 17973,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 988,
+  "episodios": 987,
   "eventos": 32
  },
  "mediana": 0.382,
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3695,
+ "rentables": 3697,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
    "descartadas": 683,
    "neta": 210.61,
-   "dias": 8.49,
-   "semana": 173.62
+   "dias": 8.53,
+   "semana": 172.91
   },
   {
    "capital": 1000,
    "ops": 154,
    "descartadas": 683,
    "neta": 337.08,
-   "dias": 8.49,
-   "semana": 277.88
+   "dias": 8.53,
+   "semana": 276.74
   },
   {
    "capital": 2000,
    "ops": 161,
    "descartadas": 683,
    "neta": 468.69,
-   "dias": 8.49,
-   "semana": 386.37
+   "dias": 8.53,
+   "semana": 384.79
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 96.7,
-   "episodios": 3694,
+   "horas": 97.5,
+   "episodios": 3696,
    "sospechosas": 63,
    "realistaNeta": 516.34,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8808,
+  "conDato": 8810,
   "n": 2273,
   "gan": 6514.54,
   "nNeta": 869,
@@ -293,7 +293,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3664
+   "n": 3666
   },
   {
    "et": "1–5 s",
@@ -675,10 +675,26 @@
   },
   {
    "h": 1796972400000,
-   "n": 2
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796975026951,
+   "titulo": "Highest temperature in Miami on December 13?",
+   "dur": 0.122,
+   "gan": 0.65,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796974761965,
+   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
+   "dur": 0.29,
+   "gan": 1.48,
+   "neta": 1.07,
+   "lado": "si"
+  },
   {
    "inicio": 1796972891953,
    "titulo": "UD Almería vs. Albacete Balompié",
@@ -782,22 +798,6 @@
    "gan": 0.69,
    "neta": 0.6,
    "lado": "si"
-  },
-  {
-   "inicio": 1796962261123,
-   "titulo": "Highest temperature in NYC on December 11?",
-   "dur": 0.053,
-   "gan": 0.86,
-   "neta": 0.77,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796962218727,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 0.133,
-   "gan": 0.68,
-   "neta": 0.09,
-   "lado": "no"
   }
  ]
 }
