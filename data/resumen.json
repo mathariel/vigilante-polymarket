@@ -1,43 +1,43 @@
 {
- "actualizado": 1796989570968,
+ "actualizado": 1796992588042,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796986570628,
-  "fin": 1796989570968,
-  "mensajes": 8121092,
+  "inicio": 1796989587654,
+  "fin": 1796992588042,
+  "mensajes": 8152597,
   "reconexiones": 0,
-  "eventos": 548,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 16,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.07
  },
- "total": 8970,
- "falsos": 6235,
+ "total": 8986,
+ "falsos": 6242,
  "largos": {
-  "episodios": 18034,
+  "episodios": 18059,
   "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 956,
+  "episodios": 914,
   "eventos": 32
  },
  "mediana": 0.383,
  "captura": [
   {
    "s": 0.5,
-   "n": 4066,
-   "gan": 12879.79,
-   "nNeta": 1640,
-   "neta": 4172
+   "n": 4074,
+   "gan": 12889.78,
+   "nNeta": 1644,
+   "neta": 4173.35
   },
   {
    "s": 2,
-   "n": 1792,
-   "gan": 5920.83,
-   "nNeta": 618,
-   "neta": 1572.89
+   "n": 1795,
+   "gan": 5923.93,
+   "nNeta": 619,
+   "neta": 1572.96
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3707,
+ "rentables": 3715,
  "porCapital": [
   {
    "capital": 500,
    "ops": 126,
-   "descartadas": 683,
+   "descartadas": 684,
    "neta": 211.47,
-   "dias": 8.66,
-   "semana": 170.9
+   "dias": 8.7,
+   "semana": 170.21
   },
   {
    "capital": 1000,
    "ops": 155,
-   "descartadas": 683,
+   "descartadas": 684,
    "neta": 337.94,
-   "dias": 8.66,
-   "semana": 273.1
+   "dias": 8.7,
+   "semana": 272.01
   },
   {
    "capital": 2000,
    "ops": 162,
-   "descartadas": 683,
+   "descartadas": 684,
    "neta": 469.55,
-   "dias": 8.66,
-   "semana": 379.46
+   "dias": 8.7,
+   "semana": 377.94
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 100.8,
-   "episodios": 3714,
+   "horas": 101.7,
+   "episodios": 3730,
    "sospechosas": 64,
-   "realistaNeta": 517.2,
+   "realistaNeta": 517.27,
    "capital": {
     "500": 75.91,
     "1000": 128.26,
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8817,
-  "n": 2278,
-  "gan": 6522.5,
-  "nNeta": 870,
-  "neta": 1455.06
+  "conDato": 8833,
+  "n": 2281,
+  "gan": 6525.6,
+  "nNeta": 871,
+  "neta": 1455.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2384
+   "n": 2389
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3668
+   "n": 3674
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1981
+   "n": 1986
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796720400000,
-   "n": 3
-  },
   {
    "h": 1796724000000,
    "n": 5
@@ -676,128 +672,132 @@
   {
    "h": 1796986800000,
    "n": 5
+  },
+  {
+   "h": 1796990400000,
+   "n": 16
   }
  ],
  "recientes": [
   {
-   "inicio": 1796988636363,
-   "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club",
-   "dur": 0.706,
-   "gan": 3.42,
+   "inicio": 1796991892030,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 3.443,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796991788225,
+   "titulo": "Persikad Depok vs. PSMS Medan",
+   "dur": 0.78,
+   "gan": 0.5,
+   "neta": 0.35,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796991747414,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 1.307,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796991742455,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 4.634,
+   "gan": 1.44,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796991737654,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 1.274,
+   "gan": 2.32,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796991709502,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.053,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796987768088,
-   "titulo": "FC Sellier & Bellot Vlasim vs. Dukla Praha",
-   "dur": 1.325,
-   "gan": 0.63,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796987766519,
-   "titulo": "FC Sellier & Bellot Vlasim vs. Dukla Praha",
-   "dur": 0.027,
-   "gan": 0.64,
-   "neta": 0.26,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796987354324,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 28.565,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796987332676,
-   "titulo": "FC Sellier & Bellot Vlasim vs. Dukla Praha",
-   "dur": 0.144,
-   "gan": 1.1,
-   "neta": 0.48,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985693319,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 17.9,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985681658,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 7.15,
-   "gan": 1.02,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985679403,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 0.055,
-   "gan": 0.57,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985678655,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 0.047,
-   "gan": 0.57,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985677869,
-   "titulo": "Women's Test: South Africa Women vs India Women",
+   "inicio": 1796991709235,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
    "dur": 0.058,
-   "gan": 0.57,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985677089,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 0.05,
-   "gan": 0.57,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796985672384,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 4.632,
-   "gan": 2.1,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796983928207,
-   "titulo": "FC Sellier & Bellot Vlasim vs. Dukla Praha",
-   "dur": 8.05,
-   "gan": 0.8,
-   "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796983244376,
-   "titulo": "Persikad Depok vs. PSMS Medan",
-   "dur": 20.377,
-   "gan": 0.76,
+   "inicio": 1796991705750,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.047,
+   "gan": 0.79,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1796983222012,
-   "titulo": "Persikad Depok vs. PSMS Medan",
-   "dur": 16.964,
-   "gan": 0.62,
+   "inicio": 1796991694032,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 4.21,
+   "gan": 0.73,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1796991693301,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.242,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796991685303,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.295,
+   "gan": 0.55,
+   "neta": 0.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796991684543,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.751,
+   "gan": 2.74,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796990791197,
+   "titulo": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+   "dur": 0.298,
+   "gan": 1.13,
+   "neta": 0.63,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796990632431,
+   "titulo": "PSIS Semarang vs. Persiku Kudus",
+   "dur": 0.091,
+   "gan": 0.55,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796990631524,
+   "titulo": "PSIS Semarang vs. Persiku Kudus",
+   "dur": 0.056,
+   "gan": 0.5,
+   "neta": 0.25,
+   "lado": "si"
   }
  ]
 }
