@@ -1,84 +1,84 @@
 {
- "actualizado": 1797022746032,
+ "actualizado": 1797025761430,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797019745780,
-  "fin": 1797022746032,
-  "mensajes": 12469027,
-  "reconexiones": 0,
-  "eventos": 594,
+  "inicio": 1797022761100,
+  "fin": 1797025761430,
+  "mensajes": 11525509,
+  "reconexiones": 1,
+  "eventos": 590,
   "errores": [],
-  "nuevos": 70,
-  "nuevosRentables": 4,
-  "nuevosNeta": 0.67
+  "nuevos": 20,
+  "nuevosRentables": 3,
+  "nuevosNeta": 3.78
  },
- "total": 9345,
- "falsos": 5838,
+ "total": 9361,
+ "falsos": 5813,
  "largos": {
-  "episodios": 18316,
-  "eventos": 131,
+  "episodios": 18330,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 758,
-  "eventos": 32
+  "episodios": 757,
+  "eventos": 31
  },
- "mediana": 0.379,
+ "mediana": 0.381,
  "captura": [
   {
    "s": 0.5,
-   "n": 4227,
-   "gan": 13631.38,
-   "nNeta": 1711,
-   "neta": 4680.04
+   "n": 4238,
+   "gan": 13635.76,
+   "nNeta": 1714,
+   "neta": 4680.32
   },
   {
    "s": 2,
-   "n": 1857,
-   "gan": 6504.15,
-   "nNeta": 648,
-   "neta": 2040.58
+   "n": 1864,
+   "gan": 6516.99,
+   "nNeta": 651,
+   "neta": 2044.07
   },
   {
    "s": 5,
-   "n": 938,
-   "gan": 3503.99,
-   "nNeta": 289,
-   "neta": 861.96
+   "n": 943,
+   "gan": 3514.07,
+   "nNeta": 291,
+   "neta": 864.94
   },
   {
    "s": 30,
-   "n": 281,
-   "gan": 1086.98,
-   "nNeta": 94,
-   "neta": 149.33
+   "n": 282,
+   "gan": 1090.24,
+   "nNeta": 95,
+   "neta": 151.79
   }
  ],
- "rentables": 3849,
+ "rentables": 3853,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 706,
-   "neta": 231,
-   "dias": 9.04,
-   "semana": 178.84
+   "ops": 133,
+   "descartadas": 707,
+   "neta": 231.8,
+   "dias": 9.07,
+   "semana": 178.81
   },
   {
    "capital": 1000,
-   "ops": 162,
-   "descartadas": 706,
-   "neta": 660.76,
-   "dias": 9.04,
-   "semana": 511.58
+   "ops": 163,
+   "descartadas": 707,
+   "neta": 661.56,
+   "dias": 9.07,
+   "semana": 510.35
   },
   {
    "capital": 2000,
-   "ops": 169,
-   "descartadas": 706,
-   "neta": 926.78,
-   "dias": 9.04,
-   "semana": 717.53
+   "ops": 170,
+   "descartadas": 707,
+   "neta": 927.58,
+   "dias": 9.07,
+   "semana": 715.56
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 110,
-   "episodios": 4094,
+   "horas": 110.8,
+   "episodios": 4114,
    "sospechosas": 74,
-   "realistaNeta": 984.22,
+   "realistaNeta": 988,
    "capital": {
-    "500": 96.67,
-    "1000": 452.32,
-    "2000": 613.42
+    "500": 97.47,
+    "1000": 453.12,
+    "2000": 614.22
    },
    "cumple": true
   }
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9182,
-  "n": 2355,
-  "gan": 7127.47,
-  "nNeta": 900,
-  "neta": 1920.46
+  "conDato": 9198,
+  "n": 2361,
+  "gan": 7136.41,
+  "nNeta": 902,
+  "neta": 1923.58
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2490
+   "n": 2493
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3829
+   "n": 3834
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2067
+   "n": 2070
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 657
+   "n": 661
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 172
+   "n": 173
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796752800000,
-   "n": 78
-  },
   {
    "h": 1796756400000,
    "n": 150
@@ -676,127 +672,131 @@
   {
    "h": 1797019200000,
    "n": 77
+  },
+  {
+   "h": 1797022800000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1797022562201,
-   "titulo": "Legia Warszawa vs. Pogon Szczecin",
-   "dur": 1.783,
-   "gan": 1.49,
+   "inicio": 1797025509636,
+   "titulo": "Elche CF vs. Sevilla FC",
+   "dur": 0.741,
+   "gan": 1.09,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797022517035,
+   "inicio": 1797025477620,
+   "titulo": "Elche CF vs. Sevilla FC",
+   "dur": 0.973,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797025032788,
+   "titulo": "Udinese Calcio vs. Frosinone Calcio",
+   "dur": 0.149,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797024940421,
+   "titulo": "Bangor FC vs. Linfield FC",
+   "dur": 69.482,
+   "gan": 7.73,
+   "neta": 5.86,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797024935433,
+   "titulo": "Bangor FC vs. Linfield FC",
+   "dur": 4.431,
+   "gan": 0.9,
+   "neta": 0.8,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797024934034,
+   "titulo": "Bangor FC vs. Linfield FC",
+   "dur": 1.07,
+   "gan": 0.9,
+   "neta": 0.84,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797024840440,
+   "titulo": "Elche CF vs. Sevilla FC",
+   "dur": 0.612,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797024829838,
+   "titulo": "Elche CF vs. Sevilla FC",
+   "dur": 0.433,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797024573465,
    "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 1.074,
-   "gan": 1.2,
+   "dur": 1.466,
+   "gan": 0.85,
    "neta": 0.74,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797022510177,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 4.837,
-   "gan": 0.88,
+   "inicio": 1797024391016,
+   "titulo": "AJ Auxerre vs. Toulouse FC",
+   "dur": 0.657,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797022497213,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 11.178,
-   "gan": 1.66,
-   "neta": 0.13,
+   "inicio": 1797024178122,
+   "titulo": "AJ Auxerre vs. Toulouse FC",
+   "dur": 0.083,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797024085406,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 4.814,
+   "gan": 1.23,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797022496537,
+   "inicio": 1797024012964,
    "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 0.413,
+   "dur": 0.015,
+   "gan": 0.53,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797023967460,
+   "titulo": "Udinese Calcio vs. Frosinone Calcio",
+   "dur": 24.531,
    "gan": 0.62,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797022495667,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 0.711,
-   "gan": 0.62,
+   "inicio": 1797023950037,
+   "titulo": "Udinese Calcio vs. Frosinone Calcio",
+   "dur": 14.291,
+   "gan": 2.72,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797022487502,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 0.158,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797022417301,
-   "titulo": "UD Almería vs. Albacete Balompié",
-   "dur": 0.095,
-   "gan": 1.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797022415007,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 2.079,
-   "gan": 2.06,
-   "neta": 0.5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797021876941,
-   "titulo": "En Avant Guingamp vs. Dijon Football Côte d'Or",
-   "dur": 0.31,
-   "gan": 2.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797021829603,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 2.854,
-   "gan": 2.15,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797021813146,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 16.043,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797021812876,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 0.128,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797021812833,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 0.043,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797021812616,
-   "titulo": "AS Nancy-Lorraine vs. Clermont Foot 63",
-   "dur": 0.144,
-   "gan": 1.53,
-   "neta": 0.28,
    "lado": "si"
   }
  ]
