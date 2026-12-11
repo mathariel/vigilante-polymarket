@@ -1,48 +1,48 @@
 {
- "actualizado": 1796980521600,
+ "actualizado": 1796983537041,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796977521270,
-  "fin": 1796980521600,
-  "mensajes": 8382216,
+  "inicio": 1796980536698,
+  "fin": 1796983537041,
+  "mensajes": 9107835,
   "reconexiones": 0,
-  "eventos": 538,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8963,
- "falsos": 6248,
+ "total": 8967,
+ "falsos": 6243,
  "largos": {
-  "episodios": 17981,
-  "eventos": 127,
+  "episodios": 18000,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 987,
+  "episodios": 973,
   "eventos": 32
  },
  "mediana": 0.382,
  "captura": [
   {
    "s": 0.5,
-   "n": 4060,
-   "gan": 12872.2,
+   "n": 4062,
+   "gan": 12873.58,
    "nNeta": 1638,
    "neta": 4170.75
   },
   {
    "s": 2,
-   "n": 1787,
-   "gan": 5913.13,
+   "n": 1789,
+   "gan": 5914.51,
    "nNeta": 617,
    "neta": 1572.03
   },
   {
    "s": 5,
-   "n": 911,
-   "gan": 3435.1,
+   "n": 913,
+   "gan": 3436.48,
    "nNeta": 280,
    "neta": 851.85
   },
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3697,
+ "rentables": 3699,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
    "descartadas": 683,
    "neta": 210.61,
-   "dias": 8.56,
-   "semana": 172.2
+   "dias": 8.6,
+   "semana": 171.51
   },
   {
    "capital": 1000,
    "ops": 154,
    "descartadas": 683,
    "neta": 337.08,
-   "dias": 8.56,
-   "semana": 275.61
+   "dias": 8.6,
+   "semana": 274.49
   },
   {
    "capital": 2000,
    "ops": 161,
    "descartadas": 683,
    "neta": 468.69,
-   "dias": 8.56,
-   "semana": 383.22
+   "dias": 8.6,
+   "semana": 381.67
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 98.3,
-   "episodios": 3697,
-   "sospechosas": 63,
+   "horas": 99.2,
+   "episodios": 3701,
+   "sospechosas": 64,
    "realistaNeta": 516.34,
    "capital": {
     "500": 75.05,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8811,
-  "n": 2274,
-  "gan": 6519.28,
+  "conDato": 8814,
+  "n": 2276,
+  "gan": 6520.66,
   "nNeta": 869,
   "neta": 1454.2
  },
@@ -293,7 +293,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3666
+   "n": 3668
   },
   {
    "et": "1–5 s",
@@ -303,7 +303,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 636
+   "n": 638
   },
   {
    "et": "30 s–5 min",
@@ -389,14 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796709600000,
-   "n": 1
-  },
-  {
-   "h": 1796713200000,
-   "n": 1
-  },
   {
    "h": 1796716800000,
    "n": 3
@@ -676,9 +668,49 @@
   {
    "h": 1796976000000,
    "n": 1
+  },
+  {
+   "h": 1796979600000,
+   "n": 2
+  },
+  {
+   "h": 1796983200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796983244376,
+   "titulo": "Persikad Depok vs. PSMS Medan",
+   "dur": 20.377,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796983222012,
+   "titulo": "Persikad Depok vs. PSMS Medan",
+   "dur": 16.964,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796982349184,
+   "titulo": "Highest temperature in Taipei on December 11?",
+   "dur": 0.208,
+   "gan": 6.29,
+   "neta": 6.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796980757161,
+   "titulo": "Adelaide United FC vs. Macarthur FC",
+   "dur": 0.42,
+   "gan": 0.7,
+   "neta": 0.07,
+   "lado": "si"
+  },
   {
    "inicio": 1796978594851,
    "titulo": "Adelaide United FC vs. Macarthur FC",
@@ -765,38 +797,6 @@
    "dur": 0.019,
    "gan": 0.53,
    "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796963632720,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 707.941,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796963598862,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 31.849,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796963560205,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 26.199,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796962312586,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 39.75,
-   "gan": 0.64,
-   "neta": 0.45,
    "lado": "si"
   }
  ]
