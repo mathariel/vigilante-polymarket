@@ -1,21 +1,21 @@
 {
- "actualizado": 1797001637365,
+ "actualizado": 1797004652230,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1796998637028,
-  "fin": 1797001637365,
-  "mensajes": 7444751,
+  "inicio": 1797001651958,
+  "fin": 1797004652230,
+  "mensajes": 8248261,
   "reconexiones": 0,
-  "eventos": 561,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.04
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9036,
- "falsos": 6221,
+ "total": 9040,
+ "falsos": 6199,
  "largos": {
-  "episodios": 18103,
+  "episodios": 18126,
   "eventos": 130,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 860,
   "eventos": 32
  },
- "mediana": 0.383,
+ "mediana": 0.384,
  "captura": [
   {
    "s": 0.5,
-   "n": 4097,
-   "gan": 12938.96,
-   "nNeta": 1653,
-   "neta": 4192.68
+   "n": 4099,
+   "gan": 12941.07,
+   "nNeta": 1654,
+   "neta": 4193.33
   },
   {
    "s": 2,
-   "n": 1803,
-   "gan": 5954.18,
-   "nNeta": 623,
-   "neta": 1589.98
+   "n": 1805,
+   "gan": 5956.29,
+   "nNeta": 624,
+   "neta": 1590.63
   },
   {
    "s": 5,
-   "n": 919,
-   "gan": 3447.41,
+   "n": 920,
+   "gan": 3448.64,
    "nNeta": 282,
    "neta": 853.79
   },
   {
    "s": 30,
-   "n": 277,
-   "gan": 1065.98,
+   "n": 278,
+   "gan": 1067.21,
    "nNeta": 92,
    "neta": 146.22
   }
  ],
- "rentables": 3731,
+ "rentables": 3734,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
    "descartadas": 686,
    "neta": 229.32,
-   "dias": 8.8,
-   "semana": 182.38
+   "dias": 8.84,
+   "semana": 181.66
   },
   {
    "capital": 1000,
    "ops": 158,
    "descartadas": 686,
    "neta": 355.79,
-   "dias": 8.8,
-   "semana": 282.97
+   "dias": 8.84,
+   "semana": 281.85
   },
   {
    "capital": 2000,
    "ops": 165,
    "descartadas": 686,
    "neta": 487.4,
-   "dias": 8.8,
-   "semana": 387.64
+   "dias": 8.84,
+   "semana": 386.11
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 104.2,
-   "episodios": 3780,
-   "sospechosas": 65,
+   "horas": 105,
+   "episodios": 3784,
+   "sospechosas": 66,
    "realistaNeta": 535.44,
    "capital": {
     "500": 93.76,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 155,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8882,
-  "n": 2292,
-  "gan": 6561.27,
+  "conDato": 8885,
+  "n": 2293,
+  "gan": 6562.5,
   "nNeta": 876,
   "neta": 1473.3
  },
@@ -288,17 +288,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2399
+   "n": 2400
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3702
+   "n": 3703
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1995
+   "n": 1996
   },
   {
    "et": "5–30 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 109
   }
  ],
  "porEvento": [
@@ -675,10 +675,42 @@
   },
   {
    "h": 1797001200000,
-   "n": 7
+   "n": 11
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797003412702,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
+   "dur": 0.432,
+   "gan": 0.55,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797003089680,
+   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
+   "dur": 0.065,
+   "gan": 1.37,
+   "neta": 1.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797002744932,
+   "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
+   "dur": 3.149,
+   "gan": 0.88,
+   "neta": 0.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797001647125,
+   "titulo": "Vancouver Whitecaps FC vs. St. Louis City SC",
+   "dur": 766.916,
+   "gan": 1.23,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796999123095,
    "titulo": "Vancouver Whitecaps FC vs. St. Louis City SC",
@@ -765,38 +797,6 @@
    "dur": 0.81,
    "gan": 1.51,
    "neta": 1.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796996955716,
-   "titulo": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "dur": 2.395,
-   "gan": 17.93,
-   "neta": 15.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796996504981,
-   "titulo": "Hapoel Petah Tikva FC vs. Ironi Tiberias",
-   "dur": 0.517,
-   "gan": 0.62,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796996496499,
-   "titulo": "Hapoel Petah Tikva FC vs. Ironi Tiberias",
-   "dur": 0.076,
-   "gan": 0.68,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796996251723,
-   "titulo": "Hapoel Petah Tikva FC vs. Ironi Tiberias",
-   "dur": 0.852,
-   "gan": 0.51,
-   "neta": 0,
    "lado": "si"
   }
  ]
