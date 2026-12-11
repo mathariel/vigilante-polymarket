@@ -1,84 +1,84 @@
 {
- "actualizado": 1797016708930,
+ "actualizado": 1797019723342,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797013708582,
-  "fin": 1797016708930,
-  "mensajes": 11198000,
+  "inicio": 1797016723061,
+  "fin": 1797019723343,
+  "mensajes": 12527724,
   "reconexiones": 1,
-  "eventos": 569,
+  "eventos": 589,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.34
+  "nuevos": 69,
+  "nuevosRentables": 6,
+  "nuevosNeta": 438.65
  },
- "total": 9208,
- "falsos": 6087,
+ "total": 9276,
+ "falsos": 5991,
  "largos": {
-  "episodios": 18193,
+  "episodios": 18227,
   "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 759,
-  "eventos": 33
+  "episodios": 758,
+  "eventos": 32
  },
- "mediana": 0.385,
+ "mediana": 0.383,
  "captura": [
   {
    "s": 0.5,
-   "n": 4182,
-   "gan": 13110.21,
-   "nNeta": 1689,
-   "neta": 4229.4
+   "n": 4207,
+   "gan": 13591.35,
+   "nNeta": 1703,
+   "neta": 4675.84
   },
   {
    "s": 2,
-   "n": 1837,
-   "gan": 6028.15,
-   "nNeta": 640,
-   "neta": 1602.89
+   "n": 1847,
+   "gan": 6485.22,
+   "nNeta": 646,
+   "neta": 2041.54
   },
   {
    "s": 5,
-   "n": 931,
-   "gan": 3486.76,
-   "nNeta": 288,
-   "neta": 858.79
+   "n": 934,
+   "gan": 3498,
+   "nNeta": 289,
+   "neta": 863.44
   },
   {
    "s": 30,
-   "n": 280,
-   "gan": 1085.98,
+   "n": 281,
+   "gan": 1086.98,
    "nNeta": 94,
    "neta": 149.33
   }
  ],
- "rentables": 3806,
+ "rentables": 3836,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 698,
-   "neta": 231.66,
-   "dias": 8.97,
-   "semana": 180.73
+   "ops": 133,
+   "descartadas": 702,
+   "neta": 232.23,
+   "dias": 9.01,
+   "semana": 180.48
   },
   {
    "capital": 1000,
-   "ops": 161,
-   "descartadas": 698,
-   "neta": 359.2,
-   "dias": 8.97,
-   "semana": 280.23
+   "ops": 163,
+   "descartadas": 702,
+   "neta": 662,
+   "dias": 9.01,
+   "semana": 514.47
   },
   {
    "capital": 2000,
-   "ops": 168,
-   "descartadas": 698,
-   "neta": 490.81,
-   "dias": 8.97,
-   "semana": 382.91
+   "ops": 170,
+   "descartadas": 702,
+   "neta": 928.01,
+   "dias": 9.01,
+   "semana": 721.21
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 108.3,
-   "episodios": 3955,
-   "sospechosas": 73,
-   "realistaNeta": 544.9,
+   "horas": 109.2,
+   "episodios": 4024,
+   "sospechosas": 74,
+   "realistaNeta": 983.55,
    "capital": {
-    "500": 96.1,
-    "1000": 149.52,
-    "2000": 176.22
+    "500": 96.67,
+    "1000": 452.32,
+    "2000": 613.42
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 162,
+  "n": 163,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9046,
-  "n": 2332,
-  "gan": 6642.89,
-  "nNeta": 891,
-  "neta": 1482.76
+  "conDato": 9113,
+  "n": 2343,
+  "gan": 7101.22,
+  "nNeta": 897,
+  "neta": 1921.41
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2442
+   "n": 2469
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3768
+   "n": 3794
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2046
+   "n": 2058
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 651
+   "n": 653
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 171
+   "n": 172
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796749200000,
-   "n": 81
-  },
   {
    "h": 1796752800000,
    "n": 78
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797015600000,
-   "n": 29
+   "n": 91
+  },
+  {
+   "h": 1797019200000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1797016690779,
-   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
-   "dur": 2.168,
-   "gan": 2.27,
-   "neta": 1.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797016690474,
-   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
-   "dur": 0.282,
-   "gan": 0.7,
-   "neta": 0.59,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797016689929,
-   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
-   "dur": 0.319,
-   "gan": 0.77,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797016686491,
-   "titulo": "DSC Arminia Bielefeld vs. 1. FC Kaiserslautern",
-   "dur": 3.426,
-   "gan": 0.83,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797016674699,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.07,
-   "gan": 1.04,
+   "inicio": 1797019701817,
+   "titulo": "FC Nantes vs. FC Annecy",
+   "dur": 0.171,
+   "gan": 0.94,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797016670200,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.32,
-   "gan": 22.2,
-   "neta": 15.33,
+   "inicio": 1797019693882,
+   "titulo": "TOP Oss vs. FC Eindhoven",
+   "dur": 0.073,
+   "gan": 0.5,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1797016666641,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.927,
-   "gan": 0.56,
+   "inicio": 1797019639329,
+   "titulo": "Stade Lavallois Mayenne FC vs. USL Dunkerque",
+   "dur": 0.025,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797016666585,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.042,
+   "inicio": 1797019638995,
+   "titulo": "Stade Lavallois Mayenne FC vs. USL Dunkerque",
+   "dur": 0.331,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797019563213,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 58.67,
+   "gan": 0.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797019508371,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 11.363,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797019507292,
+   "titulo": "Mushuc Runa SC vs. CD Cuenca",
+   "dur": 0.265,
+   "gan": 0.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797018845782,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 1.755,
+   "gan": 1.39,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797018845525,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 0.001,
+   "gan": 0.54,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797018802198,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 0.242,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797018799169,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 2.784,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797018769771,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 0.353,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797018769676,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 0.054,
    "gan": 0.64,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797016661422,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 5.136,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797016651789,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.598,
-   "gan": 2.89,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797016651413,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.084,
-   "gan": 1.49,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797016623792,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.005,
-   "gan": 0.75,
-   "neta": 0.4,
    "lado": "si"
   },
   {
-   "inicio": 1797016623676,
-   "titulo": "1. FC Magdeburg vs. 1. FC Nürnberg",
-   "dur": 0.015,
-   "gan": 1.15,
-   "neta": 0.97,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797016615275,
-   "titulo": "Al Ittihad Saudi Club vs. Al Ahli Saudi Club",
-   "dur": 0.023,
-   "gan": 1,
+   "inicio": 1797018765243,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 3.981,
+   "gan": 2.01,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797016455614,
-   "titulo": "FC Viktoria Cologne vs. Fortuna Dusseldorf",
-   "dur": 0.784,
-   "gan": 0.9,
-   "neta": 0.63,
-   "lado": "no"
+   "inicio": 1797018590142,
+   "titulo": "Udinese Calcio vs. Frosinone Calcio",
+   "dur": 0.427,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "si"
   }
  ]
 }
