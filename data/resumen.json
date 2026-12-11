@@ -1,21 +1,21 @@
 {
- "actualizado": 1796962417589,
- "inicio": 1796225896730,
+ "actualizado": 1796965434186,
+ "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796959417354,
-  "fin": 1796962417589,
-  "mensajes": 8834029,
+  "inicio": 1796962433807,
+  "fin": 1796965434186,
+  "mensajes": 8202048,
   "reconexiones": 0,
   "eventos": 534,
   "errores": [],
-  "nuevos": 131,
-  "nuevosRentables": 13,
-  "nuevosNeta": 6.58
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
  "total": 8952,
- "falsos": 6297,
+ "falsos": 6276,
  "largos": {
-  "episodios": 17901,
+  "episodios": 17930,
   "eventos": 127,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4054,
-   "gan": 12860.11,
+   "n": 4055,
+   "gan": 12860.33,
    "nNeta": 1636,
    "neta": 4169.76
   },
   {
    "s": 2,
-   "n": 1783,
-   "gan": 5899.22,
+   "n": 1785,
+   "gan": 5905.03,
    "nNeta": 617,
    "neta": 1572.03
   },
   {
    "s": 5,
-   "n": 908,
-   "gan": 3427.04,
+   "n": 911,
+   "gan": 3435.1,
    "nNeta": 280,
    "neta": 851.85
   },
   {
    "s": 30,
-   "n": 273,
-   "gan": 1055.85,
+   "n": 275,
+   "gan": 1062.85,
    "nNeta": 92,
    "neta": 146.22
   }
  ],
- "rentables": 3690,
+ "rentables": 3689,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
    "descartadas": 681,
    "neta": 210.61,
-   "dias": 8.35,
-   "semana": 176.46
+   "dias": 8.39,
+   "semana": 175.79
   },
   {
    "capital": 1000,
    "ops": 154,
    "descartadas": 681,
    "neta": 337.08,
-   "dias": 8.35,
-   "semana": 282.43
+   "dias": 8.39,
+   "semana": 281.35
   },
   {
    "capital": 2000,
    "ops": 161,
    "descartadas": 681,
    "neta": 468.69,
-   "dias": 8.35,
-   "semana": 392.7
+   "dias": 8.39,
+   "semana": 391.2
   }
  ],
  "maxBloqueoH": 24,
@@ -156,9 +156,9 @@
   },
   {
    "lunes": "2026-12-07",
-   "dias": 4,
-   "horas": 93.3,
-   "episodios": 3683,
+   "dias": 5,
+   "horas": 94.2,
+   "episodios": 3686,
    "sospechosas": 63,
    "realistaNeta": 515.35,
    "capital": {
@@ -279,8 +279,8 @@
  "realista": {
   "reaccion": 0.5,
   "conDato": 8800,
-  "n": 2268,
-  "gan": 6504.08,
+  "n": 2270,
+  "gan": 6509.89,
   "nNeta": 867,
   "neta": 1453.21
  },
@@ -293,27 +293,27 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3663
+   "n": 3661
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1979
+   "n": 1978
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 635
+   "n": 636
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 168
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 106
+   "n": 107
   }
  ],
  "porEvento": [
@@ -675,10 +675,34 @@
   },
   {
    "h": 1796961600000,
-   "n": 20
+   "n": 23
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796963632720,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 707.941,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796963598862,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 31.849,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796963560205,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 26.199,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796962312586,
    "titulo": "Highest temperature in Madrid on December 12?",
@@ -772,30 +796,6 @@
    "titulo": "CF Cruz Azul vs. CD Guadalajara",
    "dur": 9.274,
    "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961819432,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 1.364,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961818596,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 0.44,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961700104,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 61.004,
-   "gan": 0.74,
    "neta": 0,
    "lado": "si"
   }
