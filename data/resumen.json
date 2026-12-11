@@ -1,21 +1,21 @@
 {
- "actualizado": 1796947315527,
+ "actualizado": 1796950331603,
  "inicio": 1796201757596,
  "ejecucion": {
-  "inicio": 1796944315202,
-  "fin": 1796947315527,
-  "mensajes": 8655217,
-  "reconexiones": 2,
-  "eventos": 550,
+  "inicio": 1796947331328,
+  "fin": 1796950331603,
+  "mensajes": 7564609,
+  "reconexiones": 0,
+  "eventos": 522,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 20,
+  "nuevosRentables": 7,
+  "nuevosNeta": 5.42
  },
- "total": 8849,
- "falsos": 6282,
+ "total": 8867,
+ "falsos": 6290,
  "largos": {
-  "episodios": 17974,
+  "episodios": 17958,
   "eventos": 129,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4071,
-   "gan": 13149.66,
-   "nNeta": 1612,
-   "neta": 4163.75
+   "n": 4079,
+   "gan": 13158.61,
+   "nNeta": 1621,
+   "neta": 4171.88
   },
   {
    "s": 2,
-   "n": 1786,
-   "gan": 6056.71,
-   "nNeta": 600,
-   "neta": 1555.82
+   "n": 1787,
+   "gan": 6057.59,
+   "nNeta": 601,
+   "neta": 1556.56
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 142.93
   }
  ],
- "rentables": 3504,
+ "rentables": 3523,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
-   "descartadas": 627,
+   "descartadas": 634,
    "neta": 219.02,
-   "dias": 8.58,
-   "semana": 178.67
+   "dias": 8.61,
+   "semana": 177.97
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 627,
+   "descartadas": 634,
    "neta": 345.49,
-   "dias": 8.58,
-   "semana": 281.84
+   "dias": 8.61,
+   "semana": 280.74
   },
   {
    "capital": 2000,
    "ops": 161,
-   "descartadas": 627,
+   "descartadas": 634,
    "neta": 477.1,
-   "dias": 8.58,
-   "semana": 389.21
+   "dias": 8.61,
+   "semana": 387.69
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 89.2,
-   "episodios": 3356,
-   "sospechosas": 43,
-   "realistaNeta": 471.52,
+   "horas": 90,
+   "episodios": 3376,
+   "sospechosas": 47,
+   "realistaNeta": 476.94,
    "capital": {
     "500": 73.33,
     "1000": 125.68,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 146,
+  "n": 150,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,27 +278,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8703,
-  "n": 2240,
-  "gan": 6680.79,
-  "nNeta": 813,
-  "neta": 1423.54
+  "conDato": 8717,
+  "n": 2247,
+  "gan": 6687.4,
+  "nNeta": 820,
+  "neta": 1428.96
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2279
+   "n": 2283
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3652
+   "n": 3660
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1991
+   "n": 1997
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796677200000,
-   "n": 31
-  },
   {
    "h": 1796680800000,
    "n": 3
@@ -676,128 +672,132 @@
   {
    "h": 1796943600000,
    "n": 2
+  },
+  {
+   "h": 1796947200000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1796947176501,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 0.275,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796946899826,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 0.634,
-   "gan": 30.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796942989408,
+   "inicio": 1796950310678,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.017,
-   "gan": 1.24,
-   "neta": 1.14,
+   "dur": 1.577,
+   "gan": 2.41,
+   "neta": 2.14,
    "lado": "si"
   },
   {
-   "inicio": 1796942216300,
-   "titulo": "FK Livyi Bereh vs. FK Dynamo Kyiv",
-   "dur": 0.257,
-   "gan": 4.25,
-   "neta": 1.93,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796941654171,
-   "titulo": "CSD Xelajú MC vs. Antigua GFC",
-   "dur": 0.637,
-   "gan": 1.11,
-   "neta": 1.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796941166813,
-   "titulo": "Highest temperature in Paris on December 11?",
-   "dur": 0.199,
-   "gan": 0.54,
-   "neta": 0.48,
+   "inicio": 1796950275883,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.183,
+   "gan": 0.87,
+   "neta": 0.73,
    "lado": "si"
   },
   {
-   "inicio": 1796941166516,
-   "titulo": "Highest temperature in Paris on December 11?",
-   "dur": 0.036,
-   "gan": 0.86,
+   "inicio": 1796950126656,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.966,
+   "gan": 2.26,
+   "neta": 2.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796949894284,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.094,
+   "gan": 0.51,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796949880685,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 1.258,
+   "gan": 0.52,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796949880599,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.02,
+   "gan": 1.61,
+   "neta": 1.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796949339712,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 1.693,
+   "gan": 0.62,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796949338224,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.179,
+   "gan": 1.33,
+   "neta": 1.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796948901198,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.287,
+   "gan": 0.95,
    "neta": 0.8,
    "lado": "si"
   },
   {
-   "inicio": 1796941166236,
-   "titulo": "Highest temperature in Paris on December 11?",
-   "dur": 0.028,
-   "gan": 1.36,
-   "neta": 1.3,
+   "inicio": 1796948898999,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 2.076,
+   "gan": 0.58,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1796940106384,
-   "titulo": "FC Porto vs. CF Estrela da Amadora",
-   "dur": 83.441,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796948898416,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.107,
+   "gan": 0.53,
+   "neta": 0.46,
+   "lado": "si"
   },
   {
-   "inicio": 1796940010509,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.054,
-   "gan": 0.65,
-   "neta": 0.29,
-   "lado": "no"
+   "inicio": 1796948897532,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.853,
+   "gan": 0.63,
+   "neta": 0.5,
+   "lado": "si"
   },
   {
-   "inicio": 1796940008529,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 1.062,
-   "gan": 1.46,
-   "neta": 0.66,
-   "lado": "no"
+   "inicio": 1796948897415,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.064,
+   "gan": 0.58,
+   "neta": 0.44,
+   "lado": "si"
   },
   {
-   "inicio": 1796940004698,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.057,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1796948897316,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.063,
+   "gan": 0.58,
+   "neta": 0.44,
+   "lado": "si"
   },
   {
-   "inicio": 1796939988841,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.202,
-   "gan": 0.62,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796939988760,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 0.016,
-   "gan": 0.5,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796939847135,
-   "titulo": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "dur": 2.159,
-   "gan": 0.54,
-   "neta": 0.1,
-   "lado": "no"
+   "inicio": 1796948865342,
+   "titulo": "Highest temperature in Wellington on December 11?",
+   "dur": 0.235,
+   "gan": 2.89,
+   "neta": 2.74,
+   "lado": "si"
   }
  ]
 }
