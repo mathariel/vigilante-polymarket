@@ -1,29 +1,29 @@
 {
- "actualizado": 1796968450800,
+ "actualizado": 1796971470828,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796965450434,
-  "fin": 1796968450800,
-  "mensajes": 7914908,
-  "reconexiones": 1,
-  "eventos": 536,
+  "inicio": 1796968470571,
+  "fin": 1796971470828,
+  "mensajes": 8636686,
+  "reconexiones": 0,
+  "eventos": 530,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.4
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8956,
- "falsos": 6264,
+ "total": 8957,
+ "falsos": 6260,
  "largos": {
-  "episodios": 17944,
+  "episodios": 17956,
   "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 989,
+  "episodios": 988,
   "eventos": 32
  },
- "mediana": 0.382,
+ "mediana": 0.381,
  "captura": [
   {
    "s": 0.5,
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3693,
+ "rentables": 3694,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
    "descartadas": 682,
    "neta": 210.61,
-   "dias": 8.42,
-   "semana": 175.06
+   "dias": 8.46,
+   "semana": 174.34
   },
   {
    "capital": 1000,
    "ops": 154,
    "descartadas": 682,
    "neta": 337.08,
-   "dias": 8.42,
-   "semana": 280.18
+   "dias": 8.46,
+   "semana": 279.03
   },
   {
    "capital": 2000,
    "ops": 161,
    "descartadas": 682,
    "neta": 468.69,
-   "dias": 8.42,
-   "semana": 389.58
+   "dias": 8.46,
+   "semana": 387.97
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 95,
-   "episodios": 3690,
+   "horas": 95.8,
+   "episodios": 3691,
    "sospechosas": 63,
    "realistaNeta": 515.75,
    "capital": {
@@ -278,7 +278,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8804,
+  "conDato": 8805,
   "n": 2271,
   "gan": 6510.48,
   "nNeta": 868,
@@ -288,7 +288,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2383
+   "n": 2384
   },
   {
    "et": "0.1–1 s",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796698800000,
-   "n": 5
-  },
   {
    "h": 1796702400000,
    "n": 8
@@ -676,9 +672,21 @@
   {
    "h": 1796965200000,
    "n": 4
+  },
+  {
+   "h": 1796968800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796968831455,
+   "titulo": "Highest temperature in Busan on December 11?",
+   "dur": 0.025,
+   "gan": 1.3,
+   "neta": 1.27,
+   "lado": "si"
+  },
   {
    "inicio": 1796966714260,
    "titulo": "Highest temperature in Madrid on December 12?",
@@ -789,14 +797,6 @@
    "dur": 1.249,
    "gan": 0.6,
    "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961952123,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.016,
-   "gan": 0.88,
-   "neta": 0.72,
    "lado": "si"
   }
  ]
