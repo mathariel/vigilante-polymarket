@@ -1,21 +1,21 @@
 {
- "actualizado": 1796971470828,
+ "actualizado": 1796974490191,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796968470571,
-  "fin": 1796971470828,
-  "mensajes": 8636686,
+  "inicio": 1796971489944,
+  "fin": 1796974490191,
+  "mensajes": 8620097,
   "reconexiones": 0,
-  "eventos": 530,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.59
  },
- "total": 8957,
- "falsos": 6260,
+ "total": 8960,
+ "falsos": 6255,
  "largos": {
-  "episodios": 17956,
+  "episodios": 17965,
   "eventos": 127,
   "dias": 7
  },
@@ -23,19 +23,19 @@
   "episodios": 988,
   "eventos": 32
  },
- "mediana": 0.381,
+ "mediana": 0.382,
  "captura": [
   {
    "s": 0.5,
-   "n": 4056,
-   "gan": 12860.92,
-   "nNeta": 1637,
-   "neta": 4170.16
+   "n": 4059,
+   "gan": 12867.46,
+   "nNeta": 1638,
+   "neta": 4170.75
   },
   {
    "s": 2,
-   "n": 1785,
-   "gan": 5905.03,
+   "n": 1786,
+   "gan": 5908.39,
    "nNeta": 617,
    "neta": 1572.03
   },
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3694,
+ "rentables": 3695,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
-   "descartadas": 682,
+   "descartadas": 683,
    "neta": 210.61,
-   "dias": 8.46,
-   "semana": 174.34
+   "dias": 8.49,
+   "semana": 173.62
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 682,
+   "descartadas": 683,
    "neta": 337.08,
-   "dias": 8.46,
-   "semana": 279.03
+   "dias": 8.49,
+   "semana": 277.88
   },
   {
    "capital": 2000,
    "ops": 161,
-   "descartadas": 682,
+   "descartadas": 683,
    "neta": 468.69,
-   "dias": 8.46,
-   "semana": 387.97
+   "dias": 8.49,
+   "semana": 386.37
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 95.8,
-   "episodios": 3691,
+   "horas": 96.7,
+   "episodios": 3694,
    "sospechosas": 63,
-   "realistaNeta": 515.75,
+   "realistaNeta": 516.34,
    "capital": {
     "500": 75.05,
     "1000": 127.4,
@@ -278,11 +278,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8805,
-  "n": 2271,
-  "gan": 6510.48,
-  "nNeta": 868,
-  "neta": 1453.61
+  "conDato": 8808,
+  "n": 2273,
+  "gan": 6514.54,
+  "nNeta": 869,
+  "neta": 1454.2
  },
  "duraciones": [
   {
@@ -293,12 +293,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3663
+   "n": 3664
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1978
+   "n": 1980
   },
   {
    "et": "5–30 s",
@@ -326,9 +326,9 @@
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 280,
-   "gan": 223.73,
-   "neta": 176.26,
+   "n": 281,
+   "gan": 224.33,
+   "neta": 176.75,
    "mediana": 0.095
   },
   {
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796702400000,
-   "n": 8
-  },
   {
    "h": 1796706000000,
    "n": 2
@@ -675,10 +671,38 @@
   },
   {
    "h": 1796968800000,
-   "n": 1
+   "n": 2
+  },
+  {
+   "h": 1796972400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796972891953,
+   "titulo": "UD Almería vs. Albacete Balompié",
+   "dur": 2.069,
+   "gan": 3.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1796972674145,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.856,
+   "gan": 0.6,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796971557375,
+   "titulo": "Perth Glory FC vs. Melbourne City FC",
+   "dur": 1.009,
+   "gan": 2.55,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1796968831455,
    "titulo": "Highest temperature in Busan on December 11?",
@@ -774,30 +798,6 @@
    "gan": 0.68,
    "neta": 0.09,
    "lado": "no"
-  },
-  {
-   "inicio": 1796962166426,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 5.139,
-   "gan": 0.67,
-   "neta": 0.13,
-   "lado": "no"
-  },
-  {
-   "inicio": 1796961972287,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.055,
-   "gan": 0.6,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961970973,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 1.249,
-   "gan": 0.6,
-   "neta": 0.45,
-   "lado": "si"
   }
  ]
 }
