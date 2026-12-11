@@ -1,21 +1,21 @@
 {
- "actualizado": 1796956375597,
- "inicio": 1796210810164,
+ "actualizado": 1796959391446,
+ "inicio": 1796222878807,
  "ejecucion": {
-  "inicio": 1796953375356,
-  "fin": 1796956375597,
-  "mensajes": 7068738,
+  "inicio": 1796956391092,
+  "fin": 1796959391446,
+  "mensajes": 7990406,
   "reconexiones": 0,
-  "eventos": 521,
+  "eventos": 532,
   "errores": [],
-  "nuevos": 121,
-  "nuevosRentables": 37,
-  "nuevosNeta": 21.55
+  "nuevos": 27,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2.5
  },
- "total": 8912,
- "falsos": 6305,
+ "total": 8930,
+ "falsos": 6315,
  "largos": {
-  "episodios": 17912,
+  "episodios": 17891,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 995,
   "eventos": 32
  },
- "mediana": 0.395,
+ "mediana": 0.396,
  "captura": [
   {
    "s": 0.5,
-   "n": 4080,
-   "gan": 13104.28,
-   "nNeta": 1641,
-   "neta": 4193.4
+   "n": 4090,
+   "gan": 13108.46,
+   "nNeta": 1644,
+   "neta": 4185.53
   },
   {
    "s": 2,
-   "n": 1784,
-   "gan": 6039.59,
-   "nNeta": 610,
-   "neta": 1570.53
+   "n": 1794,
+   "gan": 6057.08,
+   "nNeta": 612,
+   "neta": 1571.87
   },
   {
    "s": 5,
-   "n": 905,
-   "gan": 3549.63,
-   "nNeta": 273,
-   "neta": 848.54
+   "n": 911,
+   "gan": 3566.93,
+   "nNeta": 275,
+   "neta": 850.27
   },
   {
    "s": 30,
-   "n": 271,
-   "gan": 1058.44,
+   "n": 273,
+   "gan": 1059.44,
    "nNeta": 91,
    "neta": 145.59
   }
  ],
- "rentables": 3618,
+ "rentables": 3628,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 124,
-   "descartadas": 671,
-   "neta": 218.52,
-   "dias": 8.48,
-   "semana": 180.47
+   "ops": 123,
+   "descartadas": 675,
+   "neta": 208.89,
+   "dias": 8.43,
+   "semana": 173.48
   },
   {
    "capital": 1000,
-   "ops": 153,
-   "descartadas": 671,
-   "neta": 344.99,
-   "dias": 8.48,
-   "semana": 284.92
+   "ops": 152,
+   "descartadas": 675,
+   "neta": 335.36,
+   "dias": 8.43,
+   "semana": 278.51
   },
   {
    "capital": 2000,
-   "ops": 160,
-   "descartadas": 671,
-   "neta": 476.6,
-   "dias": 8.48,
-   "semana": 393.62
+   "ops": 159,
+   "descartadas": 675,
+   "neta": 466.97,
+   "dias": 8.43,
+   "semana": 387.81
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 4,
-   "horas": 91.7,
-   "episodios": 3525,
-   "sospechosas": 61,
-   "realistaNeta": 506.27,
+   "horas": 92.5,
+   "episodios": 3552,
+   "sospechosas": 62,
+   "realistaNeta": 508.77,
    "capital": {
     "500": 73.33,
     "1000": 125.68,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8751,
-  "n": 2270,
-  "gan": 6686.13,
-  "nNeta": 856,
-  "neta": 1455.34
+  "conDato": 8769,
+  "n": 2281,
+  "gan": 6694.94,
+  "nNeta": 859,
+  "neta": 1447.47
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2307
+   "n": 2313
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3690
+   "n": 3691
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1988
+   "n": 1993
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 634
+   "n": 638
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 165
+   "n": 167
   },
   {
    "et": "> 5 min",
@@ -339,18 +339,18 @@
    "mediana": 0.167
   },
   {
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "n": 176,
+   "gan": 146.75,
+   "neta": 119.64,
+   "mediana": 0.231
+  },
+  {
    "titulo": "Villarreal CF vs. Sabah FK",
    "n": 162,
    "gan": 175.1,
    "neta": 20.7,
    "mediana": 0.163
-  },
-  {
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 162,
-   "gan": 137.4,
-   "neta": 112.47,
-   "mediana": 0.24
   },
   {
    "titulo": "AD Cali vs. América de Cali",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796688000000,
-   "n": 48
-  },
   {
    "h": 1796691600000,
    "n": 7
@@ -675,128 +671,132 @@
   },
   {
    "h": 1796954400000,
-   "n": 79
+   "n": 88
+  },
+  {
+   "h": 1796958000000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1796956102707,
+   "inicio": 1796959347504,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 3.827,
-   "gan": 0.53,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956102543,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.007,
-   "gan": 0.52,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956102228,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.033,
-   "gan": 0.73,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956102118,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.108,
-   "gan": 0.69,
-   "neta": 0.59,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956101990,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.117,
-   "gan": 0.66,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956101779,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.208,
+   "dur": 0.038,
    "gan": 0.64,
-   "neta": 0.54,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1796956101125,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.647,
-   "gan": 0.56,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956100983,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.119,
-   "gan": 0.57,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956100950,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.014,
-   "gan": 0.5,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956099127,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.03,
-   "gan": 0.53,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956098338,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.398,
-   "gan": 0.53,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956098283,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.053,
-   "gan": 0.51,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796956072880,
+   "inicio": 1796959313239,
    "titulo": "Highest temperature in Madrid on December 12?",
    "dur": 0.094,
-   "gan": 0.74,
-   "neta": 0.54,
+   "gan": 0.68,
+   "neta": 0.49,
    "lado": "si"
   },
   {
-   "inicio": 1796956071389,
+   "inicio": 1796959276309,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 31.7,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959271485,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 4.341,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959184024,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 4.003,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959140882,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 33.75,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959158721,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.04,
-   "gan": 0.57,
+   "dur": 0.097,
+   "gan": 0.51,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959152535,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 5.567,
+   "gan": 0.6,
    "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1796956071320,
+   "inicio": 1796959147244,
    "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.046,
-   "gan": 0.55,
-   "neta": 0.44,
+   "dur": 2.21,
+   "gan": 0.6,
+   "neta": 0.45,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959146661,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.055,
+   "gan": 0.58,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959144983,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 1.648,
+   "gan": 0.53,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959141822,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.136,
+   "gan": 0.6,
+   "neta": 0.45,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959140658,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 0.045,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959136532,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 3.878,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796959114608,
+   "titulo": "Elon Musk # tweets December 10 - December 12, 2026?",
+   "dur": 3.284,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "si"
   }
  ]
