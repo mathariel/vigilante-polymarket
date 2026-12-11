@@ -1,21 +1,21 @@
 {
- "actualizado": 1796965434186,
+ "actualizado": 1796968450800,
  "inicio": 1796237974050,
  "ejecucion": {
-  "inicio": 1796962433807,
-  "fin": 1796965434186,
-  "mensajes": 8202048,
-  "reconexiones": 0,
-  "eventos": 534,
+  "inicio": 1796965450434,
+  "fin": 1796968450800,
+  "mensajes": 7914908,
+  "reconexiones": 1,
+  "eventos": 536,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 4,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.4
  },
- "total": 8952,
- "falsos": 6276,
+ "total": 8956,
+ "falsos": 6264,
  "largos": {
-  "episodios": 17930,
+  "episodios": 17944,
   "eventos": 127,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4055,
-   "gan": 12860.33,
-   "nNeta": 1636,
-   "neta": 4169.76
+   "n": 4056,
+   "gan": 12860.92,
+   "nNeta": 1637,
+   "neta": 4170.16
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 3689,
+ "rentables": 3693,
  "porCapital": [
   {
    "capital": 500,
    "ops": 125,
-   "descartadas": 681,
+   "descartadas": 682,
    "neta": 210.61,
-   "dias": 8.39,
-   "semana": 175.79
+   "dias": 8.42,
+   "semana": 175.06
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 681,
+   "descartadas": 682,
    "neta": 337.08,
-   "dias": 8.39,
-   "semana": 281.35
+   "dias": 8.42,
+   "semana": 280.18
   },
   {
    "capital": 2000,
    "ops": 161,
-   "descartadas": 681,
+   "descartadas": 682,
    "neta": 468.69,
-   "dias": 8.39,
-   "semana": 391.2
+   "dias": 8.42,
+   "semana": 389.58
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 94.2,
-   "episodios": 3686,
+   "horas": 95,
+   "episodios": 3690,
    "sospechosas": 63,
-   "realistaNeta": 515.35,
+   "realistaNeta": 515.75,
    "capital": {
     "500": 75.05,
     "1000": 127.4,
@@ -278,22 +278,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8800,
-  "n": 2270,
-  "gan": 6509.89,
-  "nNeta": 867,
-  "neta": 1453.21
+  "conDato": 8804,
+  "n": 2271,
+  "gan": 6510.48,
+  "nNeta": 868,
+  "neta": 1453.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2381
+   "n": 2383
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3661
+   "n": 3663
   },
   {
    "et": "1–5 s",
@@ -326,9 +326,9 @@
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 276,
-   "gan": 221.31,
-   "neta": 174.6,
+   "n": 280,
+   "gan": 223.73,
+   "neta": 176.26,
    "mediana": 0.095
   },
   {
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796695200000,
-   "n": 3
-  },
   {
    "h": 1796698800000,
    "n": 5
@@ -676,9 +672,45 @@
   {
    "h": 1796961600000,
    "n": 23
+  },
+  {
+   "h": 1796965200000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1796966714260,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.038,
+   "gan": 0.68,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796966714016,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.236,
+   "gan": 0.63,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796966713507,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.503,
+   "gan": 0.58,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1796966713415,
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "dur": 0.019,
+   "gan": 0.53,
+   "neta": 0.34,
+   "lado": "si"
+  },
   {
    "inicio": 1796963632720,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -765,38 +797,6 @@
    "dur": 0.016,
    "gan": 0.88,
    "neta": 0.72,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961952059,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 0.036,
-   "gan": 0.68,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961948812,
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "dur": 3.237,
-   "gan": 0.77,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961832734,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 0.496,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1796961820888,
-   "titulo": "CF Cruz Azul vs. CD Guadalajara",
-   "dur": 9.274,
-   "gan": 0.53,
-   "neta": 0,
    "lado": "si"
   }
  ]
