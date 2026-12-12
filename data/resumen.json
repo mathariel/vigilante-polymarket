@@ -1,84 +1,84 @@
 {
- "actualizado": 1797061971813,
+ "actualizado": 1797064985973,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797058971472,
-  "fin": 1797061971814,
-  "mensajes": 9884932,
+  "inicio": 1797061985637,
+  "fin": 1797064985973,
+  "mensajes": 9164504,
   "reconexiones": 0,
-  "eventos": 603,
+  "eventos": 600,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 24,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.81
  },
- "total": 9475,
- "falsos": 5607,
+ "total": 9498,
+ "falsos": 5585,
  "largos": {
-  "episodios": 18484,
-  "eventos": 133,
+  "episodios": 18495,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 760,
+  "episodios": 755,
   "eventos": 32
  },
- "mediana": 0.381,
+ "mediana": 0.379,
  "captura": [
   {
    "s": 0.5,
-   "n": 4292,
-   "gan": 13873.07,
-   "nNeta": 1727,
-   "neta": 4764.78
+   "n": 4298,
+   "gan": 13918.43,
+   "nNeta": 1731,
+   "neta": 4788.78
   },
   {
    "s": 2,
-   "n": 1888,
-   "gan": 6635.09,
-   "nNeta": 653,
-   "neta": 2053.32
+   "n": 1889,
+   "gan": 6638.2,
+   "nNeta": 652,
+   "neta": 2053.3
   },
   {
    "s": 5,
-   "n": 963,
-   "gan": 3551.33,
-   "nNeta": 291,
-   "neta": 864.94
+   "n": 964,
+   "gan": 3554.39,
+   "nNeta": 290,
+   "neta": 864.92
   },
   {
    "s": 30,
-   "n": 293,
-   "gan": 1117.44,
+   "n": 295,
+   "gan": 1121.19,
    "nNeta": 95,
    "neta": 151.79
   }
  ],
- "rentables": 3892,
+ "rentables": 3902,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
    "descartadas": 709,
    "neta": 231.8,
-   "dias": 9.49,
-   "semana": 171.03
+   "dias": 9.52,
+   "semana": 170.41
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 709,
    "neta": 661.56,
-   "dias": 9.49,
-   "semana": 488.13
+   "dias": 9.52,
+   "semana": 486.37
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 709,
    "neta": 927.58,
-   "dias": 9.49,
-   "semana": 684.41
+   "dias": 9.52,
+   "semana": 681.94
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 6,
-   "horas": 120.8,
-   "episodios": 4246,
-   "sospechosas": 78,
-   "realistaNeta": 988.74,
+   "horas": 121.7,
+   "episodios": 4271,
+   "sospechosas": 79,
+   "realistaNeta": 989.55,
    "capital": {
     "500": 97.47,
     "1000": 453.12,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 167,
+  "n": 168,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9308,
-  "n": 2391,
-  "gan": 7263.25,
+  "conDato": 9330,
+  "n": 2393,
+  "gan": 7267.84,
   "nNeta": 904,
-  "neta": 1924.32
+  "neta": 1925.11
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2535
+   "n": 2547
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3869
+   "n": 3876
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2088
+   "n": 2091
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 670
+   "n": 669
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 118
+   "n": 120
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796792400000,
-   "n": 3
-  },
   {
    "h": 1796796000000,
    "n": 1
@@ -675,127 +671,131 @@
   },
   {
    "h": 1797058800000,
-   "n": 8
+   "n": 9
+  },
+  {
+   "h": 1797062400000,
+   "n": 24
   }
  ],
  "recientes": [
   {
-   "inicio": 1797058959005,
+   "inicio": 1797061953180,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3012.47,
+   "dur": 3032.459,
    "gan": 2.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797060975422,
-   "titulo": "US Lecce vs. US Sassuolo Calcio",
-   "dur": 2.398,
-   "gan": 68.42,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797060776867,
-   "titulo": "Erzurumspor FK vs. Kasımpaşa SK",
-   "dur": 1.475,
-   "gan": 1.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797060470986,
+   "inicio": 1797064250431,
    "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
-   "dur": 11.334,
-   "gan": 0.7,
+   "dur": 0.146,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797060047349,
-   "titulo": "Estoril Praia vs. CD Santa Clara",
-   "dur": 1.999,
-   "gan": 1.87,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797060031156,
-   "titulo": "Estoril Praia vs. CD Santa Clara",
-   "dur": 0.044,
-   "gan": 7.48,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797059103273,
-   "titulo": "Central Coast Mariners FC vs. Brisbane Roar FC",
-   "dur": 1.544,
-   "gan": 2.44,
+   "inicio": 1797064247298,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.011,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797055949577,
-   "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3004.332,
-   "gan": 2.75,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797064247249,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.019,
+   "gan": 0.84,
+   "neta": 0.31,
+   "lado": "si"
   },
   {
-   "inicio": 1797058859982,
-   "titulo": "UC Sampdoria vs. L.R. Vicenza",
-   "dur": 0.656,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797058463940,
-   "titulo": "Fujieda MYFC vs. Tochigi City FC",
-   "dur": 0.163,
-   "gan": 0.66,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797058463879,
-   "titulo": "Fujieda MYFC vs. Tochigi City FC",
-   "dur": 0.026,
-   "gan": 0.66,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797057862534,
-   "titulo": "Ankara Keciorengucu vs. Mardin 1969 Spor",
-   "dur": 60.924,
-   "gan": 1.86,
+   "inicio": 1797064247122,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.116,
+   "gan": 0.56,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797057573400,
-   "titulo": "Shimizu S-Pulse vs. Vissel Kōbe",
-   "dur": 0.356,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797064247025,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.034,
+   "gan": 0.85,
+   "neta": 0.17,
+   "lado": "si"
   },
   {
-   "inicio": 1797057037297,
-   "titulo": "Central Coast Mariners FC vs. Brisbane Roar FC",
-   "dur": 0.525,
-   "gan": 1.2,
+   "inicio": 1797064246954,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.021,
+   "gan": 0.56,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797056918378,
-   "titulo": "RB Ōmiya Ardija vs. Vegalta Sendai",
-   "dur": 0.027,
-   "gan": 0.68,
+   "inicio": 1797063913395,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 1.187,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063913241,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.093,
+   "gan": 0.52,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063911681,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.667,
+   "gan": 0.62,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063911613,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.059,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063909953,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 1.357,
+   "gan": 18.47,
+   "neta": 14.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063897453,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.066,
+   "gan": 0.56,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063893641,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.185,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797063893240,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 0.082,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   }
