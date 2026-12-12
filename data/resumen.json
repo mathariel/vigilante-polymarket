@@ -1,50 +1,50 @@
 {
- "actualizado": 1797106809733,
- "inicio": 1796259086853,
+ "actualizado": 1797109823599,
+ "inicio": 1796262090182,
  "ejecucion": {
-  "inicio": 1797103809393,
-  "fin": 1797106809733,
-  "mensajes": 9985536,
+  "inicio": 1797106823239,
+  "fin": 1797109823599,
+  "mensajes": 10290944,
   "reconexiones": 0,
-  "eventos": 550,
+  "eventos": 535,
   "errores": [],
-  "nuevos": 86,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.5
+  "nuevos": 40,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.68
  },
- "total": 9726,
- "falsos": 5441,
+ "total": 9756,
+ "falsos": 5435,
  "largos": {
-  "episodios": 18927,
+  "episodios": 18907,
   "eventos": 133,
   "dias": 7
  },
  "enEspera": {
   "episodios": 304,
-  "eventos": 30
+  "eventos": 31
  },
- "mediana": 0.373,
+ "mediana": 0.371,
  "captura": [
   {
    "s": 0.5,
-   "n": 4375,
-   "gan": 13713.22,
-   "nNeta": 1752,
-   "neta": 4530.91
+   "n": 4385,
+   "gan": 13723.08,
+   "nNeta": 1754,
+   "neta": 4530.1
   },
   {
    "s": 2,
-   "n": 1925,
-   "gan": 6573.1,
-   "nNeta": 660,
-   "neta": 1981.62
+   "n": 1928,
+   "gan": 6575.83,
+   "nNeta": 661,
+   "neta": 1981.01
   },
   {
    "s": 5,
-   "n": 984,
-   "gan": 3560.56,
-   "nNeta": 292,
-   "neta": 865.17
+   "n": 987,
+   "gan": 3563.79,
+   "nNeta": 293,
+   "neta": 865.49
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 149.27
   }
  ],
- "rentables": 3979,
+ "rentables": 3991,
  "porCapital": [
   {
    "capital": 500,
    "ops": 141,
-   "descartadas": 724,
-   "neta": 236.29,
-   "dias": 9.76,
-   "semana": 169.45
+   "descartadas": 725,
+   "neta": 236.81,
+   "dias": 9.79,
+   "semana": 169.4
   },
   {
    "capital": 1000,
    "ops": 171,
-   "descartadas": 724,
-   "neta": 665.09,
-   "dias": 9.76,
-   "semana": 476.95
+   "descartadas": 725,
+   "neta": 665.61,
+   "dias": 9.79,
+   "semana": 476.14
   },
   {
    "capital": 2000,
    "ops": 178,
-   "descartadas": 724,
-   "neta": 925.76,
-   "dias": 9.76,
-   "semana": 663.89
+   "descartadas": 725,
+   "neta": 926.28,
+   "dias": 9.79,
+   "semana": 662.61
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 6,
-   "horas": 129.2,
-   "episodios": 4892,
+   "horas": 130,
+   "episodios": 4932,
    "sospechosas": 84,
-   "realistaNeta": 1034.97,
+   "realistaNeta": 1035.65,
    "capital": {
-    "500": 106.77,
-    "1000": 464.13,
-    "2000": 625.23
+    "500": 107.09,
+    "1000": 464.45,
+    "2000": 625.55
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9565,
-  "n": 2441,
-  "gan": 7281.47,
-  "nNeta": 920,
-  "neta": 1859.24
+  "conDato": 9595,
+  "n": 2446,
+  "gan": 7285.65,
+  "nNeta": 921,
+  "neta": 1858.63
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2597
+   "n": 2610
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4013
+   "n": 4020
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2114
+   "n": 2120
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 676
+   "n": 679
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796832000000,
-   "n": 9
-  },
   {
    "h": 1796835600000,
    "n": 51
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797105600000,
-   "n": 75
+   "n": 93
+  },
+  {
+   "h": 1797109200000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1797106678154,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.187,
-   "gan": 0.77,
+   "inicio": 1797109741573,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.106,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109734484,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.815,
+   "gan": 1.11,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109724768,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.908,
+   "gan": 1.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109685125,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 1.169,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109685042,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.04,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109666892,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 1.242,
+   "gan": 1.08,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797106663811,
+   "inicio": 1797109664880,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 1.851,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797109659788,
    "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 6.167,
+   "dur": 0.047,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797109640246,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.132,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797109633285,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.772,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797109633223,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": -0.005,
    "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797106663127,
-   "titulo": "SV Zulte Waregem vs. Standard Liege",
-   "dur": 0.826,
-   "gan": 0.5,
+   "inicio": 1797109630211,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.011,
+   "gan": 1,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797109629098,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 1.098,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797109555597,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.06,
+   "gan": 0.77,
+   "neta": 0.19,
    "lado": "si"
   },
   {
-   "inicio": 1797106655440,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.131,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106618983,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.03,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106617809,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.03,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106617800,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.008,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106615398,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.761,
-   "gan": 84.74,
-   "neta": 47.73,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106608263,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 5.047,
-   "gan": 2.58,
-   "neta": 1.76,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106605580,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 0.897,
-   "gan": 1.15,
-   "neta": 0.26,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106605295,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 0.163,
-   "gan": 1.15,
-   "neta": 0.26,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106604908,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 0.145,
-   "gan": 1.11,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106596801,
-   "titulo": "UC Sampdoria vs. L.R. Vicenza",
-   "dur": 0.03,
-   "gan": 0.51,
-   "neta": 0.11,
+   "inicio": 1797109555536,
+   "titulo": "OGC Nice vs. Racing Club de Lens",
+   "dur": 0.045,
+   "gan": 2.33,
+   "neta": 0.19,
    "lado": "si"
-  },
-  {
-   "inicio": 1797106549287,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 0.094,
-   "gan": 0.52,
-   "neta": 0.29,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797106548533,
-   "titulo": "GV CD San José vs. Club Independiente Petrolero",
-   "dur": 0.227,
-   "gan": 0.52,
-   "neta": 0.29,
-   "lado": "no"
   }
  ]
 }
