@@ -1,84 +1,84 @@
 {
- "actualizado": 1797049895569,
+ "actualizado": 1797052919427,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797046895275,
-  "fin": 1797049895569,
-  "mensajes": 7960292,
+  "inicio": 1797049919157,
+  "fin": 1797052919427,
+  "mensajes": 10480801,
   "reconexiones": 0,
-  "eventos": 553,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 10,
+  "nuevos": 13,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9439,
- "falsos": 5647,
+ "total": 9448,
+ "falsos": 5639,
  "largos": {
-  "episodios": 18451,
+  "episodios": 18457,
   "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 761,
+  "episodios": 762,
   "eventos": 32
  },
  "mediana": 0.381,
  "captura": [
   {
    "s": 0.5,
-   "n": 4272,
-   "gan": 13753.94,
-   "nNeta": 1720,
-   "neta": 4751.66
+   "n": 4276,
+   "gan": 13772.13,
+   "nNeta": 1723,
+   "neta": 4762.97
   },
   {
    "s": 2,
-   "n": 1879,
-   "gan": 6540.06,
-   "nNeta": 652,
-   "neta": 2044.31
+   "n": 1882,
+   "gan": 6555.06,
+   "nNeta": 653,
+   "neta": 2053.32
   },
   {
    "s": 5,
-   "n": 955,
-   "gan": 3534.64,
+   "n": 958,
+   "gan": 3539.72,
    "nNeta": 291,
    "neta": 864.94
   },
   {
    "s": 30,
-   "n": 288,
-   "gan": 1103.58,
+   "n": 289,
+   "gan": 1106.33,
    "nNeta": 95,
    "neta": 151.79
   }
  ],
- "rentables": 3877,
+ "rentables": 3883,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
    "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.35,
-   "semana": 173.53
+   "dias": 9.38,
+   "semana": 172.9
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.35,
-   "semana": 495.26
+   "dias": 9.38,
+   "semana": 493.47
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.35,
-   "semana": 694.41
+   "dias": 9.38,
+   "semana": 691.9
   }
  ],
  "maxBloqueoH": 24,
@@ -156,10 +156,10 @@
   },
   {
    "lunes": "2026-12-07",
-   "dias": 5,
-   "horas": 117.5,
-   "episodios": 4201,
-   "sospechosas": 75,
+   "dias": 6,
+   "horas": 118.3,
+   "episodios": 4215,
+   "sospechosas": 76,
    "realistaNeta": 988.24,
    "capital": {
     "500": 97.47,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 164,
+  "n": 165,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9275,
-  "n": 2380,
-  "gan": 7166.08,
+  "conDato": 9283,
+  "n": 2381,
+  "gan": 7169.86,
   "nNeta": 903,
   "neta": 1923.82
  },
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2525
+   "n": 2526
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3857
+   "n": 3862
   },
   {
    "et": "1–5 s",
@@ -303,7 +303,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 667
+   "n": 669
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 114
+   "n": 115
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796781600000,
-   "n": 9
-  },
   {
    "h": 1796785200000,
    "n": 12
@@ -675,127 +671,131 @@
   },
   {
    "h": 1797048000000,
-   "n": 4
+   "n": 7
+  },
+  {
+   "h": 1797051600000,
+   "n": 11
   }
  ],
  "recientes": [
   {
-   "inicio": 1797046862166,
+   "inicio": 1797049905599,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3033.111,
+   "dur": 3013.56,
    "gan": 2.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797049819812,
-   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
-   "dur": 0.126,
-   "gan": 0.69,
-   "neta": 0.63,
+   "inicio": 1797052904712,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.301,
+   "gan": 0.9,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1797049819688,
-   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
-   "dur": 0.017,
-   "gan": 0.5,
-   "neta": 0.47,
+   "inicio": 1797052896272,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.121,
+   "gan": 3.23,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797049816208,
-   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
-   "dur": 0.001,
-   "gan": 0.69,
-   "neta": 0.64,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797049649486,
-   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
-   "dur": 0.066,
-   "gan": 1.06,
-   "neta": 1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797047732253,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 15.712,
-   "gan": 2.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797047681625,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 11.481,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797047622502,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 55.88,
-   "gan": 1.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797047620783,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 1.666,
-   "gan": 2.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797047615025,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 3.411,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797047592196,
-   "titulo": "CA Rosario Central vs. CA River Plate",
-   "dur": 18.996,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797043873364,
-   "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3008.835,
-   "gan": 1.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797044552644,
-   "titulo": "Highest temperature in Manila on December 12?",
-   "dur": 0.195,
+   "inicio": 1797052895534,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.405,
    "gan": 0.58,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797040846560,
-   "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3021.349,
-   "gan": 1.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797039003892,
+   "inicio": 1797052895530,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.003,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797052871212,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 16.926,
+   "gan": 1.18,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797052845115,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.259,
+   "gan": 1.3,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797052845048,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.056,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797052844295,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.063,
+   "gan": 0.6,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797052842568,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 0.931,
+   "gan": 0.6,
+   "neta": 0.29,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797052840083,
+   "titulo": "Auckland FC vs. Sydney FC",
+   "dur": 2.433,
+   "gan": 10.53,
+   "neta": 9.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797051935279,
+   "titulo": "Shimizu S-Pulse vs. Vissel Kōbe - Halftime Result",
+   "dur": 1.098,
+   "gan": 6.91,
+   "neta": 4.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797051494212,
+   "titulo": "Persija Jakarta vs. Bali United",
+   "dur": 0.16,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797050236063,
+   "titulo": "Gamba Ōsaka vs. Tōkyō Verdy",
+   "dur": 24.649,
+   "gan": 1.07,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797046862166,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 1846.664,
-   "gan": 1,
+   "dur": 3033.111,
+   "gan": 2.75,
    "neta": 0,
    "lado": "no"
   }
