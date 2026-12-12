@@ -1,84 +1,84 @@
 {
- "actualizado": 1797083074313,
+ "actualizado": 1797086088881,
  "inicio": 1796240990130,
  "ejecucion": {
-  "inicio": 1797080073884,
-  "fin": 1797083074313,
-  "mensajes": 12196440,
+  "inicio": 1797083088546,
+  "fin": 1797086088881,
+  "mensajes": 13726031,
   "reconexiones": 0,
-  "eventos": 669,
+  "eventos": 671,
   "errores": [],
-  "nuevos": 55,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.41
+  "nuevos": 149,
+  "nuevosRentables": 5,
+  "nuevosNeta": 4.92
  },
- "total": 9598,
- "falsos": 5537,
+ "total": 9670,
+ "falsos": 5477,
  "largos": {
-  "episodios": 18828,
-  "eventos": 136,
+  "episodios": 18840,
+  "eventos": 135,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 416,
-  "eventos": 32
+  "episodios": 399,
+  "eventos": 31
  },
- "mediana": 0.383,
+ "mediana": 0.382,
  "captura": [
   {
    "s": 0.5,
-   "n": 4355,
-   "gan": 13833.21,
-   "nNeta": 1758,
-   "neta": 4669.05
+   "n": 4380,
+   "gan": 13900.77,
+   "nNeta": 1760,
+   "neta": 4674.81
   },
   {
    "s": 2,
-   "n": 1920,
-   "gan": 6660.27,
-   "nNeta": 666,
-   "neta": 2056.97
+   "n": 1930,
+   "gan": 6704.65,
+   "nNeta": 668,
+   "neta": 2059.69
   },
   {
    "s": 5,
-   "n": 987,
-   "gan": 3559.84,
-   "nNeta": 298,
-   "neta": 874.16
+   "n": 989,
+   "gan": 3592.07,
+   "nNeta": 297,
+   "neta": 874.04
   },
   {
    "s": 30,
-   "n": 309,
-   "gan": 1117.2,
+   "n": 310,
+   "gan": 1118.1,
    "nNeta": 96,
    "neta": 149.94
   }
  ],
- "rentables": 3965,
+ "rentables": 3977,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 137,
+   "ops": 140,
    "descartadas": 727,
-   "neta": 233.65,
+   "neta": 237.03,
    "dias": 9.72,
-   "semana": 168.28
+   "semana": 170.77
   },
   {
    "capital": 1000,
-   "ops": 168,
+   "ops": 171,
    "descartadas": 727,
-   "neta": 666,
+   "neta": 669.38,
    "dias": 9.72,
-   "semana": 479.67
+   "semana": 482.26
   },
   {
    "capital": 2000,
-   "ops": 175,
+   "ops": 178,
    "descartadas": 727,
-   "neta": 938.3,
+   "neta": 941.68,
    "dias": 9.72,
-   "semana": 675.78
+   "semana": 678.44
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 6,
-   "horas": 126.7,
-   "episodios": 4457,
-   "sospechosas": 79,
-   "realistaNeta": 1011.21,
+   "horas": 127.5,
+   "episodios": 4607,
+   "sospechosas": 81,
+   "realistaNeta": 1016.13,
    "capital": {
-    "500": 99.79,
-    "1000": 455.44,
-    "2000": 616.54
+    "500": 103.17,
+    "1000": 458.82,
+    "2000": 619.92
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 165,
+  "n": 166,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9433,
-  "n": 2432,
-  "gan": 7337.62,
-  "nNeta": 923,
-  "neta": 1930.43
+  "conDato": 9504,
+  "n": 2444,
+  "gan": 7403.73,
+  "nNeta": 926,
+  "neta": 1935.2
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2553
+   "n": 2568
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3931
+   "n": 3977
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2109
+   "n": 2117
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 678
+   "n": 679
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 131
+   "n": 132
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796817600000,
-   "n": 65
-  },
   {
    "h": 1796821200000,
    "n": 12
@@ -675,127 +671,131 @@
   },
   {
    "h": 1797080400000,
-   "n": 55
+   "n": 67
+  },
+  {
+   "h": 1797084000000,
+   "n": 138
   }
  ],
  "recientes": [
   {
-   "inicio": 1797080030031,
+   "inicio": 1797083080506,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3043.857,
-   "gan": 1,
+   "dur": 3008.043,
+   "gan": 0.9,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797082927610,
-   "titulo": "Pau FC vs. AS Saint-Étienne",
-   "dur": 1.741,
-   "gan": 0.6,
-   "neta": 0,
+   "inicio": 1797086085809,
+   "titulo": "1. FC Köln vs. RB Leipzig",
+   "dur": 0.669,
+   "gan": 0.7,
+   "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1797082926309,
-   "titulo": "Pau FC vs. AS Saint-Étienne",
-   "dur": 0.161,
-   "gan": 1.2,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797082770323,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.532,
-   "gan": 5.41,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797082754881,
-   "titulo": "Hertha BSC vs. SV Darmstadt 98",
-   "dur": 0.8,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797082675971,
+   "inicio": 1797086083319,
    "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.279,
-   "gan": 0.73,
+   "dur": 1.6,
+   "gan": 2.96,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797082675676,
+   "inicio": 1797086071875,
    "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.291,
+   "dur": 0.304,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797086062627,
+   "titulo": "SS Juve Stabia vs. Calcio Padova",
+   "dur": 4.811,
    "gan": 0.6,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797086028320,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 1.401,
+   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797082663168,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 3.02,
-   "gan": 2.4,
+   "inicio": 1797086007029,
+   "titulo": "Women's Test: South Africa Women vs India Women",
+   "dur": 5.997,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797082662322,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.224,
-   "gan": 0.51,
+   "inicio": 1797085951089,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.488,
+   "gan": 0.58,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082661944,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.146,
-   "gan": 0.51,
+   "inicio": 1797085939661,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.465,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082661668,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.134,
-   "gan": 0.51,
+   "inicio": 1797085938241,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.633,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082661422,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.158,
-   "gan": 0.51,
+   "inicio": 1797085937463,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.551,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082660501,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.233,
-   "gan": 0.61,
+   "inicio": 1797085934650,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.534,
+   "gan": 0.58,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082660142,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.032,
-   "gan": 0.53,
+   "inicio": 1797085934009,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.452,
+   "gan": 0.64,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797082648421,
-   "titulo": "Alanyaspor vs. Samsunspor",
-   "dur": 0.122,
-   "gan": 0.56,
+   "inicio": 1797085933242,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": 0.509,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797085930797,
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "dur": -0.006,
+   "gan": 0.69,
    "neta": 0,
    "lado": "si"
   }
