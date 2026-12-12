@@ -1,84 +1,84 @@
 {
- "actualizado": 1797043868200,
+ "actualizado": 1797046882537,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797040867906,
-  "fin": 1797043868200,
-  "mensajes": 7039387,
+  "inicio": 1797043882196,
+  "fin": 1797046882537,
+  "mensajes": 7323651,
   "reconexiones": 0,
-  "eventos": 560,
+  "eventos": 553,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9427,
- "falsos": 5702,
+ "total": 9429,
+ "falsos": 5698,
  "largos": {
-  "episodios": 18399,
+  "episodios": 18405,
   "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 759,
+  "episodios": 760,
   "eventos": 32
  },
  "mediana": 0.38,
  "captura": [
   {
    "s": 0.5,
-   "n": 4265,
-   "gan": 13740.21,
+   "n": 4266,
+   "gan": 13741.74,
    "nNeta": 1720,
    "neta": 4751.66
   },
   {
    "s": 2,
-   "n": 1873,
-   "gan": 6525.21,
+   "n": 1874,
+   "gan": 6526.74,
    "nNeta": 652,
    "neta": 2044.31
   },
   {
    "s": 5,
-   "n": 950,
-   "gan": 3521.13,
+   "n": 951,
+   "gan": 3522.66,
    "nNeta": 291,
    "neta": 864.94
   },
   {
    "s": 30,
-   "n": 285,
-   "gan": 1094.37,
+   "n": 286,
+   "gan": 1095.9,
    "nNeta": 95,
    "neta": 151.79
   }
  ],
- "rentables": 3872,
+ "rentables": 3873,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
    "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.28,
-   "semana": 174.81
+   "dias": 9.32,
+   "semana": 174.16
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.28,
-   "semana": 498.93
+   "dias": 9.32,
+   "semana": 497.06
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.28,
-   "semana": 699.55
+   "dias": 9.32,
+   "semana": 696.93
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 115.8,
-   "episodios": 4188,
+   "horas": 116.7,
+   "episodios": 4190,
    "sospechosas": 75,
    "realistaNeta": 988.24,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9263,
-  "n": 2373,
-  "gan": 7148.61,
+  "conDato": 9265,
+  "n": 2374,
+  "gan": 7150.14,
   "nNeta": 903,
   "neta": 1923.82
  },
@@ -293,7 +293,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3855
+   "n": 3856
   },
   {
    "et": "1–5 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 112
+   "n": 113
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796774400000,
-   "n": 4
-  },
   {
    "h": 1796778000000,
    "n": 43
@@ -675,10 +671,30 @@
   },
   {
    "h": 1797040800000,
+   "n": 2
+  },
+  {
+   "h": 1797044400000,
    "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797043873364,
+   "titulo": "Willem II Tilburg vs. ADO Den Haag",
+   "dur": 3008.835,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797044552644,
+   "titulo": "Highest temperature in Manila on December 12?",
+   "dur": 0.195,
+   "gan": 0.58,
+   "neta": 0.52,
+   "lado": "si"
+  },
   {
    "inicio": 1797040846560,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
@@ -780,22 +796,6 @@
    "titulo": "Club The Strongest vs. Club Guabirá",
    "dur": 1.313,
    "gan": 1.48,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033631542,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.077,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033567750,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.495,
-   "gan": 1.02,
    "neta": 0,
    "lado": "no"
   }
