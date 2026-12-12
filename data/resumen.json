@@ -1,21 +1,21 @@
 {
- "actualizado": 1797031795168,
+ "actualizado": 1797034809651,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797028794910,
-  "fin": 1797031795168,
-  "mensajes": 7643788,
-  "reconexiones": 0,
-  "eventos": 528,
+  "inicio": 1797031809363,
+  "fin": 1797034809651,
+  "mensajes": 8529546,
+  "reconexiones": 2,
+  "eventos": 533,
   "errores": [],
-  "nuevos": 14,
+  "nuevos": 30,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9398,
- "falsos": 5759,
+ "total": 9428,
+ "falsos": 5725,
  "largos": {
-  "episodios": 18354,
+  "episodios": 18362,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 758,
   "eventos": 32
  },
- "mediana": 0.381,
+ "mediana": 0.38,
  "captura": [
   {
    "s": 0.5,
-   "n": 4253,
-   "gan": 13647.2,
-   "nNeta": 1718,
-   "neta": 4680.62
+   "n": 4265,
+   "gan": 13739.62,
+   "nNeta": 1720,
+   "neta": 4751.66
   },
   {
    "s": 2,
-   "n": 1869,
-   "gan": 6521.67,
+   "n": 1872,
+   "gan": 6523.78,
    "nNeta": 652,
    "neta": 2044.31
   },
   {
    "s": 5,
-   "n": 945,
-   "gan": 3515.89,
+   "n": 948,
+   "gan": 3518,
    "nNeta": 291,
    "neta": 864.94
   },
   {
    "s": 30,
-   "n": 282,
-   "gan": 1090.24,
+   "n": 283,
+   "gan": 1091.24,
    "nNeta": 95,
    "neta": 151.79
   }
  ],
- "rentables": 3863,
+ "rentables": 3867,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
    "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.14,
-   "semana": 177.45
+   "dias": 9.18,
+   "semana": 176.77
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.14,
-   "semana": 506.45
+   "dias": 9.18,
+   "semana": 504.53
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.14,
-   "semana": 710.1
+   "dias": 9.18,
+   "semana": 707.4
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 112.5,
-   "episodios": 4151,
-   "sospechosas": 74,
+   "horas": 113.3,
+   "episodios": 4181,
+   "sospechosas": 75,
    "realistaNeta": 988.24,
    "capital": {
     "500": 97.47,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 163,
+  "n": 164,
   "top": [
    {
     "inicio": 1796593676729,
@@ -225,6 +225,16 @@
     "ret": 17.9
    },
    {
+    "inicio": 1797032269205,
+    "titulo": "Club Aurora vs. Club Blooming",
+    "lado": "si",
+    "dur": 0.927,
+    "gan": 61.3,
+    "neta": 56.17,
+    "costo": 500.28,
+    "ret": 12.3
+   },
+   {
     "inicio": 1796259331323,
     "titulo": "New England Revolution vs. Philadelphia Union - Halftime Result",
     "lado": "si",
@@ -263,24 +273,14 @@
     "neta": 34,
     "costo": 152.53,
     "ret": 23.3
-   },
-   {
-    "inicio": 1796593308084,
-    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-    "lado": "si",
-    "dur": 0.203,
-    "gan": 33.33,
-    "neta": 26.03,
-    "costo": 230.34,
-    "ret": 14.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9235,
-  "n": 2367,
-  "gan": 7141.92,
+  "conDato": 9264,
+  "n": 2372,
+  "gan": 7147.18,
   "nNeta": 903,
   "neta": 1923.82
  },
@@ -288,22 +288,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2508
+   "n": 2521
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3846
+   "n": 3856
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2078
+   "n": 2082
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 663
+   "n": 665
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 109
+   "n": 110
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796763600000,
-   "n": 297
-  },
   {
    "h": 1796767200000,
    "n": 1
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797030000000,
-   "n": 14
+   "n": 37
+  },
+  {
+   "h": 1797033600000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1797030461194,
+   "inicio": 1797034089614,
+   "titulo": "CD Oriente Petrolero vs. CDT Real Oruro",
+   "dur": 417.95,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797033979602,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.076,
-   "gan": 0.55,
+   "dur": 0.448,
+   "gan": 0.71,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797030310007,
+   "inicio": 1797033979257,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.111,
-   "gan": 0.61,
+   "dur": 0.141,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797030309708,
+   "inicio": 1797033891239,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.052,
-   "gan": 0.61,
+   "dur": 0.625,
+   "gan": 1.48,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797030309439,
+   "inicio": 1797033890508,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.008,
-   "gan": 0.58,
+   "dur": 0.613,
+   "gan": 1.48,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797030309286,
+   "inicio": 1797033889085,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.121,
-   "gan": 0.51,
+   "dur": 1.313,
+   "gan": 1.48,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797030309247,
+   "inicio": 1797033631542,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.008,
+   "dur": 0.077,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797033567750,
+   "titulo": "Club The Strongest vs. Club Guabirá",
+   "dur": 0.495,
+   "gan": 1.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797033530742,
+   "titulo": "Club The Strongest vs. Club Guabirá",
+   "dur": 0.353,
+   "gan": 0.5,
+   "neta": 0.34,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797032970942,
+   "titulo": "Club The Strongest vs. Club Guabirá",
+   "dur": 1.855,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797032969181,
+   "titulo": "Club The Strongest vs. Club Guabirá",
+   "dur": 1.758,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797032969161,
+   "titulo": "Club The Strongest vs. Club Guabirá",
+   "dur": 0.016,
    "gan": 0.54,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797030309235,
+   "inicio": 1797032961467,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.008,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797030287286,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.156,
-   "gan": 0.62,
+   "dur": 7.664,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797030287124,
+   "inicio": 1797032961370,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.09,
-   "gan": 0.61,
+   "dur": 0.094,
+   "gan": 1.03,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797030280483,
+   "inicio": 1797032961310,
    "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 5.595,
-   "gan": 0.83,
+   "dur": 0.032,
+   "gan": 0.91,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797030276266,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.156,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797030257609,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 1.128,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797030249211,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 8.352,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797030248612,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.527,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797027933536,
-   "titulo": "Mushuc Runa SC vs. CD Cuenca",
-   "dur": 1.078,
-   "gan": 0.5,
-   "neta": 0.02,
-   "lado": "no"
   }
  ]
 }
