@@ -1,84 +1,84 @@
 {
- "actualizado": 1797086088881,
- "inicio": 1796240990130,
+ "actualizado": 1797089103156,
+ "inicio": 1796243333724,
  "ejecucion": {
-  "inicio": 1797083088546,
-  "fin": 1797086088881,
-  "mensajes": 13726031,
+  "inicio": 1797086102838,
+  "fin": 1797089103156,
+  "mensajes": 14461164,
   "reconexiones": 0,
-  "eventos": 671,
+  "eventos": 655,
   "errores": [],
-  "nuevos": 149,
-  "nuevosRentables": 5,
-  "nuevosNeta": 4.92
+  "nuevos": 198,
+  "nuevosRentables": 13,
+  "nuevosNeta": 18.34
  },
- "total": 9670,
- "falsos": 5477,
+ "total": 9683,
+ "falsos": 5422,
  "largos": {
-  "episodios": 18840,
-  "eventos": 135,
+  "episodios": 18978,
+  "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 399,
-  "eventos": 31
+  "episodios": 310,
+  "eventos": 29
  },
- "mediana": 0.382,
+ "mediana": 0.375,
  "captura": [
   {
    "s": 0.5,
-   "n": 4380,
-   "gan": 13900.77,
-   "nNeta": 1760,
-   "neta": 4674.81
+   "n": 4364,
+   "gan": 13611.99,
+   "nNeta": 1751,
+   "neta": 4482.91
   },
   {
    "s": 2,
-   "n": 1930,
-   "gan": 6704.65,
-   "nNeta": 668,
-   "neta": 2059.69
+   "n": 1919,
+   "gan": 6560.49,
+   "nNeta": 660,
+   "neta": 1981.75
   },
   {
    "s": 5,
-   "n": 989,
-   "gan": 3592.07,
-   "nNeta": 297,
-   "neta": 874.04
+   "n": 979,
+   "gan": 3549.87,
+   "nNeta": 291,
+   "neta": 865.03
   },
   {
    "s": 30,
-   "n": 310,
-   "gan": 1118.1,
-   "nNeta": 96,
-   "neta": 149.94
+   "n": 308,
+   "gan": 1110.38,
+   "nNeta": 95,
+   "neta": 149.27
   }
  ],
- "rentables": 3977,
+ "rentables": 3953,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 140,
-   "descartadas": 727,
-   "neta": 237.03,
-   "dias": 9.72,
-   "semana": 170.77
+   "ops": 142,
+   "descartadas": 722,
+   "neta": 236.12,
+   "dias": 9.57,
+   "semana": 172.66
   },
   {
    "capital": 1000,
-   "ops": 171,
-   "descartadas": 727,
-   "neta": 669.38,
-   "dias": 9.72,
-   "semana": 482.26
+   "ops": 172,
+   "descartadas": 722,
+   "neta": 664.92,
+   "dias": 9.57,
+   "semana": 486.21
   },
   {
    "capital": 2000,
-   "ops": 178,
-   "descartadas": 727,
-   "neta": 941.68,
-   "dias": 9.72,
-   "semana": 678.44
+   "ops": 179,
+   "descartadas": 722,
+   "neta": 925.58,
+   "dias": 9.57,
+   "semana": 676.83
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 6,
-   "horas": 127.5,
-   "episodios": 4607,
-   "sospechosas": 81,
-   "realistaNeta": 1016.13,
+   "horas": 128.3,
+   "episodios": 4806,
+   "sospechosas": 83,
+   "realistaNeta": 1034.47,
    "capital": {
-    "500": 103.17,
-    "1000": 458.82,
-    "2000": 619.92
+    "500": 106.77,
+    "1000": 464.13,
+    "2000": 625.23
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 166,
+  "n": 161,
   "top": [
    {
     "inicio": 1796593676729,
@@ -235,26 +235,6 @@
     "ret": 12.3
    },
    {
-    "inicio": 1796259331323,
-    "titulo": "New England Revolution vs. Philadelphia Union - Halftime Result",
-    "lado": "si",
-    "dur": 0.782,
-    "gan": 55.19,
-    "neta": 45.67,
-    "costo": 364.58,
-    "ret": 15.1
-   },
-   {
-    "inicio": 1796247826023,
-    "titulo": "VfL Bochum vs. FC Augsburg",
-    "lado": "no",
-    "dur": 1.061,
-    "gan": 48.61,
-    "neta": 45.1,
-    "costo": 261.39,
-    "ret": 18.6
-   },
-   {
     "inicio": 1796728241711,
     "titulo": "Swiss National Bank decision in December?",
     "lado": "si",
@@ -273,47 +253,67 @@
     "neta": 34,
     "costo": 152.53,
     "ret": 23.3
+   },
+   {
+    "inicio": 1796593308084,
+    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+    "lado": "si",
+    "dur": 0.203,
+    "gan": 33.33,
+    "neta": 26.03,
+    "costo": 230.34,
+    "ret": 14.5
+   },
+   {
+    "inicio": 1796747802917,
+    "titulo": "Highest temperature in Hong Kong on December 9?",
+    "lado": "si",
+    "dur": 0.397,
+    "gan": 33.02,
+    "neta": 32.59,
+    "costo": 167.31,
+    "ret": 19.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9504,
-  "n": 2444,
-  "gan": 7403.73,
-  "nNeta": 926,
-  "neta": 1935.2
+  "conDato": 9522,
+  "n": 2431,
+  "gan": 7263.64,
+  "nNeta": 919,
+  "neta": 1859.2
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2568
+   "n": 2585
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3977
+   "n": 3989
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2117
+   "n": 2111
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 679
+   "n": 671
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 178
+   "n": 175
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 132
+   "n": 133
   }
  ],
  "porEvento": [
@@ -330,6 +330,13 @@
    "gan": 224.33,
    "neta": 176.75,
    "mediana": 0.095
+  },
+  {
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "n": 226,
+   "gan": 331.95,
+   "neta": 47.75,
+   "mediana": 0.222
   },
   {
    "titulo": "FC Imabari vs. Ōita Trinita",
@@ -379,20 +386,9 @@
    "gan": 173.02,
    "neta": 0.49,
    "mediana": 0.383
-  },
-  {
-   "titulo": "Aalesunds FK vs. FK Bodø/Glimt",
-   "n": 124,
-   "gan": 96.78,
-   "neta": 3.56,
-   "mediana": 0.311
   }
  ],
  "porHora": [
-  {
-   "h": 1796821200000,
-   "n": 12
-  },
   {
    "h": 1796824800000,
    "n": 65
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797084000000,
-   "n": 138
+   "n": 280
+  },
+  {
+   "h": 1797087600000,
+   "n": 57
   }
  ],
  "recientes": [
   {
-   "inicio": 1797083080506,
+   "inicio": 1797086065374,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
-   "dur": 3008.043,
+   "dur": 3037.467,
    "gan": 0.9,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797086085809,
-   "titulo": "1. FC Köln vs. RB Leipzig",
-   "dur": 0.669,
-   "gan": 0.7,
+   "inicio": 1797088922627,
+   "titulo": "Villarreal CF vs. Rayo Vallecano de Madrid",
+   "dur": 1.568,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088921452,
+   "titulo": "Ipswich Town FC vs. Newcastle United FC",
+   "dur": 0.429,
+   "gan": 2.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088921190,
+   "titulo": "Ipswich Town FC vs. Newcastle United FC",
+   "dur": 0.191,
+   "gan": 1.09,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088859860,
+   "titulo": "Charlton Athletic FC vs. Swansea City AFC",
+   "dur": 1.074,
+   "gan": 2.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088405395,
+   "titulo": "HNK Gorica vs. NK Istra 1961",
+   "dur": 0.26,
+   "gan": 1.49,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088327465,
+   "titulo": "Fulham FC vs. Brentford FC",
+   "dur": 0.282,
+   "gan": 1.6,
+   "neta": 0.8,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797088180847,
+   "titulo": "Fulham FC vs. Brentford FC",
+   "dur": 0.061,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088180806,
+   "titulo": "Fulham FC vs. Brentford FC",
+   "dur": 0.024,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797088131367,
+   "titulo": "Liverpool FC vs. Leeds United FC",
+   "dur": 2.063,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797088073635,
+   "titulo": "VfB Stuttgart vs. 1. FC Union Berlin",
+   "dur": 0.749,
+   "gan": 0.53,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797088012169,
+   "titulo": "Fulham FC vs. Brentford FC",
+   "dur": 3.121,
+   "gan": 2.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797087985261,
+   "titulo": "Al Ettifaq Saudi Club vs. Al Hazem SC",
+   "dur": 0.033,
+   "gan": 3.83,
+   "neta": 1.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797087961885,
+   "titulo": "BV Borussia 09 Dortmund vs. FC Augsburg",
+   "dur": 1.261,
+   "gan": 0.61,
    "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1797086083319,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 1.6,
-   "gan": 2.96,
-   "neta": 0,
+   "inicio": 1797087954054,
+   "titulo": "BV Borussia 09 Dortmund vs. FC Augsburg",
+   "dur": 4.791,
+   "gan": 0.51,
+   "neta": 0.32,
    "lado": "no"
-  },
-  {
-   "inicio": 1797086071875,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.304,
-   "gan": 2.25,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797086062627,
-   "titulo": "SS Juve Stabia vs. Calcio Padova",
-   "dur": 4.811,
-   "gan": 0.6,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797086028320,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 1.401,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797086007029,
-   "titulo": "Women's Test: South Africa Women vs India Women",
-   "dur": 5.997,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797085951089,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.488,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085939661,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.465,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085938241,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.633,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085937463,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.551,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085934650,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.534,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085934009,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.452,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085933242,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": 0.509,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797085930797,
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "dur": -0.006,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
