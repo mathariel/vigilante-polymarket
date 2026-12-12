@@ -1,55 +1,55 @@
 {
- "actualizado": 1797037833940,
+ "actualizado": 1797040850917,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797034833697,
-  "fin": 1797037833940,
-  "mensajes": 7099918,
+  "inicio": 1797037850553,
+  "fin": 1797040850917,
+  "mensajes": 6956616,
   "reconexiones": 0,
-  "eventos": 528,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9427,
- "falsos": 5706,
+ "total": 9426,
+ "falsos": 5703,
  "largos": {
-  "episodios": 18387,
+  "episodios": 18395,
   "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 758,
+  "episodios": 759,
   "eventos": 32
  },
- "mediana": 0.379,
+ "mediana": 0.38,
  "captura": [
   {
    "s": 0.5,
    "n": 4264,
-   "gan": 13738.78,
+   "gan": 13738.68,
    "nNeta": 1720,
    "neta": 4751.66
   },
   {
    "s": 2,
    "n": 1872,
-   "gan": 6523.78,
+   "gan": 6523.68,
    "nNeta": 652,
    "neta": 2044.31
   },
   {
    "s": 5,
-   "n": 948,
-   "gan": 3518,
+   "n": 949,
+   "gan": 3519.6,
    "nNeta": 291,
    "neta": 864.94
   },
   {
    "s": 30,
-   "n": 283,
-   "gan": 1091.24,
+   "n": 284,
+   "gan": 1092.84,
    "nNeta": 95,
    "neta": 151.79
   }
@@ -61,24 +61,24 @@
    "ops": 133,
    "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.21,
-   "semana": 176.11
+   "dias": 9.25,
+   "semana": 175.47
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.21,
-   "semana": 502.64
+   "dias": 9.25,
+   "semana": 500.82
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.21,
-   "semana": 704.75
+   "dias": 9.25,
+   "semana": 702.19
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 114.2,
-   "episodios": 4186,
+   "horas": 115,
+   "episodios": 4187,
    "sospechosas": 75,
    "realistaNeta": 988.24,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9263,
+  "conDato": 9262,
   "n": 2372,
-  "gan": 7147.18,
+  "gan": 7147.08,
   "nNeta": 903,
   "neta": 1923.82
  },
@@ -293,12 +293,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3856
+   "n": 3855
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2081
+   "n": 2080
   },
   {
    "et": "5–30 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 110
+   "n": 111
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796767200000,
-   "n": 1
-  },
   {
    "h": 1796770800000,
    "n": 6
@@ -676,9 +672,21 @@
   {
    "h": 1797033600000,
    "n": 12
+  },
+  {
+   "h": 1797037200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797039003892,
+   "titulo": "Willem II Tilburg vs. ADO Den Haag",
+   "dur": 1846.664,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797035124931,
    "titulo": "Club The Strongest vs. Club Guabirá",
@@ -790,14 +798,6 @@
    "gan": 0.5,
    "neta": 0.34,
    "lado": "no"
-  },
-  {
-   "inicio": 1797032970942,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 1.855,
-   "gan": 1.36,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
