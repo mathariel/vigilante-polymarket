@@ -1,21 +1,21 @@
 {
- "actualizado": 1797109823599,
+ "actualizado": 1797112839487,
  "inicio": 1796262090182,
  "ejecucion": {
-  "inicio": 1797106823239,
-  "fin": 1797109823599,
-  "mensajes": 10290944,
+  "inicio": 1797109839123,
+  "fin": 1797112839487,
+  "mensajes": 8868145,
   "reconexiones": 0,
-  "eventos": 535,
+  "eventos": 541,
   "errores": [],
-  "nuevos": 40,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.68
+  "nuevos": 121,
+  "nuevosRentables": 6,
+  "nuevosNeta": 2.25
  },
- "total": 9756,
- "falsos": 5435,
+ "total": 9784,
+ "falsos": 5422,
  "largos": {
-  "episodios": 18907,
+  "episodios": 18896,
   "eventos": 133,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 304,
   "eventos": 31
  },
- "mediana": 0.371,
+ "mediana": 0.374,
  "captura": [
   {
    "s": 0.5,
-   "n": 4385,
-   "gan": 13723.08,
-   "nNeta": 1754,
-   "neta": 4530.1
+   "n": 4405,
+   "gan": 13613,
+   "nNeta": 1753,
+   "neta": 4416.67
   },
   {
    "s": 2,
-   "n": 1928,
-   "gan": 6575.83,
-   "nNeta": 661,
-   "neta": 1981.01
+   "n": 1939,
+   "gan": 6447.73,
+   "nNeta": 658,
+   "neta": 1862.15
   },
   {
    "s": 5,
-   "n": 987,
-   "gan": 3563.79,
-   "nNeta": 293,
-   "neta": 865.49
+   "n": 993,
+   "gan": 3567.53,
+   "nNeta": 292,
+   "neta": 864.74
   },
   {
    "s": 30,
-   "n": 308,
-   "gan": 1110.38,
+   "n": 309,
+   "gan": 1112.87,
    "nNeta": 95,
    "neta": 149.27
   }
  ],
- "rentables": 3991,
+ "rentables": 3990,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 141,
-   "descartadas": 725,
-   "neta": 236.81,
+   "ops": 143,
+   "descartadas": 724,
+   "neta": 235.32,
    "dias": 9.79,
-   "semana": 169.4
+   "semana": 168.34
   },
   {
    "capital": 1000,
-   "ops": 171,
-   "descartadas": 725,
-   "neta": 665.61,
+   "ops": 173,
+   "descartadas": 724,
+   "neta": 658.39,
    "dias": 9.79,
-   "semana": 476.14
+   "semana": 470.98
   },
   {
    "capital": 2000,
-   "ops": 178,
-   "descartadas": 725,
-   "neta": 926.28,
+   "ops": 180,
+   "descartadas": 724,
+   "neta": 907.6,
    "dias": 9.79,
-   "semana": 662.61
+   "semana": 649.25
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 6,
-   "horas": 130,
-   "episodios": 4932,
-   "sospechosas": 84,
-   "realistaNeta": 1035.65,
+   "horas": 130.8,
+   "episodios": 5053,
+   "sospechosas": 85,
+   "realistaNeta": 1037.9,
    "capital": {
-    "500": 107.09,
-    "1000": 464.45,
-    "2000": 625.55
+    "500": 108.56,
+    "1000": 465.92,
+    "2000": 627.02
    },
    "cumple": true
   }
@@ -278,11 +278,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9595,
-  "n": 2446,
-  "gan": 7285.65,
-  "nNeta": 921,
-  "neta": 1858.63
+  "conDato": 9623,
+  "n": 2460,
+  "gan": 7162.24,
+  "nNeta": 918,
+  "neta": 1739.82
  },
  "duraciones": [
   {
@@ -293,22 +293,22 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4020
+   "n": 4036
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2120
+   "n": 2128
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 679
+   "n": 684
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 175
+   "n": 176
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796835600000,
-   "n": 51
-  },
   {
    "h": 1796839200000,
    "n": 3
@@ -675,128 +671,132 @@
   },
   {
    "h": 1797109200000,
-   "n": 22
+   "n": 140
+  },
+  {
+   "h": 1797112800000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1797109741573,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.106,
-   "gan": 0.56,
+   "inicio": 1797112826188,
+   "titulo": "Gil Vicente FC vs. Sporting CP",
+   "dur": 0.202,
+   "gan": 0.53,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797112818881,
+   "titulo": "Gil Vicente FC vs. Sporting CP",
+   "dur": 1.523,
+   "gan": 1.31,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797109734484,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.815,
-   "gan": 1.11,
+   "inicio": 1797112818837,
+   "titulo": "Gil Vicente FC vs. Sporting CP",
+   "dur": 0.043,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797109724768,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.908,
-   "gan": 1.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797109685125,
+   "inicio": 1797112488663,
    "titulo": "Real Betis Balompié vs. Real Racing Club",
-   "dur": 1.169,
-   "gan": 0.9,
-   "neta": 0,
+   "dur": 0.191,
+   "gan": 4.93,
+   "neta": 3.26,
    "lado": "si"
   },
   {
-   "inicio": 1797109685042,
+   "inicio": 1797112427208,
    "titulo": "Real Betis Balompié vs. Real Racing Club",
-   "dur": 0.04,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797109666892,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 1.242,
-   "gan": 1.08,
+   "dur": 0.158,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109664880,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 1.851,
-   "gan": 1,
+   "inicio": 1797112426553,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.568,
+   "gan": 1.43,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109659788,
-   "titulo": "Como 1907 vs. Bologna FC 1909",
-   "dur": 0.047,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797109640246,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.132,
-   "gan": 0.6,
+   "inicio": 1797112426409,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.144,
+   "gan": 1.14,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109633285,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.772,
-   "gan": 1.35,
+   "inicio": 1797112426264,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.128,
+   "gan": 0.86,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109633223,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": -0.005,
-   "gan": 0.67,
+   "inicio": 1797112426102,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.123,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109630211,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.011,
-   "gan": 1,
+   "inicio": 1797112425897,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.134,
+   "gan": 2,
+   "neta": 0.28,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797112425452,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.438,
+   "gan": 1.07,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109629098,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 1.098,
-   "gan": 0.71,
+   "inicio": 1797112425384,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.067,
+   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797109555597,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.06,
-   "gan": 0.77,
-   "neta": 0.19,
-   "lado": "si"
+   "inicio": 1797112423646,
+   "titulo": "Real Betis Balompié vs. Real Racing Club",
+   "dur": 0.247,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797109555536,
-   "titulo": "OGC Nice vs. Racing Club de Lens",
-   "dur": 0.045,
-   "gan": 2.33,
-   "neta": 0.19,
+   "inicio": 1797112201491,
+   "titulo": "UD Las Palmas vs. Celta Fortuna",
+   "dur": 0.714,
+   "gan": 3.48,
+   "neta": 3.26,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797112157393,
+   "titulo": "Gil Vicente FC vs. Sporting CP",
+   "dur": 0.832,
+   "gan": 0.52,
+   "neta": 0.35,
    "lado": "si"
   }
  ]
