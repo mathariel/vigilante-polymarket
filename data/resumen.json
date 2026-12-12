@@ -1,84 +1,84 @@
 {
- "actualizado": 1797046882537,
+ "actualizado": 1797049895569,
  "inicio": 1796240989177,
  "ejecucion": {
-  "inicio": 1797043882196,
-  "fin": 1797046882537,
-  "mensajes": 7323651,
+  "inicio": 1797046895275,
+  "fin": 1797049895569,
+  "mensajes": 7960292,
   "reconexiones": 0,
   "eventos": 553,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 10,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9429,
- "falsos": 5698,
+ "total": 9439,
+ "falsos": 5647,
  "largos": {
-  "episodios": 18405,
-  "eventos": 132,
+  "episodios": 18451,
+  "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 760,
+  "episodios": 761,
   "eventos": 32
  },
- "mediana": 0.38,
+ "mediana": 0.381,
  "captura": [
   {
    "s": 0.5,
-   "n": 4266,
-   "gan": 13741.74,
+   "n": 4272,
+   "gan": 13753.94,
    "nNeta": 1720,
    "neta": 4751.66
   },
   {
    "s": 2,
-   "n": 1874,
-   "gan": 6526.74,
+   "n": 1879,
+   "gan": 6540.06,
    "nNeta": 652,
    "neta": 2044.31
   },
   {
    "s": 5,
-   "n": 951,
-   "gan": 3522.66,
+   "n": 955,
+   "gan": 3534.64,
    "nNeta": 291,
    "neta": 864.94
   },
   {
    "s": 30,
-   "n": 286,
-   "gan": 1095.9,
+   "n": 288,
+   "gan": 1103.58,
    "nNeta": 95,
    "neta": 151.79
   }
  ],
- "rentables": 3873,
+ "rentables": 3877,
  "porCapital": [
   {
    "capital": 500,
    "ops": 133,
    "descartadas": 708,
    "neta": 231.8,
-   "dias": 9.32,
-   "semana": 174.16
+   "dias": 9.35,
+   "semana": 173.53
   },
   {
    "capital": 1000,
    "ops": 163,
    "descartadas": 708,
    "neta": 661.56,
-   "dias": 9.32,
-   "semana": 497.06
+   "dias": 9.35,
+   "semana": 495.26
   },
   {
    "capital": 2000,
    "ops": 170,
    "descartadas": 708,
    "neta": 927.58,
-   "dias": 9.32,
-   "semana": 696.93
+   "dias": 9.35,
+   "semana": 694.41
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 5,
-   "horas": 116.7,
-   "episodios": 4190,
+   "horas": 117.5,
+   "episodios": 4201,
    "sospechosas": 75,
    "realistaNeta": 988.24,
    "capital": {
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9265,
-  "n": 2374,
-  "gan": 7150.14,
+  "conDato": 9275,
+  "n": 2380,
+  "gan": 7166.08,
   "nNeta": 903,
   "neta": 1923.82
  },
@@ -288,32 +288,32 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2522
+   "n": 2525
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3856
+   "n": 3857
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2080
+   "n": 2082
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 665
+   "n": 667
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 173
+   "n": 174
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 113
+   "n": 114
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796778000000,
-   "n": 43
-  },
   {
    "h": 1796781600000,
    "n": 9
@@ -675,10 +671,102 @@
   },
   {
    "h": 1797044400000,
-   "n": 1
+   "n": 8
+  },
+  {
+   "h": 1797048000000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797046862166,
+   "titulo": "Willem II Tilburg vs. ADO Den Haag",
+   "dur": 3033.111,
+   "gan": 2.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797049819812,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
+   "dur": 0.126,
+   "gan": 0.69,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797049819688,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
+   "dur": 0.017,
+   "gan": 0.5,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797049816208,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
+   "dur": 0.001,
+   "gan": 0.69,
+   "neta": 0.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797049649486,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 12?",
+   "dur": 0.066,
+   "gan": 1.06,
+   "neta": 1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797047732253,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 15.712,
+   "gan": 2.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797047681625,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 11.481,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797047622502,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 55.88,
+   "gan": 1.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797047620783,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 1.666,
+   "gan": 2.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797047615025,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 3.411,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797047592196,
+   "titulo": "CA Rosario Central vs. CA River Plate",
+   "dur": 18.996,
+   "gan": 1.19,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797043873364,
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
@@ -708,94 +796,6 @@
    "titulo": "Willem II Tilburg vs. ADO Den Haag",
    "dur": 1846.664,
    "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797035124931,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.099,
-   "gan": 0.6,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797034859022,
-   "titulo": "Club Aurora vs. Club Blooming",
-   "dur": 0.019,
-   "gan": 0.5,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797034858940,
-   "titulo": "Club Aurora vs. Club Blooming",
-   "dur": 0.011,
-   "gan": 0.5,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797034857992,
-   "titulo": "Club Aurora vs. Club Blooming",
-   "dur": 0.146,
-   "gan": 0.82,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797034856499,
-   "titulo": "Club Aurora vs. Club Blooming",
-   "dur": 0.49,
-   "gan": 0.55,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797034089614,
-   "titulo": "CD Oriente Petrolero vs. CDT Real Oruro",
-   "dur": 417.95,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797033979602,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.448,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033979257,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.141,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033891239,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.625,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033890508,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 0.613,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797033889085,
-   "titulo": "Club The Strongest vs. Club Guabirá",
-   "dur": 1.313,
-   "gan": 1.48,
    "neta": 0,
    "lado": "no"
   }
