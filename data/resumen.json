@@ -1,84 +1,84 @@
 {
- "actualizado": 1797197290918,
- "inicio": 1796371014910,
+ "actualizado": 1797200305553,
+ "inicio": 1796383094005,
  "ejecucion": {
-  "inicio": 1797194290541,
-  "fin": 1797197290918,
-  "mensajes": 7761409,
+  "inicio": 1797197305174,
+  "fin": 1797200305553,
+  "mensajes": 7780024,
   "reconexiones": 0,
-  "eventos": 512,
+  "eventos": 489,
   "errores": [],
-  "nuevos": 81,
-  "nuevosRentables": 13,
-  "nuevosNeta": 11.72
+  "nuevos": 312,
+  "nuevosRentables": 21,
+  "nuevosNeta": 22.01
  },
- "total": 10532,
- "falsos": 5467,
+ "total": 10739,
+ "falsos": 5470,
  "largos": {
-  "episodios": 18352,
-  "eventos": 128,
+  "episodios": 18190,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 273,
+  "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.371,
+ "mediana": 0.364,
  "captura": [
   {
    "s": 0.5,
-   "n": 4719,
-   "gan": 14419.17,
-   "nNeta": 1843,
-   "neta": 4667.49
+   "n": 4774,
+   "gan": 14506.52,
+   "nNeta": 1871,
+   "neta": 4682.37
   },
   {
    "s": 2,
-   "n": 2033,
-   "gan": 6770.48,
+   "n": 2034,
+   "gan": 6766.23,
    "nNeta": 664,
-   "neta": 1948.79
+   "neta": 1938.86
   },
   {
    "s": 5,
-   "n": 1025,
-   "gan": 3704.48,
-   "nNeta": 279,
-   "neta": 851.08
+   "n": 1024,
+   "gan": 3688.81,
+   "nNeta": 273,
+   "neta": 837.57
   },
   {
    "s": 30,
-   "n": 309,
-   "gan": 1166.12,
-   "nNeta": 79,
-   "neta": 136.21
+   "n": 310,
+   "gan": 1153.5,
+   "nNeta": 80,
+   "neta": 137.35
   }
  ],
- "rentables": 4193,
+ "rentables": 4253,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 152,
-   "descartadas": 741,
-   "neta": 246.12,
-   "dias": 9.4,
-   "semana": 183.37
+   "ops": 153,
+   "descartadas": 731,
+   "neta": 246.54,
+   "dias": 9.33,
+   "semana": 184.95
   },
   {
    "capital": 1000,
-   "ops": 186,
-   "descartadas": 741,
-   "neta": 682.13,
-   "dias": 9.4,
-   "semana": 508.21
+   "ops": 187,
+   "descartadas": 731,
+   "neta": 682.54,
+   "dias": 9.33,
+   "semana": 512.04
   },
   {
    "capital": 2000,
-   "ops": 193,
-   "descartadas": 741,
-   "neta": 941.14,
-   "dias": 9.4,
-   "semana": 701.18
+   "ops": 199,
+   "descartadas": 731,
+   "neta": 952.29,
+   "dias": 9.33,
+   "semana": 714.39
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 154.2,
-   "episodios": 6345,
-   "sospechosas": 93,
-   "realistaNeta": 1318.13,
+   "horas": 155,
+   "episodios": 6657,
+   "sospechosas": 94,
+   "realistaNeta": 1340.14,
    "capital": {
-    "500": 135.25,
-    "1000": 512.71,
-    "2000": 700.87
+    "500": 135.67,
+    "1000": 513.13,
+    "2000": 712.03
    },
    "cumple": true
   }
@@ -235,6 +235,16 @@
     "ret": 14.3
    },
    {
+    "inicio": 1797198948874,
+    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
+    "lado": "si",
+    "dur": 0.38,
+    "gan": 46.06,
+    "neta": 36.31,
+    "costo": 353.94,
+    "ret": 13
+   },
+   {
     "inicio": 1796937435333,
     "titulo": "KF Egnatia Rrogozhinë vs. FK Kauno Žalgiris",
     "lado": "no",
@@ -263,52 +273,42 @@
     "neta": 32.59,
     "costo": 167.31,
     "ret": 19.7
-   },
-   {
-    "inicio": 1796674159167,
-    "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
-    "lado": "si",
-    "dur": 1.084,
-    "gan": 31.89,
-    "neta": 26.78,
-    "costo": 154.11,
-    "ret": 20.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10378,
-  "n": 2620,
-  "gan": 7697.43,
-  "nNeta": 948,
-  "neta": 1941.75
+  "conDato": 10585,
+  "n": 2631,
+  "gan": 7719.49,
+  "nNeta": 946,
+  "neta": 1936.19
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2804
+   "n": 2900
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4404
+   "n": 4482
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2285
+   "n": 2320
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 716
+   "n": 714
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 168
   },
   {
    "et": "> 5 min",
@@ -374,25 +374,21 @@
    "mediana": 0.361
   },
   {
+   "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
+   "n": 158,
+   "gan": 194.43,
+   "neta": 56.25,
+   "mediana": 0.147
+  },
+  {
    "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
    "n": 138,
    "gan": 195.98,
    "neta": 47.71,
    "mediana": 0.185
-  },
-  {
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "n": 128,
-   "gan": 173.02,
-   "neta": 0.49,
-   "mediana": 0.383
   }
  ],
  "porHora": [
-  {
-   "h": 1796925600000,
-   "n": 82
-  },
   {
    "h": 1796929200000,
    "n": 142
@@ -675,128 +671,132 @@
   },
   {
    "h": 1797195600000,
-   "n": 52
+   "n": 293
+  },
+  {
+   "h": 1797199200000,
+   "n": 71
   }
  ],
  "recientes": [
   {
-   "inicio": 1797196975082,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 0.494,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797198886135,
+   "titulo": "Union Touarga Sports vs. AS FAR",
+   "dur": 1419.042,
+   "gan": 0.5,
+   "neta": 0.46,
+   "lado": "si"
   },
   {
-   "inicio": 1797196973985,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 0.52,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797196872002,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 0.072,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797196868362,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 0.57,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797196854166,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 1.427,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797196715129,
-   "titulo": "SSC Napoli vs. AC Milan",
-   "dur": 0.287,
-   "gan": 0.51,
+   "inicio": 1797200282203,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 1.539,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196667864,
+   "inicio": 1797200282438,
    "titulo": "FC Porto vs. CF Estrela da Amadora",
-   "dur": 0.85,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797196660385,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 1.191,
-   "gan": 0.78,
+   "dur": 0.028,
+   "gan": 0.77,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196639351,
-   "titulo": "FC Porto vs. CF Estrela da Amadora",
-   "dur": 19.807,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797200279071,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 1.387,
+   "gan": 1.5,
+   "neta": 0.5,
+   "lado": "si"
   },
   {
-   "inicio": 1797196654984,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 3.297,
+   "inicio": 1797200279400,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.351,
    "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196653290,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 1.679,
+   "inicio": 1797200279269,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.128,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797200271989,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 6.744,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797200277652,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.043,
    "gan": 0.58,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196652676,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 0.557,
-   "gan": 0.7,
+   "inicio": 1797200262577,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.957,
+   "gan": 2.86,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797200260101,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 2.412,
+   "gan": 0.53,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797200260020,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.035,
+   "gan": 0.72,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797200259917,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.069,
+   "gan": 0.99,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196647872,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 3.164,
-   "gan": 1.8,
+   "inicio": 1797200259716,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.171,
+   "gan": 1.56,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797196634743,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 1.283,
-   "gan": 3.44,
-   "neta": 0,
+   "inicio": 1797200259601,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.025,
+   "gan": 1.89,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1797196633686,
-   "titulo": "Real Valladolid CF vs. CD Tenerife",
-   "dur": 1.005,
-   "gan": 0.64,
-   "neta": 0.27,
+   "inicio": 1797200259180,
+   "titulo": "FC Porto vs. CF Estrela da Amadora",
+   "dur": 0.385,
+   "gan": 0.78,
+   "neta": 0.16,
    "lado": "si"
   }
  ]
