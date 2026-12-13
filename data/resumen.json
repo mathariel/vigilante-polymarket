@@ -1,21 +1,21 @@
 {
- "actualizado": 1797146025108,
+ "actualizado": 1797149038861,
  "inicio": 1796271144000,
  "ejecucion": {
-  "inicio": 1797143024860,
-  "fin": 1797146025108,
-  "mensajes": 9017468,
+  "inicio": 1797146038413,
+  "fin": 1797149038861,
+  "mensajes": 8029541,
   "reconexiones": 0,
-  "eventos": 570,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 13,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9816,
- "falsos": 5418,
+ "total": 9829,
+ "falsos": 5424,
  "largos": {
-  "episodios": 18956,
+  "episodios": 18946,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 297,
   "eventos": 32
  },
- "mediana": 0.375,
+ "mediana": 0.374,
  "captura": [
   {
    "s": 0.5,
-   "n": 4422,
-   "gan": 13601.61,
-   "nNeta": 1751,
-   "neta": 4388.44
+   "n": 4426,
+   "gan": 13611.28,
+   "nNeta": 1753,
+   "neta": 4388.75
   },
   {
    "s": 2,
-   "n": 1938,
-   "gan": 6412.53,
+   "n": 1940,
+   "gan": 6419.95,
    "nNeta": 653,
    "neta": 1830.68
   },
   {
    "s": 5,
-   "n": 1003,
-   "gan": 3578.2,
+   "n": 1005,
+   "gan": 3585.62,
    "nNeta": 291,
    "neta": 863.36
   },
   {
    "s": 30,
-   "n": 321,
-   "gan": 1126.19,
+   "n": 322,
+   "gan": 1126.86,
    "nNeta": 95,
    "neta": 148.03
   }
  ],
- "rentables": 3990,
+ "rentables": 3994,
  "porCapital": [
   {
    "capital": 500,
    "ops": 142,
    "descartadas": 723,
    "neta": 233.11,
-   "dias": 10.13,
-   "semana": 161.15
+   "dias": 10.16,
+   "semana": 160.6
   },
   {
    "capital": 1000,
    "ops": 172,
    "descartadas": 723,
    "neta": 656.18,
-   "dias": 10.13,
-   "semana": 453.63
+   "dias": 10.16,
+   "semana": 452.07
   },
   {
    "capital": 2000,
    "ops": 179,
    "descartadas": 723,
    "neta": 905.39,
-   "dias": 10.13,
-   "semana": 625.91
+   "dias": 10.16,
+   "semana": 623.76
   }
  ],
  "maxBloqueoH": 24,
@@ -157,9 +157,9 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 140,
-   "episodios": 5170,
-   "sospechosas": 86,
+   "horas": 140.8,
+   "episodios": 5183,
+   "sospechosas": 87,
    "realistaNeta": 1040.95,
    "capital": {
     "500": 109.03,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 160,
+  "n": 161,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9656,
-  "n": 2473,
-  "gan": 7161.06,
+  "conDato": 9668,
+  "n": 2475,
+  "gan": 7168.48,
   "nNeta": 916,
   "neta": 1739.45
  },
@@ -288,12 +288,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2625
+   "n": 2632
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4043
+   "n": 4047
   },
   {
    "et": "1–5 s",
@@ -303,7 +303,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 682
+   "n": 683
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 143
+   "n": 144
   }
  ],
  "porEvento": [
@@ -675,10 +675,114 @@
   },
   {
    "h": 1797145200000,
-   "n": 7
+   "n": 20
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797147430032,
+   "titulo": "Independiente Santa Fe vs. CA Bucaramanga",
+   "dur": 1608.384,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797148257859,
+   "titulo": "Highest temperature in Istanbul on December 13?",
+   "dur": 0.025,
+   "gan": 1.68,
+   "neta": 1.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797147500393,
+   "titulo": "SSC Napoli vs. AC Milan",
+   "dur": 18.829,
+   "gan": 12.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797147077243,
+   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
+   "dur": 0.004,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797147077236,
+   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
+   "dur": 0.001,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797147012042,
+   "titulo": "Highest temperature in Lucknow on December 13?",
+   "dur": 0.023,
+   "gan": 0.6,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797146798204,
+   "titulo": "Urawa Red Diamonds vs. Kawasaki Frontale",
+   "dur": 0.579,
+   "gan": 1.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797146605640,
+   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
+   "dur": 0.031,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797146546697,
+   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
+   "dur": 0.255,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797146438194,
+   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
+   "dur": 0.769,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797146438125,
+   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
+   "dur": 0.015,
+   "gan": 0.5,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797146437997,
+   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
+   "dur": 0.07,
+   "gan": 2.33,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797146051873,
+   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
+   "dur": 0.182,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797145916199,
    "titulo": "Urawa Red Diamonds vs. Kawasaki Frontale",
@@ -694,110 +798,6 @@
    "gan": 1,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797145871562,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.72,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797145786652,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.843,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797145464614,
-   "titulo": "Real Aviles CF vs. Merida AD",
-   "dur": 1.231,
-   "gan": 1.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797145418118,
-   "titulo": "Real Aviles CF vs. Merida AD",
-   "dur": 0.943,
-   "gan": 1.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797145416343,
-   "titulo": "Real Aviles CF vs. Merida AD",
-   "dur": 1.743,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797143466343,
-   "titulo": "Júbilo Iwata vs. Albirex Niigata",
-   "dur": 0.445,
-   "gan": 1.07,
-   "neta": 0.97,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797139994579,
-   "titulo": "Independiente Santa Fe vs. CA Bucaramanga",
-   "dur": 2541.375,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141915146,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 0.596,
-   "gan": 0.52,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141915090,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 0.038,
-   "gan": 0.52,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141914756,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 0.303,
-   "gan": 0.52,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141911652,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 1.24,
-   "gan": 0.68,
-   "neta": 0.54,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141911595,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 0.009,
-   "gan": 0.7,
-   "neta": 0.56,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797141910050,
-   "titulo": "Highest temperature in Shanghai on December 15?",
-   "dur": 1.011,
-   "gan": 2.37,
-   "neta": 2.22,
-   "lado": "no"
   }
  ]
 }
