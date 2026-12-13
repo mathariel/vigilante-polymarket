@@ -1,84 +1,84 @@
 {
- "actualizado": 1797179194956,
- "inicio": 1796319476526,
+ "actualizado": 1797182211832,
+ "inicio": 1796328538447,
  "ejecucion": {
-  "inicio": 1797176194598,
-  "fin": 1797179194956,
-  "mensajes": 11983013,
-  "reconexiones": 3,
-  "eventos": 608,
+  "inicio": 1797179211533,
+  "fin": 1797182211832,
+  "mensajes": 11870216,
+  "reconexiones": 0,
+  "eventos": 589,
   "errores": [],
-  "nuevos": 130,
-  "nuevosRentables": 11,
-  "nuevosNeta": 9.62
+  "nuevos": 99,
+  "nuevosRentables": 10,
+  "nuevosNeta": 9.57
  },
- "total": 10210,
- "falsos": 5542,
+ "total": 10249,
+ "falsos": 5532,
  "largos": {
-  "episodios": 18557,
+  "episodios": 18537,
   "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 276,
-  "eventos": 31
+  "episodios": 274,
+  "eventos": 30
  },
- "mediana": 0.371,
+ "mediana": 0.375,
  "captura": [
   {
    "s": 0.5,
-   "n": 4579,
-   "gan": 14142.34,
-   "nNeta": 1788,
-   "neta": 4575.74
+   "n": 4607,
+   "gan": 14180.1,
+   "nNeta": 1794,
+   "neta": 4569.93
   },
   {
    "s": 2,
-   "n": 1994,
-   "gan": 6732.29,
-   "nNeta": 654,
-   "neta": 1947.39
+   "n": 2003,
+   "gan": 6734.64,
+   "nNeta": 655,
+   "neta": 1940.45
   },
   {
    "s": 5,
-   "n": 1016,
-   "gan": 3679.99,
-   "nNeta": 284,
-   "neta": 851.83
+   "n": 1021,
+   "gan": 3698.89,
+   "nNeta": 285,
+   "neta": 849.74
   },
   {
    "s": 30,
    "n": 316,
-   "gan": 1191.91,
-   "nNeta": 86,
-   "neta": 141.1
+   "gan": 1192.9,
+   "nNeta": 85,
+   "neta": 140.61
   }
  ],
- "rentables": 4083,
+ "rentables": 4081,
  "porCapital": [
   {
    "capital": 500,
    "ops": 147,
-   "descartadas": 734,
-   "neta": 240.03,
+   "descartadas": 735,
+   "neta": 239.21,
    "dias": 9.84,
-   "semana": 170.76
+   "semana": 170.18
   },
   {
    "capital": 1000,
-   "ops": 179,
-   "descartadas": 734,
-   "neta": 671.31,
+   "ops": 180,
+   "descartadas": 735,
+   "neta": 670.66,
    "dias": 9.84,
-   "semana": 477.58
+   "semana": 477.13
   },
   {
    "capital": 2000,
-   "ops": 185,
-   "descartadas": 734,
-   "neta": 928.35,
+   "ops": 186,
+   "descartadas": 735,
+   "neta": 927.7,
    "dias": 9.84,
-   "semana": 660.44
+   "semana": 659.99
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 149.2,
-   "episodios": 5871,
-   "sospechosas": 87,
-   "realistaNeta": 1286.48,
+   "horas": 150,
+   "episodios": 5970,
+   "sospechosas": 88,
+   "realistaNeta": 1296.05,
    "capital": {
-    "500": 126.09,
-    "1000": 498.83,
-    "2000": 685.01
+    "500": 127.56,
+    "1000": 500.47,
+    "2000": 686.65
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10058,
-  "n": 2563,
-  "gan": 7610.47,
-  "nNeta": 933,
-  "neta": 1929.92
+  "conDato": 10096,
+  "n": 2573,
+  "gan": 7624.13,
+  "nNeta": 935,
+  "neta": 1929.75
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2728
+   "n": 2733
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4235
+   "n": 4257
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2216
+   "n": 2224
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 700
+   "n": 705
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796907600000,
-   "n": 65
-  },
   {
    "h": 1796911200000,
    "n": 70
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797177600000,
-   "n": 36
+   "n": 95
+  },
+  {
+   "h": 1797181200000,
+   "n": 40
   }
  ],
  "recientes": [
   {
-   "inicio": 1797179193451,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 1.149,
-   "gan": 35.5,
-   "neta": 0,
+   "inicio": 1797182098899,
+   "titulo": "Lillestrøm SK vs. Tromsø IL",
+   "dur": 0.841,
+   "gan": 1.8,
+   "neta": 1.51,
    "lado": "si"
   },
   {
-   "inicio": 1797179062243,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 2.456,
-   "gan": 0.52,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797179061922,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0.1,
-   "gan": 0.77,
+   "inicio": 1797181986112,
+   "titulo": "Fenerbahçe SK vs. Trabzonspor",
+   "dur": 0.508,
+   "gan": 0.5,
    "neta": 0.33,
    "lado": "si"
   },
   {
-   "inicio": 1797179059930,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0.82,
-   "gan": 0.62,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797179059823,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0.043,
-   "gan": 0.61,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797179059610,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0.017,
-   "gan": 1.49,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797178964788,
-   "titulo": "Stade Rennais FC 1901 vs. AS Monaco FC",
-   "dur": 0.213,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797178939581,
-   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
-   "dur": 1.681,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797178893898,
-   "titulo": "Stade Rennais FC 1901 vs. AS Monaco FC",
-   "dur": 0.188,
+   "inicio": 1797181929426,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.147,
    "gan": 1.08,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797178893189,
-   "titulo": "Stade Rennais FC 1901 vs. AS Monaco FC",
-   "dur": 0.286,
-   "gan": 0.61,
+   "inicio": 1797181823895,
+   "titulo": "FK Bodø/Glimt vs. Sarpsborg 08 FF",
+   "dur": 6.46,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797178768151,
-   "titulo": "Club Brugge vs. KVC Westerlo",
-   "dur": 13.518,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797178655026,
-   "titulo": "Moreirense FC vs. FC Famalicão",
-   "dur": 0.094,
-   "gan": 0.55,
-   "neta": 0.18,
+   "inicio": 1797181805613,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 1.569,
+   "gan": 1.57,
+   "neta": 1.35,
    "lado": "no"
   },
   {
-   "inicio": 1797178635275,
-   "titulo": "AZ vs. NEC",
-   "dur": 1.31,
-   "gan": 0.79,
+   "inicio": 1797181709629,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 1.102,
+   "gan": 1.68,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797181670499,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 10.192,
+   "gan": 0.63,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797178635829,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0,
-   "gan": 0.54,
-   "neta": 0.17,
+   "inicio": 1797181647485,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.062,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797181637753,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.134,
+   "gan": 0.52,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797178635731,
-   "titulo": "Atromitos Athinon vs. Olympiacos Piraeus",
-   "dur": 0.016,
-   "gan": 0.92,
-   "neta": 0.12,
+   "inicio": 1797181594077,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 43.695,
+   "gan": 1.51,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1797181593271,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.568,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797181591836,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.51,
+   "gan": 1.48,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797181523908,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 1.043,
+   "gan": 7.49,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797181522875,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.404,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797181522790,
+   "titulo": "Coventry City FC vs. Aston Villa FC",
+   "dur": 0.055,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
