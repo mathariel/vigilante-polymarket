@@ -1,21 +1,21 @@
 {
- "actualizado": 1797185227021,
- "inicio": 1796328538447,
+ "actualizado": 1797188240657,
+ "inicio": 1796346899446,
  "ejecucion": {
-  "inicio": 1797182226657,
-  "fin": 1797185227021,
-  "mensajes": 11066765,
-  "reconexiones": 0,
-  "eventos": 569,
+  "inicio": 1797185240295,
+  "fin": 1797188240657,
+  "mensajes": 8109507,
+  "reconexiones": 1,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 105,
-  "nuevosRentables": 5,
-  "nuevosNeta": 3.71
+  "nuevos": 65,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.31
  },
- "total": 10323,
- "falsos": 5541,
+ "total": 10347,
+ "falsos": 5498,
  "largos": {
-  "episodios": 18459,
+  "episodios": 18485,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 274,
   "eventos": 30
  },
- "mediana": 0.373,
+ "mediana": 0.371,
  "captura": [
   {
    "s": 0.5,
-   "n": 4637,
-   "gan": 14196.99,
-   "nNeta": 1805,
-   "neta": 4570.92
+   "n": 4630,
+   "gan": 14219.46,
+   "nNeta": 1796,
+   "neta": 4569.86
   },
   {
    "s": 2,
-   "n": 2011,
-   "gan": 6738.76,
-   "nNeta": 656,
-   "neta": 1941.76
+   "n": 2001,
+   "gan": 6731.59,
+   "nNeta": 647,
+   "neta": 1935.09
   },
   {
    "s": 5,
-   "n": 1027,
-   "gan": 3703.92,
-   "nNeta": 286,
-   "neta": 850.31
+   "n": 1014,
+   "gan": 3692.59,
+   "nNeta": 276,
+   "neta": 843.11
   },
   {
    "s": 30,
-   "n": 316,
-   "gan": 1192.9,
-   "nNeta": 85,
-   "neta": 140.61
+   "n": 310,
+   "gan": 1187.37,
+   "nNeta": 79,
+   "neta": 136.21
   }
  ],
- "rentables": 4101,
+ "rentables": 4098,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 149,
-   "descartadas": 737,
-   "neta": 242.08,
-   "dias": 9.68,
-   "semana": 175.1
+   "ops": 148,
+   "descartadas": 725,
+   "neta": 242.18,
+   "dias": 9.43,
+   "semana": 179.83
   },
   {
    "capital": 1000,
-   "ops": 183,
-   "descartadas": 737,
-   "neta": 674.17,
-   "dias": 9.68,
-   "semana": 487.63
+   "ops": 182,
+   "descartadas": 725,
+   "neta": 674.27,
+   "dias": 9.43,
+   "semana": 500.69
   },
   {
    "capital": 2000,
-   "ops": 189,
-   "descartadas": 737,
-   "neta": 931.21,
-   "dias": 9.68,
-   "semana": 673.55
+   "ops": 188,
+   "descartadas": 725,
+   "neta": 931.31,
+   "dias": 9.43,
+   "semana": 691.55
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 150.8,
-   "episodios": 6075,
-   "sospechosas": 89,
-   "realistaNeta": 1299.76,
+   "horas": 151.7,
+   "episodios": 6140,
+   "sospechosas": 91,
+   "realistaNeta": 1301.07,
    "capital": {
-    "500": 130.43,
-    "1000": 503.98,
-    "2000": 690.16
+    "500": 131.31,
+    "1000": 504.86,
+    "2000": 691.04
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 152,
+  "n": 154,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10171,
-  "n": 2591,
-  "gan": 7637.02,
-  "nNeta": 940,
-  "neta": 1933.46
+  "conDato": 10193,
+  "n": 2578,
+  "gan": 7629.06,
+  "nNeta": 927,
+  "neta": 1925.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2752
+   "n": 2765
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4292
+   "n": 4311
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2238
+   "n": 2243
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 711
+   "n": 704
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 174
+   "n": 169
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 142
+   "n": 141
   }
  ],
  "porEvento": [
@@ -675,129 +675,129 @@
   },
   {
    "h": 1797184800000,
-   "n": 8
+   "n": 73
   }
  ],
  "recientes": [
   {
-   "inicio": 1797185204862,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.347,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797185182264,
-   "titulo": "US Avellino 1912 vs. Empoli FC",
-   "dur": 1.624,
-   "gan": 0.61,
+   "inicio": 1797188216663,
+   "titulo": "SV Werder Bremen vs. Bayer 04 Leverkusen",
+   "dur": 0.041,
+   "gan": 0.5,
    "neta": 0.18,
    "lado": "no"
   },
   {
-   "inicio": 1797185176534,
-   "titulo": "US Avellino 1912 vs. Empoli FC",
-   "dur": 0.197,
-   "gan": 0.51,
-   "neta": 0.02,
+   "inicio": 1797188213933,
+   "titulo": "SV Werder Bremen vs. Bayer 04 Leverkusen",
+   "dur": 2.668,
+   "gan": 0.9,
+   "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1797185124111,
+   "inicio": 1797188212980,
+   "titulo": "Wydad Athletic Club vs. Maghreb AS de Fès",
+   "dur": 0.18,
+   "gan": 2.4,
+   "neta": 1.9,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797188139398,
    "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.244,
-   "gan": 330.82,
-   "neta": 135.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797185107322,
-   "titulo": "Yellow-Red KV Mechelen vs. Union Saint-Gilloise",
-   "dur": 0.435,
-   "gan": 0.73,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797185106904,
-   "titulo": "Yellow-Red KV Mechelen vs. Union Saint-Gilloise",
-   "dur": 0.33,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797185026323,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 2.087,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797185005990,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Bayern München",
-   "dur": 0.037,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797184586034,
-   "titulo": "Coventry City FC vs. Aston Villa FC",
-   "dur": 0.151,
-   "gan": 0.77,
+   "dur": 0.076,
+   "gan": 0.52,
    "neta": 0.32,
    "lado": "no"
   },
   {
-   "inicio": 1797184554184,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF - Halftime Result",
-   "dur": 0.242,
-   "gan": 199.51,
-   "neta": 126.02,
-   "lado": "si"
+   "inicio": 1797188077864,
+   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
+   "dur": 0.444,
+   "gan": 18,
+   "neta": 12.06,
+   "lado": "no"
   },
   {
-   "inicio": 1797184551892,
+   "inicio": 1797188015005,
    "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.595,
-   "gan": 1.12,
+   "dur": 1.009,
+   "gan": 3.88,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797184446760,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Bayern München",
-   "dur": 0.422,
-   "gan": 1.6,
+   "inicio": 1797188011276,
+   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
+   "dur": 0.026,
+   "gan": 3.1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797187628291,
+   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
+   "dur": 1.801,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797187539934,
+   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
+   "dur": 0.4,
+   "gan": 1.77,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797184445609,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Bayern München",
-   "dur": 0.097,
-   "gan": 0.69,
+   "inicio": 1797187452794,
+   "titulo": "Córdoba CF vs. CD Castellón",
+   "dur": 3.47,
+   "gan": 2.07,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797184443506,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Bayern München",
-   "dur": 1.804,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1797187384461,
+   "titulo": "KAA Gent vs. St. Truidense VV",
+   "dur": 0.575,
+   "gan": 1.2,
+   "neta": 0.56,
+   "lado": "no"
   },
   {
-   "inicio": 1797184441937,
-   "titulo": "TSG 1899 Hoffenheim vs. FC Bayern München",
-   "dur": 1.431,
-   "gan": 0.63,
+   "inicio": 1797187375263,
+   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
+   "dur": 1.411,
+   "gan": 0.71,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797187166754,
+   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
+   "dur": 0.338,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797186940880,
+   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
+   "dur": 0.331,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797186761154,
+   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
+   "dur": 0.319,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
