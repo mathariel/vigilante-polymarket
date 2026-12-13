@@ -1,84 +1,84 @@
 {
- "actualizado": 1797173161340,
- "inicio": 1796301356889,
+ "actualizado": 1797176176655,
+ "inicio": 1796313437557,
  "ejecucion": {
-  "inicio": 1797170160955,
-  "fin": 1797173161340,
-  "mensajes": 12243902,
-  "reconexiones": 0,
-  "eventos": 579,
+  "inicio": 1797173176262,
+  "fin": 1797176176655,
+  "mensajes": 11881464,
+  "reconexiones": 1,
+  "eventos": 602,
   "errores": [],
-  "nuevos": 134,
+  "nuevos": 130,
   "nuevosRentables": 10,
-  "nuevosNeta": 2.88
+  "nuevosNeta": 203.88
  },
- "total": 10090,
- "falsos": 5465,
+ "total": 10126,
+ "falsos": 5500,
  "largos": {
-  "episodios": 18736,
-  "eventos": 132,
+  "episodios": 18676,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 280,
-  "eventos": 32
+  "episodios": 277,
+  "eventos": 31
  },
- "mediana": 0.377,
+ "mediana": 0.374,
  "captura": [
   {
    "s": 0.5,
-   "n": 4549,
-   "gan": 13912.56,
-   "nNeta": 1793,
-   "neta": 4480.05
+   "n": 4553,
+   "gan": 14212.5,
+   "nNeta": 1782,
+   "neta": 4651.04
   },
   {
    "s": 2,
-   "n": 1988,
-   "gan": 6520.69,
-   "nNeta": 665,
-   "neta": 1835.6
+   "n": 1990,
+   "gan": 6810.71,
+   "nNeta": 655,
+   "neta": 2002.77
   },
   {
    "s": 5,
-   "n": 1025,
-   "gan": 3621.5,
-   "nNeta": 296,
-   "neta": 861.59
+   "n": 1017,
+   "gan": 3678.12,
+   "nNeta": 287,
+   "neta": 851.69
   },
   {
    "s": 30,
-   "n": 324,
-   "gan": 1128.1,
-   "nNeta": 94,
-   "neta": 146.22
+   "n": 320,
+   "gan": 1194.98,
+   "nNeta": 89,
+   "neta": 142.74
   }
  ],
- "rentables": 4073,
+ "rentables": 4059,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 146,
-   "descartadas": 740,
-   "neta": 241.26,
-   "dias": 9.93,
-   "semana": 170.01
+   "ops": 149,
+   "descartadas": 735,
+   "neta": 242.19,
+   "dias": 9.89,
+   "semana": 171.41
   },
   {
    "capital": 1000,
-   "ops": 177,
-   "descartadas": 740,
-   "neta": 675.81,
-   "dias": 9.93,
-   "semana": 476.23
+   "ops": 178,
+   "descartadas": 735,
+   "neta": 669.1,
+   "dias": 9.89,
+   "semana": 473.55
   },
   {
    "capital": 2000,
-   "ops": 186,
-   "descartadas": 740,
-   "neta": 926.3,
-   "dias": 9.93,
-   "semana": 652.75
+   "ops": 184,
+   "descartadas": 735,
+   "neta": 926.14,
+   "dias": 9.89,
+   "semana": 655.46
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 147.5,
-   "episodios": 5611,
+   "horas": 148.3,
+   "episodios": 5741,
    "sospechosas": 87,
-   "realistaNeta": 1072.98,
+   "realistaNeta": 1276.86,
    "capital": {
-    "500": 121.9,
-    "1000": 489.85,
-    "2000": 653.36
+    "500": 126.09,
+    "1000": 494.46,
+    "2000": 680.64
    },
    "cumple": true
   }
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9936,
-  "n": 2549,
-  "gan": 7314.82,
-  "nNeta": 940,
-  "neta": 1759.96
+  "conDato": 9972,
+  "n": 2557,
+  "gan": 7619.24,
+  "nNeta": 933,
+  "neta": 1930.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2690
+   "n": 2705
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4173
+   "n": 4189
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2187
+   "n": 2201
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 701
+   "n": 697
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 177
+   "n": 176
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 147
+   "n": 144
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796896800000,
-   "n": 2
-  },
   {
    "h": 1796904000000,
    "n": 6
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797170400000,
-   "n": 134
+   "n": 164
+  },
+  {
+   "h": 1797174000000,
+   "n": 100
   }
  ],
  "recientes": [
   {
-   "inicio": 1797173114537,
-   "titulo": "SD Eibar vs. Real Sporting de Gijón",
-   "dur": 1.057,
-   "gan": 1.43,
+   "inicio": 1797176176027,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.239,
+   "gan": 0.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797173059299,
-   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
-   "dur": 0.025,
+   "inicio": 1797175918029,
+   "titulo": "AS Cittadella vs. Alcione Milano",
+   "dur": 258.237,
    "gan": 0.55,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176175763,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.067,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176175712,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.044,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176169485,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.339,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176112369,
+   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
+   "dur": 0.014,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797176095362,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.754,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176094450,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.333,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176094426,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.004,
+   "gan": 1.28,
+   "neta": 0.77,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176092150,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.318,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176084425,
+   "titulo": "RC Deportivo A Coruña vs. Athletic Club",
+   "dur": 0.6,
+   "gan": 1.67,
    "neta": 0.12,
    "lado": "si"
   },
   {
-   "inicio": 1797173048606,
-   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
-   "dur": 0.706,
-   "gan": 0.55,
-   "neta": 0.05,
+   "inicio": 1797176046633,
+   "titulo": "FCV Dender EH vs. Koninklijke Lierse Sportkring",
+   "dur": 0.54,
+   "gan": 0.7,
+   "neta": 0.15,
    "lado": "si"
   },
   {
-   "inicio": 1797173014997,
-   "titulo": "FC Lorient vs. Lille OSC",
-   "dur": 0.04,
+   "inicio": 1797176015323,
+   "titulo": "Sunderland AFC vs. Nottingham Forest FC",
+   "dur": 0.114,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797176012635,
+   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
+   "dur": 0.448,
    "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797172964258,
-   "titulo": "SD Eibar vs. Real Sporting de Gijón",
-   "dur": 0.927,
-   "gan": 4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797172964151,
-   "titulo": "1. FSV Mainz 05 vs. SC Freiburg",
-   "dur": 0.083,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797172959226,
-   "titulo": "SD Eibar vs. Real Sporting de Gijón",
-   "dur": 0.027,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797172957969,
-   "titulo": "SD Eibar vs. Real Sporting de Gijón",
-   "dur": 0.877,
-   "gan": 4.49,
-   "neta": 0.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797172949279,
-   "titulo": "SD Eibar vs. Real Sporting de Gijón",
-   "dur": 0.132,
+   "inicio": 1797175995594,
+   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
+   "dur": 0.078,
    "gan": 0.56,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172948354,
-   "titulo": "FC Lorient vs. Lille OSC",
-   "dur": 0.053,
-   "gan": 0.51,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172923124,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.401,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172921971,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.035,
-   "gan": 6.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172829614,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 5.296,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172828204,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.043,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797172828035,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.027,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
