@@ -1,84 +1,84 @@
 {
- "actualizado": 1797149038861,
+ "actualizado": 1797152054550,
  "inicio": 1796271144000,
  "ejecucion": {
-  "inicio": 1797146038413,
-  "fin": 1797149038861,
-  "mensajes": 8029541,
+  "inicio": 1797149054191,
+  "fin": 1797152054550,
+  "mensajes": 7540529,
   "reconexiones": 0,
-  "eventos": 555,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 113,
+  "nuevosRentables": 10,
+  "nuevosNeta": 10.46
  },
- "total": 9829,
- "falsos": 5424,
+ "total": 9925,
+ "falsos": 5440,
  "largos": {
-  "episodios": 18946,
-  "eventos": 135,
+  "episodios": 18843,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
   "episodios": 297,
   "eventos": 32
  },
- "mediana": 0.374,
+ "mediana": 0.372,
  "captura": [
   {
    "s": 0.5,
-   "n": 4426,
-   "gan": 13611.28,
-   "nNeta": 1753,
-   "neta": 4388.75
+   "n": 4457,
+   "gan": 13778.25,
+   "nNeta": 1768,
+   "neta": 4467.98
   },
   {
    "s": 2,
-   "n": 1940,
-   "gan": 6419.95,
-   "nNeta": 653,
-   "neta": 1830.68
+   "n": 1952,
+   "gan": 6455.37,
+   "nNeta": 656,
+   "neta": 1832.92
   },
   {
    "s": 5,
-   "n": 1005,
-   "gan": 3585.62,
-   "nNeta": 291,
-   "neta": 863.36
+   "n": 1011,
+   "gan": 3603.27,
+   "nNeta": 290,
+   "neta": 860.54
   },
   {
    "s": 30,
-   "n": 322,
-   "gan": 1126.86,
-   "nNeta": 95,
-   "neta": 148.03
+   "n": 324,
+   "gan": 1127.27,
+   "nNeta": 94,
+   "neta": 146.22
   }
  ],
- "rentables": 3994,
+ "rentables": 4035,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 142,
-   "descartadas": 723,
-   "neta": 233.11,
-   "dias": 10.16,
-   "semana": 160.6
+   "ops": 145,
+   "descartadas": 725,
+   "neta": 242.55,
+   "dias": 10.12,
+   "semana": 167.74
   },
   {
    "capital": 1000,
-   "ops": 172,
-   "descartadas": 723,
-   "neta": 656.18,
-   "dias": 10.16,
-   "semana": 452.07
+   "ops": 175,
+   "descartadas": 725,
+   "neta": 665.62,
+   "dias": 10.12,
+   "semana": 460.32
   },
   {
    "capital": 2000,
-   "ops": 179,
-   "descartadas": 723,
-   "neta": 905.39,
-   "dias": 10.16,
-   "semana": 623.76
+   "ops": 182,
+   "descartadas": 725,
+   "neta": 914.83,
+   "dias": 10.12,
+   "semana": 632.66
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 140.8,
-   "episodios": 5183,
+   "horas": 141.7,
+   "episodios": 5297,
    "sospechosas": 87,
-   "realistaNeta": 1040.95,
+   "realistaNeta": 1051.41,
    "capital": {
-    "500": 109.03,
-    "1000": 466.39,
-    "2000": 627.49
+    "500": 118.47,
+    "1000": 475.83,
+    "2000": 636.93
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 161,
+  "n": 160,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,42 +278,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9668,
-  "n": 2475,
-  "gan": 7168.48,
-  "nNeta": 916,
-  "neta": 1739.45
+  "conDato": 9765,
+  "n": 2491,
+  "gan": 7216.09,
+  "nNeta": 921,
+  "neta": 1746.86
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2632
+   "n": 2663
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4047
+   "n": 4088
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2129
+   "n": 2147
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 683
+   "n": 687
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 178
+   "n": 179
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 144
+   "n": 145
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796868000000,
-   "n": 1
-  },
   {
    "h": 1796871600000,
    "n": 3
@@ -676,127 +672,131 @@
   {
    "h": 1797145200000,
    "n": 20
+  },
+  {
+   "h": 1797148800000,
+   "n": 114
   }
  ],
  "recientes": [
   {
-   "inicio": 1797147430032,
-   "titulo": "Independiente Santa Fe vs. CA Bucaramanga",
-   "dur": 1608.384,
-   "gan": 0.67,
+   "inicio": 1797152022057,
+   "titulo": "AZ vs. NEC",
+   "dur": 32.137,
+   "gan": 2,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797148257859,
-   "titulo": "Highest temperature in Istanbul on December 13?",
-   "dur": 0.025,
-   "gan": 1.68,
-   "neta": 1.64,
    "lado": "si"
   },
   {
-   "inicio": 1797147500393,
-   "titulo": "SSC Napoli vs. AC Milan",
-   "dur": 18.829,
-   "gan": 12.39,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797147077243,
-   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
-   "dur": 0.004,
+   "inicio": 1797151831819,
+   "titulo": "FK Jablonec vs. Bohemians Praha 1905",
+   "dur": 0.213,
    "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797147077236,
-   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
-   "dur": 0.001,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797147012042,
-   "titulo": "Highest temperature in Lucknow on December 13?",
-   "dur": 0.023,
-   "gan": 0.6,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797146798204,
-   "titulo": "Urawa Red Diamonds vs. Kawasaki Frontale",
-   "dur": 0.579,
-   "gan": 1.55,
-   "neta": 0,
+   "neta": 0.18,
    "lado": "no"
   },
   {
-   "inicio": 1797146605640,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.031,
-   "gan": 1.25,
+   "inicio": 1797151601052,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.422,
+   "gan": 0.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797146546697,
-   "titulo": "Nagoya Grampus vs. FC Mito Holly Hock",
-   "dur": 0.255,
-   "gan": 0.61,
+   "inicio": 1797151599504,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.164,
+   "gan": 0.56,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797146438194,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.769,
+   "inicio": 1797151591584,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 1.052,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151591077,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.416,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151590270,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.057,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151590154,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.059,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151589929,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.054,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151589330,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.216,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151586966,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.024,
    "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151586826,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.035,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797151586260,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.183,
+   "gan": 0.93,
    "neta": 0.17,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797146438125,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.015,
-   "gan": 0.5,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797146437997,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.07,
-   "gan": 2.33,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797146051873,
-   "titulo": "Avispa Fukuoka vs. FC Tōkyō",
-   "dur": 0.182,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797145916199,
-   "titulo": "Urawa Red Diamonds vs. Kawasaki Frontale",
-   "dur": 0.539,
-   "gan": 1,
+   "inicio": 1797151586233,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.002,
+   "gan": 0.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797145915904,
-   "titulo": "Urawa Red Diamonds vs. Kawasaki Frontale",
-   "dur": 0.129,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797151585687,
+   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
+   "dur": 0.149,
+   "gan": 0.63,
+   "neta": 0.14,
    "lado": "si"
   }
  ]
