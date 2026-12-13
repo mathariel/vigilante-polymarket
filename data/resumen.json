@@ -1,21 +1,21 @@
 {
- "actualizado": 1797155070057,
+ "actualizado": 1797158085254,
  "inicio": 1796274181978,
  "ejecucion": {
-  "inicio": 1797152069710,
-  "fin": 1797155070057,
-  "mensajes": 7515653,
-  "reconexiones": 8,
-  "eventos": 574,
+  "inicio": 1797155084855,
+  "fin": 1797158085254,
+  "mensajes": 7420911,
+  "reconexiones": 0,
+  "eventos": 578,
   "errores": [],
-  "nuevos": 6,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9932,
- "falsos": 5446,
+ "total": 9928,
+ "falsos": 5439,
  "largos": {
-  "episodios": 18840,
+  "episodios": 18861,
   "eventos": 136,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 297,
   "eventos": 32
  },
- "mediana": 0.372,
+ "mediana": 0.373,
  "captura": [
   {
    "s": 0.5,
-   "n": 4462,
-   "gan": 13786.78,
+   "n": 4463,
+   "gan": 13788.58,
    "nNeta": 1770,
    "neta": 4469.14
   },
   {
    "s": 2,
-   "n": 1954,
-   "gan": 6458.12,
+   "n": 1955,
+   "gan": 6459.92,
    "nNeta": 656,
    "neta": 1832.92
   },
   {
    "s": 5,
-   "n": 1012,
-   "gan": 3604.32,
+   "n": 1013,
+   "gan": 3606.12,
    "nNeta": 290,
    "neta": 860.54
   },
   {
    "s": 30,
-   "n": 325,
-   "gan": 1128.32,
+   "n": 326,
+   "gan": 1130.12,
    "nNeta": 94,
    "neta": 146.22
   }
  ],
- "rentables": 4036,
+ "rentables": 4031,
  "porCapital": [
   {
    "capital": 500,
    "ops": 145,
    "descartadas": 725,
    "neta": 242.55,
-   "dias": 10.16,
-   "semana": 167.16
+   "dias": 10.09,
+   "semana": 168.2
   },
   {
    "capital": 1000,
    "ops": 175,
    "descartadas": 725,
    "neta": 665.62,
-   "dias": 10.16,
-   "semana": 458.74
+   "dias": 10.09,
+   "semana": 461.57
   },
   {
    "capital": 2000,
    "ops": 182,
    "descartadas": 725,
    "neta": 914.83,
-   "dias": 10.16,
-   "semana": 630.49
+   "dias": 10.09,
+   "semana": 634.39
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 142.5,
-   "episodios": 5304,
+   "horas": 143.3,
+   "episodios": 5306,
    "sospechosas": 87,
    "realistaNeta": 1051.41,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 160,
+  "n": 158,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9772,
-  "n": 2493,
-  "gan": 7218.84,
+  "conDato": 9770,
+  "n": 2494,
+  "gan": 7220.64,
   "nNeta": 921,
   "neta": 1746.86
  },
@@ -288,7 +288,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2665
+   "n": 2660
   },
   {
    "et": "0.1–1 s",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 146
+   "n": 147
   }
  ],
  "porEvento": [
@@ -675,10 +675,26 @@
   },
   {
    "h": 1797152400000,
-   "n": 6
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797155080205,
+   "titulo": "AZ vs. NEC",
+   "dur": 377.469,
+   "gan": 1.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797155131736,
+   "titulo": "Highest temperature in Karachi on December 15?",
+   "dur": 0.016,
+   "gan": 0.52,
+   "neta": 0.39,
+   "lado": "no"
+  },
   {
    "inicio": 1797152065609,
    "titulo": "AZ vs. NEC",
@@ -780,22 +796,6 @@
    "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
    "dur": 0.416,
    "gan": 1.08,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797151590270,
-   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
-   "dur": 0.057,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797151590154,
-   "titulo": "Western Sydney Wanderers FC vs. Wellington Phoenix FC",
-   "dur": 0.059,
-   "gan": 0.99,
    "neta": 0,
    "lado": "si"
   }
