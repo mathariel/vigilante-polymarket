@@ -1,84 +1,84 @@
 {
- "actualizado": 1797170146110,
- "inicio": 1796298334074,
+ "actualizado": 1797173161340,
+ "inicio": 1796301356889,
  "ejecucion": {
-  "inicio": 1797167145745,
-  "fin": 1797170146110,
-  "mensajes": 10748436,
+  "inicio": 1797170160955,
+  "fin": 1797173161340,
+  "mensajes": 12243902,
   "reconexiones": 0,
-  "eventos": 597,
+  "eventos": 579,
   "errores": [],
-  "nuevos": 80,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 134,
+  "nuevosRentables": 10,
+  "nuevosNeta": 2.88
  },
- "total": 10067,
- "falsos": 5477,
+ "total": 10090,
+ "falsos": 5465,
  "largos": {
-  "episodios": 18739,
-  "eventos": 134,
+  "episodios": 18736,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
   "episodios": 280,
   "eventos": 32
  },
- "mediana": 0.374,
+ "mediana": 0.377,
  "captura": [
   {
    "s": 0.5,
-   "n": 4533,
-   "gan": 13887.16,
-   "nNeta": 1804,
-   "neta": 4505.65
+   "n": 4549,
+   "gan": 13912.56,
+   "nNeta": 1793,
+   "neta": 4480.05
   },
   {
    "s": 2,
-   "n": 1973,
-   "gan": 6483.86,
-   "nNeta": 661,
-   "neta": 1838.1
+   "n": 1988,
+   "gan": 6520.69,
+   "nNeta": 665,
+   "neta": 1835.6
   },
   {
    "s": 5,
-   "n": 1021,
-   "gan": 3612.13,
-   "nNeta": 295,
-   "neta": 862.1
+   "n": 1025,
+   "gan": 3621.5,
+   "nNeta": 296,
+   "neta": 861.59
   },
   {
    "s": 30,
-   "n": 328,
-   "gan": 1131.72,
+   "n": 324,
+   "gan": 1128.1,
    "nNeta": 94,
    "neta": 146.22
   }
  ],
- "rentables": 4090,
+ "rentables": 4073,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 148,
-   "descartadas": 736,
-   "neta": 244.75,
-   "dias": 10.01,
-   "semana": 171.19
+   "ops": 146,
+   "descartadas": 740,
+   "neta": 241.26,
+   "dias": 9.93,
+   "semana": 170.01
   },
   {
    "capital": 1000,
-   "ops": 179,
-   "descartadas": 736,
-   "neta": 678.4,
-   "dias": 10.01,
-   "semana": 474.51
+   "ops": 177,
+   "descartadas": 740,
+   "neta": 675.81,
+   "dias": 9.93,
+   "semana": 476.23
   },
   {
    "capital": 2000,
-   "ops": 187,
-   "descartadas": 736,
-   "neta": 930.01,
-   "dias": 10.01,
-   "semana": 650.5
+   "ops": 186,
+   "descartadas": 740,
+   "neta": 926.3,
+   "dias": 9.93,
+   "semana": 652.75
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 146.7,
-   "episodios": 5477,
+   "horas": 147.5,
+   "episodios": 5611,
    "sospechosas": 87,
-   "realistaNeta": 1070.1,
+   "realistaNeta": 1072.98,
    "capital": {
-    "500": 121.36,
-    "1000": 489.3,
-    "2000": 652.8
+    "500": 121.9,
+    "1000": 489.85,
+    "2000": 653.36
    },
    "cumple": true
   }
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 157,
+  "n": 154,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,11 +278,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9910,
-  "n": 2530,
-  "gan": 7271.86,
-  "nNeta": 937,
-  "neta": 1763.73
+  "conDato": 9936,
+  "n": 2549,
+  "gan": 7314.82,
+  "nNeta": 940,
+  "neta": 1759.96
  },
  "duraciones": [
   {
@@ -293,27 +293,27 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4163
+   "n": 4173
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2178
+   "n": 2187
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 693
+   "n": 701
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 179
+   "n": 177
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 149
+   "n": 147
   }
  ],
  "porEvento": [
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796893200000,
-   "n": 5
-  },
   {
    "h": 1796896800000,
    "n": 2
@@ -676,128 +672,132 @@
   {
    "h": 1797166800000,
    "n": 85
+  },
+  {
+   "h": 1797170400000,
+   "n": 134
   }
  ],
  "recientes": [
   {
-   "inicio": 1797168461395,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 1684.354,
-   "gan": 0.69,
+   "inicio": 1797173114537,
+   "titulo": "SD Eibar vs. Real Sporting de Gijón",
+   "dur": 1.057,
+   "gan": 1.43,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797170062648,
-   "titulo": "FC Salzburg vs. Wolfsberger AC",
-   "dur": 3.3,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797170061802,
-   "titulo": "FC Salzburg vs. Wolfsberger AC",
-   "dur": 0.348,
-   "gan": 0.64,
-   "neta": 0.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797170061272,
-   "titulo": "FC Salzburg vs. Wolfsberger AC",
-   "dur": 0.019,
-   "gan": 0.78,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797169837380,
-   "titulo": "SK Sigma Olomouc vs. 1. FC Slovácko",
-   "dur": 0.992,
-   "gan": 1.54,
-   "neta": 0.7,
    "lado": "si"
   },
   {
-   "inicio": 1797169819631,
-   "titulo": "Arsenal FC vs. AFC Bournemouth",
-   "dur": 0.045,
-   "gan": 71.39,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797173059299,
+   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
+   "dur": 0.025,
+   "gan": 0.55,
+   "neta": 0.12,
+   "lado": "si"
   },
   {
-   "inicio": 1797169565412,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 1.317,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797173048606,
+   "titulo": "Brighton & Hove Albion FC vs. Everton FC",
+   "dur": 0.706,
+   "gan": 0.55,
+   "neta": 0.05,
+   "lado": "si"
   },
   {
-   "inicio": 1797169553870,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 1.607,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797169553741,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.096,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797169553124,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.56,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797169552853,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.25,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797169552675,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 0.033,
+   "inicio": 1797173014997,
+   "titulo": "FC Lorient vs. Lille OSC",
+   "dur": 0.04,
    "gan": 0.54,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797172964258,
+   "titulo": "SD Eibar vs. Real Sporting de Gijón",
+   "dur": 0.927,
+   "gan": 4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797172964151,
+   "titulo": "1. FSV Mainz 05 vs. SC Freiburg",
+   "dur": 0.083,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797172959226,
+   "titulo": "SD Eibar vs. Real Sporting de Gijón",
+   "dur": 0.027,
+   "gan": 1.13,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797172957969,
+   "titulo": "SD Eibar vs. Real Sporting de Gijón",
+   "dur": 0.877,
+   "gan": 4.49,
+   "neta": 0.95,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797172949279,
+   "titulo": "SD Eibar vs. Real Sporting de Gijón",
+   "dur": 0.132,
+   "gan": 0.56,
+   "neta": 0.05,
    "lado": "no"
   },
   {
-   "inicio": 1797169515594,
-   "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 7.118,
-   "gan": 0.56,
+   "inicio": 1797172948354,
+   "titulo": "FC Lorient vs. Lille OSC",
+   "dur": 0.053,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797169513795,
+   "inicio": 1797172923124,
    "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 1.562,
-   "gan": 0.66,
+   "dur": 0.401,
+   "gan": 0.74,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797169512478,
+   "inicio": 1797172921971,
    "titulo": "Club Atlético de Madrid vs. Valencia CF",
-   "dur": 1.264,
-   "gan": 1.51,
+   "dur": 0.035,
+   "gan": 6.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797172829614,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 5.296,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797172828204,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.043,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797172828035,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.027,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
