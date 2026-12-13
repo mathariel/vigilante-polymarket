@@ -1,48 +1,48 @@
 {
- "actualizado": 1797188240657,
- "inicio": 1796346899446,
+ "actualizado": 1797191259383,
+ "inicio": 1796361976986,
  "ejecucion": {
-  "inicio": 1797185240295,
-  "fin": 1797188240657,
-  "mensajes": 8109507,
+  "inicio": 1797188259069,
+  "fin": 1797191259383,
+  "mensajes": 8746677,
   "reconexiones": 1,
-  "eventos": 551,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.31
+  "nuevos": 46,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.61
  },
- "total": 10347,
- "falsos": 5498,
+ "total": 10392,
+ "falsos": 5488,
  "largos": {
-  "episodios": 18485,
+  "episodios": 18454,
   "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 274,
-  "eventos": 30
+  "episodios": 275,
+  "eventos": 31
  },
- "mediana": 0.371,
+ "mediana": 0.37,
  "captura": [
   {
    "s": 0.5,
-   "n": 4630,
-   "gan": 14219.46,
-   "nNeta": 1796,
-   "neta": 4569.86
+   "n": 4645,
+   "gan": 14244.99,
+   "nNeta": 1805,
+   "neta": 4578.76
   },
   {
    "s": 2,
-   "n": 2001,
-   "gan": 6731.59,
-   "nNeta": 647,
-   "neta": 1935.09
+   "n": 2005,
+   "gan": 6737.55,
+   "nNeta": 649,
+   "neta": 1935.7
   },
   {
    "s": 5,
-   "n": 1014,
-   "gan": 3692.59,
+   "n": 1015,
+   "gan": 3695.44,
    "nNeta": 276,
    "neta": 843.11
   },
@@ -54,31 +54,31 @@
    "neta": 136.21
   }
  ],
- "rentables": 4098,
+ "rentables": 4121,
  "porCapital": [
   {
    "capital": 500,
    "ops": 148,
-   "descartadas": 725,
+   "descartadas": 727,
    "neta": 242.18,
-   "dias": 9.43,
-   "semana": 179.83
+   "dias": 9.46,
+   "semana": 179.17
   },
   {
    "capital": 1000,
    "ops": 182,
-   "descartadas": 725,
+   "descartadas": 727,
    "neta": 674.27,
-   "dias": 9.43,
-   "semana": 500.69
+   "dias": 9.46,
+   "semana": 498.84
   },
   {
    "capital": 2000,
    "ops": 188,
-   "descartadas": 725,
+   "descartadas": 727,
    "neta": 931.31,
-   "dias": 9.43,
-   "semana": 691.55
+   "dias": 9.46,
+   "semana": 688.99
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 151.7,
-   "episodios": 6140,
-   "sospechosas": 91,
-   "realistaNeta": 1301.07,
+   "horas": 152.5,
+   "episodios": 6186,
+   "sospechosas": 92,
+   "realistaNeta": 1301.68,
    "capital": {
     "500": 131.31,
     "1000": 504.86,
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10193,
-  "n": 2578,
-  "gan": 7629.06,
-  "nNeta": 927,
-  "neta": 1925.13
+  "conDato": 10238,
+  "n": 2582,
+  "gan": 7635.02,
+  "nNeta": 929,
+  "neta": 1925.74
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2765
+   "n": 2777
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4311
+   "n": 4338
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2243
+   "n": 2248
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 704
+   "n": 705
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796914800000,
-   "n": 33
-  },
   {
    "h": 1796918400000,
    "n": 17
@@ -675,128 +671,132 @@
   },
   {
    "h": 1797184800000,
-   "n": 73
+   "n": 81
+  },
+  {
+   "h": 1797188400000,
+   "n": 38
   }
  ],
  "recientes": [
   {
-   "inicio": 1797188216663,
+   "inicio": 1797190959087,
    "titulo": "SV Werder Bremen vs. Bayer 04 Leverkusen",
-   "dur": 0.041,
+   "dur": 4.659,
+   "gan": 0.8,
+   "neta": 0.31,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190959007,
+   "titulo": "SV Werder Bremen vs. Bayer 04 Leverkusen",
+   "dur": 0.044,
+   "gan": 1.21,
+   "neta": 0.71,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190671884,
+   "titulo": "Hansa Rostock vs. SC Verl",
+   "dur": 0.904,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797190491671,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.841,
+   "gan": 1.15,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190491393,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.138,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190491246,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.138,
    "gan": 0.5,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797188213933,
-   "titulo": "SV Werder Bremen vs. Bayer 04 Leverkusen",
-   "dur": 2.668,
-   "gan": 0.9,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797188212980,
-   "titulo": "Wydad Athletic Club vs. Maghreb AS de Fès",
-   "dur": 0.18,
-   "gan": 2.4,
-   "neta": 1.9,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797188139398,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.076,
-   "gan": 0.52,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797188077864,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.444,
-   "gan": 18,
-   "neta": 12.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797188015005,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 1.009,
-   "gan": 3.88,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797188011276,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 0.026,
-   "gan": 3.1,
+   "inicio": 1797190491076,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.074,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797187628291,
-   "titulo": "Real Sociedad de Fútbol vs. Getafe CF",
-   "dur": 1.801,
-   "gan": 0.62,
+   "inicio": 1797190490920,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.111,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797187539934,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 0.4,
-   "gan": 1.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797187452794,
-   "titulo": "Córdoba CF vs. CD Castellón",
-   "dur": 3.47,
-   "gan": 2.07,
+   "inicio": 1797190490787,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.073,
+   "gan": 0.63,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797187384461,
-   "titulo": "KAA Gent vs. St. Truidense VV",
-   "dur": 0.575,
-   "gan": 1.2,
-   "neta": 0.56,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797187375263,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 1.411,
-   "gan": 0.71,
+   "inicio": 1797190490492,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.284,
+   "gan": 0.74,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797187166754,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 0.338,
-   "gan": 0.52,
+   "inicio": 1797190490427,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.009,
+   "gan": 0.63,
+   "neta": 0.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190490390,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.029,
+   "gan": 0.77,
+   "neta": 0.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190490332,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.039,
+   "gan": 0.89,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797190489625,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.706,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797186940880,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 0.331,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797186761154,
-   "titulo": "Parma Calcio 1913 vs. ACF Fiorentina",
-   "dur": 0.319,
-   "gan": 0.57,
-   "neta": 0,
+   "inicio": 1797190489612,
+   "titulo": "Crystal Palace FC vs. Manchester United FC",
+   "dur": 0.009,
+   "gan": 0.58,
+   "neta": 0.13,
    "lado": "no"
   }
  ]
