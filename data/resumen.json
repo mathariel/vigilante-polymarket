@@ -1,21 +1,21 @@
 {
- "actualizado": 1797167131801,
- "inicio": 1796289281274,
+ "actualizado": 1797170146110,
+ "inicio": 1796298334074,
  "ejecucion": {
-  "inicio": 1797164131431,
-  "fin": 1797167131801,
-  "mensajes": 10145507,
+  "inicio": 1797167145745,
+  "fin": 1797170146110,
+  "mensajes": 10748436,
   "reconexiones": 0,
-  "eventos": 603,
+  "eventos": 597,
   "errores": [],
-  "nuevos": 57,
-  "nuevosRentables": 16,
-  "nuevosNeta": 15.25
+  "nuevos": 80,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9990,
- "falsos": 5440,
+ "total": 10067,
+ "falsos": 5477,
  "largos": {
-  "episodios": 18844,
+  "episodios": 18739,
   "eventos": 134,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 280,
   "eventos": 32
  },
- "mediana": 0.375,
+ "mediana": 0.374,
  "captura": [
   {
    "s": 0.5,
-   "n": 4501,
-   "gan": 13818.48,
-   "nNeta": 1796,
-   "neta": 4496.01
+   "n": 4533,
+   "gan": 13887.16,
+   "nNeta": 1804,
+   "neta": 4505.65
   },
   {
    "s": 2,
-   "n": 1962,
-   "gan": 6455.89,
+   "n": 1973,
+   "gan": 6483.86,
    "nNeta": 661,
    "neta": 1838.1
   },
   {
    "s": 5,
-   "n": 1017,
-   "gan": 3609.39,
+   "n": 1021,
+   "gan": 3612.13,
    "nNeta": 295,
    "neta": 862.1
   },
   {
    "s": 30,
-   "n": 326,
-   "gan": 1130.12,
+   "n": 328,
+   "gan": 1131.72,
    "nNeta": 94,
    "neta": 146.22
   }
  ],
- "rentables": 4070,
+ "rentables": 4090,
  "porCapital": [
   {
    "capital": 500,
    "ops": 148,
    "descartadas": 736,
    "neta": 244.75,
-   "dias": 10,
-   "semana": 171.28
+   "dias": 10.01,
+   "semana": 171.19
   },
   {
    "capital": 1000,
    "ops": 179,
    "descartadas": 736,
    "neta": 678.4,
-   "dias": 10,
-   "semana": 474.75
+   "dias": 10.01,
+   "semana": 474.51
   },
   {
    "capital": 2000,
    "ops": 187,
    "descartadas": 736,
    "neta": 930.01,
-   "dias": 10,
-   "semana": 650.83
+   "dias": 10.01,
+   "semana": 650.5
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 145.8,
-   "episodios": 5397,
+   "horas": 146.7,
+   "episodios": 5477,
    "sospechosas": 87,
    "realistaNeta": 1070.1,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 158,
+  "n": 157,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,9 +278,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9832,
-  "n": 2516,
-  "gan": 7240.47,
+  "conDato": 9910,
+  "n": 2530,
+  "gan": 7271.86,
   "nNeta": 937,
   "neta": 1763.73
  },
@@ -288,22 +288,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2670
+   "n": 2690
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4126
+   "n": 4163
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2162
+   "n": 2178
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 691
+   "n": 693
   },
   {
    "et": "30 s–5 min",
@@ -313,7 +313,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 147
+   "n": 149
   }
  ],
  "porEvento": [
@@ -675,128 +675,128 @@
   },
   {
    "h": 1797166800000,
-   "n": 5
+   "n": 85
   }
  ],
  "recientes": [
   {
-   "inicio": 1797167119811,
+   "inicio": 1797168461395,
    "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.908,
-   "gan": 2.77,
-   "neta": 0.96,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797167114866,
-   "titulo": "VfL Osnabrück vs. FC St. Pauli 1910",
-   "dur": 0.15,
-   "gan": 3.47,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797166875348,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.207,
+   "dur": 1684.354,
    "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797166867024,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 4.088,
-   "gan": 0.65,
+   "inicio": 1797170062648,
+   "titulo": "FC Salzburg vs. Wolfsberger AC",
+   "dur": 3.3,
+   "gan": 0.81,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797166866686,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.015,
-   "gan": 0.58,
-   "neta": 0,
+   "inicio": 1797170061802,
+   "titulo": "FC Salzburg vs. Wolfsberger AC",
+   "dur": 0.348,
+   "gan": 0.64,
+   "neta": 0.19,
    "lado": "no"
   },
   {
-   "inicio": 1797166608041,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.267,
-   "gan": 0.51,
-   "neta": 0,
+   "inicio": 1797170061272,
+   "titulo": "FC Salzburg vs. Wolfsberger AC",
+   "dur": 0.019,
+   "gan": 0.78,
+   "neta": 0.32,
    "lado": "no"
   },
   {
-   "inicio": 1797166607930,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.051,
-   "gan": 3.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797166503755,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.805,
-   "gan": 0.79,
-   "neta": 0,
+   "inicio": 1797169837380,
+   "titulo": "SK Sigma Olomouc vs. 1. FC Slovácko",
+   "dur": 0.992,
+   "gan": 1.54,
+   "neta": 0.7,
    "lado": "si"
   },
   {
-   "inicio": 1797166439565,
-   "titulo": "Zalaegerszeg TE vs. Budapest Honved FC",
-   "dur": 0.197,
-   "gan": 0.7,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797166250615,
-   "titulo": "FK Polissia vs. FK Chornomorets Odesa",
-   "dur": 0.956,
-   "gan": 0.85,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797166034931,
-   "titulo": "Bangkok United FC vs. Chonburi FC",
-   "dur": 0.279,
-   "gan": 0.66,
-   "neta": 0.58,
+   "inicio": 1797169819631,
+   "titulo": "Arsenal FC vs. AFC Bournemouth",
+   "dur": 0.045,
+   "gan": 71.39,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797166034685,
-   "titulo": "Bangkok United FC vs. Chonburi FC",
-   "dur": 0.132,
-   "gan": 0.66,
-   "neta": 0.58,
+   "inicio": 1797169565412,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 1.317,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797166034238,
-   "titulo": "Bangkok United FC vs. Chonburi FC",
-   "dur": 0.335,
-   "gan": 0.61,
-   "neta": 0.53,
+   "inicio": 1797169553870,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 1.607,
+   "gan": 0.9,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797165258986,
-   "titulo": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
-   "dur": 0.077,
-   "gan": 0.58,
-   "neta": 0.01,
-   "lado": "si"
+   "inicio": 1797169553741,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.096,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797165119730,
-   "titulo": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
-   "dur": 0.39,
+   "inicio": 1797169553124,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.56,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797169552853,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.25,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797169552675,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 0.033,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797169515594,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 7.118,
    "gan": 0.56,
-   "neta": 0.31,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797169513795,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 1.562,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797169512478,
+   "titulo": "Club Atlético de Madrid vs. Valencia CF",
+   "dur": 1.264,
+   "gan": 1.51,
+   "neta": 0,
    "lado": "si"
   }
  ]
