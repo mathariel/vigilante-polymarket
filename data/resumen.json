@@ -1,50 +1,50 @@
 {
- "actualizado": 1797164116580,
- "inicio": 1796280212447,
+ "actualizado": 1797167131801,
+ "inicio": 1796289281274,
  "ejecucion": {
-  "inicio": 1797161116199,
-  "fin": 1797164116580,
-  "mensajes": 8936192,
+  "inicio": 1797164131431,
+  "fin": 1797167131801,
+  "mensajes": 10145507,
   "reconexiones": 0,
-  "eventos": 567,
+  "eventos": 603,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.73
+  "nuevos": 57,
+  "nuevosRentables": 16,
+  "nuevosNeta": 15.25
  },
- "total": 9961,
- "falsos": 5432,
+ "total": 9990,
+ "falsos": 5440,
  "largos": {
-  "episodios": 18868,
+  "episodios": 18844,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 283,
+  "episodios": 280,
   "eventos": 32
  },
- "mediana": 0.374,
+ "mediana": 0.375,
  "captura": [
   {
    "s": 0.5,
-   "n": 4483,
-   "gan": 13813.78,
-   "nNeta": 1782,
-   "neta": 4476.5
+   "n": 4501,
+   "gan": 13818.48,
+   "nNeta": 1796,
+   "neta": 4496.01
   },
   {
    "s": 2,
-   "n": 1959,
-   "gan": 6469.03,
-   "nNeta": 660,
-   "neta": 1836.27
+   "n": 1962,
+   "gan": 6455.89,
+   "nNeta": 661,
+   "neta": 1838.1
   },
   {
    "s": 5,
-   "n": 1015,
-   "gan": 3610.01,
-   "nNeta": 292,
-   "neta": 861.61
+   "n": 1017,
+   "gan": 3609.39,
+   "nNeta": 295,
+   "neta": 862.1
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 146.22
   }
  ],
- "rentables": 4049,
+ "rentables": 4070,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 147,
-   "descartadas": 728,
-   "neta": 245.17,
-   "dias": 10.09,
-   "semana": 170.12
+   "ops": 148,
+   "descartadas": 736,
+   "neta": 244.75,
+   "dias": 10,
+   "semana": 171.28
   },
   {
    "capital": 1000,
-   "ops": 177,
-   "descartadas": 728,
-   "neta": 668.24,
-   "dias": 10.09,
-   "semana": 463.69
+   "ops": 179,
+   "descartadas": 736,
+   "neta": 678.4,
+   "dias": 10,
+   "semana": 474.75
   },
   {
    "capital": 2000,
-   "ops": 184,
-   "descartadas": 728,
-   "neta": 917.45,
-   "dias": 10.09,
-   "semana": 636.61
+   "ops": 187,
+   "descartadas": 736,
+   "neta": 930.01,
+   "dias": 10,
+   "semana": 650.83
   }
  ],
  "maxBloqueoH": 24,
@@ -157,14 +157,14 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 145,
-   "episodios": 5340,
+   "horas": 145.8,
+   "episodios": 5397,
    "sospechosas": 87,
-   "realistaNeta": 1054.85,
+   "realistaNeta": 1070.1,
    "capital": {
-    "500": 121.09,
-    "1000": 478.45,
-    "2000": 639.55
+    "500": 121.36,
+    "1000": 489.3,
+    "2000": 652.8
    },
    "cumple": true
   }
@@ -278,32 +278,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9803,
-  "n": 2501,
-  "gan": 7232.66,
-  "nNeta": 926,
-  "neta": 1750.3
+  "conDato": 9832,
+  "n": 2516,
+  "gan": 7240.47,
+  "nNeta": 937,
+  "neta": 1763.73
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2664
+   "n": 2670
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4109
+   "n": 4126
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2157
+   "n": 2162
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 689
+   "n": 691
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796889600000,
-   "n": 1
-  },
   {
    "h": 1796893200000,
    "n": 5
@@ -675,129 +671,133 @@
   },
   {
    "h": 1797163200000,
-   "n": 11
+   "n": 63
+  },
+  {
+   "h": 1797166800000,
+   "n": 5
   }
  ],
  "recientes": [
   {
-   "inicio": 1797163892438,
-   "titulo": "Garuda Yaksa vs. Dewa United",
-   "dur": 5.964,
-   "gan": 2.34,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163895083,
-   "titulo": "Bandirmaspor vs. Kayserispor",
-   "dur": 0.582,
-   "gan": 0.97,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163894779,
-   "titulo": "Bandirmaspor vs. Kayserispor",
-   "dur": 0.297,
-   "gan": 0.58,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163894688,
-   "titulo": "Bandirmaspor vs. Kayserispor",
-   "dur": 0.085,
-   "gan": 0.68,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163713163,
+   "inicio": 1797167119811,
    "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.581,
-   "gan": 0.51,
+   "dur": 0.908,
+   "gan": 2.77,
+   "neta": 0.96,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797167114866,
+   "titulo": "VfL Osnabrück vs. FC St. Pauli 1910",
+   "dur": 0.15,
+   "gan": 3.47,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797163453285,
+   "inicio": 1797166875348,
    "titulo": "SS Lazio vs. AS Roma",
-   "dur": 1.541,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163453260,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.014,
+   "dur": 0.207,
    "gan": 0.69,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163451908,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.283,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163406844,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 1.381,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163406676,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.054,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797163405800,
-   "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.288,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797162937827,
-   "titulo": "Lowest temperature in London on December 15?",
-   "dur": 0.371,
-   "gan": 1.6,
-   "neta": 1.49,
    "lado": "no"
   },
   {
-   "inicio": 1797162716350,
+   "inicio": 1797166867024,
    "titulo": "SS Lazio vs. AS Roma",
-   "dur": 0.27,
+   "dur": 4.088,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166866686,
+   "titulo": "SS Lazio vs. AS Roma",
+   "dur": 0.015,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166608041,
+   "titulo": "SS Lazio vs. AS Roma",
+   "dur": 0.267,
    "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166607930,
+   "titulo": "SS Lazio vs. AS Roma",
+   "dur": 0.051,
+   "gan": 3.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166503755,
+   "titulo": "SS Lazio vs. AS Roma",
+   "dur": 0.805,
+   "gan": 0.79,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797162667469,
-   "titulo": "Highest temperature in Istanbul on December 13?",
-   "dur": 0.027,
-   "gan": 0.52,
-   "neta": 0.5,
+   "inicio": 1797166439565,
+   "titulo": "Zalaegerszeg TE vs. Budapest Honved FC",
+   "dur": 0.197,
+   "gan": 0.7,
+   "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1797162645857,
-   "titulo": "PSV vs. Telstar 1963",
-   "dur": 0.738,
-   "gan": 0.86,
+   "inicio": 1797166250615,
+   "titulo": "FK Polissia vs. FK Chornomorets Odesa",
+   "dur": 0.956,
+   "gan": 0.85,
+   "neta": 0.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797166034931,
+   "titulo": "Bangkok United FC vs. Chonburi FC",
+   "dur": 0.279,
+   "gan": 0.66,
+   "neta": 0.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166034685,
+   "titulo": "Bangkok United FC vs. Chonburi FC",
+   "dur": 0.132,
+   "gan": 0.66,
+   "neta": 0.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797166034238,
+   "titulo": "Bangkok United FC vs. Chonburi FC",
+   "dur": 0.335,
+   "gan": 0.61,
    "neta": 0.53,
    "lado": "no"
+  },
+  {
+   "inicio": 1797165258986,
+   "titulo": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
+   "dur": 0.077,
+   "gan": 0.58,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797165119730,
+   "titulo": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
+   "dur": 0.39,
+   "gan": 0.56,
+   "neta": 0.31,
+   "lado": "si"
   }
  ]
 }
