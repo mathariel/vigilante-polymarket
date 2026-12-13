@@ -1,21 +1,21 @@
 {
- "actualizado": 1797203320519,
- "inicio": 1796392140018,
+ "actualizado": 1797206334726,
+ "inicio": 1796395146639,
  "ejecucion": {
-  "inicio": 1797200320173,
-  "fin": 1797203320519,
-  "mensajes": 6193477,
+  "inicio": 1797203334364,
+  "fin": 1797206334726,
+  "mensajes": 6367415,
   "reconexiones": 0,
-  "eventos": 505,
+  "eventos": 487,
   "errores": [],
-  "nuevos": 28,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.32
+  "nuevos": 13,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.28
  },
- "total": 10751,
- "falsos": 5458,
+ "total": 10757,
+ "falsos": 5454,
  "largos": {
-  "episodios": 18198,
+  "episodios": 18203,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.364,
+ "mediana": 0.363,
  "captura": [
   {
    "s": 0.5,
-   "n": 4777,
-   "gan": 14507.89,
-   "nNeta": 1874,
-   "neta": 4682.73
+   "n": 4775,
+   "gan": 14506.95,
+   "nNeta": 1873,
+   "neta": 4680.02
   },
   {
    "s": 2,
    "n": 2035,
-   "gan": 6768.24,
-   "nNeta": 664,
-   "neta": 1938.66
+   "gan": 6770.54,
+   "nNeta": 665,
+   "neta": 1938.94
   },
   {
    "s": 5,
-   "n": 1020,
-   "gan": 3683.94,
-   "nNeta": 271,
-   "neta": 837.04
+   "n": 1021,
+   "gan": 3687.13,
+   "nNeta": 272,
+   "neta": 837.32
   },
   {
    "s": 30,
-   "n": 309,
-   "gan": 1152.81,
+   "n": 308,
+   "gan": 1151.92,
    "nNeta": 79,
    "neta": 136.85
   }
  ],
- "rentables": 4259,
+ "rentables": 4262,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 153,
-   "descartadas": 731,
-   "neta": 246.54,
+   "ops": 152,
+   "descartadas": 732,
+   "neta": 245.19,
    "dias": 9.35,
-   "semana": 184.56
+   "semana": 183.48
   },
   {
    "capital": 1000,
-   "ops": 187,
-   "descartadas": 731,
-   "neta": 682.54,
+   "ops": 186,
+   "descartadas": 732,
+   "neta": 681.19,
    "dias": 9.35,
-   "semana": 510.95
+   "semana": 509.76
   },
   {
    "capital": 2000,
-   "ops": 199,
-   "descartadas": 731,
-   "neta": 952.29,
+   "ops": 198,
+   "descartadas": 732,
+   "neta": 950.94,
    "dias": 9.35,
-   "semana": 712.88
+   "semana": 711.62
   }
  ],
  "maxBloqueoH": 24,
@@ -157,10 +157,10 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 155.8,
-   "episodios": 6685,
-   "sospechosas": 94,
-   "realistaNeta": 1341.46,
+   "horas": 156.7,
+   "episodios": 6698,
+   "sospechosas": 95,
+   "realistaNeta": 1341.74,
    "capital": {
     "500": 135.67,
     "1000": 513.13,
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 155,
   "top": [
    {
     "inicio": 1796593676729,
@@ -278,37 +278,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10597,
-  "n": 2633,
-  "gan": 7719.49,
+  "conDato": 10602,
+  "n": 2632,
+  "gan": 7720.39,
   "nNeta": 947,
-  "neta": 1936.13
+  "neta": 1935.06
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2902
+   "n": 2908
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4490
+   "n": 4491
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2326
+   "n": 2324
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 711
+   "n": 713
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 166
   },
   {
    "et": "> 5 min",
@@ -675,10 +675,114 @@
   },
   {
    "h": 1797202800000,
-   "n": 14
+   "n": 27
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797204375083,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 1.046,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204325611,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.085,
+   "gan": 0.75,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204325559,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.034,
+   "gan": 0.59,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204325388,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.127,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204325130,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.155,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204325028,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.043,
+   "gan": 1.22,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204324756,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.201,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204324607,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.041,
+   "gan": 1.94,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797204300732,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+   "dur": 0.087,
+   "gan": 0.63,
+   "neta": 0.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797203874443,
+   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
+   "dur": 0.099,
+   "gan": 0.65,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797203608434,
+   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
+   "dur": 0.063,
+   "gan": 0.55,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797203421653,
+   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
+   "dur": 6.138,
+   "gan": 1.24,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797203406731,
+   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
+   "dur": 9.323,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797203263820,
    "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
@@ -693,110 +797,6 @@
    "dur": 1.201,
    "gan": 0.86,
    "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203262543,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.041,
-   "gan": 1.11,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203261736,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.79,
-   "gan": 0.98,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203261148,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.059,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203261087,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.025,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203230434,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.089,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203230313,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.01,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203230028,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.027,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203226780,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.431,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203223657,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 2.71,
-   "gan": 0.65,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203223468,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.186,
-   "gan": 0.78,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203220252,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 2.521,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203211214,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 4.019,
-   "gan": 2.67,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797201574023,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 9.942,
-   "gan": 2.8,
-   "neta": 1.27,
    "lado": "si"
   }
  ]
