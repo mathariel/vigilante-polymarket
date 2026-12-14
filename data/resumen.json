@@ -1,21 +1,21 @@
 {
- "actualizado": 1797260634000,
+ "actualizado": 1797263650456,
  "inicio": 1796410261169,
  "ejecucion": {
-  "inicio": 1797257633614,
-  "fin": 1797260634000,
-  "mensajes": 4313094,
+  "inicio": 1797260650089,
+  "fin": 1797263650456,
+  "mensajes": 5014876,
   "reconexiones": 0,
-  "eventos": 534,
+  "eventos": 524,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 23,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.64
  },
- "total": 10595,
- "falsos": 5467,
+ "total": 10614,
+ "falsos": 5478,
  "largos": {
-  "episodios": 18499,
+  "episodios": 18474,
   "eventos": 133,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4721,
-   "gan": 14324.65,
-   "nNeta": 1845,
-   "neta": 4630.37
+   "n": 4728,
+   "gan": 14330.36,
+   "nNeta": 1851,
+   "neta": 4631.99
   },
   {
    "s": 2,
-   "n": 2031,
-   "gan": 6707.16,
-   "nNeta": 664,
-   "neta": 1929.91
+   "n": 2032,
+   "gan": 6708.25,
+   "nNeta": 666,
+   "neta": 1930.3
   },
   {
    "s": 5,
-   "n": 1032,
-   "gan": 3662.4,
-   "nNeta": 276,
-   "neta": 830.86
+   "n": 1033,
+   "gan": 3663.34,
+   "nNeta": 277,
+   "neta": 831.11
   },
   {
    "s": 30,
-   "n": 322,
-   "gan": 1197.71,
-   "nNeta": 85,
-   "neta": 155.66
+   "n": 323,
+   "gan": 1198.65,
+   "nNeta": 86,
+   "neta": 155.91
   }
  ],
- "rentables": 4199,
+ "rentables": 4212,
  "porCapital": [
   {
    "capital": 500,
    "ops": 154,
-   "descartadas": 724,
+   "descartadas": 727,
    "neta": 269.06,
-   "dias": 9.82,
-   "semana": 191.79
+   "dias": 9.85,
+   "semana": 191.12
   },
   {
    "capital": 1000,
    "ops": 189,
-   "descartadas": 724,
+   "descartadas": 727,
    "neta": 704.55,
-   "dias": 9.82,
-   "semana": 502.22
+   "dias": 9.85,
+   "semana": 500.45
   },
   {
    "capital": 2000,
    "ops": 201,
-   "descartadas": 724,
+   "descartadas": 727,
    "neta": 974.3,
-   "dias": 9.82,
-   "semana": 694.51
+   "dias": 9.85,
+   "semana": 692.04
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 10,
-   "episodios": 75,
+   "horas": 10.8,
+   "episodios": 98,
    "sospechosas": 0,
-   "realistaNeta": 25.21,
+   "realistaNeta": 25.85,
    "capital": {
     "500": 23.75,
     "1000": 23.75,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10440,
-  "n": 2622,
-  "gan": 7653.1,
-  "nNeta": 942,
-  "neta": 1926.78
+  "conDato": 10459,
+  "n": 2625,
+  "gan": 7655.87,
+  "nNeta": 945,
+  "neta": 1927.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2849
+   "n": 2857
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4417
+   "n": 4425
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2284
+   "n": 2286
   },
   {
    "et": "5–30 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 181
+   "n": 182
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796979600000,
-   "n": 2
-  },
   {
    "h": 1796983200000,
    "n": 10
@@ -690,128 +686,132 @@
   {
    "h": 1797256800000,
    "n": 3
+  },
+  {
+   "h": 1797260400000,
+   "n": 23
   }
  ],
  "recientes": [
   {
-   "inicio": 1797258657397,
+   "inicio": 1797263626803,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.007,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263624991,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.02,
+   "gan": 0.56,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263624814,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.093,
+   "gan": 0.57,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263624672,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.06,
+   "gan": 0.52,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263623202,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 1.444,
+   "gan": 0.5,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263622949,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.249,
+   "gan": 2.48,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263622762,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 0.187,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263617641,
+   "titulo": "Kerala Blasters FC vs. Punjab FC",
+   "dur": 4.357,
+   "gan": 1,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797263181555,
+   "titulo": "Neftchi Baku PFC vs. Imisli FK",
+   "dur": 0.981,
+   "gan": 0.55,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797262918340,
+   "titulo": "Elon Musk # tweets December 12 - December 14, 2026?",
+   "dur": 0.003,
+   "gan": 1.15,
+   "neta": 0.93,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797261744423,
    "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 110.298,
-   "gan": 0.9,
+   "dur": 0.697,
+   "gan": 0.98,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797258609379,
+   "inicio": 1797261629194,
    "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 46.84,
-   "gan": 0.97,
+   "dur": 0.113,
+   "gan": 0.64,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797257097762,
-   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
-   "dur": 0.073,
-   "gan": 0.54,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797254658636,
-   "titulo": "Persib Bandung vs. PSS Sleman",
-   "dur": 0.838,
-   "gan": 1.02,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797253779613,
-   "titulo": "Highest temperature in Wuhan on December 15?",
-   "dur": 0.054,
-   "gan": 0.67,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797251571988,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 4.071,
-   "gan": 0.7,
-   "neta": 0.43,
+   "inicio": 1797261619966,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 0.346,
+   "gan": 0.75,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797251147298,
-   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
-   "dur": 48.762,
-   "gan": 0.87,
+   "inicio": 1797261618215,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 1.65,
+   "gan": 0.75,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797250936818,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.398,
-   "gan": 0.88,
+   "inicio": 1797261544028,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 0.131,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935331,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.283,
-   "gan": 3.48,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935299,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.029,
-   "gan": 4.18,
-   "neta": 0.77,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935269,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.029,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935239,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.028,
-   "gan": 2.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935164,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.057,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250935127,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.033,
-   "gan": 2.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797250934926,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 0.142,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
