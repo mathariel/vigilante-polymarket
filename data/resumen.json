@@ -1,21 +1,21 @@
 {
- "actualizado": 1797281770718,
- "inicio": 1796416297155,
+ "actualizado": 1797284787555,
+ "inicio": 1796419313283,
  "ejecucion": {
-  "inicio": 1797278770345,
-  "fin": 1797281770718,
-  "mensajes": 8756858,
-  "reconexiones": 16,
-  "eventos": 500,
+  "inicio": 1797281787198,
+  "fin": 1797284787555,
+  "mensajes": 7929426,
+  "reconexiones": 5,
+  "eventos": 499,
   "errores": [],
-  "nuevos": 36,
+  "nuevos": 70,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.22
+  "nuevosNeta": 0.75
  },
- "total": 10708,
- "falsos": 5505,
+ "total": 10637,
+ "falsos": 5539,
  "largos": {
-  "episodios": 18395,
+  "episodios": 18440,
   "eventos": 134,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 230,
   "eventos": 30
  },
- "mediana": 0.361,
+ "mediana": 0.364,
  "captura": [
   {
    "s": 0.5,
-   "n": 4743,
-   "gan": 14293.96,
-   "nNeta": 1863,
-   "neta": 4640.01
+   "n": 4724,
+   "gan": 14223.39,
+   "nNeta": 1841,
+   "neta": 4604.35
   },
   {
    "s": 2,
-   "n": 2042,
-   "gan": 6693.96,
-   "nNeta": 666,
-   "neta": 1913.79
+   "n": 2034,
+   "gan": 6674.12,
+   "nNeta": 657,
+   "neta": 1904.73
   },
   {
    "s": 5,
    "n": 1035,
-   "gan": 3652.58,
-   "nNeta": 276,
-   "neta": 825.54
+   "gan": 3650.79,
+   "nNeta": 275,
+   "neta": 820.11
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 151.87
   }
  ],
- "rentables": 4227,
+ "rentables": 4182,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 156,
-   "descartadas": 731,
-   "neta": 271.72,
-   "dias": 9.97,
-   "semana": 190.69
+   "ops": 153,
+   "descartadas": 722,
+   "neta": 263.71,
+   "dias": 9.99,
+   "semana": 184.83
   },
   {
    "capital": 1000,
-   "ops": 188,
-   "descartadas": 731,
-   "neta": 688.06,
-   "dias": 9.97,
-   "semana": 482.88
+   "ops": 185,
+   "descartadas": 722,
+   "neta": 680.05,
+   "dias": 9.99,
+   "semana": 476.65
   },
   {
    "capital": 2000,
-   "ops": 200,
-   "descartadas": 731,
-   "neta": 957.41,
-   "dias": 9.97,
-   "semana": 671.91
+   "ops": 197,
+   "descartadas": 722,
+   "neta": 949.4,
+   "dias": 9.99,
+   "semana": 665.43
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 15.8,
-   "episodios": 364,
+   "horas": 16.7,
+   "episodios": 434,
    "sospechosas": 2,
-   "realistaNeta": 33.32,
+   "realistaNeta": 34.07,
    "capital": {
     "500": 27.05,
     "1000": 27.5,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 154,
+  "n": 153,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10554,
-  "n": 2632,
-  "gan": 7619.27,
-  "nNeta": 948,
-  "neta": 1912.65
+  "conDato": 10484,
+  "n": 2626,
+  "gan": 7602.56,
+  "nNeta": 936,
+  "neta": 1903.25
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2891
+   "n": 2875
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4482
+   "n": 4438
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2287
+   "n": 2275
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797001200000,
-   "n": 11
-  },
   {
    "h": 1797004800000,
    "n": 65
@@ -690,128 +686,132 @@
   {
    "h": 1797278400000,
    "n": 36
+  },
+  {
+   "h": 1797282000000,
+   "n": 70
   }
  ],
  "recientes": [
   {
-   "inicio": 1797281071047,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 4.026,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797281068235,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 2.579,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797281038312,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.348,
-   "gan": 0.75,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797281038156,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.001,
-   "gan": 0.53,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797281038142,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.003,
-   "gan": 0.55,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797281031263,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.149,
-   "gan": 0.7,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280993795,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 9.561,
-   "gan": 0.76,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280992729,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.267,
-   "gan": 0.51,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280992530,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.048,
-   "gan": 0.76,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280992422,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.017,
-   "gan": 1.83,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280947466,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.826,
-   "gan": 2.45,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280751980,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga - Halftime Result",
-   "dur": 1,
-   "gan": 1.87,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797280725312,
+   "inicio": 1797284696273,
    "titulo": "Hull City AFC vs. Tottenham Hotspur FC",
-   "dur": 1.406,
-   "gan": 1.35,
+   "dur": 0.899,
+   "gan": 0.78,
+   "neta": 0.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284662605,
+   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "dur": 0.097,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797284652096,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.095,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797280674914,
-   "titulo": "Bank of England decision in December?",
-   "dur": 0.034,
-   "gan": 0.51,
+   "inicio": 1797284652070,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.021,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284643007,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 6.401,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284631419,
+   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "dur": 0.598,
+   "gan": 0.62,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797280530415,
-   "titulo": "Bank of England decision in December?",
-   "dur": 0.244,
-   "gan": 0.65,
-   "neta": 0.36,
+   "inicio": 1797284625685,
+   "titulo": "FC Zlín vs. FC Viktoria Plzeň",
+   "dur": 4.808,
+   "gan": 0.93,
+   "neta": 0.75,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284605946,
+   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "dur": 0.929,
+   "gan": 0.9,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1797284603800,
+   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "dur": 1.724,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797284601178,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.081,
+   "gan": 2.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284600932,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.173,
+   "gan": 1.15,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284481165,
+   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "dur": 1.375,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284461387,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.191,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284460966,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.316,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797284397785,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.23,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
