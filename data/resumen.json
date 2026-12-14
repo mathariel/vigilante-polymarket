@@ -1,21 +1,21 @@
 {
- "actualizado": 1797242532360,
+ "actualizado": 1797245550427,
  "inicio": 1796404219291,
  "ejecucion": {
-  "inicio": 1797239532097,
-  "fin": 1797242532360,
-  "mensajes": 3574839,
-  "reconexiones": 5,
-  "eventos": 499,
+  "inicio": 1797242550048,
+  "fin": 1797245550427,
+  "mensajes": 3712559,
+  "reconexiones": 3,
+  "eventos": 515,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 24,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.41
  },
- "total": 10694,
- "falsos": 5476,
+ "total": 10679,
+ "falsos": 5474,
  "largos": {
-  "episodios": 18351,
+  "episodios": 18373,
   "eventos": 129,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4763,
-   "gan": 14527.62,
-   "nNeta": 1875,
-   "neta": 4712.86
+   "n": 4755,
+   "gan": 14469.13,
+   "nNeta": 1861,
+   "neta": 4665.41
   },
   {
    "s": 2,
-   "n": 2029,
-   "gan": 6779.46,
-   "nNeta": 666,
-   "neta": 1955.83
+   "n": 2035,
+   "gan": 6793.14,
+   "nNeta": 664,
+   "neta": 1953.54
   },
   {
    "s": 5,
-   "n": 1026,
-   "gan": 3707.24,
-   "nNeta": 278,
-   "neta": 855.4
+   "n": 1033,
+   "gan": 3728.57,
+   "nNeta": 277,
+   "neta": 855.01
   },
   {
    "s": 30,
-   "n": 317,
-   "gan": 1174.52,
-   "nNeta": 84,
-   "neta": 155.39
+   "n": 320,
+   "gan": 1196.02,
+   "nNeta": 85,
+   "neta": 155.66
   }
  ],
- "rentables": 4255,
+ "rentables": 4237,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 155,
+   "ops": 153,
    "descartadas": 730,
-   "neta": 268.18,
-   "dias": 9.69,
-   "semana": 193.83
+   "neta": 268.3,
+   "dias": 9.7,
+   "semana": 193.62
   },
   {
    "capital": 1000,
-   "ops": 189,
+   "ops": 188,
    "descartadas": 730,
-   "neta": 704.18,
-   "dias": 9.69,
-   "semana": 508.96
+   "neta": 703.79,
+   "dias": 9.7,
+   "semana": 507.9
   },
   {
    "capital": 2000,
-   "ops": 201,
+   "ops": 200,
    "descartadas": 730,
-   "neta": 973.93,
-   "dias": 9.69,
-   "semana": 703.92
+   "neta": 973.54,
+   "dias": 9.7,
+   "semana": 702.57
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 5,
-   "episodios": 20,
+   "horas": 5.8,
+   "episodios": 44,
    "sospechosas": 0,
-   "realistaNeta": 23.86,
+   "realistaNeta": 24.27,
    "capital": {
     "500": 22.99,
     "1000": 22.99,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10537,
-  "n": 2624,
-  "gan": 7732.29,
-  "nNeta": 948,
-  "neta": 1956.31
+  "conDato": 10522,
+  "n": 2631,
+  "gan": 7748.35,
+  "nNeta": 947,
+  "neta": 1954.43
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2866
+   "n": 2860
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4482
+   "n": 4473
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2308
+   "n": 2300
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 709
+   "n": 713
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 175
+   "n": 178
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796961600000,
-   "n": 23
-  },
   {
    "h": 1796965200000,
    "n": 4
@@ -690,127 +686,131 @@
   {
    "h": 1797238800000,
    "n": 2
+  },
+  {
+   "h": 1797242400000,
+   "n": 24
   }
  ],
  "recientes": [
   {
-   "inicio": 1797241766194,
-   "titulo": "Persita Tangerang vs. Bhayangkara Presisi Lampung FC",
-   "dur": 0.852,
-   "gan": 1.6,
-   "neta": 0.96,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797240453732,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 0.26,
-   "gan": 2.28,
-   "neta": 1.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797237976489,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 0.338,
-   "gan": 0.99,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797237036366,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 87.634,
-   "gan": 0.52,
+   "inicio": 1797245067420,
+   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
+   "dur": 258.884,
+   "gan": 2.91,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797236946661,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 89.704,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797236743545,
+   "inicio": 1797245189791,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
    "dur": 0.239,
-   "gan": 1.1,
-   "neta": 0.48,
+   "gan": 1.54,
+   "neta": 0.7,
    "lado": "no"
   },
   {
-   "inicio": 1797235758562,
-   "titulo": "Persita Tangerang vs. Bhayangkara Presisi Lampung FC",
-   "dur": 80.633,
-   "gan": 0.57,
+   "inicio": 1797244962774,
+   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
+   "dur": 22.97,
+   "gan": 3.49,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797235721553,
-   "titulo": "Highest temperature in Munich on December 14?",
-   "dur": 69.131,
-   "gan": 18.56,
-   "neta": 18.2,
-   "lado": "si"
+   "inicio": 1797244918582,
+   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
+   "dur": 25.251,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797235731990,
+   "inicio": 1797244915958,
+   "titulo": "Turan Tovuz vs. Araz Nakhchivan PFK",
+   "dur": 1.788,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797244457536,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 0.784,
-   "gan": 1,
+   "dur": 0.243,
+   "gan": 1.59,
+   "neta": 0.38,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797244456517,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+   "dur": 1.013,
+   "gan": 1.84,
+   "neta": 0.43,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797243945144,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 5.633,
+   "gan": 7.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797243874180,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 42.59,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797243871636,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": -0.047,
+   "gan": 0.54,
    "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1797235696311,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 34.848,
-   "gan": 1.22,
-   "neta": 0.12,
+   "inicio": 1797243813317,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 10.083,
+   "gan": 3.14,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797235721477,
-   "titulo": "Highest temperature in Wuhan on December 14?",
-   "dur": 1.926,
-   "gan": 3.19,
-   "neta": 3.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797235681941,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 13.073,
-   "gan": 1.22,
-   "neta": 0.12,
+   "inicio": 1797243713957,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 0.012,
+   "gan": 0.64,
+   "neta": 0.06,
    "lado": "no"
   },
   {
-   "inicio": 1797235516291,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 164.327,
-   "gan": 0.71,
-   "neta": 0.11,
+   "inicio": 1797243713632,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 0.236,
+   "gan": 0.58,
+   "neta": 0.01,
    "lado": "no"
   },
   {
-   "inicio": 1797235501560,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 13.417,
-   "gan": 0.71,
-   "neta": 0.11,
+   "inicio": 1797243713520,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 0.107,
+   "gan": 0.58,
+   "neta": 0.01,
    "lado": "no"
   },
   {
-   "inicio": 1797235396871,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 103.646,
-   "gan": 0.71,
-   "neta": 0.11,
+   "inicio": 1797243688558,
+   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
+   "dur": 11.78,
+   "gan": 2.3,
+   "neta": 0,
    "lado": "no"
   }
  ]
