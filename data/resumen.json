@@ -1,43 +1,43 @@
 {
- "actualizado": 1797251577532,
+ "actualizado": 1797254592465,
  "inicio": 1796407245429,
  "ejecucion": {
-  "inicio": 1797248577171,
-  "fin": 1797251577532,
-  "mensajes": 4294915,
+  "inicio": 1797251592171,
+  "fin": 1797254592466,
+  "mensajes": 4948769,
   "reconexiones": 0,
-  "eventos": 505,
+  "eventos": 537,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.94
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10682,
- "falsos": 5481,
+ "total": 10629,
+ "falsos": 5473,
  "largos": {
-  "episodios": 18375,
-  "eventos": 130,
+  "episodios": 18445,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.365,
+ "mediana": 0.366,
  "captura": [
   {
    "s": 0.5,
-   "n": 4747,
-   "gan": 14399.05,
-   "nNeta": 1859,
-   "neta": 4657.12
+   "n": 4731,
+   "gan": 14352.81,
+   "nNeta": 1850,
+   "neta": 4642.54
   },
   {
    "s": 2,
-   "n": 2034,
-   "gan": 6712.7,
-   "nNeta": 665,
-   "neta": 1930.33
+   "n": 2032,
+   "gan": 6708.77,
+   "nNeta": 664,
+   "neta": 1929.91
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 155.66
   }
  ],
- "rentables": 4240,
+ "rentables": 4209,
  "porCapital": [
   {
    "capital": 500,
    "ops": 154,
-   "descartadas": 728,
+   "descartadas": 726,
    "neta": 269.06,
-   "dias": 9.75,
-   "semana": 193.21
+   "dias": 9.76,
+   "semana": 192.98
   },
   {
    "capital": 1000,
    "ops": 189,
-   "descartadas": 728,
+   "descartadas": 726,
    "neta": 704.55,
-   "dias": 9.75,
-   "semana": 505.94
+   "dias": 9.76,
+   "semana": 505.33
   },
   {
    "capital": 2000,
    "ops": 201,
-   "descartadas": 728,
+   "descartadas": 726,
    "neta": 974.3,
-   "dias": 9.75,
-   "semana": 699.64
+   "dias": 9.76,
+   "semana": 698.8
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 7.5,
-   "episodios": 70,
+   "horas": 8.3,
+   "episodios": 71,
    "sospechosas": 0,
    "realistaNeta": 25.21,
    "capital": {
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 157,
+  "n": 156,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10525,
-  "n": 2628,
-  "gan": 7661.67,
-  "nNeta": 946,
-  "neta": 1927.75
+  "conDato": 10473,
+  "n": 2625,
+  "gan": 7656.86,
+  "nNeta": 944,
+  "neta": 1927.22
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2871
+   "n": 2859
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4468
+   "n": 4434
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2298
+   "n": 2291
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796972400000,
-   "n": 4
-  },
   {
    "h": 1796976000000,
    "n": 1
@@ -690,9 +686,21 @@
   {
    "h": 1797249600000,
    "n": 18
+  },
+  {
+   "h": 1797253200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797253779613,
+   "titulo": "Highest temperature in Wuhan on December 15?",
+   "dur": 0.054,
+   "gan": 0.67,
+   "neta": 0.51,
+   "lado": "si"
+  },
   {
    "inicio": 1797251571988,
    "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
@@ -804,14 +812,6 @@
    "gan": 0.52,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797250913975,
-   "titulo": "FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi",
-   "dur": 3.684,
-   "gan": 0.6,
-   "neta": 0.18,
-   "lado": "no"
   }
  ]
 }
