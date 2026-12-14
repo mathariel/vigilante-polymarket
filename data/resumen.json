@@ -1,21 +1,21 @@
 {
- "actualizado": 1797263650456,
+ "actualizado": 1797266676239,
  "inicio": 1796410261169,
  "ejecucion": {
-  "inicio": 1797260650089,
-  "fin": 1797263650456,
-  "mensajes": 5014876,
+  "inicio": 1797263675974,
+  "fin": 1797266676240,
+  "mensajes": 6291957,
   "reconexiones": 0,
-  "eventos": 524,
+  "eventos": 513,
   "errores": [],
-  "nuevos": 23,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.64
+  "nuevos": 8,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.8
  },
- "total": 10614,
- "falsos": 5478,
+ "total": 10602,
+ "falsos": 5486,
  "largos": {
-  "episodios": 18474,
+  "episodios": 18482,
   "eventos": 133,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.367,
+ "mediana": 0.366,
  "captura": [
   {
    "s": 0.5,
-   "n": 4728,
-   "gan": 14330.36,
-   "nNeta": 1851,
-   "neta": 4631.99
+   "n": 4720,
+   "gan": 14318.77,
+   "nNeta": 1849,
+   "neta": 4628.27
   },
   {
    "s": 2,
-   "n": 2032,
-   "gan": 6708.25,
+   "n": 2031,
+   "gan": 6702.82,
    "nNeta": 666,
-   "neta": 1930.3
+   "neta": 1927.06
   },
   {
    "s": 5,
-   "n": 1033,
-   "gan": 3663.34,
-   "nNeta": 277,
-   "neta": 831.11
+   "n": 1031,
+   "gan": 3657.05,
+   "nNeta": 276,
+   "neta": 827.07
   },
   {
    "s": 30,
-   "n": 323,
-   "gan": 1198.65,
-   "nNeta": 86,
-   "neta": 155.91
+   "n": 322,
+   "gan": 1193.63,
+   "nNeta": 85,
+   "neta": 151.87
   }
  ],
- "rentables": 4212,
+ "rentables": 4203,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 154,
-   "descartadas": 727,
-   "neta": 269.06,
-   "dias": 9.85,
-   "semana": 191.12
+   "ops": 157,
+   "descartadas": 726,
+   "neta": 284.33,
+   "dias": 9.87,
+   "semana": 201.6
   },
   {
    "capital": 1000,
    "ops": 189,
-   "descartadas": 727,
-   "neta": 704.55,
-   "dias": 9.85,
-   "semana": 500.45
+   "descartadas": 726,
+   "neta": 701.71,
+   "dias": 9.87,
+   "semana": 497.53
   },
   {
    "capital": 2000,
    "ops": 201,
-   "descartadas": 727,
-   "neta": 974.3,
-   "dias": 9.85,
-   "semana": 692.04
+   "descartadas": 726,
+   "neta": 971.06,
+   "dias": 9.87,
+   "semana": 688.51
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 10.8,
-   "episodios": 98,
+   "horas": 11.7,
+   "episodios": 106,
    "sospechosas": 0,
-   "realistaNeta": 25.85,
+   "realistaNeta": 26.65,
    "capital": {
-    "500": 23.75,
-    "1000": 23.75,
-    "2000": 23.75
+    "500": 24.55,
+    "1000": 24.55,
+    "2000": 24.55
    },
    "cumple": true
   }
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10459,
-  "n": 2625,
-  "gan": 7655.87,
-  "nNeta": 945,
-  "neta": 1927.42
+  "conDato": 10447,
+  "n": 2620,
+  "gan": 7647.32,
+  "nNeta": 944,
+  "neta": 1924.04
  },
  "duraciones": [
   {
@@ -307,17 +307,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4425
+   "n": 4420
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2286
+   "n": 2281
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 710
+   "n": 709
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 141
+   "n": 140
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796983200000,
-   "n": 10
-  },
   {
    "h": 1796986800000,
    "n": 5
@@ -690,9 +686,77 @@
   {
    "h": 1797260400000,
    "n": 23
+  },
+  {
+   "h": 1797264000000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797266551420,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 0.498,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797266551322,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 0.019,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797266062356,
+   "titulo": "Smouha SC vs. Zamalek SC",
+   "dur": 0.217,
+   "gan": 0.82,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797265379869,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.142,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797265379773,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.089,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797265379719,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.033,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797264422410,
+   "titulo": "FC Zlín vs. FC Viktoria Plzeň",
+   "dur": 4.817,
+   "gan": 0.86,
+   "neta": 0.8,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797264308365,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.693,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797263626803,
    "titulo": "Kerala Blasters FC vs. Punjab FC",
@@ -748,70 +812,6 @@
    "gan": 0.73,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797263617641,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 4.357,
-   "gan": 1,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797263181555,
-   "titulo": "Neftchi Baku PFC vs. Imisli FK",
-   "dur": 0.981,
-   "gan": 0.55,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797262918340,
-   "titulo": "Elon Musk # tweets December 12 - December 14, 2026?",
-   "dur": 0.003,
-   "gan": 1.15,
-   "neta": 0.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797261744423,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.697,
-   "gan": 0.98,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797261629194,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.113,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797261619966,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.346,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797261618215,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 1.65,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797261544028,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.131,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
