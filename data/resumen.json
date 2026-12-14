@@ -1,21 +1,21 @@
 {
- "actualizado": 1797206334726,
+ "actualizado": 1797209348023,
  "inicio": 1796395146639,
  "ejecucion": {
-  "inicio": 1797203334364,
-  "fin": 1797206334726,
-  "mensajes": 6367415,
+  "inicio": 1797206347682,
+  "fin": 1797209348023,
+  "mensajes": 5958594,
   "reconexiones": 0,
-  "eventos": 487,
+  "eventos": 486,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.28
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10757,
- "falsos": 5454,
+ "total": 10756,
+ "falsos": 5453,
  "largos": {
-  "episodios": 18203,
+  "episodios": 18213,
   "eventos": 127,
   "dias": 7
  },
@@ -27,29 +27,29 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4775,
-   "gan": 14506.95,
+   "n": 4774,
+   "gan": 14520.04,
    "nNeta": 1873,
-   "neta": 4680.02
+   "neta": 4690.04
   },
   {
    "s": 2,
-   "n": 2035,
-   "gan": 6770.54,
+   "n": 2033,
+   "gan": 6769.14,
    "nNeta": 665,
    "neta": 1938.94
   },
   {
    "s": 5,
-   "n": 1021,
-   "gan": 3687.13,
+   "n": 1019,
+   "gan": 3685.73,
    "nNeta": 272,
    "neta": 837.32
   },
   {
    "s": 30,
-   "n": 308,
-   "gan": 1151.92,
+   "n": 307,
+   "gan": 1151.12,
    "nNeta": 79,
    "neta": 136.85
   }
@@ -61,24 +61,24 @@
    "ops": 152,
    "descartadas": 732,
    "neta": 245.19,
-   "dias": 9.35,
-   "semana": 183.48
+   "dias": 9.38,
+   "semana": 182.98
   },
   {
    "capital": 1000,
    "ops": 186,
    "descartadas": 732,
    "neta": 681.19,
-   "dias": 9.35,
-   "semana": 509.76
+   "dias": 9.38,
+   "semana": 508.36
   },
   {
    "capital": 2000,
    "ops": 198,
    "descartadas": 732,
    "neta": 950.94,
-   "dias": 9.35,
-   "semana": 711.62
+   "dias": 9.38,
+   "semana": 709.67
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 156.7,
-   "episodios": 6698,
+   "horas": 157.5,
+   "episodios": 6700,
    "sospechosas": 95,
    "realistaNeta": 1341.74,
    "capital": {
@@ -172,7 +172,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 155,
+  "n": 154,
   "top": [
    {
     "inicio": 1796593676729,
@@ -279,8 +279,8 @@
  "realista": {
   "reaccion": 0.5,
   "conDato": 10602,
-  "n": 2632,
-  "gan": 7720.39,
+  "n": 2630,
+  "gan": 7718.99,
   "nNeta": 947,
   "neta": 1935.06
  },
@@ -293,22 +293,22 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4491
+   "n": 4493
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2324
+   "n": 2323
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 713
+   "n": 712
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 166
+   "n": 165
   },
   {
    "et": "> 5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796932800000,
-   "n": 75
-  },
   {
    "h": 1796936400000,
    "n": 213
@@ -676,9 +672,29 @@
   {
    "h": 1797202800000,
    "n": 27
+  },
+  {
+   "h": 1797206400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797208739350,
+   "titulo": "Colon de Santa Fe vs. Deportivo Madryn",
+   "dur": 0.64,
+   "gan": 1.66,
+   "neta": 1.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797208738648,
+   "titulo": "Colon de Santa Fe vs. Deportivo Madryn",
+   "dur": 0.68,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797204375083,
    "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
@@ -782,22 +798,6 @@
    "gan": 0.8,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797203263820,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 0.024,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797203262594,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 1.201,
-   "gan": 0.86,
-   "neta": 0.03,
-   "lado": "si"
   }
  ]
 }
