@@ -1,21 +1,21 @@
 {
- "actualizado": 1797227437756,
- "inicio": 1796400252403,
+ "actualizado": 1797230451439,
+ "inicio": 1796401206046,
  "ejecucion": {
-  "inicio": 1797224437355,
-  "fin": 1797227437756,
-  "mensajes": 5718357,
-  "reconexiones": 0,
-  "eventos": 490,
+  "inicio": 1797227451061,
+  "fin": 1797230451439,
+  "mensajes": 1019642,
+  "reconexiones": 9,
+  "eventos": 489,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.8
  },
  "total": 10742,
- "falsos": 5461,
+ "falsos": 5459,
  "largos": {
-  "episodios": 18274,
+  "episodios": 18286,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.361,
+ "mediana": 0.362,
  "captura": [
   {
    "s": 0.5,
-   "n": 4762,
-   "gan": 14505.17,
-   "nNeta": 1866,
-   "neta": 4688.22
+   "n": 4763,
+   "gan": 14506,
+   "nNeta": 1867,
+   "neta": 4689.02
   },
   {
    "s": 2,
-   "n": 2024,
-   "gan": 6759.31,
-   "nNeta": 658,
-   "neta": 1936.41
+   "n": 2025,
+   "gan": 6760.14,
+   "nNeta": 659,
+   "neta": 1937.21
   },
   {
    "s": 5,
-   "n": 1017,
-   "gan": 3683.05,
-   "nNeta": 269,
-   "neta": 835.85
+   "n": 1018,
+   "gan": 3683.88,
+   "nNeta": 270,
+   "neta": 836.65
   },
   {
    "s": 30,
-   "n": 307,
-   "gan": 1149.88,
-   "nNeta": 78,
-   "neta": 136.43
+   "n": 308,
+   "gan": 1150.47,
+   "nNeta": 79,
+   "neta": 136.99
   }
  ],
  "rentables": 4257,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 152,
+   "ops": 153,
    "descartadas": 725,
-   "neta": 245.19,
-   "dias": 9.54,
-   "semana": 179.88
+   "neta": 245.99,
+   "dias": 9.58,
+   "semana": 179.81
   },
   {
    "capital": 1000,
-   "ops": 186,
+   "ops": 187,
    "descartadas": 725,
-   "neta": 681.19,
-   "dias": 9.54,
-   "semana": 499.74
+   "neta": 681.99,
+   "dias": 9.58,
+   "semana": 498.51
   },
   {
    "capital": 2000,
-   "ops": 198,
+   "ops": 199,
    "descartadas": 725,
-   "neta": 950.94,
-   "dias": 9.54,
-   "semana": 697.64
+   "neta": 951.74,
+   "dias": 9.58,
+   "semana": 695.69
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 0.8,
-   "episodios": 0,
+   "horas": 1.7,
+   "episodios": 2,
    "sospechosas": 0,
-   "realistaNeta": 0,
+   "realistaNeta": 0.8,
    "capital": {
-    "500": 0,
-    "1000": 0,
-    "2000": 0
+    "500": 0.8,
+    "1000": 0.8,
+    "2000": 0.8
    },
    "cumple": false
   }
@@ -293,21 +293,21 @@
  "realista": {
   "reaccion": 0.5,
   "conDato": 10585,
-  "n": 2621,
-  "gan": 7709.46,
-  "nNeta": 940,
-  "neta": 1932.83
+  "n": 2622,
+  "gan": 7710.29,
+  "nNeta": 941,
+  "neta": 1933.63
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2907
+   "n": 2905
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4490
+   "n": 4491
   },
   {
    "et": "1–5 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 165
+   "n": 166
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796947200000,
-   "n": 20
-  },
   {
    "h": 1796950800000,
    "n": 70
@@ -690,9 +686,29 @@
   {
    "h": 1797220800000,
    "n": 1
+  },
+  {
+   "h": 1797228000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797228154207,
+   "titulo": "Lowest temperature in Hong Kong on December 15?",
+   "dur": 0.338,
+   "gan": 4.95,
+   "neta": 4.45,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797228015056,
+   "titulo": "Highest temperature in Shenzhen on December 14?",
+   "dur": 36.771,
+   "gan": 1.19,
+   "neta": 1.14,
+   "lado": "si"
+  },
   {
    "inicio": 1797221180316,
    "titulo": "CD Guadalajara vs. CF Cruz Azul",
@@ -793,22 +809,6 @@
    "inicio": 1797204325130,
    "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
    "dur": 0.155,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797204325028,
-   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
-   "dur": 0.043,
-   "gan": 1.22,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797204324756,
-   "titulo": "Club Alianza Lima vs. Club Universitario de Deportes",
-   "dur": 0.201,
    "gan": 0.69,
    "neta": 0,
    "lado": "no"
