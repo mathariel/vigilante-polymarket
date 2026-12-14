@@ -1,50 +1,50 @@
 {
- "actualizado": 1797269693941,
+ "actualizado": 1797272720081,
  "inicio": 1796413282985,
  "ejecucion": {
-  "inicio": 1797266693643,
-  "fin": 1797269693941,
-  "mensajes": 5976484,
-  "reconexiones": 1,
-  "eventos": 515,
+  "inicio": 1797269719817,
+  "fin": 1797272720081,
+  "mensajes": 7572551,
+  "reconexiones": 3,
+  "eventos": 520,
   "errores": [],
-  "nuevos": 16,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.01
+  "nuevos": 50,
+  "nuevosRentables": 3,
+  "nuevosNeta": 2.99
  },
- "total": 10609,
- "falsos": 5497,
+ "total": 10657,
+ "falsos": 5514,
  "largos": {
-  "episodios": 18470,
+  "episodios": 18415,
   "eventos": 133,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 234,
-  "eventos": 32
+  "episodios": 230,
+  "eventos": 30
  },
- "mediana": 0.365,
+ "mediana": 0.366,
  "captura": [
   {
    "s": 0.5,
-   "n": 4719,
-   "gan": 14292.81,
-   "nNeta": 1846,
-   "neta": 4613.2
+   "n": 4740,
+   "gan": 14326.8,
+   "nNeta": 1853,
+   "neta": 4625.44
   },
   {
    "s": 2,
-   "n": 2028,
-   "gan": 6678.42,
-   "nNeta": 662,
-   "neta": 1910.43
+   "n": 2036,
+   "gan": 6692.81,
+   "nNeta": 664,
+   "neta": 1913.12
   },
   {
    "s": 5,
-   "n": 1030,
-   "gan": 3655.65,
-   "nNeta": 274,
-   "neta": 826.03
+   "n": 1031,
+   "gan": 3657.13,
+   "nNeta": 275,
+   "neta": 826.07
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 151.87
   }
  ],
- "rentables": 4205,
+ "rentables": 4218,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 155,
-   "descartadas": 726,
-   "neta": 269.22,
-   "dias": 9.9,
-   "semana": 190.36
+   "ops": 156,
+   "descartadas": 727,
+   "neta": 271.72,
+   "dias": 9.93,
+   "semana": 191.58
   },
   {
    "capital": 1000,
-   "ops": 186,
-   "descartadas": 726,
-   "neta": 685.11,
-   "dias": 9.9,
-   "semana": 484.44
+   "ops": 188,
+   "descartadas": 727,
+   "neta": 688.06,
+   "dias": 9.93,
+   "semana": 485.12
   },
   {
    "capital": 2000,
-   "ops": 198,
-   "descartadas": 726,
-   "neta": 954.46,
-   "dias": 9.9,
-   "semana": 674.9
+   "ops": 200,
+   "descartadas": 727,
+   "neta": 957.41,
+   "dias": 9.93,
+   "semana": 675.03
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 12.5,
-   "episodios": 122,
-   "sospechosas": 0,
-   "realistaNeta": 26.66,
+   "horas": 13.3,
+   "episodios": 172,
+   "sospechosas": 1,
+   "realistaNeta": 29.65,
    "capital": {
-    "500": 24.55,
-    "1000": 24.55,
-    "2000": 24.55
+    "500": 27.05,
+    "1000": 27.5,
+    "2000": 27.5
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 155,
+  "n": 156,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10454,
-  "n": 2618,
-  "gan": 7618.43,
-  "nNeta": 941,
-  "neta": 1907.42
+  "conDato": 10501,
+  "n": 2629,
+  "gan": 7635.86,
+  "nNeta": 944,
+  "neta": 1910.41
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2859
+   "n": 2869
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4426
+   "n": 4450
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2281
+   "n": 2294
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 708
+   "n": 709
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796990400000,
-   "n": 40
-  },
   {
    "h": 1796994000000,
    "n": 18
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797267600000,
-   "n": 15
+   "n": 62
+  },
+  {
+   "h": 1797271200000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1797269428543,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 17.566,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269428264,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.1,
-   "gan": 1.36,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269427265,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.347,
-   "gan": 1.36,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269426522,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.574,
+   "inicio": 1797272557788,
+   "titulo": "GKS Piast Gliwice vs. Zaglebie Lubin",
+   "dur": 0.759,
    "gan": 0.64,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269426415,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.1,
-   "gan": 1.95,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269424389,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 1.925,
-   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797269420166,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.32,
-   "gan": 0.61,
+   "inicio": 1797272557295,
+   "titulo": "GKS Piast Gliwice vs. Zaglebie Lubin",
+   "dur": 0.01,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797269416347,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.007,
-   "gan": 1.27,
-   "neta": 0.09,
+   "inicio": 1797271632764,
+   "titulo": "El Ahly SC vs. Asyut Petroleum SC",
+   "dur": 0.037,
+   "gan": 1.19,
+   "neta": 0.76,
    "lado": "no"
   },
   {
-   "inicio": 1797269416122,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.199,
-   "gan": 0.79,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797269249710,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.077,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797269199917,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 1.857,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797268859091,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.027,
-   "gan": 0.53,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797268854080,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.154,
+   "inicio": 1797271040346,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.575,
    "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797268138884,
-   "titulo": "AE Kifisia FC vs. OFI Crete",
-   "dur": 0.974,
-   "gan": 1.4,
+   "inicio": 1797271034853,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.871,
+   "gan": 0.58,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797267603402,
-   "titulo": "Neftchi Baku PFC vs. Imisli FK",
-   "dur": 0.017,
-   "gan": 0.91,
+   "inicio": 1797270997565,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 1.532,
+   "gan": 0.58,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270950706,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.629,
+   "gan": 1.65,
+   "neta": 1.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270949281,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 1.359,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270942204,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.92,
+   "gan": 2.02,
+   "neta": 1.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797270921032,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.181,
+   "gan": 0.58,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270920995,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.027,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270917147,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.347,
+   "gan": 0.76,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270916614,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.381,
+   "gan": 8.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270879574,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.835,
+   "gan": 5.72,
+   "neta": 4.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797270811114,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.258,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   }
