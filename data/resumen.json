@@ -1,84 +1,84 @@
 {
- "actualizado": 1797284787555,
+ "actualizado": 1797287803674,
  "inicio": 1796419313283,
  "ejecucion": {
-  "inicio": 1797281787198,
-  "fin": 1797284787555,
-  "mensajes": 7929426,
-  "reconexiones": 5,
-  "eventos": 499,
+  "inicio": 1797284803300,
+  "fin": 1797287803674,
+  "mensajes": 7199277,
+  "reconexiones": 1,
+  "eventos": 487,
   "errores": [],
-  "nuevos": 70,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.75
+  "nuevos": 155,
+  "nuevosRentables": 8,
+  "nuevosNeta": 455.27
  },
- "total": 10637,
- "falsos": 5539,
+ "total": 10745,
+ "falsos": 5568,
  "largos": {
-  "episodios": 18440,
+  "episodios": 18310,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 230,
-  "eventos": 30
+  "episodios": 229,
+  "eventos": 29
  },
- "mediana": 0.364,
+ "mediana": 0.358,
  "captura": [
   {
    "s": 0.5,
-   "n": 4724,
-   "gan": 14223.39,
-   "nNeta": 1841,
-   "neta": 4604.35
+   "n": 4752,
+   "gan": 14947.7,
+   "nNeta": 1849,
+   "neta": 5074.54
   },
   {
    "s": 2,
-   "n": 2034,
-   "gan": 6674.12,
-   "nNeta": 657,
-   "neta": 1904.73
+   "n": 2044,
+   "gan": 7332.03,
+   "nNeta": 662,
+   "neta": 2358.07
   },
   {
    "s": 5,
-   "n": 1035,
-   "gan": 3650.79,
-   "nNeta": 275,
-   "neta": 820.11
+   "n": 1037,
+   "gan": 3681.17,
+   "nNeta": 279,
+   "neta": 833.61
   },
   {
    "s": 30,
-   "n": 328,
-   "gan": 1199.01,
+   "n": 326,
+   "gan": 1197.49,
    "nNeta": 85,
    "neta": 151.87
   }
  ],
- "rentables": 4182,
+ "rentables": 4213,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 153,
-   "descartadas": 722,
-   "neta": 263.71,
-   "dias": 9.99,
-   "semana": 184.83
+   "ops": 155,
+   "descartadas": 723,
+   "neta": 287.81,
+   "dias": 9.72,
+   "semana": 207.2
   },
   {
    "capital": 1000,
-   "ops": 185,
-   "descartadas": 722,
-   "neta": 680.05,
-   "dias": 9.99,
-   "semana": 476.65
+   "ops": 187,
+   "descartadas": 723,
+   "neta": 727.66,
+   "dias": 9.72,
+   "semana": 523.85
   },
   {
    "capital": 2000,
-   "ops": 197,
-   "descartadas": 722,
-   "neta": 949.4,
-   "dias": 9.99,
-   "semana": 665.43
+   "ops": 199,
+   "descartadas": 723,
+   "neta": 1044.01,
+   "dias": 9.72,
+   "semana": 751.59
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 16.7,
-   "episodios": 434,
+   "horas": 17.5,
+   "episodios": 589,
    "sospechosas": 2,
-   "realistaNeta": 34.07,
+   "realistaNeta": 489.34,
    "capital": {
-    "500": 27.05,
-    "1000": 27.5,
-    "2000": 27.5
+    "500": 52.04,
+    "1000": 75.99,
+    "2000": 122.99
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 153,
+  "n": 150,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10484,
-  "n": 2626,
-  "gan": 7602.56,
-  "nNeta": 936,
-  "neta": 1903.25
+  "conDato": 10595,
+  "n": 2640,
+  "gan": 8264.88,
+  "nNeta": 941,
+  "neta": 2357.27
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2875
+   "n": 2915
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4438
+   "n": 4480
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2275
+   "n": 2298
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 707
+   "n": 711
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 188
+   "n": 186
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797004800000,
-   "n": 65
-  },
   {
    "h": 1797008400000,
    "n": 34
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797282000000,
-   "n": 70
+   "n": 160
+  },
+  {
+   "h": 1797285600000,
+   "n": 65
   }
  ],
  "recientes": [
   {
-   "inicio": 1797284696273,
-   "titulo": "Hull City AFC vs. Tottenham Hotspur FC",
-   "dur": 0.899,
-   "gan": 0.78,
-   "neta": 0.25,
+   "inicio": 1797287511852,
+   "titulo": "GD Chaves vs. FC Porto B",
+   "dur": 0.1,
+   "gan": 0.57,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797284662605,
-   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "dur": 0.097,
-   "gan": 0.5,
-   "neta": 0,
+   "inicio": 1797287432627,
+   "titulo": "Democratic 2028 presidential odds on December 18?",
+   "dur": 0.033,
+   "gan": 0.51,
+   "neta": 0.38,
    "lado": "si"
   },
   {
-   "inicio": 1797284652096,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.095,
-   "gan": 0.54,
+   "inicio": 1797287432605,
+   "titulo": "Democratic 2028 presidential odds on December 18?",
+   "dur": 0.008,
+   "gan": 0.51,
+   "neta": 0.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797287427599,
+   "titulo": "Democratic 2028 presidential odds on December 18?",
+   "dur": 0.055,
+   "gan": 0.67,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797287427481,
+   "titulo": "Democratic 2028 presidential odds on December 18?",
+   "dur": 0.012,
+   "gan": 0.65,
+   "neta": 0.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797287244443,
+   "titulo": "GD Chaves vs. FC Porto B",
+   "dur": 0.098,
+   "gan": 1.11,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797284652070,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.021,
-   "gan": 0.54,
+   "inicio": 1797287070779,
+   "titulo": "GD Chaves vs. FC Porto B",
+   "dur": 0.221,
+   "gan": 1.35,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797284643007,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 6.401,
-   "gan": 0.79,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797284631419,
-   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "dur": 0.598,
+   "inicio": 1797287041881,
+   "titulo": "GD Chaves vs. FC Porto B",
+   "dur": 0.104,
    "gan": 0.62,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797286492783,
+   "titulo": "GD Chaves vs. FC Porto B",
+   "dur": 11.988,
+   "gan": 5.05,
+   "neta": 1.75,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797286318684,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.533,
+   "gan": 0.85,
+   "neta": 0.7,
    "lado": "si"
   },
   {
-   "inicio": 1797284625685,
-   "titulo": "FC Zlín vs. FC Viktoria Plzeň",
-   "dur": 4.808,
-   "gan": 0.93,
-   "neta": 0.75,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797284605946,
-   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "dur": 0.929,
-   "gan": 0.9,
-   "neta": 0,
+   "inicio": 1797286318635,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 0.025,
+   "gan": 0.8,
+   "neta": 0.67,
    "lado": "si"
   },
   {
-   "inicio": 1797284603800,
-   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "dur": 1.724,
-   "gan": 0.9,
-   "neta": 0,
+   "inicio": 1797286211045,
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "dur": 12.381,
+   "gan": 2.86,
+   "neta": 1.77,
    "lado": "si"
   },
   {
-   "inicio": 1797284601178,
+   "inicio": 1797286210644,
    "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.081,
-   "gan": 2.7,
-   "neta": 0,
-   "lado": "no"
+   "dur": 0.338,
+   "gan": 1.84,
+   "neta": 1.14,
+   "lado": "si"
   },
   {
-   "inicio": 1797284600932,
+   "inicio": 1797286192926,
    "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.173,
-   "gan": 1.15,
-   "neta": 0,
-   "lado": "no"
+   "dur": 0.027,
+   "gan": 0.89,
+   "neta": 0.42,
+   "lado": "si"
   },
   {
-   "inicio": 1797284481165,
-   "titulo": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "dur": 1.375,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797284461387,
+   "inicio": 1797286192806,
    "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.191,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797284460966,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.316,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797284397785,
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "dur": 0.23,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
+   "dur": 0.097,
+   "gan": 1.3,
+   "neta": 0.62,
+   "lado": "si"
   }
  ]
 }
