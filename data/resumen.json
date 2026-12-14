@@ -1,21 +1,21 @@
 {
- "actualizado": 1797239507821,
+ "actualizado": 1797242532360,
  "inicio": 1796404219291,
  "ejecucion": {
-  "inicio": 1797236507556,
-  "fin": 1797239507821,
-  "mensajes": 3245641,
-  "reconexiones": 0,
-  "eventos": 490,
+  "inicio": 1797239532097,
+  "fin": 1797242532360,
+  "mensajes": 3574839,
+  "reconexiones": 5,
+  "eventos": 499,
   "errores": [],
-  "nuevos": 4,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10728,
- "falsos": 5462,
+ "total": 10694,
+ "falsos": 5476,
  "largos": {
-  "episodios": 18323,
+  "episodios": 18351,
   "eventos": 129,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.365,
+ "mediana": 0.367,
  "captura": [
   {
    "s": 0.5,
-   "n": 4770,
-   "gan": 14530.41,
+   "n": 4763,
+   "gan": 14527.62,
    "nNeta": 1875,
-   "neta": 4711.91
+   "neta": 4712.86
   },
   {
    "s": 2,
-   "n": 2032,
-   "gan": 6781.55,
+   "n": 2029,
+   "gan": 6779.46,
    "nNeta": 666,
    "neta": 1955.83
   },
   {
    "s": 5,
-   "n": 1027,
-   "gan": 3707.95,
+   "n": 1026,
+   "gan": 3707.24,
    "nNeta": 278,
    "neta": 855.4
   },
@@ -54,31 +54,31 @@
    "neta": 155.39
   }
  ],
- "rentables": 4258,
+ "rentables": 4255,
  "porCapital": [
   {
    "capital": 500,
    "ops": 155,
-   "descartadas": 731,
+   "descartadas": 730,
    "neta": 268.18,
-   "dias": 9.65,
-   "semana": 194.44
+   "dias": 9.69,
+   "semana": 193.83
   },
   {
    "capital": 1000,
    "ops": 189,
-   "descartadas": 731,
+   "descartadas": 730,
    "neta": 704.18,
-   "dias": 9.65,
-   "semana": 510.57
+   "dias": 9.69,
+   "semana": 508.96
   },
   {
    "capital": 2000,
    "ops": 201,
-   "descartadas": 731,
+   "descartadas": 730,
    "neta": 973.93,
-   "dias": 9.65,
-   "semana": 706.14
+   "dias": 9.69,
+   "semana": 703.92
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 4.2,
-   "episodios": 18,
+   "horas": 5,
+   "episodios": 20,
    "sospechosas": 0,
    "realistaNeta": 23.86,
    "capital": {
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10571,
-  "n": 2630,
-  "gan": 7736.23,
-  "nNeta": 949,
-  "neta": 1956.52
+  "conDato": 10537,
+  "n": 2624,
+  "gan": 7732.29,
+  "nNeta": 948,
+  "neta": 1956.31
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2888
+   "n": 2866
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4487
+   "n": 4482
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2313
+   "n": 2308
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 710
+   "n": 709
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796958000000,
-   "n": 129
-  },
   {
    "h": 1796961600000,
    "n": 23
@@ -690,9 +686,29 @@
   {
    "h": 1797235200000,
    "n": 15
+  },
+  {
+   "h": 1797238800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797241766194,
+   "titulo": "Persita Tangerang vs. Bhayangkara Presisi Lampung FC",
+   "dur": 0.852,
+   "gan": 1.6,
+   "neta": 0.96,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797240453732,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+   "dur": 0.26,
+   "gan": 2.28,
+   "neta": 1.07,
+   "lado": "no"
+  },
   {
    "inicio": 1797237976489,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
@@ -793,22 +809,6 @@
    "inicio": 1797235396871,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
    "dur": 103.646,
-   "gan": 0.71,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797235366210,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 28.302,
-   "gan": 0.71,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797235243523,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-   "dur": 120.107,
    "gan": 0.71,
    "neta": 0.11,
    "lado": "no"
