@@ -1,21 +1,21 @@
 {
- "actualizado": 1797209348023,
- "inicio": 1796395146639,
+ "actualizado": 1797212365406,
+ "inicio": 1796398180893,
  "ejecucion": {
-  "inicio": 1797206347682,
-  "fin": 1797209348023,
-  "mensajes": 5958594,
+  "inicio": 1797209365157,
+  "fin": 1797212365406,
+  "mensajes": 5842296,
   "reconexiones": 0,
-  "eventos": 486,
+  "eventos": 496,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10756,
- "falsos": 5453,
+ "total": 10753,
+ "falsos": 5455,
  "largos": {
-  "episodios": 18213,
+  "episodios": 18223,
   "eventos": 127,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.363,
+ "mediana": 0.362,
  "captura": [
   {
    "s": 0.5,
-   "n": 4774,
-   "gan": 14520.04,
-   "nNeta": 1873,
-   "neta": 4690.04
+   "n": 4770,
+   "gan": 14515.93,
+   "nNeta": 1870,
+   "neta": 4688.94
   },
   {
    "s": 2,
-   "n": 2033,
-   "gan": 6769.14,
-   "nNeta": 665,
-   "neta": 1938.94
+   "n": 2030,
+   "gan": 6766.45,
+   "nNeta": 662,
+   "neta": 1937.54
   },
   {
    "s": 5,
-   "n": 1019,
-   "gan": 3685.73,
-   "nNeta": 272,
-   "neta": 837.32
+   "n": 1018,
+   "gan": 3684.53,
+   "nNeta": 271,
+   "neta": 836.39
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 136.85
   }
  ],
- "rentables": 4262,
+ "rentables": 4260,
  "porCapital": [
   {
    "capital": 500,
    "ops": 152,
-   "descartadas": 732,
+   "descartadas": 729,
    "neta": 245.19,
-   "dias": 9.38,
-   "semana": 182.98
+   "dias": 9.4,
+   "semana": 182.55
   },
   {
    "capital": 1000,
    "ops": 186,
-   "descartadas": 732,
+   "descartadas": 729,
    "neta": 681.19,
-   "dias": 9.38,
-   "semana": 508.36
+   "dias": 9.4,
+   "semana": 507.18
   },
   {
    "capital": 2000,
    "ops": 198,
-   "descartadas": 732,
+   "descartadas": 729,
    "neta": 950.94,
-   "dias": 9.38,
-   "semana": 709.67
+   "dias": 9.4,
+   "semana": 708.01
   }
  ],
  "maxBloqueoH": 24,
@@ -157,8 +157,8 @@
   {
    "lunes": "2026-12-07",
    "dias": 7,
-   "horas": 157.5,
-   "episodios": 6700,
+   "horas": 158.3,
+   "episodios": 6701,
    "sospechosas": 95,
    "realistaNeta": 1341.74,
    "capital": {
@@ -278,11 +278,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10602,
-  "n": 2630,
-  "gan": 7718.99,
-  "nNeta": 947,
-  "neta": 1935.06
+  "conDato": 10599,
+  "n": 2627,
+  "gan": 7716.6,
+  "nNeta": 944,
+  "neta": 1933.96
  },
  "duraciones": [
   {
@@ -293,17 +293,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4493
+   "n": 4494
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2323
+   "n": 2320
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 712
+   "n": 711
   },
   {
    "et": "30 s–5 min",
@@ -389,10 +389,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796936400000,
-   "n": 213
-  },
   {
    "h": 1796940000000,
    "n": 10
@@ -676,9 +672,21 @@
   {
    "h": 1797206400000,
    "n": 2
+  },
+  {
+   "h": 1797210000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797210496046,
+   "titulo": "Independiente Santa Fe vs. CA Bucaramanga",
+   "dur": 0.302,
+   "gan": 1.2,
+   "neta": 0.13,
+   "lado": "si"
+  },
   {
    "inicio": 1797208739350,
    "titulo": "Colon de Santa Fe vs. Deportivo Madryn",
@@ -788,14 +796,6 @@
    "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
    "dur": 6.138,
    "gan": 1.24,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797203406731,
-   "titulo": "CD Universidad Catolica del Ecuador vs. LDU Quito",
-   "dur": 9.323,
-   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   }
