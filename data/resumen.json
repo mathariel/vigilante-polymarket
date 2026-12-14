@@ -1,21 +1,21 @@
 {
- "actualizado": 1797272720081,
+ "actualizado": 1797275738927,
  "inicio": 1796413282985,
  "ejecucion": {
-  "inicio": 1797269719817,
-  "fin": 1797272720081,
-  "mensajes": 7572551,
-  "reconexiones": 3,
-  "eventos": 520,
+  "inicio": 1797272738556,
+  "fin": 1797275738927,
+  "mensajes": 8007824,
+  "reconexiones": 0,
+  "eventos": 513,
   "errores": [],
-  "nuevos": 50,
-  "nuevosRentables": 3,
-  "nuevosNeta": 2.99
+  "nuevos": 65,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2.92
  },
- "total": 10657,
- "falsos": 5514,
+ "total": 10695,
+ "falsos": 5522,
  "largos": {
-  "episodios": 18415,
+  "episodios": 18375,
   "eventos": 133,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4740,
-   "gan": 14326.8,
-   "nNeta": 1853,
-   "neta": 4625.44
+   "n": 4761,
+   "gan": 14370.72,
+   "nNeta": 1869,
+   "neta": 4647.7
   },
   {
    "s": 2,
-   "n": 2036,
-   "gan": 6692.81,
-   "nNeta": 664,
-   "neta": 1913.12
+   "n": 2042,
+   "gan": 6697.86,
+   "nNeta": 668,
+   "neta": 1914.63
   },
   {
    "s": 5,
    "n": 1031,
-   "gan": 3657.13,
+   "gan": 3651.68,
    "nNeta": 275,
    "neta": 826.07
   },
   {
    "s": 30,
-   "n": 322,
-   "gan": 1193.63,
+   "n": 323,
+   "gan": 1196.51,
    "nNeta": 85,
    "neta": 151.87
   }
  ],
- "rentables": 4218,
+ "rentables": 4247,
  "porCapital": [
   {
    "capital": 500,
    "ops": 156,
-   "descartadas": 727,
+   "descartadas": 732,
    "neta": 271.72,
-   "dias": 9.93,
-   "semana": 191.58
+   "dias": 9.96,
+   "semana": 191
   },
   {
    "capital": 1000,
    "ops": 188,
-   "descartadas": 727,
+   "descartadas": 732,
    "neta": 688.06,
-   "dias": 9.93,
-   "semana": 485.12
+   "dias": 9.96,
+   "semana": 483.67
   },
   {
    "capital": 2000,
    "ops": 200,
-   "descartadas": 727,
+   "descartadas": 732,
    "neta": 957.41,
-   "dias": 9.93,
-   "semana": 675.03
+   "dias": 9.96,
+   "semana": 673.01
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 13.3,
-   "episodios": 172,
-   "sospechosas": 1,
-   "realistaNeta": 29.65,
+   "horas": 14.2,
+   "episodios": 237,
+   "sospechosas": 2,
+   "realistaNeta": 32.57,
    "capital": {
     "500": 27.05,
     "1000": 27.5,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 156,
+  "n": 155,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10501,
-  "n": 2629,
-  "gan": 7635.86,
-  "nNeta": 944,
-  "neta": 1910.41
+  "conDato": 10540,
+  "n": 2635,
+  "gan": 7642.82,
+  "nNeta": 949,
+  "neta": 1913.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2869
+   "n": 2881
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4450
+   "n": 4470
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2294
+   "n": 2300
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 709
+   "n": 708
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 182
+   "n": 183
   },
   {
    "et": "> 5 min",
@@ -395,18 +395,14 @@
    "mediana": 0.147
   },
   {
-   "titulo": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
-   "n": 138,
-   "gan": 195.98,
-   "neta": 47.71,
-   "mediana": 0.185
+   "titulo": "FC Bayern München vs. SK Slavia Praha",
+   "n": 128,
+   "gan": 173.02,
+   "neta": 0.49,
+   "mediana": 0.383
   }
  ],
  "porHora": [
-  {
-   "h": 1796994000000,
-   "n": 18
-  },
   {
    "h": 1796997600000,
    "n": 1
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797271200000,
-   "n": 3
+   "n": 49
+  },
+  {
+   "h": 1797274800000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1797272557788,
+   "inicio": 1797275519641,
    "titulo": "GKS Piast Gliwice vs. Zaglebie Lubin",
-   "dur": 0.759,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797272557295,
-   "titulo": "GKS Piast Gliwice vs. Zaglebie Lubin",
-   "dur": 0.01,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797271632764,
-   "titulo": "El Ahly SC vs. Asyut Petroleum SC",
-   "dur": 0.037,
-   "gan": 1.19,
-   "neta": 0.76,
+   "dur": 0.518,
+   "gan": 0.78,
+   "neta": 0.02,
    "lado": "no"
   },
   {
-   "inicio": 1797271040346,
+   "inicio": 1797275497812,
    "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.575,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797271034853,
-   "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.871,
+   "dur": 0.767,
    "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270997565,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 1.532,
-   "gan": 0.58,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270950706,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.629,
-   "gan": 1.65,
-   "neta": 1.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270949281,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 1.359,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270942204,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.92,
-   "gan": 2.02,
-   "neta": 1.85,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797270921032,
-   "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.181,
-   "gan": 0.58,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270920995,
-   "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.027,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270917147,
-   "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.347,
-   "gan": 0.76,
    "neta": 0.1,
    "lado": "si"
   },
   {
-   "inicio": 1797270916614,
+   "inicio": 1797275473442,
    "titulo": "Atalanta BC vs. Genoa CFC",
-   "dur": 0.381,
-   "gan": 8.46,
+   "dur": 4.612,
+   "gan": 0.63,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275336436,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 134.791,
+   "gan": 1.33,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797270879574,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.835,
-   "gan": 5.72,
-   "neta": 4.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797270811114,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.258,
+   "inicio": 1797275199561,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.062,
    "gan": 0.51,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1797275187193,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.149,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275186766,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.312,
+   "gan": 1.38,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275186630,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.131,
+   "gan": 1.06,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275186482,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.147,
+   "gan": 1.37,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275186352,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.124,
+   "gan": 1.05,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275183971,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 2.341,
+   "gan": 1.37,
+   "neta": 0.8,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275182145,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 1.799,
+   "gan": 1.71,
+   "neta": 1.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275181619,
+   "titulo": "Atalanta BC vs. Genoa CFC",
+   "dur": 0.523,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797275090513,
+   "titulo": "FK Teplice vs. AC Sparta Praha",
+   "dur": 0.88,
+   "gan": 2.05,
+   "neta": 0.6,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797275090487,
+   "titulo": "FK Teplice vs. AC Sparta Praha",
+   "dur": 0.025,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
