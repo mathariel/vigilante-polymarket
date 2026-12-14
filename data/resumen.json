@@ -1,21 +1,21 @@
 {
- "actualizado": 1797266676239,
- "inicio": 1796410261169,
+ "actualizado": 1797269693941,
+ "inicio": 1796413282985,
  "ejecucion": {
-  "inicio": 1797263675974,
-  "fin": 1797266676240,
-  "mensajes": 6291957,
-  "reconexiones": 0,
-  "eventos": 513,
+  "inicio": 1797266693643,
+  "fin": 1797269693941,
+  "mensajes": 5976484,
+  "reconexiones": 1,
+  "eventos": 515,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 16,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.8
+  "nuevosNeta": 0.01
  },
- "total": 10602,
- "falsos": 5486,
+ "total": 10609,
+ "falsos": 5497,
  "largos": {
-  "episodios": 18482,
+  "episodios": 18470,
   "eventos": 133,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 234,
   "eventos": 32
  },
- "mediana": 0.366,
+ "mediana": 0.365,
  "captura": [
   {
    "s": 0.5,
-   "n": 4720,
-   "gan": 14318.77,
-   "nNeta": 1849,
-   "neta": 4628.27
+   "n": 4719,
+   "gan": 14292.81,
+   "nNeta": 1846,
+   "neta": 4613.2
   },
   {
    "s": 2,
-   "n": 2031,
-   "gan": 6702.82,
-   "nNeta": 666,
-   "neta": 1927.06
+   "n": 2028,
+   "gan": 6678.42,
+   "nNeta": 662,
+   "neta": 1910.43
   },
   {
    "s": 5,
-   "n": 1031,
-   "gan": 3657.05,
-   "nNeta": 276,
-   "neta": 827.07
+   "n": 1030,
+   "gan": 3655.65,
+   "nNeta": 274,
+   "neta": 826.03
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 151.87
   }
  ],
- "rentables": 4203,
+ "rentables": 4205,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 157,
+   "ops": 155,
    "descartadas": 726,
-   "neta": 284.33,
-   "dias": 9.87,
-   "semana": 201.6
+   "neta": 269.22,
+   "dias": 9.9,
+   "semana": 190.36
   },
   {
    "capital": 1000,
-   "ops": 189,
+   "ops": 186,
    "descartadas": 726,
-   "neta": 701.71,
-   "dias": 9.87,
-   "semana": 497.53
+   "neta": 685.11,
+   "dias": 9.9,
+   "semana": 484.44
   },
   {
    "capital": 2000,
-   "ops": 201,
+   "ops": 198,
    "descartadas": 726,
-   "neta": 971.06,
-   "dias": 9.87,
-   "semana": 688.51
+   "neta": 954.46,
+   "dias": 9.9,
+   "semana": 674.9
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 11.7,
-   "episodios": 106,
+   "horas": 12.5,
+   "episodios": 122,
    "sospechosas": 0,
-   "realistaNeta": 26.65,
+   "realistaNeta": 26.66,
    "capital": {
     "500": 24.55,
     "1000": 24.55,
@@ -292,22 +292,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10447,
-  "n": 2620,
-  "gan": 7647.32,
-  "nNeta": 944,
-  "neta": 1924.04
+  "conDato": 10454,
+  "n": 2618,
+  "gan": 7618.43,
+  "nNeta": 941,
+  "neta": 1907.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2857
+   "n": 2859
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4420
+   "n": 4426
   },
   {
    "et": "1–5 s",
@@ -317,7 +317,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 709
+   "n": 708
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1796986800000,
-   "n": 5
-  },
   {
    "h": 1796990400000,
    "n": 40
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797264000000,
-   "n": 8
+   "n": 9
+  },
+  {
+   "h": 1797267600000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1797266551420,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.498,
-   "gan": 1.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797266551322,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.019,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797266062356,
-   "titulo": "Smouha SC vs. Zamalek SC",
-   "dur": 0.217,
-   "gan": 0.82,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797265379869,
+   "inicio": 1797269428543,
    "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.142,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797265379773,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.089,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797265379719,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.033,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797264422410,
-   "titulo": "FC Zlín vs. FC Viktoria Plzeň",
-   "dur": 4.817,
-   "gan": 0.86,
-   "neta": 0.8,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797264308365,
-   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
-   "dur": 0.693,
-   "gan": 0.62,
+   "dur": 17.566,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797263626803,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.007,
-   "gan": 0.51,
-   "neta": 0,
+   "inicio": 1797269428264,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.1,
+   "gan": 1.36,
+   "neta": 0.04,
    "lado": "si"
   },
   {
-   "inicio": 1797263624991,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.02,
-   "gan": 0.56,
+   "inicio": 1797269427265,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.347,
+   "gan": 1.36,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797269426522,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.574,
+   "gan": 0.64,
    "neta": 0.01,
    "lado": "si"
   },
   {
-   "inicio": 1797263624814,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.093,
-   "gan": 0.57,
-   "neta": 0.01,
+   "inicio": 1797269426415,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.1,
+   "gan": 1.95,
+   "neta": 0.19,
    "lado": "si"
   },
   {
-   "inicio": 1797263624672,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.06,
-   "gan": 0.52,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797263623202,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 1.444,
+   "inicio": 1797269424389,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 1.925,
    "gan": 0.5,
-   "neta": 0.02,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797263622949,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.249,
-   "gan": 2.48,
-   "neta": 0.15,
+   "inicio": 1797269420166,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.32,
+   "gan": 0.61,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797263622762,
-   "titulo": "Kerala Blasters FC vs. Punjab FC",
-   "dur": 0.187,
-   "gan": 0.73,
+   "inicio": 1797269416347,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.007,
+   "gan": 1.27,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797269416122,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.199,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797269249710,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.077,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797269199917,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 1.857,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797268859091,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.027,
+   "gan": 0.53,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797268854080,
+   "titulo": "FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih",
+   "dur": 0.154,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797268138884,
+   "titulo": "AE Kifisia FC vs. OFI Crete",
+   "dur": 0.974,
+   "gan": 1.4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797267603402,
+   "titulo": "Neftchi Baku PFC vs. Imisli FK",
+   "dur": 0.017,
+   "gan": 0.91,
    "neta": 0,
    "lado": "si"
   }
