@@ -1,84 +1,84 @@
 {
- "actualizado": 1797357176014,
+ "actualizado": 1797360192744,
  "inicio": 1796485673516,
  "ejecucion": {
-  "inicio": 1797354175635,
-  "fin": 1797357176014,
-  "mensajes": 6049332,
-  "reconexiones": 1,
-  "eventos": 539,
+  "inicio": 1797357192400,
+  "fin": 1797360192744,
+  "mensajes": 7525205,
+  "reconexiones": 3,
+  "eventos": 543,
   "errores": [],
-  "nuevos": 4,
+  "nuevos": 26,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10310,
- "falsos": 5498,
+ "total": 10295,
+ "falsos": 5497,
  "largos": {
-  "episodios": 18906,
+  "episodios": 18927,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 241,
-  "eventos": 32
+  "episodios": 242,
+  "eventos": 33
  },
- "mediana": 0.35,
+ "mediana": 0.349,
  "captura": [
   {
    "s": 0.5,
-   "n": 4506,
-   "gan": 13915.67,
-   "nNeta": 1769,
-   "neta": 4899.54
+   "n": 4494,
+   "gan": 13845.98,
+   "nNeta": 1761,
+   "neta": 4895.4
   },
   {
    "s": 2,
-   "n": 1906,
-   "gan": 6726.25,
-   "nNeta": 630,
-   "neta": 2298.27
+   "n": 1895,
+   "gan": 6662.68,
+   "nNeta": 625,
+   "neta": 2295.94
   },
   {
    "s": 5,
-   "n": 941,
-   "gan": 3286.69,
+   "n": 940,
+   "gan": 3277.41,
    "nNeta": 262,
    "neta": 823.44
   },
   {
    "s": 30,
-   "n": 274,
-   "gan": 915.93,
+   "n": 271,
+   "gan": 906.24,
    "nNeta": 73,
    "neta": 144.56
   }
  ],
- "rentables": 4051,
+ "rentables": 4038,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 152,
-   "descartadas": 684,
-   "neta": 281.65,
-   "dias": 10.09,
-   "semana": 195.46
+   "ops": 153,
+   "descartadas": 679,
+   "neta": 281.55,
+   "dias": 10.1,
+   "semana": 195.14
   },
   {
    "capital": 1000,
    "ops": 188,
-   "descartadas": 684,
-   "neta": 718.62,
-   "dias": 10.09,
-   "semana": 498.71
+   "descartadas": 679,
+   "neta": 715.87,
+   "dias": 10.1,
+   "semana": 496.17
   },
   {
    "capital": 2000,
-   "ops": 200,
-   "descartadas": 684,
-   "neta": 1020.34,
-   "dias": 10.09,
-   "semana": 708.1
+   "ops": 199,
+   "descartadas": 679,
+   "neta": 1018.82,
+   "dias": 10.1,
+   "semana": 706.14
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 36.7,
-   "episodios": 644,
+   "horas": 37.5,
+   "episodios": 670,
    "sospechosas": 5,
    "realistaNeta": 495.11,
    "capital": {
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10173,
-  "n": 2481,
-  "gan": 7523.16,
-  "nNeta": 897,
-  "neta": 2297.81
+  "conDato": 10158,
+  "n": 2468,
+  "gan": 7454.55,
+  "nNeta": 891,
+  "neta": 2295.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2841
+   "n": 2848
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4305
+   "n": 4296
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2211
+   "n": 2199
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 667
+   "n": 669
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 154
+   "n": 152
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 120
+   "n": 119
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797062400000,
-   "n": 28
-  },
   {
    "h": 1797066000000,
    "n": 23
@@ -690,127 +686,131 @@
   {
    "h": 1797354000000,
    "n": 4
+  },
+  {
+   "h": 1797357600000,
+   "n": 26
   }
  ],
  "recientes": [
   {
-   "inicio": 1797356883691,
+   "inicio": 1797360169353,
    "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.088,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797356598205,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.649,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797355435101,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club - Halftime Result",
-   "dur": 0.226,
-   "gan": 1.6,
-   "neta": 0.71,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797354319877,
-   "titulo": "El Gouna SC vs. Abo Qir Semad SC",
-   "dur": 1.927,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797353741536,
-   "titulo": "Carrarese Calcio vs. US Avellino 1912",
-   "dur": 375.504,
-   "gan": 1.47,
+   "dur": 23.05,
+   "gan": 1.23,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797353981511,
-   "titulo": "El Gouna SC vs. Abo Qir Semad SC",
-   "dur": 1.174,
-   "gan": 0.64,
-   "neta": 0.27,
+   "inicio": 1797359967351,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.027,
+   "gan": 0.56,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359550210,
+   "titulo": "Barnsley FC vs. Milton Keynes Dons FC",
+   "dur": 302.805,
+   "gan": 2.92,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797353762580,
-   "titulo": "Highest temperature in Miami on December 15?",
-   "dur": 0.118,
-   "gan": 0.63,
-   "neta": 0.56,
+   "inicio": 1797359680281,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.256,
+   "gan": 1.21,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797353762577,
-   "titulo": "Highest temperature in Miami on December 15?",
-   "dur": 0.003,
+   "inicio": 1797359646809,
+   "titulo": "Zamora CF vs. Real Betis Balompié",
+   "dur": 0.685,
    "gan": 0.58,
-   "neta": 0.51,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1797353762547,
-   "titulo": "Highest temperature in Miami on December 15?",
+   "inicio": 1797359368300,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.079,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359368243,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
    "dur": 0.022,
-   "gan": 0.57,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797353762543,
-   "titulo": "Highest temperature in Miami on December 15?",
-   "dur": 0.001,
-   "gan": 0.51,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797351335416,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 0.983,
-   "gan": 1.17,
-   "neta": 0.95,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797351335396,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 0.001,
-   "gan": 1.37,
-   "neta": 1.08,
+   "inicio": 1797359365029,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.722,
+   "gan": 0.64,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797350690253,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club - Halftime Result",
-   "dur": 455.013,
+   "inicio": 1797359364922,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.03,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359364763,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.024,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359363321,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.519,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359362296,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.993,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359362257,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.006,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359361146,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 1.086,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797359360657,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.12,
    "gan": 0.54,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797351059822,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 0.825,
-   "gan": 0.87,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797350699218,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 0.743,
-   "gan": 5.61,
-   "neta": 4.97,
+   "neta": 0,
    "lado": "no"
   }
  ]
