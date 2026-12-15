@@ -1,22 +1,22 @@
 {
- "actualizado": 1797336062465,
+ "actualizado": 1797339077343,
  "inicio": 1796479621757,
  "ejecucion": {
-  "inicio": 1797333062118,
-  "fin": 1797336062465,
-  "mensajes": 5895430,
-  "reconexiones": 2,
-  "eventos": 518,
+  "inicio": 1797336077015,
+  "fin": 1797339077343,
+  "mensajes": 6060188,
+  "reconexiones": 8,
+  "eventos": 524,
   "errores": [],
   "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10446,
- "falsos": 5503,
+ "total": 10442,
+ "falsos": 5505,
  "largos": {
-  "episodios": 18737,
-  "eventos": 134,
+  "episodios": 18744,
+  "eventos": 135,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4586,
-   "gan": 14240.93,
-   "nNeta": 1777,
-   "neta": 4919.21
+   "n": 4583,
+   "gan": 14228.87,
+   "nNeta": 1775,
+   "neta": 4901.92
   },
   {
    "s": 2,
-   "n": 1967,
-   "gan": 7023.82,
-   "nNeta": 637,
-   "neta": 2304.84
+   "n": 1964,
+   "gan": 7019.94,
+   "nNeta": 636,
+   "neta": 2304.24
   },
   {
    "s": 5,
-   "n": 985,
-   "gan": 3547.6,
-   "nNeta": 266,
-   "neta": 825.94
+   "n": 983,
+   "gan": 3545.03,
+   "nNeta": 265,
+   "neta": 825.34
   },
   {
    "s": 30,
-   "n": 296,
-   "gan": 1106.63,
-   "nNeta": 77,
-   "neta": 147.16
+   "n": 294,
+   "gan": 1104.06,
+   "nNeta": 76,
+   "neta": 146.56
   }
  ],
- "rentables": 4069,
+ "rentables": 4067,
  "porCapital": [
   {
    "capital": 500,
    "ops": 151,
-   "descartadas": 689,
+   "descartadas": 688,
    "neta": 272.71,
-   "dias": 9.91,
-   "semana": 192.67
+   "dias": 9.94,
+   "semana": 191.99
   },
   {
    "capital": 1000,
    "ops": 189,
-   "descartadas": 689,
+   "descartadas": 688,
    "neta": 720.82,
-   "dias": 9.91,
-   "semana": 509.26
+   "dias": 9.94,
+   "semana": 507.47
   },
   {
    "capital": 2000,
    "ops": 202,
-   "descartadas": 689,
+   "descartadas": 688,
    "neta": 1023.31,
-   "dias": 9.91,
-   "semana": 722.96
+   "dias": 9.94,
+   "semana": 720.43
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 30.8,
-   "episodios": 617,
+   "horas": 31.7,
+   "episodios": 618,
    "sospechosas": 5,
    "realistaNeta": 494.01,
    "capital": {
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10308,
-  "n": 2542,
-  "gan": 7811.42,
-  "nNeta": 904,
-  "neta": 2304.31
+  "conDato": 10304,
+  "n": 2540,
+  "gan": 7818.91,
+  "nNeta": 903,
+  "neta": 2303.71
  },
  "duraciones": [
   {
@@ -307,7 +307,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4354
+   "n": 4352
   },
   {
    "et": "1–5 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 170
+   "n": 168
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797044400000,
-   "n": 8
-  },
   {
    "h": 1797048000000,
    "n": 7
@@ -690,9 +686,21 @@
   {
    "h": 1797332400000,
    "n": 1
+  },
+  {
+   "h": 1797336000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797338736452,
+   "titulo": "Barnsley FC vs. Milton Keynes Dons FC",
+   "dur": 1.66,
+   "gan": 11.37,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797333434943,
    "titulo": "Highest temperature in Amsterdam on December 15?",
@@ -804,14 +812,6 @@
    "gan": 3.2,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797319784798,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 8.758,
-   "gan": 0.51,
-   "neta": 0.2,
-   "lado": "si"
   }
  ]
 }
