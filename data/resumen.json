@@ -1,84 +1,84 @@
 {
- "actualizado": 1797363212445,
+ "actualizado": 1797366230156,
  "inicio": 1796485673516,
  "ejecucion": {
-  "inicio": 1797360212077,
-  "fin": 1797363212445,
-  "mensajes": 7095902,
-  "reconexiones": 1,
-  "eventos": 551,
+  "inicio": 1797363229761,
+  "fin": 1797366230156,
+  "mensajes": 8256428,
+  "reconexiones": 2,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 56,
-  "nuevosRentables": 5,
-  "nuevosNeta": 8.66
+  "nuevos": 60,
+  "nuevosRentables": 4,
+  "nuevosNeta": 3.51
  },
- "total": 10234,
- "falsos": 5534,
+ "total": 10217,
+ "falsos": 5537,
  "largos": {
-  "episodios": 18955,
-  "eventos": 136,
+  "episodios": 18974,
+  "eventos": 137,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 246,
-  "eventos": 34
+  "episodios": 248,
+  "eventos": 35
  },
- "mediana": 0.346,
+ "mediana": 0.34,
  "captura": [
   {
    "s": 0.5,
-   "n": 4461,
-   "gan": 13791.45,
-   "nNeta": 1759,
-   "neta": 4868.06
+   "n": 4435,
+   "gan": 13735.67,
+   "nNeta": 1752,
+   "neta": 4867.74
   },
   {
    "s": 2,
-   "n": 1882,
-   "gan": 6664.15,
+   "n": 1869,
+   "gan": 6623.91,
    "nNeta": 629,
-   "neta": 2304.49
+   "neta": 2306.46
   },
   {
    "s": 5,
-   "n": 931,
-   "gan": 3278.26,
+   "n": 922,
+   "gan": 3244.44,
    "nNeta": 263,
    "neta": 825.14
   },
   {
    "s": 30,
-   "n": 271,
-   "gan": 919,
+   "n": 269,
+   "gan": 913.24,
    "nNeta": 73,
    "neta": 144.56
   }
  ],
- "rentables": 4050,
+ "rentables": 4032,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 154,
-   "descartadas": 683,
-   "neta": 284.07,
-   "dias": 10.13,
-   "semana": 196.21
+   "ops": 155,
+   "descartadas": 682,
+   "neta": 284.15,
+   "dias": 10.15,
+   "semana": 196
   },
   {
    "capital": 1000,
-   "ops": 189,
-   "descartadas": 683,
-   "neta": 719.08,
-   "dias": 10.13,
-   "semana": 496.68
+   "ops": 191,
+   "descartadas": 682,
+   "neta": 721.4,
+   "dias": 10.15,
+   "semana": 497.61
   },
   {
    "capital": 2000,
-   "ops": 200,
-   "descartadas": 683,
-   "neta": 1022.03,
-   "dias": 10.13,
-   "semana": 705.92
+   "ops": 202,
+   "descartadas": 682,
+   "neta": 1024.35,
+   "dias": 10.15,
+   "semana": 706.57
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 38.3,
-   "episodios": 726,
+   "horas": 39.2,
+   "episodios": 786,
    "sospechosas": 5,
-   "realistaNeta": 503.77,
+   "realistaNeta": 507.28,
    "capital": {
-    "500": 55.84,
-    "1000": 80.48,
-    "2000": 127.48
+    "500": 55.92,
+    "1000": 82.8,
+    "2000": 129.8
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 136,
+  "n": 135,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10098,
-  "n": 2453,
-  "gan": 7455.38,
-  "nNeta": 896,
-  "neta": 2303.79
+  "conDato": 10082,
+  "n": 2442,
+  "gan": 7421.71,
+  "nNeta": 897,
+  "neta": 2306.74
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2841
+   "n": 2865
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4262
+   "n": 4239
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2187
+   "n": 2178
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 660
+   "n": 653
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 151
+   "n": 150
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 120
+   "n": 119
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797069600000,
-   "n": 20
-  },
   {
    "h": 1797073200000,
    "n": 20
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797361200000,
+   "n": 60
+  },
+  {
+   "h": 1797364800000,
    "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1797363166187,
-   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
-   "dur": 1.551,
-   "gan": 1.38,
+   "inicio": 1797365957379,
+   "titulo": "Antequera CF vs. Villarreal CF",
+   "dur": 0.423,
+   "gan": 0.85,
+   "neta": 0.73,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797365626304,
+   "titulo": "Manchester City FC vs. Bradford City AFC",
+   "dur": 1.786,
+   "gan": 0.97,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797363165774,
-   "titulo": "Zamora CF vs. Real Betis Balompié",
-   "dur": 1.03,
-   "gan": 1.79,
-   "neta": 0.98,
+   "inicio": 1797365608871,
+   "titulo": "Real Zaragoza vs. FC Barcelona",
+   "dur": 0.039,
+   "gan": 0.86,
+   "neta": 0.67,
    "lado": "no"
   },
   {
-   "inicio": 1797363163974,
-   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
-   "dur": 0.579,
-   "gan": 0.54,
-   "neta": 0,
+   "inicio": 1797365572037,
+   "titulo": "Torquay United vs. Dover Athletic FC",
+   "dur": 1.571,
+   "gan": 0.82,
+   "neta": 0.01,
    "lado": "no"
   },
   {
-   "inicio": 1797362481965,
-   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
-   "dur": 1.803,
-   "gan": 0.83,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797362279687,
-   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
-   "dur": 3.104,
-   "gan": 1.37,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797362269399,
-   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
-   "dur": 5.863,
+   "inicio": 1797365568434,
+   "titulo": "Torquay United vs. Dover Athletic FC",
+   "dur": 0.253,
    "gan": 0.6,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797365448697,
+   "titulo": "Barnsley FC vs. Milton Keynes Dons FC - Halftime Result",
+   "dur": 0.563,
+   "gan": 1.15,
+   "neta": 0.61,
    "lado": "si"
   },
   {
-   "inicio": 1797362269261,
-   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
-   "dur": 0.102,
-   "gan": 0.65,
-   "neta": 0,
+   "inicio": 1797365448678,
+   "titulo": "Barnsley FC vs. Milton Keynes Dons FC",
+   "dur": 0.073,
+   "gan": 0.78,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1797362268779,
-   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
-   "dur": 0.332,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797362262643,
-   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
-   "dur": 5.323,
-   "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797361325738,
-   "titulo": "CE Europa vs. Málaga CF",
-   "dur": 2.786,
-   "gan": 4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797360630286,
+   "inicio": 1797365369463,
    "titulo": "Doncaster Rovers FC vs. Oxford United FC",
-   "dur": 366.465,
-   "gan": 18.51,
+   "dur": 0.235,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797360776652,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 3.527,
-   "gan": 0.87,
-   "neta": 0.48,
+   "inicio": 1797365034901,
+   "titulo": "Real Zaragoza vs. FC Barcelona",
+   "dur": 4.154,
+   "gan": 0.63,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797360740370,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 4.531,
-   "gan": 4.4,
-   "neta": 3.03,
+   "inicio": 1797364920218,
+   "titulo": "FC Cartagena vs. Sevilla FC",
+   "dur": 0.885,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797360729010,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 2.144,
-   "gan": 1.01,
-   "neta": 0.56,
-   "lado": "no"
+   "inicio": 1797364418987,
+   "titulo": "Manchester City FC vs. Bradford City AFC",
+   "dur": 381.139,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1797360728938,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.061,
-   "gan": 1.05,
-   "neta": 0.49,
+   "inicio": 1797364696665,
+   "titulo": "Doncaster Rovers FC vs. Oxford United FC",
+   "dur": 0.143,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797364665719,
+   "titulo": "Doncaster Rovers FC vs. Oxford United FC",
+   "dur": 0.301,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797364665219,
+   "titulo": "Doncaster Rovers FC vs. Oxford United FC",
+   "dur": 0.159,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797364640866,
+   "titulo": "Colchester United FC vs. Port Vale FC",
+   "dur": 0.004,
+   "gan": 0.83,
+   "neta": 0,
    "lado": "no"
   }
  ]
