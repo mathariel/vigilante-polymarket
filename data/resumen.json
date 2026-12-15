@@ -1,22 +1,22 @@
 {
- "actualizado": 1797351145619,
+ "actualizado": 1797354160205,
  "inicio": 1796482623346,
  "ejecucion": {
-  "inicio": 1797348145264,
-  "fin": 1797351145619,
-  "mensajes": 1289216,
-  "reconexiones": 5,
-  "eventos": 549,
+  "inicio": 1797351159835,
+  "fin": 1797354160205,
+  "mensajes": 6656202,
+  "reconexiones": 0,
+  "eventos": 541,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.1
+  "nuevos": 8,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10342,
- "falsos": 5491,
+ "total": 10331,
+ "falsos": 5494,
  "largos": {
-  "episodios": 18873,
-  "eventos": 135,
+  "episodios": 18885,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4527,
-   "gan": 14016.62,
-   "nNeta": 1769,
-   "neta": 4899.36
+   "n": 4521,
+   "gan": 14009.87,
+   "nNeta": 1771,
+   "neta": 4901.25
   },
   {
    "s": 2,
-   "n": 1920,
-   "gan": 6805.78,
+   "n": 1914,
+   "gan": 6798.36,
    "nNeta": 630,
    "neta": 2298.27
   },
   {
    "s": 5,
-   "n": 953,
-   "gan": 3363.48,
+   "n": 947,
+   "gan": 3356.06,
    "nNeta": 262,
    "neta": 823.44
   },
   {
    "s": 30,
-   "n": 278,
-   "gan": 984.01,
+   "n": 277,
+   "gan": 980.9,
    "nNeta": 73,
    "neta": 144.56
   }
  ],
- "rentables": 4046,
+ "rentables": 4053,
  "porCapital": [
   {
    "capital": 500,
    "ops": 152,
    "descartadas": 684,
    "neta": 281.83,
-   "dias": 10.03,
-   "semana": 196.66
+   "dias": 10.05,
+   "semana": 196.27
   },
   {
    "capital": 1000,
    "ops": 189,
    "descartadas": 684,
    "neta": 718.77,
-   "dias": 10.03,
-   "semana": 501.55
+   "dias": 10.05,
+   "semana": 500.55
   },
   {
    "capital": 2000,
    "ops": 201,
    "descartadas": 684,
    "neta": 1021.27,
-   "dias": 10.03,
-   "semana": 712.62
+   "dias": 10.05,
+   "semana": 711.2
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 35,
-   "episodios": 632,
+   "horas": 35.8,
+   "episodios": 640,
    "sospechosas": 5,
    "realistaNeta": 495.11,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10205,
-  "n": 2495,
-  "gan": 7604.83,
+  "conDato": 10194,
+  "n": 2489,
+  "gan": 7597.41,
   "nNeta": 898,
   "neta": 2298.74
  },
@@ -302,22 +302,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2845
+   "n": 2844
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4317
+   "n": 4312
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2215
+   "n": 2216
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 675
+   "n": 670
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 122
+   "n": 121
   }
  ],
  "porEvento": [
@@ -689,10 +689,74 @@
   },
   {
    "h": 1797350400000,
-   "n": 4
+   "n": 12
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797353741536,
+   "titulo": "Carrarese Calcio vs. US Avellino 1912",
+   "dur": 375.504,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797353981511,
+   "titulo": "El Gouna SC vs. Abo Qir Semad SC",
+   "dur": 1.174,
+   "gan": 0.64,
+   "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797353762580,
+   "titulo": "Highest temperature in Miami on December 15?",
+   "dur": 0.118,
+   "gan": 0.63,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797353762577,
+   "titulo": "Highest temperature in Miami on December 15?",
+   "dur": 0.003,
+   "gan": 0.58,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797353762547,
+   "titulo": "Highest temperature in Miami on December 15?",
+   "dur": 0.022,
+   "gan": 0.57,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797353762543,
+   "titulo": "Highest temperature in Miami on December 15?",
+   "dur": 0.001,
+   "gan": 0.51,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797351335416,
+   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
+   "dur": 0.983,
+   "gan": 1.17,
+   "neta": 0.95,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797351335396,
+   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
+   "dur": 0.001,
+   "gan": 1.37,
+   "neta": 1.08,
+   "lado": "no"
+  },
   {
    "inicio": 1797350690253,
    "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club - Halftime Result",
@@ -748,70 +812,6 @@
    "gan": 0.67,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797346711826,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 0.644,
-   "gan": 1.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797346711470,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 0.123,
-   "gan": 17.28,
-   "neta": 7.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797346651566,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club",
-   "dur": 1.138,
-   "gan": 0.55,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797346566923,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club - Halftime Result",
-   "dur": 1.02,
-   "gan": 1.45,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797346255175,
-   "titulo": "Al Hazem SC vs. Al Qadisiyah Saudi Club - Halftime Result",
-   "dur": 24.56,
-   "gan": 9.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797345982202,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 0.029,
-   "gan": 0.98,
-   "neta": 0.78,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797345982182,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 0.004,
-   "gan": 0.68,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797338736452,
-   "titulo": "Barnsley FC vs. Milton Keynes Dons FC",
-   "dur": 1.66,
-   "gan": 11.37,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
