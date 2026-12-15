@@ -1,48 +1,48 @@
 {
- "actualizado": 1797320976024,
- "inicio": 1796476892752,
+ "actualizado": 1797323991271,
+ "inicio": 1796479621757,
  "ejecucion": {
-  "inicio": 1797317975648,
-  "fin": 1797320976024,
-  "mensajes": 4982215,
+  "inicio": 1797320990908,
+  "fin": 1797323991271,
+  "mensajes": 5207666,
   "reconexiones": 0,
-  "eventos": 517,
+  "eventos": 514,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.2
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10461,
- "falsos": 5518,
+ "total": 10456,
+ "falsos": 5514,
  "largos": {
-  "episodios": 18688,
+  "episodios": 18702,
   "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 231,
-  "eventos": 30
+  "episodios": 232,
+  "eventos": 31
  },
- "mediana": 0.355,
+ "mediana": 0.354,
  "captura": [
   {
    "s": 0.5,
-   "n": 4599,
-   "gan": 14400.22,
-   "nNeta": 1778,
-   "neta": 4948.39
+   "n": 4594,
+   "gan": 14272.06,
+   "nNeta": 1775,
+   "neta": 4917.57
   },
   {
    "s": 2,
    "n": 1971,
-   "gan": 7036.33,
+   "gan": 7038.44,
    "nNeta": 636,
    "neta": 2304.29
   },
   {
    "s": 5,
-   "n": 986,
-   "gan": 3551.6,
+   "n": 987,
+   "gan": 3554.85,
    "nNeta": 266,
    "neta": 825.94
   },
@@ -54,31 +54,31 @@
    "neta": 147.16
   }
  ],
- "rentables": 4066,
+ "rentables": 4064,
  "porCapital": [
   {
    "capital": 500,
    "ops": 151,
    "descartadas": 688,
    "neta": 272.71,
-   "dias": 9.73,
-   "semana": 196.12
+   "dias": 9.77,
+   "semana": 195.42
   },
   {
    "capital": 1000,
    "ops": 189,
    "descartadas": 688,
    "neta": 720.82,
-   "dias": 9.73,
-   "semana": 518.4
+   "dias": 9.77,
+   "semana": 516.54
   },
   {
    "capital": 2000,
    "ops": 202,
    "descartadas": 688,
    "neta": 1023.31,
-   "dias": 9.73,
-   "semana": 735.93
+   "dias": 9.77,
+   "semana": 733.3
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 26.7,
-   "episodios": 603,
+   "horas": 27.5,
+   "episodios": 606,
    "sospechosas": 3,
    "realistaNeta": 493.46,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10324,
-  "n": 2548,
-  "gan": 7917.73,
+  "conDato": 10319,
+  "n": 2547,
+  "gan": 7827.42,
   "nNeta": 903,
   "neta": 2303.76
  },
@@ -302,22 +302,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2856
+   "n": 2857
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4367
+   "n": 4363
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2239
+   "n": 2236
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 690
+   "n": 691
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797030000000,
-   "n": 37
-  },
   {
    "h": 1797033600000,
    "n": 12
@@ -690,9 +686,37 @@
   {
    "h": 1797318000000,
    "n": 2
+  },
+  {
+   "h": 1797321600000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797323739875,
+   "titulo": "Lowest temperature in Hong Kong on December 17?",
+   "dur": 0.285,
+   "gan": 0.9,
+   "neta": 0.75,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797321782228,
+   "titulo": "Elon Musk # tweets December 8 - December 15, 2026?",
+   "dur": 0.008,
+   "gan": 0.66,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797321697581,
+   "titulo": "Adelaide United FC vs. Brisbane Roar FC",
+   "dur": 25.843,
+   "gan": 3.2,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797319784798,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -788,30 +812,6 @@
    "gan": 0.61,
    "neta": 0.46,
    "lado": "si"
-  },
-  {
-   "inicio": 1797297583451,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 10.654,
-   "gan": 0.52,
-   "neta": 0.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797289291958,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.006,
-   "gan": 0.55,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797287511852,
-   "titulo": "GD Chaves vs. FC Porto B",
-   "dur": 0.1,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
