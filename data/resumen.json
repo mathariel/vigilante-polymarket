@@ -1,21 +1,21 @@
 {
- "actualizado": 1797323991271,
+ "actualizado": 1797327004958,
  "inicio": 1796479621757,
  "ejecucion": {
-  "inicio": 1797320990908,
-  "fin": 1797323991271,
-  "mensajes": 5207666,
-  "reconexiones": 0,
-  "eventos": 514,
+  "inicio": 1797324004597,
+  "fin": 1797327004958,
+  "mensajes": 7010853,
+  "reconexiones": 1,
+  "eventos": 507,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10456,
- "falsos": 5514,
+ "total": 10445,
+ "falsos": 5509,
  "largos": {
-  "episodios": 18702,
+  "episodios": 18723,
   "eventos": 132,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4594,
-   "gan": 14272.06,
+   "n": 4586,
+   "gan": 14248.16,
    "nNeta": 1775,
    "neta": 4917.57
   },
   {
    "s": 2,
-   "n": 1971,
-   "gan": 7038.44,
+   "n": 1967,
+   "gan": 7026.26,
    "nNeta": 636,
    "neta": 2304.29
   },
   {
    "s": 5,
-   "n": 987,
-   "gan": 3554.85,
+   "n": 985,
+   "gan": 3548.14,
    "nNeta": 266,
    "neta": 825.94
   },
@@ -61,24 +61,24 @@
    "ops": 151,
    "descartadas": 688,
    "neta": 272.71,
-   "dias": 9.77,
-   "semana": 195.42
+   "dias": 9.8,
+   "semana": 194.73
   },
   {
    "capital": 1000,
    "ops": 189,
    "descartadas": 688,
    "neta": 720.82,
-   "dias": 9.77,
-   "semana": 516.54
+   "dias": 9.8,
+   "semana": 514.71
   },
   {
    "capital": 2000,
    "ops": 202,
    "descartadas": 688,
    "neta": 1023.31,
-   "dias": 9.77,
-   "semana": 733.3
+   "dias": 9.8,
+   "semana": 730.69
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 27.5,
-   "episodios": 606,
+   "horas": 28.3,
+   "episodios": 607,
    "sospechosas": 3,
    "realistaNeta": 493.46,
    "capital": {
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 137,
+  "n": 136,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10319,
-  "n": 2547,
-  "gan": 7827.42,
+  "conDato": 10309,
+  "n": 2542,
+  "gan": 7813.86,
   "nNeta": 903,
   "neta": 2303.76
  },
@@ -307,17 +307,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4363
+   "n": 4357
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2236
+   "n": 2233
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 691
+   "n": 689
   },
   {
    "et": "30 s–5 min",
@@ -689,10 +689,18 @@
   },
   {
    "h": 1797321600000,
-   "n": 3
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797324123381,
+   "titulo": "Adelaide United FC vs. Brisbane Roar FC",
+   "dur": 0.442,
+   "gan": 0.53,
+   "neta": 0.25,
+   "lado": "si"
+  },
   {
    "inicio": 1797323739875,
    "titulo": "Lowest temperature in Hong Kong on December 17?",
@@ -803,14 +811,6 @@
    "dur": 0.126,
    "gan": 6.23,
    "neta": 3.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797300168346,
-   "titulo": "Highest temperature in NYC on December 16?",
-   "dur": 4.703,
-   "gan": 0.61,
-   "neta": 0.46,
    "lado": "si"
   }
  ]
