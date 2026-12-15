@@ -1,50 +1,50 @@
 {
- "actualizado": 1797317960065,
- "inicio": 1796476576501,
+ "actualizado": 1797320976024,
+ "inicio": 1796476892752,
  "ejecucion": {
-  "inicio": 1797314959780,
-  "fin": 1797317960065,
-  "mensajes": 5292956,
+  "inicio": 1797317975648,
+  "fin": 1797320976024,
+  "mensajes": 4982215,
   "reconexiones": 0,
-  "eventos": 510,
+  "eventos": 517,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.2
  },
- "total": 10468,
- "falsos": 5521,
+ "total": 10461,
+ "falsos": 5518,
  "largos": {
-  "episodios": 18673,
-  "eventos": 131,
+  "episodios": 18688,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
   "episodios": 231,
   "eventos": 30
  },
- "mediana": 0.356,
+ "mediana": 0.355,
  "captura": [
   {
    "s": 0.5,
-   "n": 4605,
-   "gan": 14413.42,
-   "nNeta": 1782,
-   "neta": 4956.43
+   "n": 4599,
+   "gan": 14400.22,
+   "nNeta": 1778,
+   "neta": 4948.39
   },
   {
    "s": 2,
    "n": 1971,
-   "gan": 7042.16,
+   "gan": 7036.33,
    "nNeta": 636,
-   "neta": 2308.83
+   "neta": 2304.29
   },
   {
    "s": 5,
-   "n": 985,
-   "gan": 3551.09,
-   "nNeta": 265,
-   "neta": 825.74
+   "n": 986,
+   "gan": 3551.6,
+   "nNeta": 266,
+   "neta": 825.94
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 147.16
   }
  ],
- "rentables": 4071,
+ "rentables": 4066,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 154,
-   "descartadas": 689,
-   "neta": 273.96,
-   "dias": 9.7,
-   "semana": 197.72
+   "ops": 151,
+   "descartadas": 688,
+   "neta": 272.71,
+   "dias": 9.73,
+   "semana": 196.12
   },
   {
    "capital": 1000,
-   "ops": 190,
-   "descartadas": 689,
-   "neta": 721.38,
-   "dias": 9.7,
-   "semana": 520.62
+   "ops": 189,
+   "descartadas": 688,
+   "neta": 720.82,
+   "dias": 9.73,
+   "semana": 518.4
   },
   {
    "capital": 2000,
-   "ops": 203,
-   "descartadas": 689,
-   "neta": 1023.87,
-   "dias": 9.7,
-   "semana": 738.93
+   "ops": 202,
+   "descartadas": 688,
+   "neta": 1023.31,
+   "dias": 9.73,
+   "semana": 735.93
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 25.8,
-   "episodios": 601,
+   "horas": 26.7,
+   "episodios": 603,
    "sospechosas": 3,
-   "realistaNeta": 493.26,
+   "realistaNeta": 493.46,
    "capital": {
     "500": 52.82,
     "1000": 76.77,
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10331,
-  "n": 2551,
-  "gan": 7926.59,
-  "nNeta": 905,
-  "neta": 2308.88
+  "conDato": 10324,
+  "n": 2548,
+  "gan": 7917.73,
+  "nNeta": 903,
+  "neta": 2303.76
  },
  "duraciones": [
   {
@@ -307,17 +307,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4370
+   "n": 4367
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2244
+   "n": 2239
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 689
+   "n": 690
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797026400000,
-   "n": 4
-  },
   {
    "h": 1797030000000,
    "n": 37
@@ -690,9 +686,29 @@
   {
    "h": 1797314400000,
    "n": 2
+  },
+  {
+   "h": 1797318000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797319784798,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 8.758,
+   "gan": 0.51,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797319717144,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.026,
+   "gan": 1.14,
+   "neta": 0.95,
+   "lado": "si"
+  },
   {
    "inicio": 1797314722435,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -796,22 +812,6 @@
    "gan": 0.57,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797287432627,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 0.033,
-   "gan": 0.51,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797287432605,
-   "titulo": "Democratic 2028 presidential odds on December 18?",
-   "dur": 0.008,
-   "gan": 0.51,
-   "neta": 0.38,
-   "lado": "si"
   }
  ]
 }
