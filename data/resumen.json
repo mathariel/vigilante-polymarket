@@ -1,84 +1,84 @@
 {
- "actualizado": 1797360192744,
+ "actualizado": 1797363212445,
  "inicio": 1796485673516,
  "ejecucion": {
-  "inicio": 1797357192400,
-  "fin": 1797360192744,
-  "mensajes": 7525205,
-  "reconexiones": 3,
-  "eventos": 543,
+  "inicio": 1797360212077,
+  "fin": 1797363212445,
+  "mensajes": 7095902,
+  "reconexiones": 1,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 26,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 56,
+  "nuevosRentables": 5,
+  "nuevosNeta": 8.66
  },
- "total": 10295,
- "falsos": 5497,
+ "total": 10234,
+ "falsos": 5534,
  "largos": {
-  "episodios": 18927,
+  "episodios": 18955,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 242,
-  "eventos": 33
+  "episodios": 246,
+  "eventos": 34
  },
- "mediana": 0.349,
+ "mediana": 0.346,
  "captura": [
   {
    "s": 0.5,
-   "n": 4494,
-   "gan": 13845.98,
-   "nNeta": 1761,
-   "neta": 4895.4
+   "n": 4461,
+   "gan": 13791.45,
+   "nNeta": 1759,
+   "neta": 4868.06
   },
   {
    "s": 2,
-   "n": 1895,
-   "gan": 6662.68,
-   "nNeta": 625,
-   "neta": 2295.94
+   "n": 1882,
+   "gan": 6664.15,
+   "nNeta": 629,
+   "neta": 2304.49
   },
   {
    "s": 5,
-   "n": 940,
-   "gan": 3277.41,
-   "nNeta": 262,
-   "neta": 823.44
+   "n": 931,
+   "gan": 3278.26,
+   "nNeta": 263,
+   "neta": 825.14
   },
   {
    "s": 30,
    "n": 271,
-   "gan": 906.24,
+   "gan": 919,
    "nNeta": 73,
    "neta": 144.56
   }
  ],
- "rentables": 4038,
+ "rentables": 4050,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 153,
-   "descartadas": 679,
-   "neta": 281.55,
-   "dias": 10.1,
-   "semana": 195.14
+   "ops": 154,
+   "descartadas": 683,
+   "neta": 284.07,
+   "dias": 10.13,
+   "semana": 196.21
   },
   {
    "capital": 1000,
-   "ops": 188,
-   "descartadas": 679,
-   "neta": 715.87,
-   "dias": 10.1,
-   "semana": 496.17
+   "ops": 189,
+   "descartadas": 683,
+   "neta": 719.08,
+   "dias": 10.13,
+   "semana": 496.68
   },
   {
    "capital": 2000,
-   "ops": 199,
-   "descartadas": 679,
-   "neta": 1018.82,
-   "dias": 10.1,
-   "semana": 706.14
+   "ops": 200,
+   "descartadas": 683,
+   "neta": 1022.03,
+   "dias": 10.13,
+   "semana": 705.92
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 37.5,
-   "episodios": 670,
+   "horas": 38.3,
+   "episodios": 726,
    "sospechosas": 5,
-   "realistaNeta": 495.11,
+   "realistaNeta": 503.77,
    "capital": {
-    "500": 53.32,
-    "1000": 77.27,
-    "2000": 124.27
+    "500": 55.84,
+    "1000": 80.48,
+    "2000": 127.48
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 137,
+  "n": 136,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10158,
-  "n": 2468,
-  "gan": 7454.55,
-  "nNeta": 891,
-  "neta": 2295.13
+  "conDato": 10098,
+  "n": 2453,
+  "gan": 7455.38,
+  "nNeta": 896,
+  "neta": 2303.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2848
+   "n": 2841
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4296
+   "n": 4262
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2199
+   "n": 2187
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 669
+   "n": 660
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 152
+   "n": 151
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 119
+   "n": 120
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797066000000,
-   "n": 23
-  },
   {
    "h": 1797069600000,
    "n": 20
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797357600000,
-   "n": 26
+   "n": 72
+  },
+  {
+   "h": 1797361200000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1797360169353,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 23.05,
-   "gan": 1.23,
+   "inicio": 1797363166187,
+   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
+   "dur": 1.551,
+   "gan": 1.38,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797359967351,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.027,
-   "gan": 0.56,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359550210,
-   "titulo": "Barnsley FC vs. Milton Keynes Dons FC",
-   "dur": 302.805,
-   "gan": 2.92,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797359680281,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.256,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797359646809,
+   "inicio": 1797363165774,
    "titulo": "Zamora CF vs. Real Betis Balompié",
-   "dur": 0.685,
-   "gan": 0.58,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797359368300,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.079,
-   "gan": 0.52,
-   "neta": 0,
+   "dur": 1.03,
+   "gan": 1.79,
+   "neta": 0.98,
    "lado": "no"
   },
   {
-   "inicio": 1797359368243,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.022,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359365029,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.722,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359364922,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.03,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359364763,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.024,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359363321,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.519,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359362296,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.993,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359362257,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.006,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359361146,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 1.086,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797359360657,
-   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
-   "dur": 0.12,
+   "inicio": 1797363163974,
+   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
+   "dur": 0.579,
    "gan": 0.54,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797362481965,
+   "titulo": "El Qanah SC vs. El Ittihad SC El Iskandary",
+   "dur": 1.803,
+   "gan": 0.83,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797362279687,
+   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
+   "dur": 3.104,
+   "gan": 1.37,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797362269399,
+   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
+   "dur": 5.863,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797362269261,
+   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
+   "dur": 0.102,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797362268779,
+   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
+   "dur": 0.332,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797362262643,
+   "titulo": "Wadi Degla SC vs. Ceramica Cleopatra Club",
+   "dur": 5.323,
+   "gan": 1.4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797361325738,
+   "titulo": "CE Europa vs. Málaga CF",
+   "dur": 2.786,
+   "gan": 4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797360630286,
+   "titulo": "Doncaster Rovers FC vs. Oxford United FC",
+   "dur": 366.465,
+   "gan": 18.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797360776652,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 3.527,
+   "gan": 0.87,
+   "neta": 0.48,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797360740370,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 4.531,
+   "gan": 4.4,
+   "neta": 3.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797360729010,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 2.144,
+   "gan": 1.01,
+   "neta": 0.56,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797360728938,
+   "titulo": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club",
+   "dur": 0.061,
+   "gan": 1.05,
+   "neta": 0.49,
    "lado": "no"
   }
  ]
