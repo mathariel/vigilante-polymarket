@@ -1,84 +1,84 @@
 {
- "actualizado": 1797372260050,
- "inicio": 1796491630997,
+ "actualizado": 1797375281331,
+ "inicio": 1796494677466,
  "ejecucion": {
-  "inicio": 1797369259645,
-  "fin": 1797372260050,
-  "mensajes": 6808406,
-  "reconexiones": 8,
-  "eventos": 553,
+  "inicio": 1797372281062,
+  "fin": 1797375281331,
+  "mensajes": 3886062,
+  "reconexiones": 0,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 39,
-  "nuevosRentables": 1,
-  "nuevosNeta": 2.22
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 10129,
- "falsos": 5540,
+ "total": 10119,
+ "falsos": 5539,
  "largos": {
-  "episodios": 19070,
+  "episodios": 19086,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 249,
-  "eventos": 35
+  "episodios": 251,
+  "eventos": 36
  },
  "mediana": 0.336,
  "captura": [
   {
    "s": 0.5,
-   "n": 4365,
-   "gan": 13207.46,
-   "nNeta": 1725,
-   "neta": 4646.49
+   "n": 4363,
+   "gan": 13207.01,
+   "nNeta": 1724,
+   "neta": 4646.24
   },
   {
    "s": 2,
-   "n": 1823,
-   "gan": 6358.27,
-   "nNeta": 617,
-   "neta": 2281.88
+   "n": 1821,
+   "gan": 6357.92,
+   "nNeta": 616,
+   "neta": 2281.63
   },
   {
    "s": 5,
    "n": 901,
-   "gan": 3062.41,
-   "nNeta": 258,
-   "neta": 808.78
+   "gan": 3064.51,
+   "nNeta": 257,
+   "neta": 808.53
   },
   {
    "s": 30,
-   "n": 260,
-   "gan": 767.89,
+   "n": 262,
+   "gan": 777.65,
    "nNeta": 71,
    "neta": 137.03
   }
  ],
- "rentables": 4002,
+ "rentables": 3997,
  "porCapital": [
   {
    "capital": 500,
    "ops": 145,
-   "descartadas": 676,
+   "descartadas": 675,
    "neta": 269.9,
-   "dias": 10.16,
-   "semana": 186
+   "dias": 10.19,
+   "semana": 185.37
   },
   {
    "capital": 1000,
    "ops": 182,
-   "descartadas": 676,
+   "descartadas": 675,
    "neta": 711.73,
-   "dias": 10.16,
-   "semana": 490.5
+   "dias": 10.19,
+   "semana": 488.82
   },
   {
    "capital": 2000,
    "ops": 197,
-   "descartadas": 676,
+   "descartadas": 675,
    "neta": 1016.77,
-   "dias": 10.16,
-   "semana": 700.72
+   "dias": 10.19,
+   "semana": 698.32
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 40.8,
-   "episodios": 842,
+   "horas": 41.7,
+   "episodios": 844,
    "sospechosas": 5,
    "realistaNeta": 510.61,
    "capital": {
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9997,
-  "n": 2395,
-  "gan": 7153.34,
-  "nNeta": 886,
-  "neta": 2284.67
+  "conDato": 9987,
+  "n": 2393,
+  "gan": 7152.98,
+  "nNeta": 885,
+  "neta": 2284.42
  },
  "duraciones": [
   {
@@ -307,27 +307,27 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4213
+   "n": 4206
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2137
+   "n": 2135
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 641
+   "n": 639
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 146
+   "n": 147
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 114
+   "n": 115
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797076800000,
-   "n": 64
-  },
   {
    "h": 1797080400000,
    "n": 67
@@ -690,9 +686,29 @@
   {
    "h": 1797368400000,
    "n": 42
+  },
+  {
+   "h": 1797372000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797375039080,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 241.985,
+   "gan": 4.87,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797374316026,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 679.151,
+   "gan": 4.89,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797371687009,
    "titulo": "FC Cartagena vs. Sevilla FC",
@@ -795,22 +811,6 @@
    "dur": 0.715,
    "gan": 0.66,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797370828696,
-   "titulo": "Antequera CF vs. Villarreal CF",
-   "dur": 0.002,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797370792428,
-   "titulo": "Bologna FC 1909 vs. Palermo FC",
-   "dur": 0.101,
-   "gan": 11.35,
-   "neta": 5.72,
    "lado": "si"
   }
  ]
