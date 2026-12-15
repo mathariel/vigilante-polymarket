@@ -1,84 +1,84 @@
 {
- "actualizado": 1797293834144,
+ "actualizado": 1797296849229,
  "inicio": 1796449492690,
  "ejecucion": {
-  "inicio": 1797290833842,
-  "fin": 1797293834144,
-  "mensajes": 6541250,
-  "reconexiones": 5,
-  "eventos": 476,
+  "inicio": 1797293848861,
+  "fin": 1797296849229,
+  "mensajes": 8024543,
+  "reconexiones": 25,
+  "eventos": 478,
   "errores": [],
   "nuevos": 0,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10701,
- "falsos": 5562,
+ "total": 10630,
+ "falsos": 5537,
  "largos": {
-  "episodios": 18367,
-  "eventos": 133,
+  "episodios": 18467,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 230,
+  "episodios": 231,
   "eventos": 30
  },
- "mediana": 0.359,
+ "mediana": 0.357,
  "captura": [
   {
    "s": 0.5,
-   "n": 4734,
-   "gan": 14919.4,
-   "nNeta": 1840,
-   "neta": 5068.9
+   "n": 4688,
+   "gan": 14799.86,
+   "nNeta": 1818,
+   "neta": 5037.75
   },
   {
    "s": 2,
-   "n": 2035,
-   "gan": 7323.22,
-   "nNeta": 661,
-   "neta": 2358.03
+   "n": 2008,
+   "gan": 7271.78,
+   "nNeta": 647,
+   "neta": 2351.21
   },
   {
    "s": 5,
-   "n": 1029,
-   "gan": 3672.96,
-   "nNeta": 279,
-   "neta": 833.61
+   "n": 1007,
+   "gan": 3633.74,
+   "nNeta": 269,
+   "neta": 828.18
   },
   {
    "s": 30,
-   "n": 320,
-   "gan": 1191.27,
-   "nNeta": 85,
-   "neta": 151.87
+   "n": 305,
+   "gan": 1157.12,
+   "nNeta": 78,
+   "neta": 147.75
   }
  ],
- "rentables": 4190,
+ "rentables": 4155,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 155,
-   "descartadas": 719,
-   "neta": 287.81,
-   "dias": 9.74,
-   "semana": 206.88
+   "ops": 153,
+   "descartadas": 701,
+   "neta": 285.28,
+   "dias": 9.63,
+   "semana": 207.47
   },
   {
    "capital": 1000,
-   "ops": 187,
-   "descartadas": 719,
-   "neta": 727.66,
-   "dias": 9.74,
-   "semana": 523.04
+   "ops": 185,
+   "descartadas": 701,
+   "neta": 725.12,
+   "dias": 9.63,
+   "semana": 527.36
   },
   {
    "capital": 2000,
-   "ops": 199,
-   "descartadas": 719,
-   "neta": 1044.01,
-   "dias": 9.74,
-   "semana": 750.44
+   "ops": 197,
+   "descartadas": 701,
+   "neta": 1041.47,
+   "dias": 9.63,
+   "semana": 757.42
   }
  ],
  "maxBloqueoH": 24,
@@ -171,7 +171,7 @@
   {
    "lunes": "2026-12-14",
    "dias": 1,
-   "horas": 19.2,
+   "horas": 20,
    "episodios": 590,
    "sospechosas": 2,
    "realistaNeta": 489.34,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 147,
+  "n": 141,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10554,
-  "n": 2628,
-  "gan": 8252.53,
-  "nNeta": 937,
-  "neta": 2356.14
+  "conDato": 10489,
+  "n": 2594,
+  "gan": 8170.79,
+  "nNeta": 918,
+  "neta": 2344.98
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2904
+   "n": 2889
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4461
+   "n": 4440
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2293
+   "n": 2280
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 709
+   "n": 702
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 183
+   "n": 173
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 137
+   "n": 132
   }
  ],
  "porEvento": [
