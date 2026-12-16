@@ -1,21 +1,21 @@
 {
- "actualizado": 1797453791799,
- "inicio": 1796567122814,
+ "actualizado": 1797456809237,
+ "inicio": 1796570118743,
  "ejecucion": {
-  "inicio": 1797450791561,
-  "fin": 1797453791799,
-  "mensajes": 12720615,
-  "reconexiones": 8,
-  "eventos": 547,
+  "inicio": 1797453808862,
+  "fin": 1797456809237,
+  "mensajes": 12016185,
+  "reconexiones": 2,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 39,
-  "nuevosRentables": 8,
-  "nuevosNeta": 8.12
+  "nuevos": 50,
+  "nuevosRentables": 2,
+  "nuevosNeta": 5.59
  },
- "total": 9581,
- "falsos": 5429,
+ "total": 9600,
+ "falsos": 5445,
  "largos": {
-  "episodios": 19859,
+  "episodios": 19828,
   "eventos": 136,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 232,
   "eventos": 35
  },
- "mediana": 0.282,
+ "mediana": 0.279,
  "captura": [
   {
    "s": 0.5,
-   "n": 3864,
-   "gan": 11271.1,
-   "nNeta": 1498,
-   "neta": 3907.33
+   "n": 3862,
+   "gan": 11287.74,
+   "nNeta": 1496,
+   "neta": 3911.22
   },
   {
    "s": 2,
-   "n": 1602,
-   "gan": 5107.91,
+   "n": 1600,
+   "gan": 5110.29,
    "nNeta": 529,
-   "neta": 1770.88
+   "neta": 1776.02
   },
   {
    "s": 5,
-   "n": 798,
-   "gan": 2069.44,
-   "nNeta": 223,
-   "neta": 371.06
+   "n": 797,
+   "gan": 2084.23,
+   "nNeta": 224,
+   "neta": 376.46
   },
   {
    "s": 30,
-   "n": 230,
-   "gan": 606,
-   "nNeta": 56,
-   "neta": 104.97
+   "n": 231,
+   "gan": 621.72,
+   "nNeta": 57,
+   "neta": 110.46
   }
  ],
- "rentables": 4085,
+ "rentables": 4076,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 138,
-   "descartadas": 594,
-   "neta": 241.73,
-   "dias": 10.2,
-   "semana": 165.84
+   "ops": 139,
+   "descartadas": 593,
+   "neta": 243.65,
+   "dias": 10.23,
+   "semana": 166.73
   },
   {
    "capital": 1000,
-   "ops": 166,
-   "descartadas": 594,
-   "neta": 657.23,
-   "dias": 10.2,
-   "semana": 450.88
+   "ops": 167,
+   "descartadas": 593,
+   "neta": 662.72,
+   "dias": 10.23,
+   "semana": 453.5
   },
   {
    "capital": 2000,
-   "ops": 176,
-   "descartadas": 594,
-   "neta": 908.17,
-   "dias": 10.2,
-   "semana": 623.04
+   "ops": 177,
+   "descartadas": 593,
+   "neta": 913.66,
+   "dias": 10.23,
+   "semana": 625.22
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 63.3,
-   "episodios": 1828,
+   "horas": 64.2,
+   "episodios": 1878,
    "sospechosas": 6,
-   "realistaNeta": 547.53,
+   "realistaNeta": 553.12,
    "capital": {
-    "500": 68.32,
-    "1000": 96.06,
-    "2000": 143.06
+    "500": 70.24,
+    "1000": 101.55,
+    "2000": 148.55
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9464,
-  "n": 2117,
-  "gan": 6030.47,
+  "conDato": 9483,
+  "n": 2116,
+  "gan": 6034.02,
   "nNeta": 776,
-  "neta": 1965.31
+  "neta": 1970.45
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3014
+   "n": 3030
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3894
+   "n": 3899
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1865
+   "n": 1864
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 568
+   "n": 566
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 140
+   "n": 141
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797170400000,
-   "n": 164
-  },
   {
    "h": 1797174000000,
    "n": 194
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797451200000,
-   "n": 35
+   "n": 37
+  },
+  {
+   "h": 1797454800000,
+   "n": 48
   }
  ],
  "recientes": [
   {
-   "inicio": 1797453719736,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.312,
-   "gan": 4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797453685532,
+   "inicio": 1797456801425,
    "titulo": "Liverpool FC vs. AFC Bournemouth",
-   "dur": 6.391,
-   "gan": 0.51,
+   "dur": 0.113,
+   "gan": 0.56,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797453673848,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.399,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797453673195,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.549,
-   "gan": 2.38,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797453408059,
-   "titulo": "Liverpool FC vs. AFC Bournemouth - Halftime Result",
-   "dur": 0.59,
-   "gan": 0.6,
-   "neta": 0.21,
    "lado": "no"
   },
   {
-   "inicio": 1797453367215,
+   "inicio": 1797456767518,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.435,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456767490,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.004,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456767429,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.003,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456767367,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.005,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456767161,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.01,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456767043,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.002,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456766958,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.004,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456766819,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.008,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456766558,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.194,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456763307,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.03,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456756994,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 3.9,
+   "gan": 1.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456756675,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.276,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797456741770,
+   "titulo": "CD Mirandés vs. RC Deportivo A Coruña",
+   "dur": 0.147,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797456673048,
    "titulo": "Liverpool FC vs. AFC Bournemouth",
-   "dur": -0.006,
-   "gan": 779.19,
-   "neta": 507.55,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797453293089,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 2.616,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797452925380,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 0.197,
-   "gan": 1.79,
-   "neta": 1.14,
+   "dur": 14.147,
+   "gan": 0.52,
+   "neta": 0.01,
    "lado": "si"
-  },
-  {
-   "inicio": 1797452923716,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 1.632,
-   "gan": 1.68,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797452923189,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 0.52,
-   "gan": 1.68,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797452921689,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 1.493,
-   "gan": 1.68,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797452919755,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 1.927,
-   "gan": 1.58,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797452917678,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 1.033,
-   "gan": 1.58,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797452916376,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 0.373,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797452910552,
-   "titulo": "HSV Hoek vs. AZ",
-   "dur": 0.945,
-   "gan": 0.55,
-   "neta": 0.35,
-   "lado": "no"
   }
  ]
 }
