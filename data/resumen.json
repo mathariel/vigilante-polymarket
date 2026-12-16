@@ -1,21 +1,21 @@
 {
- "actualizado": 1797447748561,
- "inicio": 1796564028082,
+ "actualizado": 1797450769340,
+ "inicio": 1796567122814,
  "ejecucion": {
-  "inicio": 1797444748307,
-  "fin": 1797447748561,
-  "mensajes": 10412368,
-  "reconexiones": 5,
-  "eventos": 534,
+  "inicio": 1797447768974,
+  "fin": 1797450769340,
+  "mensajes": 11105226,
+  "reconexiones": 4,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 32,
-  "nuevosRentables": 4,
-  "nuevosNeta": 3.78
+  "nuevos": 6,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.86
  },
- "total": 9683,
- "falsos": 5385,
+ "total": 9655,
+ "falsos": 5398,
  "largos": {
-  "episodios": 19792,
+  "episodios": 19810,
   "eventos": 137,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3919,
-   "gan": 11380.49,
-   "nNeta": 1491,
-   "neta": 3906.68
+   "n": 3904,
+   "gan": 11353.37,
+   "nNeta": 1490,
+   "neta": 3901.44
   },
   {
    "s": 2,
-   "n": 1625,
-   "gan": 5156.29,
-   "nNeta": 527,
-   "neta": 1766.8
+   "n": 1620,
+   "gan": 5149.5,
+   "nNeta": 526,
+   "neta": 1766.88
   },
   {
    "s": 5,
    "n": 811,
-   "gan": 2099.49,
-   "nNeta": 221,
-   "neta": 369.84
+   "gan": 2098.06,
+   "nNeta": 222,
+   "neta": 370.07
   },
   {
    "s": 30,
-   "n": 233,
-   "gan": 610.61,
+   "n": 232,
+   "gan": 608.14,
    "nNeta": 56,
    "neta": 104.97
   }
  ],
- "rentables": 4084,
+ "rentables": 4079,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
-   "descartadas": 591,
+   "descartadas": 590,
    "neta": 237.88,
-   "dias": 10.19,
-   "semana": 163.49
+   "dias": 10.21,
+   "semana": 163.09
   },
   {
    "capital": 1000,
    "ops": 163,
-   "descartadas": 591,
+   "descartadas": 590,
    "neta": 653.38,
-   "dias": 10.19,
-   "semana": 449.05
+   "dias": 10.21,
+   "semana": 447.96
   },
   {
    "capital": 2000,
    "ops": 173,
-   "descartadas": 591,
+   "descartadas": 590,
    "neta": 904.32,
-   "dias": 10.19,
-   "semana": 621.51
+   "dias": 10.21,
+   "semana": 620.01
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 61.7,
-   "episodios": 1783,
+   "horas": 62.5,
+   "episodios": 1789,
    "sospechosas": 5,
-   "realistaNeta": 538.55,
+   "realistaNeta": 539.41,
    "capital": {
-    "500": 63.84,
-    "1000": 91.58,
-    "2000": 138.58
+    "500": 64.47,
+    "1000": 92.21,
+    "2000": 139.21
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9566,
-  "n": 2144,
-  "gan": 6083.76,
-  "nNeta": 770,
-  "neta": 1957.13
+  "conDato": 9538,
+  "n": 2139,
+  "gan": 6077.65,
+  "nNeta": 769,
+  "neta": 1957.21
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3027
+   "n": 3023
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3944
+   "n": 3931
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1892
+   "n": 1881
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 578
+   "n": 579
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 142
+   "n": 141
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797163200000,
-   "n": 63
-  },
   {
    "h": 1797166800000,
    "n": 85
@@ -690,9 +686,61 @@
   {
    "h": 1797444000000,
    "n": 33
+  },
+  {
+   "h": 1797447600000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797450589547,
+   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
+   "dur": 0.031,
+   "gan": 2.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797450335410,
+   "titulo": "K Beerschot VA vs. Club NXT",
+   "dur": 5.124,
+   "gan": 1.04,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797450333768,
+   "titulo": "K Beerschot VA vs. Club NXT",
+   "dur": 0.896,
+   "gan": 3.92,
+   "neta": 2.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797450332198,
+   "titulo": "K Beerschot VA vs. Club NXT",
+   "dur": 1.545,
+   "gan": 1.78,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797450331367,
+   "titulo": "K Beerschot VA vs. Club NXT",
+   "dur": 0.102,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797450251773,
+   "titulo": "K Beerschot VA vs. Club NXT",
+   "dur": 0.2,
+   "gan": 1.2,
+   "neta": 0.12,
+   "lado": "si"
+  },
   {
    "inicio": 1797446889526,
    "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
@@ -762,54 +810,6 @@
    "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
    "dur": 0.828,
    "gan": 1.49,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446860964,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.426,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446860114,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.702,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446857829,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 2.133,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446857562,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.253,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446855963,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 1.567,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446834307,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 6.76,
-   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   }
