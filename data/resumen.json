@@ -1,21 +1,21 @@
 {
- "actualizado": 1797387338882,
- "inicio": 1796503729394,
+ "actualizado": 1797390354051,
+ "inicio": 1796530910522,
  "ejecucion": {
-  "inicio": 1797384338539,
-  "fin": 1797387338883,
-  "mensajes": 5698139,
+  "inicio": 1797387353767,
+  "fin": 1797390354051,
+  "mensajes": 5510398,
   "reconexiones": 0,
-  "eventos": 520,
+  "eventos": 510,
   "errores": [],
-  "nuevos": 616,
-  "nuevosRentables": 26,
-  "nuevosNeta": 1.41
+  "nuevos": 20,
+  "nuevosRentables": 7,
+  "nuevosNeta": 1.45
  },
- "total": 10021,
- "falsos": 5334,
+ "total": 9897,
+ "falsos": 5313,
  "largos": {
-  "episodios": 19429,
+  "episodios": 19581,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 232,
   "eventos": 35
  },
- "mediana": 0.294,
+ "mediana": 0.291,
  "captura": [
   {
    "s": 0.5,
-   "n": 4118,
-   "gan": 12553.76,
-   "nNeta": 1614,
-   "neta": 4508.24
+   "n": 4050,
+   "gan": 12300.74,
+   "nNeta": 1569,
+   "neta": 4395.74
   },
   {
    "s": 2,
-   "n": 1724,
-   "gan": 6078.68,
-   "nNeta": 569,
-   "neta": 2209.26
+   "n": 1697,
+   "gan": 5961.64,
+   "nNeta": 556,
+   "neta": 2178.88
   },
   {
    "s": 5,
-   "n": 853,
-   "gan": 2932.55,
-   "nNeta": 229,
-   "neta": 781.94
+   "n": 838,
+   "gan": 2847.22,
+   "nNeta": 224,
+   "neta": 761.49
   },
   {
    "s": 30,
-   "n": 239,
-   "gan": 717.24,
-   "nNeta": 53,
-   "neta": 115.92
+   "n": 228,
+   "gan": 642.63,
+   "nNeta": 48,
+   "neta": 96.55
   }
  ],
- "rentables": 4310,
+ "rentables": 4222,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 136,
-   "descartadas": 643,
-   "neta": 259.13,
-   "dias": 9.91,
-   "semana": 183
+   "ops": 132,
+   "descartadas": 619,
+   "neta": 255.21,
+   "dias": 9.84,
+   "semana": 181.51
   },
   {
    "capital": 1000,
-   "ops": 171,
-   "descartadas": 643,
-   "neta": 690.26,
-   "dias": 9.91,
-   "semana": 487.46
+   "ops": 166,
+   "descartadas": 619,
+   "neta": 681.18,
+   "dias": 9.84,
+   "semana": 484.47
   },
   {
    "capital": 2000,
-   "ops": 181,
-   "descartadas": 643,
-   "neta": 978.69,
-   "dias": 9.91,
-   "semana": 691.15
+   "ops": 176,
+   "descartadas": 619,
+   "neta": 969.72,
+   "dias": 9.84,
+   "semana": 689.68
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 45,
-   "episodios": 1477,
+   "horas": 45.8,
+   "episodios": 1497,
    "sospechosas": 5,
-   "realistaNeta": 512.02,
+   "realistaNeta": 513.47,
    "capital": {
     "500": 55.92,
     "1000": 83.66,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 128,
+  "n": 126,
   "top": [
    {
     "inicio": 1796593676729,
@@ -217,16 +217,6 @@
     "neta": 88.83,
     "costo": 383.31,
     "ret": 24.2
-   },
-   {
-    "inicio": 1796539177575,
-    "titulo": "Sydney FC vs. Melbourne Victory FC - Halftime Result",
-    "lado": "si",
-    "dur": 0.564,
-    "gan": 62.75,
-    "neta": 52.18,
-    "costo": 330.25,
-    "ret": 19
    },
    {
     "inicio": 1797032269205,
@@ -287,47 +277,57 @@
     "neta": 32.59,
     "costo": 167.31,
     "ret": 19.7
+   },
+   {
+    "inicio": 1796674159167,
+    "titulo": "Esteghlal FC Tehran vs. FK Neftchi Fargona",
+    "lado": "si",
+    "dur": 1.084,
+    "gan": 31.89,
+    "neta": 26.78,
+    "costo": 154.11,
+    "ret": 20.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9893,
-  "n": 2282,
-  "gan": 6820.51,
-  "nNeta": 837,
-  "neta": 2204.16
+  "conDato": 9771,
+  "n": 2235,
+  "gan": 6684.69,
+  "nNeta": 808,
+  "neta": 2168.58
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3060
+   "n": 3036
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4085
+   "n": 4038
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2013
+   "n": 1975
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 614
+   "n": 610
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 136
+   "n": 134
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 103
+   "n": 94
   }
  ],
  "porEvento": [
@@ -360,18 +360,18 @@
    "mediana": 0.222
   },
   {
-   "titulo": "FC Imabari vs. Ōita Trinita",
-   "n": 191,
-   "gan": 164.76,
-   "neta": 20.08,
-   "mediana": 1.22
-  },
-  {
    "titulo": "Mardin 1969 Spor vs. Sariyer SK",
    "n": 190,
    "gan": 497.96,
    "neta": 173.37,
    "mediana": 0.167
+  },
+  {
+   "titulo": "FC Imabari vs. Ōita Trinita",
+   "n": 165,
+   "gan": 142.94,
+   "neta": 13.48,
+   "mediana": 1.493
   },
   {
    "titulo": "Villarreal CF vs. Sabah FK",
@@ -689,129 +689,129 @@
   },
   {
    "h": 1797386400000,
-   "n": 6
+   "n": 26
   }
  ],
  "recientes": [
   {
-   "inicio": 1797387172280,
+   "inicio": 1797389598933,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.223,
-   "gan": 0.52,
-   "neta": 0,
+   "dur": 0.218,
+   "gan": 7.99,
+   "neta": 6.68,
    "lado": "si"
   },
   {
-   "inicio": 1797387171735,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.498,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797387170907,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.791,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797387170837,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.034,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797387154027,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 16.776,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797386763508,
+   "inicio": 1797389434837,
    "titulo": "Hellas Verona FC vs. US Cremonese",
-   "dur": 5.414,
+   "dur": 74.082,
    "gan": 1.05,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797386178641,
+   "inicio": 1797389263155,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 1.867,
-   "gan": 2.35,
-   "neta": 1.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797385812898,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 11.897,
-   "gan": 0.53,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797385812765,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.078,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797385812760,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.004,
-   "gan": 0.52,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797385812598,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.079,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797385812593,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
    "dur": 0.005,
+   "gan": 0.53,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797389023194,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 2.912,
+   "gan": 0.72,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797389013912,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 9.182,
+   "gan": 0.57,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797389013805,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.05,
+   "gan": 0.72,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797389005559,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 8.12,
    "gan": 0.52,
-   "neta": 0.01,
+   "neta": 0.11,
    "lado": "si"
   },
   {
-   "inicio": 1797385812460,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.064,
-   "gan": 0.56,
-   "neta": 0.04,
+   "inicio": 1797389005506,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.05,
+   "gan": 0.55,
+   "neta": 0.11,
    "lado": "si"
   },
   {
-   "inicio": 1797385812456,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.004,
-   "gan": 0.52,
-   "neta": 0.01,
+   "inicio": 1797388967344,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 32.82,
+   "gan": 0.65,
+   "neta": 0.11,
    "lado": "si"
   },
   {
-   "inicio": 1797385812191,
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "dur": 0.068,
-   "gan": 0.56,
-   "neta": 0.04,
+   "inicio": 1797388746996,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.052,
+   "gan": 0.51,
+   "neta": 0.13,
    "lado": "si"
+  },
+  {
+   "inicio": 1797388707119,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.028,
+   "gan": 0.51,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797388458618,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 248.475,
+   "gan": 2.41,
+   "neta": 1.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797388394070,
+   "titulo": "Sporting CP vs. Atlético CP",
+   "dur": 0.638,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797388393295,
+   "titulo": "Sporting CP vs. Atlético CP",
+   "dur": 0.239,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797388362602,
+   "titulo": "Sporting CP vs. Atlético CP",
+   "dur": 30.427,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
