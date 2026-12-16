@@ -1,21 +1,21 @@
 {
- "actualizado": 1797417509118,
- "inicio": 1796552027370,
+ "actualizado": 1797420535963,
+ "inicio": 1796555048874,
  "ejecucion": {
-  "inicio": 1797414508828,
-  "fin": 1797417509118,
-  "mensajes": 7920062,
-  "reconexiones": 1,
-  "eventos": 534,
+  "inicio": 1797417535705,
+  "fin": 1797420535963,
+  "mensajes": 7705531,
+  "reconexiones": 0,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9679,
- "falsos": 5296,
+ "total": 9668,
+ "falsos": 5306,
  "largos": {
-  "episodios": 19859,
+  "episodios": 19863,
   "eventos": 136,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3913,
-   "gan": 11871.8,
-   "nNeta": 1502,
-   "neta": 4354.07
+   "n": 3909,
+   "gan": 11401.03,
+   "nNeta": 1496,
+   "neta": 3969.34
   },
   {
    "s": 2,
-   "n": 1625,
-   "gan": 5658.11,
-   "nNeta": 534,
-   "neta": 2159.9
+   "n": 1622,
+   "gan": 5189.27,
+   "nNeta": 530,
+   "neta": 1777.3
   },
   {
    "s": 5,
-   "n": 810,
-   "gan": 2601.64,
-   "nNeta": 226,
-   "neta": 751.85
+   "n": 808,
+   "gan": 2133.56,
+   "nNeta": 223,
+   "neta": 369.77
   },
   {
    "s": 30,
-   "n": 226,
-   "gan": 605.7,
+   "n": 227,
+   "gan": 607.38,
    "nNeta": 56,
    "neta": 104.97
   }
  ],
- "rentables": 4111,
+ "rentables": 4100,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 121,
+   "ops": 132,
    "descartadas": 590,
-   "neta": 241.82,
-   "dias": 9.97,
-   "semana": 169.74
+   "neta": 235.55,
+   "dias": 10.01,
+   "semana": 164.76
   },
   {
    "capital": 1000,
-   "ops": 148,
+   "ops": 162,
    "descartadas": 590,
-   "neta": 670.56,
-   "dias": 9.97,
-   "semana": 470.69
+   "neta": 656.43,
+   "dias": 10.01,
+   "semana": 459.16
   },
   {
    "capital": 2000,
-   "ops": 160,
+   "ops": 172,
    "descartadas": 590,
-   "neta": 959.38,
-   "dias": 9.97,
-   "semana": 673.43
+   "neta": 907.37,
+   "dias": 10.01,
+   "semana": 634.69
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 53.3,
-   "episodios": 1554,
+   "horas": 54.2,
+   "episodios": 1556,
    "sospechosas": 5,
    "realistaNeta": 531.7,
    "capital": {
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 122,
+  "n": 121,
   "top": [
    {
     "inicio": 1796593676729,
@@ -197,16 +197,6 @@
     "neta": 324.05,
     "costo": 3107.48,
     "ret": 12
-   },
-   {
-    "inicio": 1796557058801,
-    "titulo": "ADO Den Haag vs. SBV Excelsior",
-    "lado": "no",
-    "dur": 7.221,
-    "gan": 242.82,
-    "neta": 211.75,
-    "costo": 2002.86,
-    "ret": 12.1
    },
    {
     "inicio": 1797007622576,
@@ -287,16 +277,26 @@
     "neta": 26.78,
     "costo": 154.11,
     "ret": 20.7
+   },
+   {
+    "inicio": 1796844122311,
+    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
+    "lado": "si",
+    "dur": 0.318,
+    "gan": 24.09,
+    "neta": 22.61,
+    "costo": 38.91,
+    "ret": 61.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9557,
-  "n": 2143,
-  "gan": 6362.57,
-  "nNeta": 772,
-  "neta": 2146.74
+  "conDato": 9547,
+  "n": 2140,
+  "gan": 6118.01,
+  "nNeta": 768,
+  "neta": 1960.19
  },
  "duraciones": [
   {
@@ -307,17 +307,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3962
+   "n": 3955
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1895
+   "n": 1893
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 584
+   "n": 581
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 89
+   "n": 90
   }
  ],
  "porEvento": [
@@ -689,10 +689,26 @@
   },
   {
    "h": 1797415200000,
-   "n": 3
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797417508526,
+   "titulo": "Odisha FC vs. SC Delhi",
+   "dur": 3027.182,
+   "gan": 1.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797417890360,
+   "titulo": "Kashima Antlers vs. FC Machida Zelvia",
+   "dur": 1.099,
+   "gan": 0.93,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797417069107,
    "titulo": "Odisha FC vs. SC Delhi",
@@ -795,22 +811,6 @@
    "dur": 0.95,
    "gan": 0.5,
    "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797412735644,
-   "titulo": "Persija Jakarta vs. Madura United",
-   "dur": 0.096,
-   "gan": 0.97,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797412697405,
-   "titulo": "Persija Jakarta vs. Madura United",
-   "dur": 0.044,
-   "gan": 0.56,
-   "neta": 0.27,
    "lado": "si"
   }
  ]
