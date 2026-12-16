@@ -1,84 +1,84 @@
 {
- "actualizado": 1797450769340,
+ "actualizado": 1797453791799,
  "inicio": 1796567122814,
  "ejecucion": {
-  "inicio": 1797447768974,
-  "fin": 1797450769340,
-  "mensajes": 11105226,
-  "reconexiones": 4,
-  "eventos": 544,
+  "inicio": 1797450791561,
+  "fin": 1797453791799,
+  "mensajes": 12720615,
+  "reconexiones": 8,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.86
+  "nuevos": 39,
+  "nuevosRentables": 8,
+  "nuevosNeta": 8.12
  },
- "total": 9655,
- "falsos": 5398,
+ "total": 9581,
+ "falsos": 5429,
  "largos": {
-  "episodios": 19810,
-  "eventos": 137,
+  "episodios": 19859,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
   "episodios": 232,
   "eventos": 35
  },
- "mediana": 0.285,
+ "mediana": 0.282,
  "captura": [
   {
    "s": 0.5,
-   "n": 3904,
-   "gan": 11353.37,
-   "nNeta": 1490,
-   "neta": 3901.44
+   "n": 3864,
+   "gan": 11271.1,
+   "nNeta": 1498,
+   "neta": 3907.33
   },
   {
    "s": 2,
-   "n": 1620,
-   "gan": 5149.5,
-   "nNeta": 526,
-   "neta": 1766.88
+   "n": 1602,
+   "gan": 5107.91,
+   "nNeta": 529,
+   "neta": 1770.88
   },
   {
    "s": 5,
-   "n": 811,
-   "gan": 2098.06,
-   "nNeta": 222,
-   "neta": 370.07
+   "n": 798,
+   "gan": 2069.44,
+   "nNeta": 223,
+   "neta": 371.06
   },
   {
    "s": 30,
-   "n": 232,
-   "gan": 608.14,
+   "n": 230,
+   "gan": 606,
    "nNeta": 56,
    "neta": 104.97
   }
  ],
- "rentables": 4079,
+ "rentables": 4085,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
-   "descartadas": 590,
-   "neta": 237.88,
-   "dias": 10.21,
-   "semana": 163.09
+   "ops": 138,
+   "descartadas": 594,
+   "neta": 241.73,
+   "dias": 10.2,
+   "semana": 165.84
   },
   {
    "capital": 1000,
-   "ops": 163,
-   "descartadas": 590,
-   "neta": 653.38,
-   "dias": 10.21,
-   "semana": 447.96
+   "ops": 166,
+   "descartadas": 594,
+   "neta": 657.23,
+   "dias": 10.2,
+   "semana": 450.88
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 590,
-   "neta": 904.32,
-   "dias": 10.21,
-   "semana": 620.01
+   "ops": 176,
+   "descartadas": 594,
+   "neta": 908.17,
+   "dias": 10.2,
+   "semana": 623.04
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 62.5,
-   "episodios": 1789,
-   "sospechosas": 5,
-   "realistaNeta": 539.41,
+   "horas": 63.3,
+   "episodios": 1828,
+   "sospechosas": 6,
+   "realistaNeta": 547.53,
    "capital": {
-    "500": 64.47,
-    "1000": 92.21,
-    "2000": 139.21
+    "500": 68.32,
+    "1000": 96.06,
+    "2000": 143.06
    },
    "cumple": true
   }
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9538,
-  "n": 2139,
-  "gan": 6077.65,
-  "nNeta": 769,
-  "neta": 1957.21
+  "conDato": 9464,
+  "n": 2117,
+  "gan": 6030.47,
+  "nNeta": 776,
+  "neta": 1965.31
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3023
+   "n": 3014
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3931
+   "n": 3894
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1881
+   "n": 1865
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 579
+   "n": 568
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 141
+   "n": 140
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 91
+   "n": 90
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797166800000,
-   "n": 85
-  },
   {
    "h": 1797170400000,
    "n": 164
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797447600000,
-   "n": 6
+   "n": 10
+  },
+  {
+   "h": 1797451200000,
+   "n": 35
   }
  ],
  "recientes": [
   {
-   "inicio": 1797450589547,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.031,
-   "gan": 2.73,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797450335410,
-   "titulo": "K Beerschot VA vs. Club NXT",
-   "dur": 5.124,
-   "gan": 1.04,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797450333768,
-   "titulo": "K Beerschot VA vs. Club NXT",
-   "dur": 0.896,
-   "gan": 3.92,
-   "neta": 2.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797450332198,
-   "titulo": "K Beerschot VA vs. Club NXT",
-   "dur": 1.545,
-   "gan": 1.78,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797450331367,
-   "titulo": "K Beerschot VA vs. Club NXT",
-   "dur": 0.102,
-   "gan": 0.77,
+   "inicio": 1797453719736,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.312,
+   "gan": 4,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797450251773,
-   "titulo": "K Beerschot VA vs. Club NXT",
-   "dur": 0.2,
-   "gan": 1.2,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797446889526,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.238,
-   "gan": 1.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446877432,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.353,
+   "inicio": 1797453685532,
+   "titulo": "Liverpool FC vs. AFC Bournemouth",
+   "dur": 6.391,
    "gan": 0.51,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446875312,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 2.106,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446875188,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.066,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446874546,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.64,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446874087,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.453,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446873853,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.233,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446863483,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 10.359,
-   "gan": 4.57,
-   "neta": 0.54,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797446862300,
-   "titulo": "El Masry SC vs. Ghazl El Mahalla SC",
-   "dur": 0.828,
-   "gan": 1.49,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797453673848,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.399,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797453673195,
+   "titulo": "SSC Napoli vs. ACF Fiorentina",
+   "dur": 0.549,
+   "gan": 2.38,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797453408059,
+   "titulo": "Liverpool FC vs. AFC Bournemouth - Halftime Result",
+   "dur": 0.59,
+   "gan": 0.6,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797453367215,
+   "titulo": "Liverpool FC vs. AFC Bournemouth",
+   "dur": -0.006,
+   "gan": 779.19,
+   "neta": 507.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797453293089,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 2.616,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797452925380,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 0.197,
+   "gan": 1.79,
+   "neta": 1.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452923716,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 1.632,
+   "gan": 1.68,
+   "neta": 1.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452923189,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 0.52,
+   "gan": 1.68,
+   "neta": 1.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452921689,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 1.493,
+   "gan": 1.68,
+   "neta": 1.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452919755,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 1.927,
+   "gan": 1.58,
+   "neta": 1.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452917678,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 1.033,
+   "gan": 1.58,
+   "neta": 1.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797452916376,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 0.373,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797452910552,
+   "titulo": "HSV Hoek vs. AZ",
+   "dur": 0.945,
+   "gan": 0.55,
+   "neta": 0.35,
    "lado": "no"
   }
  ]
