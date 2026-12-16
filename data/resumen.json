@@ -1,21 +1,21 @@
 {
- "actualizado": 1797408458903,
- "inicio": 1796542865845,
+ "actualizado": 1797411475734,
+ "inicio": 1796545973020,
  "ejecucion": {
-  "inicio": 1797405458539,
-  "fin": 1797408458903,
-  "mensajes": 7287720,
-  "reconexiones": 3,
-  "eventos": 521,
+  "inicio": 1797408475358,
+  "fin": 1797411475734,
+  "mensajes": 7163998,
+  "reconexiones": 0,
+  "eventos": 523,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 3,
-  "nuevosNeta": 4.12
+  "nuevos": 6,
+  "nuevosRentables": 4,
+  "nuevosNeta": 5.34
  },
- "total": 9717,
- "falsos": 5274,
+ "total": 9707,
+ "falsos": 5276,
  "largos": {
-  "episodios": 19831,
+  "episodios": 19843,
   "eventos": 135,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3927,
-   "gan": 12102.48,
-   "nNeta": 1504,
-   "neta": 4393.79
+   "n": 3921,
+   "gan": 12084.36,
+   "nNeta": 1507,
+   "neta": 4381.53
   },
   {
    "s": 2,
-   "n": 1637,
-   "gan": 5863.37,
-   "nNeta": 536,
-   "neta": 2185.95
+   "n": 1634,
+   "gan": 5869.15,
+   "nNeta": 539,
+   "neta": 2190.63
   },
   {
    "s": 5,
-   "n": 820,
-   "gan": 2800.5,
-   "nNeta": 227,
-   "neta": 773.25
+   "n": 817,
+   "gan": 2806.28,
+   "nNeta": 230,
+   "neta": 777.93
   },
   {
    "s": 30,
-   "n": 230,
-   "gan": 604.51,
-   "nNeta": 53,
-   "neta": 100.29
+   "n": 228,
+   "gan": 611.11,
+   "nNeta": 56,
+   "neta": 104.97
   }
  ],
- "rentables": 4128,
+ "rentables": 4131,
  "porCapital": [
   {
    "capital": 500,
    "ops": 134,
-   "descartadas": 589,
+   "descartadas": 593,
    "neta": 240.06,
-   "dias": 9.98,
-   "semana": 168.34
+   "dias": 9.95,
+   "semana": 168.89
   },
   {
    "capital": 1000,
    "ops": 161,
-   "descartadas": 589,
+   "descartadas": 593,
    "neta": 681.89,
-   "dias": 9.98,
-   "semana": 478.18
+   "dias": 9.95,
+   "semana": 479.72
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 589,
+   "descartadas": 593,
    "neta": 970.43,
-   "dias": 9.98,
-   "semana": 680.52
+   "dias": 9.95,
+   "semana": 682.71
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 50.8,
-   "episodios": 1531,
+   "horas": 51.7,
+   "episodios": 1537,
    "sospechosas": 5,
-   "realistaNeta": 526.36,
+   "realistaNeta": 531.7,
    "capital": {
     "500": 59.74,
     "1000": 87.48,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 126,
+  "n": 124,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9591,
-  "n": 2154,
-  "gan": 6567.12,
-  "nNeta": 773,
-  "neta": 2172.13
+  "conDato": 9583,
+  "n": 2152,
+  "gan": 6573.67,
+  "nNeta": 777,
+  "neta": 2177.47
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3017
+   "n": 3013
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3973
+   "n": 3971
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1898
+   "n": 1897
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 590
+   "n": 589
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 139
+   "n": 140
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 91
+   "n": 88
   }
  ],
  "porEvento": [
@@ -689,10 +689,58 @@
   },
   {
    "h": 1797408000000,
-   "n": 2
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797411030349,
+   "titulo": "Bank of England decision in December?",
+   "dur": 157.297,
+   "gan": 4.59,
+   "neta": 2.55,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797409868935,
+   "titulo": "Highest temperature in NYC on December 18?",
+   "dur": 0.748,
+   "gan": 0.77,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797409868493,
+   "titulo": "Highest temperature in NYC on December 18?",
+   "dur": 0.058,
+   "gan": 0.62,
+   "neta": 0.5,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797409676760,
+   "titulo": "Bank of England decision in December?",
+   "dur": 68.243,
+   "gan": 4.36,
+   "neta": 2.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797409496096,
+   "titulo": "Bank of England decision in December?",
+   "dur": 126.062,
+   "gan": 2.07,
+   "neta": 0.81,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797409308053,
+   "titulo": "CF Rayo Majadahonda vs. CA Osasuna",
+   "dur": 132.404,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797408436204,
    "titulo": "Highest temperature in Manila on December 16?",
@@ -763,54 +811,6 @@
    "dur": 0.054,
    "gan": 0.85,
    "neta": 0.69,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797405398273,
-   "titulo": "Highest temperature in Hong Kong on December 16?",
-   "dur": 9.205,
-   "gan": 4.39,
-   "neta": 4.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797405398179,
-   "titulo": "Highest temperature in Hong Kong on December 16?",
-   "dur": 0.023,
-   "gan": 14.89,
-   "neta": 14.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797405248443,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.191,
-   "gan": 3.16,
-   "neta": 2.66,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797404588871,
-   "titulo": "Borneo Samarinda vs. Ratchaburi FC",
-   "dur": 276.047,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797404524016,
-   "titulo": "LD Alajuelense vs. CS Cartaginés",
-   "dur": 0.248,
-   "gan": 0.51,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797403592559,
-   "titulo": "Highest temperature in Hong Kong on December 16?",
-   "dur": 0.011,
-   "gan": 1.96,
-   "neta": 1.81,
    "lado": "si"
   }
  ]
