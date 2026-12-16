@@ -1,22 +1,22 @@
 {
- "actualizado": 1797435644742,
- "inicio": 1796558071648,
+ "actualizado": 1797438665879,
+ "inicio": 1796561059875,
  "ejecucion": {
-  "inicio": 1797432644424,
-  "fin": 1797435644743,
-  "mensajes": 6045252,
-  "reconexiones": 7,
-  "eventos": 554,
+  "inicio": 1797435665498,
+  "fin": 1797438665879,
+  "mensajes": 8314140,
+  "reconexiones": 0,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 64,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.39
+  "nuevos": 70,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.24
  },
- "total": 9706,
- "falsos": 5346,
+ "total": 9717,
+ "falsos": 5360,
  "largos": {
-  "episodios": 19794,
-  "eventos": 137,
+  "episodios": 19772,
+  "eventos": 138,
   "dias": 7
  },
  "enEspera": {
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3927,
-   "gan": 11419.56,
-   "nNeta": 1491,
-   "neta": 3950.03
+   "n": 3939,
+   "gan": 11473.86,
+   "nNeta": 1489,
+   "neta": 3920.41
   },
   {
    "s": 2,
-   "n": 1629,
-   "gan": 5183.52,
-   "nNeta": 526,
-   "neta": 1763.62
+   "n": 1635,
+   "gan": 5216.76,
+   "nNeta": 527,
+   "neta": 1764.1
   },
   {
    "s": 5,
-   "n": 815,
-   "gan": 2137.88,
+   "n": 814,
+   "gan": 2140.81,
    "nNeta": 223,
-   "neta": 369.77
+   "neta": 370.12
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 104.97
   }
  ],
- "rentables": 4095,
+ "rentables": 4088,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
+   "ops": 132,
    "descartadas": 590,
-   "neta": 233.78,
+   "neta": 234.82,
    "dias": 10.11,
-   "semana": 161.89
+   "semana": 162.63
   },
   {
    "capital": 1000,
-   "ops": 158,
+   "ops": 160,
    "descartadas": 590,
-   "neta": 649.28,
+   "neta": 650.32,
    "dias": 10.11,
-   "semana": 449.61
+   "semana": 450.4
   },
   {
    "capital": 2000,
-   "ops": 168,
+   "ops": 170,
    "descartadas": 590,
-   "neta": 900.22,
+   "neta": 901.26,
    "dias": 10.11,
-   "semana": 623.38
+   "semana": 624.2
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 58.3,
-   "episodios": 1641,
+   "horas": 59.2,
+   "episodios": 1711,
    "sospechosas": 5,
-   "realistaNeta": 532.09,
+   "realistaNeta": 533.33,
    "capital": {
-    "500": 59.74,
-    "1000": 87.48,
-    "2000": 134.48
+    "500": 60.78,
+    "1000": 88.52,
+    "2000": 135.52
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 120,
+  "n": 119,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9586,
-  "n": 2147,
-  "gan": 6117.99,
-  "nNeta": 764,
-  "neta": 1952.99
+  "conDato": 9598,
+  "n": 2155,
+  "gan": 6151.9,
+  "nNeta": 766,
+  "neta": 1952.74
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3016
+   "n": 3029
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3967
+   "n": 3954
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1899
+   "n": 1911
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 583
+   "n": 582
   },
   {
    "et": "30 s–5 min",
@@ -333,9 +333,9 @@
  "porEvento": [
   {
    "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 608,
-   "gan": 320.77,
-   "neta": 18.31,
+   "n": 611,
+   "gan": 338.32,
+   "neta": 34.51,
    "mediana": 0.072
   },
   {
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797152400000,
-   "n": 8
-  },
   {
    "h": 1797156000000,
    "n": 2
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797433200000,
-   "n": 37
+   "n": 41
+  },
+  {
+   "h": 1797436800000,
+   "n": 66
   }
  ],
  "recientes": [
   {
-   "inicio": 1797435585046,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 15.196,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435576061,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 0.381,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435531385,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 42.182,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435479278,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 39.397,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435494943,
-   "titulo": "SC Vianense vs. CD Mafra",
-   "dur": 0.643,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797435493549,
-   "titulo": "SC Vianense vs. CD Mafra",
-   "dur": 0.016,
-   "gan": 0.54,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797435492062,
-   "titulo": "SC Vianense vs. CD Mafra",
-   "dur": 1.481,
-   "gan": 1.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797435491372,
-   "titulo": "SC Vianense vs. CD Mafra",
-   "dur": 0.19,
-   "gan": 4.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797435376417,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 97.095,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435419373,
-   "titulo": "SC Vianense vs. CD Mafra",
-   "dur": 0.095,
-   "gan": 1.17,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797435274180,
+   "inicio": 1797438565636,
    "titulo": "Al Shabab Saudi Club vs. NEOM SC",
-   "dur": 2.142,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435198746,
-   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
-   "dur": 2.496,
-   "gan": 1.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435186773,
-   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
-   "dur": 9.437,
-   "gan": 1.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797435172715,
-   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
-   "dur": 1.252,
-   "gan": 2.02,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797434970570,
-   "titulo": "CS Marítimo vs. Lusitânia FC Lourosa",
-   "dur": 199.138,
+   "dur": 0.655,
    "gan": 0.96,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438085217,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 0.028,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797438050719,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 6.282,
+   "gan": 5.12,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797438035859,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 1.031,
+   "gan": 34.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797438008505,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 1.545,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1797438008165,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.028,
+   "gan": 0.61,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438008110,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.053,
+   "gan": 0.61,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438007849,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.012,
+   "gan": 0.52,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438007719,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.091,
+   "gan": 0.59,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438007102,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.035,
+   "gan": 0.52,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797438006894,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.143,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797437973154,
+   "titulo": "Al Fateh Saudi Club vs. Al Kholood Saudi Club",
+   "dur": 0.657,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797437943340,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 0.97,
+   "gan": 5.3,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797437929801,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 0.024,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797437929744,
+   "titulo": "Al Shabab Saudi Club vs. NEOM SC",
+   "dur": 0.053,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
