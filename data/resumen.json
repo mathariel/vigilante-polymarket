@@ -1,21 +1,21 @@
 {
- "actualizado": 1797390354051,
- "inicio": 1796530910522,
+ "actualizado": 1797393368768,
+ "inicio": 1796539911499,
  "ejecucion": {
-  "inicio": 1797387353767,
-  "fin": 1797390354051,
-  "mensajes": 5510398,
+  "inicio": 1797390368355,
+  "fin": 1797393368768,
+  "mensajes": 5574044,
   "reconexiones": 0,
-  "eventos": 510,
+  "eventos": 515,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 7,
-  "nuevosNeta": 1.45
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9897,
- "falsos": 5313,
+ "total": 9784,
+ "falsos": 5310,
  "largos": {
-  "episodios": 19581,
+  "episodios": 19702,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 232,
   "eventos": 35
  },
- "mediana": 0.291,
+ "mediana": 0.288,
  "captura": [
   {
    "s": 0.5,
-   "n": 4050,
-   "gan": 12300.74,
-   "nNeta": 1569,
-   "neta": 4395.74
+   "n": 3973,
+   "gan": 12214.16,
+   "nNeta": 1526,
+   "neta": 4387.93
   },
   {
    "s": 2,
-   "n": 1697,
-   "gan": 5961.64,
-   "nNeta": 556,
-   "neta": 2178.88
+   "n": 1659,
+   "gan": 5916.01,
+   "nNeta": 540,
+   "neta": 2176.65
   },
   {
    "s": 5,
-   "n": 838,
-   "gan": 2847.22,
-   "nNeta": 224,
-   "neta": 761.49
+   "n": 829,
+   "gan": 2837.69,
+   "nNeta": 222,
+   "neta": 760.97
   },
   {
    "s": 30,
-   "n": 228,
-   "gan": 642.63,
+   "n": 231,
+   "gan": 645.63,
    "nNeta": 48,
    "neta": 96.55
   }
  ],
- "rentables": 4222,
+ "rentables": 4161,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 619,
-   "neta": 255.21,
-   "dias": 9.84,
-   "semana": 181.51
+   "ops": 131,
+   "descartadas": 597,
+   "neta": 251.97,
+   "dias": 9.88,
+   "semana": 178.57
   },
   {
    "capital": 1000,
-   "ops": 166,
-   "descartadas": 619,
-   "neta": 681.18,
-   "dias": 9.84,
-   "semana": 484.47
+   "ops": 164,
+   "descartadas": 597,
+   "neta": 680.33,
+   "dias": 9.88,
+   "semana": 482.15
   },
   {
    "capital": 2000,
-   "ops": 176,
-   "descartadas": 619,
-   "neta": 969.72,
-   "dias": 9.84,
-   "semana": 689.68
+   "ops": 174,
+   "descartadas": 597,
+   "neta": 968.87,
+   "dias": 9.88,
+   "semana": 686.64
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 2,
-   "horas": 45.8,
-   "episodios": 1497,
+   "horas": 46.7,
+   "episodios": 1501,
    "sospechosas": 5,
    "realistaNeta": 513.47,
    "capital": {
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9771,
-  "n": 2235,
-  "gan": 6684.69,
-  "nNeta": 808,
-  "neta": 2168.58
+  "conDato": 9658,
+  "n": 2185,
+  "gan": 6627.3,
+  "nNeta": 784,
+  "neta": 2164.56
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3036
+   "n": 3019
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4038
+   "n": 4004
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1975
+   "n": 1922
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 610
+   "n": 598
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 134
+   "n": 136
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 94
+   "n": 95
   }
  ],
  "porEvento": [
@@ -367,13 +367,6 @@
    "mediana": 0.167
   },
   {
-   "titulo": "FC Imabari vs. Ōita Trinita",
-   "n": 165,
-   "gan": 142.94,
-   "neta": 13.48,
-   "mediana": 1.493
-  },
-  {
    "titulo": "Villarreal CF vs. Sabah FK",
    "n": 162,
    "gan": 175.1,
@@ -400,13 +393,16 @@
    "gan": 173.02,
    "neta": 0.49,
    "mediana": 0.383
+  },
+  {
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "n": 110,
+   "gan": 204.08,
+   "neta": 59.66,
+   "mediana": 0.245
   }
  ],
  "porHora": [
-  {
-   "h": 1797105600000,
-   "n": 93
-  },
   {
    "h": 1797109200000,
    "n": 140
@@ -690,9 +686,45 @@
   {
    "h": 1797386400000,
    "n": 26
+  },
+  {
+   "h": 1797390000000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797391867675,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 1500.682,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797391493261,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 296.421,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797391001378,
+   "titulo": "Highest temperature in Hong Kong on December 16?",
+   "dur": 0.007,
+   "gan": 0.8,
+   "neta": 0.71,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797390433985,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 120.309,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797389598933,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -780,38 +812,6 @@
    "gan": 0.51,
    "neta": 0.13,
    "lado": "si"
-  },
-  {
-   "inicio": 1797388458618,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 248.475,
-   "gan": 2.41,
-   "neta": 1.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797388394070,
-   "titulo": "Sporting CP vs. Atlético CP",
-   "dur": 0.638,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797388393295,
-   "titulo": "Sporting CP vs. Atlético CP",
-   "dur": 0.239,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797388362602,
-   "titulo": "Sporting CP vs. Atlético CP",
-   "dur": 30.427,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
