@@ -1,21 +1,21 @@
 {
- "actualizado": 1797405442948,
+ "actualizado": 1797408458903,
  "inicio": 1796542865845,
  "ejecucion": {
-  "inicio": 1797402442575,
-  "fin": 1797405442948,
-  "mensajes": 6488492,
-  "reconexiones": 2,
-  "eventos": 508,
+  "inicio": 1797405458539,
+  "fin": 1797408458903,
+  "mensajes": 7287720,
+  "reconexiones": 3,
+  "eventos": 521,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 1,
-  "nuevosNeta": 3.82
+  "nuevos": 9,
+  "nuevosRentables": 3,
+  "nuevosNeta": 4.12
  },
- "total": 9750,
- "falsos": 5254,
+ "total": 9717,
+ "falsos": 5274,
  "largos": {
-  "episodios": 19813,
+  "episodios": 19831,
   "eventos": 135,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3940,
-   "gan": 12195.6,
-   "nNeta": 1507,
-   "neta": 4392.34
+   "n": 3927,
+   "gan": 12102.48,
+   "nNeta": 1504,
+   "neta": 4393.79
   },
   {
    "s": 2,
-   "n": 1643,
-   "gan": 5905.72,
-   "nNeta": 535,
-   "neta": 2182.68
+   "n": 1637,
+   "gan": 5863.37,
+   "nNeta": 536,
+   "neta": 2185.95
   },
   {
    "s": 5,
-   "n": 824,
-   "gan": 2838.7,
-   "nNeta": 225,
-   "neta": 769.54
+   "n": 820,
+   "gan": 2800.5,
+   "nNeta": 227,
+   "neta": 773.25
   },
   {
    "s": 30,
-   "n": 235,
-   "gan": 645.17,
-   "nNeta": 52,
-   "neta": 97.97
+   "n": 230,
+   "gan": 604.51,
+   "nNeta": 53,
+   "neta": 100.29
   }
  ],
- "rentables": 4143,
+ "rentables": 4128,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
+   "ops": 134,
    "descartadas": 589,
-   "neta": 245.96,
+   "neta": 240.06,
    "dias": 9.98,
-   "semana": 172.48
+   "semana": 168.34
   },
   {
    "capital": 1000,
-   "ops": 162,
+   "ops": 161,
    "descartadas": 589,
-   "neta": 682.65,
+   "neta": 681.89,
    "dias": 9.98,
-   "semana": 478.71
+   "semana": 478.18
   },
   {
    "capital": 2000,
-   "ops": 172,
+   "ops": 171,
    "descartadas": 589,
-   "neta": 971.19,
+   "neta": 970.43,
    "dias": 9.98,
-   "semana": 681.05
+   "semana": 680.52
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 50,
-   "episodios": 1522,
+   "horas": 50.8,
+   "episodios": 1531,
    "sospechosas": 5,
-   "realistaNeta": 522.24,
+   "realistaNeta": 526.36,
    "capital": {
     "500": 59.74,
     "1000": 87.48,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9624,
-  "n": 2162,
-  "gan": 6610.82,
-  "nNeta": 774,
-  "neta": 2169.97
+  "conDato": 9591,
+  "n": 2154,
+  "gan": 6567.12,
+  "nNeta": 773,
+  "neta": 2172.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3024
+   "n": 3017
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3991
+   "n": 3973
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1901
+   "n": 1898
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 589
+   "n": 590
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 140
+   "n": 139
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 95
+   "n": 91
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797123600000,
-   "n": 1
-  },
   {
    "h": 1797130800000,
    "n": 1
@@ -689,10 +685,86 @@
   },
   {
    "h": 1797404400000,
-   "n": 5
+   "n": 12
+  },
+  {
+   "h": 1797408000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797408436204,
+   "titulo": "Highest temperature in Manila on December 16?",
+   "dur": 0.004,
+   "gan": 1.33,
+   "neta": 1.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797408050032,
+   "titulo": "Lowest temperature in Hong Kong on December 18?",
+   "dur": 0.083,
+   "gan": 0.9,
+   "neta": 0.77,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797407478134,
+   "titulo": "Bank of England decision in December?",
+   "dur": 0.026,
+   "gan": 2.09,
+   "neta": 1.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797407466711,
+   "titulo": "Bank of England decision in December?",
+   "dur": 5.053,
+   "gan": 2.46,
+   "neta": 1.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797407466438,
+   "titulo": "Bank of England decision in December?",
+   "dur": 0.023,
+   "gan": 1.72,
+   "neta": 0.97,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797407123748,
+   "titulo": "Bank of England decision in December?",
+   "dur": 342.38,
+   "gan": 4.24,
+   "neta": 2.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797407142129,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.203,
+   "gan": 7.76,
+   "neta": 5.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797406944267,
+   "titulo": "Bank of England decision in December?",
+   "dur": 2.156,
+   "gan": 1.03,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797406901238,
+   "titulo": "Bank of England decision in December?",
+   "dur": 0.054,
+   "gan": 0.85,
+   "neta": 0.69,
+   "lado": "si"
+  },
   {
    "inicio": 1797405398273,
    "titulo": "Highest temperature in Hong Kong on December 16?",
@@ -740,78 +812,6 @@
    "gan": 1.96,
    "neta": 1.81,
    "lado": "si"
-  },
-  {
-   "inicio": 1797403312258,
-   "titulo": "\"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office?",
-   "dur": 0.01,
-   "gan": 0.6,
-   "neta": 0.54,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797402649996,
-   "titulo": "Highest temperature in Tel Aviv on December 18?",
-   "dur": 0.026,
-   "gan": 0.56,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797402649955,
-   "titulo": "Highest temperature in Tel Aviv on December 18?",
-   "dur": 0.005,
-   "gan": 1.14,
-   "neta": 1.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797402588619,
-   "titulo": "Highest temperature in Dallas on December 16?",
-   "dur": 0.024,
-   "gan": 0.57,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797402588602,
-   "titulo": "Highest temperature in Dallas on December 16?",
-   "dur": 0.001,
-   "gan": 0.5,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797402588564,
-   "titulo": "Highest temperature in Dallas on December 16?",
-   "dur": 0.038,
-   "gan": 1.11,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797401181592,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 148.436,
-   "gan": 0.65,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797401099414,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 82.165,
-   "gan": 0.93,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797397259082,
-   "titulo": "Hellas Verona FC vs. US Cremonese",
-   "dur": 337.935,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
