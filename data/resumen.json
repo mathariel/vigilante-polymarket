@@ -1,27 +1,27 @@
 {
- "actualizado": 1797496041186,
+ "actualizado": 1797499054981,
  "inicio": 1796579159641,
  "ejecucion": {
-  "inicio": 1797493040941,
-  "fin": 1797496041186,
-  "mensajes": 9252881,
+  "inicio": 1797496054681,
+  "fin": 1797499054981,
+  "mensajes": 9651131,
   "reconexiones": 0,
-  "eventos": 546,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.15
  },
- "total": 9401,
- "falsos": 5453,
+ "total": 9402,
+ "falsos": 5455,
  "largos": {
-  "episodios": 20066,
+  "episodios": 20067,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 233,
-  "eventos": 36
+  "episodios": 232,
+  "eventos": 35
  },
  "mediana": 0.275,
  "captura": [
@@ -29,15 +29,15 @@
    "s": 0.5,
    "n": 3760,
    "gan": 11005.66,
-   "nNeta": 1455,
-   "neta": 3840.15
+   "nNeta": 1456,
+   "neta": 3840.3
   },
   {
    "s": 2,
-   "n": 1564,
-   "gan": 4999.09,
-   "nNeta": 516,
-   "neta": 1756.35
+   "n": 1565,
+   "gan": 4999.63,
+   "nNeta": 517,
+   "neta": 1756.5
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 110.46
   }
  ],
- "rentables": 3999,
+ "rentables": 4000,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 585,
+   "descartadas": 586,
    "neta": 234.44,
-   "dias": 10.59,
-   "semana": 154.98
+   "dias": 10.61,
+   "semana": 154.6
   },
   {
    "capital": 1000,
    "ops": 158,
-   "descartadas": 585,
+   "descartadas": 586,
    "neta": 647.67,
-   "dias": 10.59,
-   "semana": 428.16
+   "dias": 10.61,
+   "semana": 427.11
   },
   {
    "capital": 2000,
    "ops": 170,
-   "descartadas": 585,
+   "descartadas": 586,
    "neta": 898.34,
-   "dias": 10.59,
-   "semana": 593.87
+   "dias": 10.61,
+   "semana": 592.41
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 75,
-   "episodios": 1922,
+   "horas": 75.8,
+   "episodios": 1925,
    "sospechosas": 6,
-   "realistaNeta": 554.43,
+   "realistaNeta": 554.58,
    "capital": {
     "500": 71.44,
     "1000": 102.75,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9291,
-  "n": 2068,
-  "gan": 5893.66,
-  "nNeta": 761,
-  "neta": 1940.11
+  "conDato": 9292,
+  "n": 2069,
+  "gan": 5894.2,
+  "nNeta": 762,
+  "neta": 1940.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2992
+   "n": 2993
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3805
+   "n": 3804
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1804
+   "n": 1805
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797206400000,
-   "n": 2
-  },
   {
    "h": 1797210000000,
    "n": 4
@@ -690,9 +686,37 @@
   {
    "h": 1797494400000,
    "n": 1
+  },
+  {
+   "h": 1797498000000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797498565389,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 0.118,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797498095412,
+   "titulo": "November Unemployment Rate - Mexico",
+   "dur": 0.013,
+   "gan": 0.75,
+   "neta": 0.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797498087320,
+   "titulo": "November Unemployment Rate - Mexico",
+   "dur": 4.881,
+   "gan": 0.54,
+   "neta": 0.15,
+   "lado": "si"
+  },
   {
    "inicio": 1797495356319,
    "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
@@ -787,30 +811,6 @@
    "dur": 0.086,
    "gan": 1.35,
    "neta": 1.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157535,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.06,
-   "gan": 0.97,
-   "neta": 0.9,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157499,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.014,
-   "gan": 0.57,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157451,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.047,
-   "gan": 0.56,
-   "neta": 0.51,
    "lado": "si"
   }
  ]
