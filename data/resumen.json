@@ -1,21 +1,21 @@
 {
- "actualizado": 1797535296070,
- "inicio": 1796591217999,
+ "actualizado": 1797538313197,
+ "inicio": 1796594248231,
  "ejecucion": {
-  "inicio": 1797532295827,
-  "fin": 1797535296070,
-  "mensajes": 9048646,
-  "reconexiones": 1,
-  "eventos": 566,
+  "inicio": 1797535312794,
+  "fin": 1797538313197,
+  "mensajes": 11770383,
+  "reconexiones": 2,
+  "eventos": 572,
   "errores": [],
-  "nuevos": 98,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.09
+  "nuevos": 72,
+  "nuevosRentables": 7,
+  "nuevosNeta": 5.78
  },
- "total": 9112,
- "falsos": 5544,
+ "total": 9120,
+ "falsos": 5551,
  "largos": {
-  "episodios": 20324,
+  "episodios": 20313,
   "eventos": 134,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3669,
-   "gan": 10051.98,
-   "nNeta": 1438,
-   "neta": 3364.41
+   "n": 3671,
+   "gan": 10026.98,
+   "nNeta": 1439,
+   "neta": 3349.43
   },
   {
    "s": 2,
-   "n": 1543,
-   "gan": 4842.53,
-   "nNeta": 510,
-   "neta": 1741.66
+   "n": 1547,
+   "gan": 4869.87,
+   "nNeta": 512,
+   "neta": 1746.35
   },
   {
    "s": 5,
-   "n": 794,
-   "gan": 2031.57,
-   "nNeta": 221,
-   "neta": 368.03
+   "n": 796,
+   "gan": 2052.48,
+   "nNeta": 222,
+   "neta": 372.54
   },
   {
    "s": 30,
-   "n": 237,
-   "gan": 640.25,
+   "n": 238,
+   "gan": 644.17,
    "nNeta": 56,
    "neta": 109.05
   }
  ],
- "rentables": 3960,
+ "rentables": 3956,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 587,
-   "neta": 224.36,
-   "dias": 10.89,
-   "semana": 144.24
+   "ops": 131,
+   "descartadas": 589,
+   "neta": 228.41,
+   "dias": 10.88,
+   "semana": 146.93
   },
   {
    "capital": 1000,
-   "ops": 156,
-   "descartadas": 587,
-   "neta": 633.14,
-   "dias": 10.89,
-   "semana": 407.03
+   "ops": 157,
+   "descartadas": 589,
+   "neta": 637.19,
+   "dias": 10.88,
+   "semana": 409.88
   },
   {
    "capital": 2000,
-   "ops": 165,
-   "descartadas": 587,
-   "neta": 879.03,
-   "dias": 10.89,
-   "semana": 565.1
+   "ops": 166,
+   "descartadas": 589,
+   "neta": 883.08,
+   "dias": 10.88,
+   "semana": 568.05
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 85.8,
-   "episodios": 2136,
+   "horas": 86.7,
+   "episodios": 2208,
    "sospechosas": 7,
-   "realistaNeta": 569.12,
+   "realistaNeta": 574.9,
    "capital": {
-    "500": 72.48,
-    "1000": 103.79,
-    "2000": 150.79
+    "500": 77.21,
+    "1000": 108.52,
+    "2000": 155.52
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 107,
+  "n": 106,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9005,
-  "n": 2037,
-  "gan": 5659.45,
-  "nNeta": 758,
-  "neta": 1930.32
+  "conDato": 9014,
+  "n": 2044,
+  "gan": 5690.32,
+  "nNeta": 761,
+  "neta": 1934.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2887
+   "n": 2891
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3686
+   "n": 3682
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1735
+   "n": 1740
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 557
+   "n": 558
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 95
+   "n": 96
   }
  ],
  "porEvento": [
@@ -395,18 +395,14 @@
    "mediana": 0.245
   },
   {
-   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
-   "n": 101,
-   "gan": 132.08,
-   "neta": 31.47,
-   "mediana": 0.267
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "n": 102,
+   "gan": 79.08,
+   "neta": 7.56,
+   "mediana": 0.163
   }
  ],
  "porHora": [
-  {
-   "h": 1797253200000,
-   "n": 2
-  },
   {
    "h": 1797256800000,
    "n": 3
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797534000000,
-   "n": 90
+   "n": 113
+  },
+  {
+   "h": 1797537600000,
+   "n": 49
   }
  ],
  "recientes": [
   {
-   "inicio": 1797535236063,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.2,
-   "gan": 0.51,
+   "inicio": 1797538299297,
+   "titulo": "KAA Gent vs. SK Brann",
+   "dur": 2.701,
+   "gan": 9.07,
+   "neta": 2.91,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797538079818,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 11.28,
+   "gan": 6.14,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534891783,
-   "titulo": "FC Andorra vs. CD Tenerife",
-   "dur": 0.368,
-   "gan": 1.3,
-   "neta": 0.31,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534891779,
-   "titulo": "FC Andorra vs. CD Tenerife",
-   "dur": -0.001,
-   "gan": 0.6,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534891039,
-   "titulo": "FC Andorra vs. CD Tenerife",
-   "dur": 0.735,
-   "gan": 0.62,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534849162,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.499,
-   "gan": 0.82,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534848313,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.55,
-   "gan": 1.05,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534841241,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.12,
-   "gan": 1.17,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534788108,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 6.047,
-   "gan": 1.51,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797534764917,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 8.441,
-   "gan": 0.55,
+   "inicio": 1797538067143,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 0.03,
+   "gan": 2.41,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534755921,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 7.74,
-   "gan": 0.74,
+   "inicio": 1797538051847,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": -0.01,
+   "gan": 31.36,
+   "neta": 8.69,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797538004425,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 0.495,
+   "gan": 1.27,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534755821,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.093,
-   "gan": 0.65,
+   "inicio": 1797538004220,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 0.102,
+   "gan": 1.27,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534755617,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.197,
-   "gan": 0.55,
+   "inicio": 1797538003973,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 0.149,
+   "gan": 1.27,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534746320,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 8.393,
-   "gan": 0.61,
+   "inicio": 1797538003676,
+   "titulo": "AFC Ajax vs. Getafe CF",
+   "dur": 0.148,
+   "gan": 1.27,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797534746259,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.013,
-   "gan": 0.5,
-   "neta": 0.02,
-   "lado": "no"
+   "inicio": 1797537994849,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.034,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1797534744742,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 1.47,
-   "gan": 0.68,
+   "inicio": 1797537994350,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.046,
+   "gan": 1.1,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1797537993845,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.037,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797537993359,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.034,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797537992878,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.051,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797537992353,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.046,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797537991855,
+   "titulo": "PFK CSKA Sofia vs. FC Thun",
+   "dur": 0.043,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
