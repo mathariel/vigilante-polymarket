@@ -1,84 +1,84 @@
 {
- "actualizado": 1797499054981,
+ "actualizado": 1797502077646,
  "inicio": 1796579159641,
  "ejecucion": {
-  "inicio": 1797496054681,
-  "fin": 1797499054981,
-  "mensajes": 9651131,
-  "reconexiones": 0,
+  "inicio": 1797499077393,
+  "fin": 1797502077646,
+  "mensajes": 8638784,
+  "reconexiones": 7,
   "eventos": 548,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.15
+  "nuevos": 6,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.09
  },
- "total": 9402,
- "falsos": 5455,
+ "total": 9395,
+ "falsos": 5452,
  "largos": {
-  "episodios": 20067,
+  "episodios": 20079,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 232,
-  "eventos": 35
+  "episodios": 231,
+  "eventos": 34
  },
  "mediana": 0.275,
  "captura": [
   {
    "s": 0.5,
-   "n": 3760,
-   "gan": 11005.66,
-   "nNeta": 1456,
-   "neta": 3840.3
+   "n": 3757,
+   "gan": 10986.89,
+   "nNeta": 1459,
+   "neta": 3841.39
   },
   {
    "s": 2,
-   "n": 1565,
-   "gan": 4999.63,
-   "nNeta": 517,
-   "neta": 1756.5
+   "n": 1567,
+   "gan": 5000.83,
+   "nNeta": 519,
+   "neta": 1757.06
   },
   {
    "s": 5,
-   "n": 791,
-   "gan": 2038.93,
-   "nNeta": 221,
-   "neta": 373.78
+   "n": 792,
+   "gan": 2039.47,
+   "nNeta": 222,
+   "neta": 374
   },
   {
    "s": 30,
-   "n": 232,
-   "gan": 594.26,
-   "nNeta": 57,
-   "neta": 110.46
+   "n": 233,
+   "gan": 594.8,
+   "nNeta": 58,
+   "neta": 110.68
   }
  ],
- "rentables": 4000,
+ "rentables": 4003,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 586,
-   "neta": 234.44,
-   "dias": 10.61,
-   "semana": 154.6
+   "ops": 133,
+   "descartadas": 587,
+   "neta": 235.31,
+   "dias": 10.64,
+   "semana": 154.85
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 586,
-   "neta": 647.67,
-   "dias": 10.61,
-   "semana": 427.11
+   "ops": 160,
+   "descartadas": 587,
+   "neta": 648.54,
+   "dias": 10.64,
+   "semana": 426.79
   },
   {
    "capital": 2000,
-   "ops": 170,
-   "descartadas": 586,
-   "neta": 898.34,
-   "dias": 10.61,
-   "semana": 592.41
+   "ops": 172,
+   "descartadas": 587,
+   "neta": 899.21,
+   "dias": 10.64,
+   "semana": 591.74
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 75.8,
-   "episodios": 1925,
+   "horas": 76.7,
+   "episodios": 1931,
    "sospechosas": 6,
-   "realistaNeta": 554.58,
+   "realistaNeta": 555.67,
    "capital": {
-    "500": 71.44,
-    "1000": 102.75,
-    "2000": 149.75
+    "500": 72.31,
+    "1000": 103.62,
+    "2000": 150.62
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 110,
+  "n": 108,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9292,
-  "n": 2069,
-  "gan": 5894.2,
-  "nNeta": 762,
-  "neta": 1940.26
+  "conDato": 9287,
+  "n": 2070,
+  "gan": 5895.22,
+  "nNeta": 765,
+  "neta": 1941.35
  },
  "duraciones": [
   {
@@ -307,12 +307,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3804
+   "n": 3797
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1805
+   "n": 1804
   },
   {
    "et": "5–30 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 141
+   "n": 142
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797210000000,
-   "n": 4
-  },
   {
    "h": 1797217200000,
    "n": 1
@@ -689,10 +685,62 @@
   },
   {
    "h": 1797498000000,
-   "n": 3
+   "n": 5
+  },
+  {
+   "h": 1797501600000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797501946980,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 0.003,
+   "gan": 0.55,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797501943326,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 3.652,
+   "gan": 0.66,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797501941450,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 1.872,
+   "gan": 0.5,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797501941294,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 0.016,
+   "gan": 0.57,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797500842935,
+   "titulo": "\"Dune: Part Three\" Opening Weekend Box Office",
+   "dur": 116.837,
+   "gan": 0.54,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797500881377,
+   "titulo": "PSM Makassar vs. Garuda Yaksa",
+   "dur": 0.175,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797498565389,
    "titulo": "PSM Makassar vs. Garuda Yaksa",
@@ -763,54 +811,6 @@
    "dur": 0.006,
    "gan": 0.58,
    "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487158070,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.412,
-   "gan": 0.91,
-   "neta": 0.87,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157971,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.058,
-   "gan": 0.55,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157920,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.023,
-   "gan": 0.83,
-   "neta": 0.78,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157856,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.033,
-   "gan": 0.8,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157727,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.029,
-   "gan": 0.61,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797487157619,
-   "titulo": "Highest temperature in Shanghai on December 17?",
-   "dur": 0.086,
-   "gan": 1.35,
-   "neta": 1.27,
    "lado": "si"
   }
  ]
