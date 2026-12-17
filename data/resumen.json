@@ -1,21 +1,21 @@
 {
- "actualizado": 1797547384095,
+ "actualizado": 1797550425151,
  "inicio": 1796602940898,
  "ejecucion": {
-  "inicio": 1797544383840,
-  "fin": 1797547384095,
-  "mensajes": 7924076,
-  "reconexiones": 1,
-  "eventos": 542,
+  "inicio": 1797547424895,
+  "fin": 1797550425151,
+  "mensajes": 7709876,
+  "reconexiones": 7,
+  "eventos": 526,
   "errores": [],
-  "nuevos": 34,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.07
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9252,
+ "total": 9246,
  "falsos": 5642,
  "largos": {
-  "episodios": 20107,
+  "episodios": 20119,
   "eventos": 134,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 224,
   "eventos": 33
  },
- "mediana": 0.277,
+ "mediana": 0.276,
  "captura": [
   {
    "s": 0.5,
-   "n": 3717,
-   "gan": 10089.28,
-   "nNeta": 1457,
-   "neta": 3371.98
+   "n": 3713,
+   "gan": 10095.72,
+   "nNeta": 1455,
+   "neta": 3371.58
   },
   {
    "s": 2,
    "n": 1565,
-   "gan": 4854.77,
-   "nNeta": 514,
-   "neta": 1741.48
+   "gan": 4864.59,
+   "nNeta": 512,
+   "neta": 1741.01
   },
   {
    "s": 5,
-   "n": 809,
-   "gan": 2021.75,
-   "nNeta": 222,
-   "neta": 362.15
+   "n": 813,
+   "gan": 2036.93,
+   "nNeta": 221,
+   "neta": 361.81
   },
   {
    "s": 30,
-   "n": 240,
-   "gan": 652.44,
+   "n": 244,
+   "gan": 664.76,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 4006,
+ "rentables": 4004,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 594,
+   "descartadas": 592,
    "neta": 218.07,
-   "dias": 10.9,
-   "semana": 140.01
+   "dias": 10.94,
+   "semana": 139.57
   },
   {
    "capital": 1000,
    "ops": 159,
-   "descartadas": 594,
+   "descartadas": 592,
    "neta": 635.11,
-   "dias": 10.9,
-   "semana": 407.77
+   "dias": 10.94,
+   "semana": 406.48
   },
   {
    "capital": 2000,
    "ops": 169,
-   "descartadas": 594,
+   "descartadas": 592,
    "neta": 885.97,
-   "dias": 10.9,
-   "semana": 568.85
+   "dias": 10.94,
+   "semana": 567.04
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 89.2,
-   "episodios": 2411,
+   "horas": 90,
+   "episodios": 2416,
    "sospechosas": 8,
    "realistaNeta": 594.71,
    "capital": {
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9146,
-  "n": 2067,
-  "gan": 5696.76,
-  "nNeta": 769,
-  "neta": 1938.02
+  "conDato": 9140,
+  "n": 2066,
+  "gan": 5706.12,
+  "nNeta": 767,
+  "neta": 1937.62
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2944
+   "n": 2943
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3732
+   "n": 3730
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1756
+   "n": 1749
   },
   {
    "et": "5–30 s",
@@ -322,12 +322,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 142
+   "n": 143
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 98
+   "n": 101
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797264000000,
-   "n": 9
-  },
   {
    "h": 1797267600000,
    "n": 62
@@ -689,10 +685,54 @@
   },
   {
    "h": 1797544800000,
-   "n": 15
+   "n": 17
+  },
+  {
+   "h": 1797548400000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797550120870,
+   "titulo": "FC Alverca vs. Gil Vicente FC",
+   "dur": 304.028,
+   "gan": 1.48,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797548965869,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 1359.575,
+   "gan": 3.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797548895699,
+   "titulo": "Calcio Padova vs. Cesena FC",
+   "dur": 195.688,
+   "gan": 4.94,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797548235173,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 621.705,
+   "gan": 3.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797547423262,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 11.294,
+   "gan": 3.53,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797544515753,
    "titulo": "Hellas Verona FC vs. US Cremonese",
@@ -772,46 +812,6 @@
    "gan": 0.99,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797545762256,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 7.301,
-   "gan": 0.51,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797545724328,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 0.832,
-   "gan": 3.18,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797545376472,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 4.124,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797545376331,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 0.05,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797545335994,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 0.789,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
