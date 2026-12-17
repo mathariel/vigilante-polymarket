@@ -1,84 +1,84 @@
 {
- "actualizado": 1797529243984,
- "inicio": 1796588209379,
+ "actualizado": 1797532268784,
+ "inicio": 1796591217999,
  "ejecucion": {
-  "inicio": 1797526243551,
-  "fin": 1797529243984,
-  "mensajes": 8257648,
-  "reconexiones": 0,
-  "eventos": 560,
+  "inicio": 1797529268427,
+  "fin": 1797532268784,
+  "mensajes": 9350787,
+  "reconexiones": 2,
+  "eventos": 570,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 12,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.01
  },
- "total": 9337,
- "falsos": 5523,
+ "total": 9167,
+ "falsos": 5548,
  "largos": {
-  "episodios": 20111,
+  "episodios": 20259,
   "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 225,
+  "episodios": 226,
   "eventos": 33
  },
- "mediana": 0.274,
+ "mediana": 0.279,
  "captura": [
   {
    "s": 0.5,
-   "n": 3734,
-   "gan": 10645.75,
-   "nNeta": 1448,
-   "neta": 3740.02
+   "n": 3697,
+   "gan": 10546.4,
+   "nNeta": 1443,
+   "neta": 3720.52
   },
   {
    "s": 2,
-   "n": 1562,
-   "gan": 4911.53,
-   "nNeta": 515,
-   "neta": 1745.81
+   "n": 1550,
+   "gan": 4879.18,
+   "nNeta": 512,
+   "neta": 1742.85
   },
   {
    "s": 5,
-   "n": 794,
-   "gan": 2060.89,
+   "n": 792,
+   "gan": 2047.04,
    "nNeta": 220,
-   "neta": 370.98
+   "neta": 368.37
   },
   {
    "s": 30,
-   "n": 236,
-   "gan": 632.2,
+   "n": 237,
+   "gan": 640.32,
    "nNeta": 57,
    "neta": 109.99
   }
  ],
- "rentables": 3981,
+ "rentables": 3952,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 590,
-   "neta": 228.08,
-   "dias": 10.86,
-   "semana": 147.07
+   "ops": 130,
+   "descartadas": 589,
+   "neta": 225.13,
+   "dias": 10.88,
+   "semana": 144.8
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 590,
-   "neta": 636.86,
-   "dias": 10.86,
-   "semana": 410.66
+   "ops": 156,
+   "descartadas": 589,
+   "neta": 633.91,
+   "dias": 10.88,
+   "semana": 407.71
   },
   {
    "capital": 2000,
-   "ops": 167,
-   "descartadas": 590,
-   "neta": 882.75,
-   "dias": 10.86,
-   "semana": 569.22
+   "ops": 165,
+   "descartadas": 589,
+   "neta": 879.8,
+   "dias": 10.88,
+   "semana": 565.86
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 84.2,
-   "episodios": 2026,
+   "horas": 85,
+   "episodios": 2038,
    "sospechosas": 7,
-   "realistaNeta": 568.02,
+   "realistaNeta": 568.03,
    "capital": {
     "500": 72.31,
     "1000": 103.62,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9228,
-  "n": 2065,
-  "gan": 5750.2,
-  "nNeta": 763,
-  "neta": 1934.21
+  "conDato": 9058,
+  "n": 2049,
+  "gan": 5711.77,
+  "nNeta": 760,
+  "neta": 1931.25
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2983
+   "n": 2918
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3770
+   "n": 3688
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1781
+   "n": 1760
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 558
+   "n": 555
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 142
+   "n": 141
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 94
+   "n": 96
   }
  ],
  "porEvento": [
@@ -337,13 +337,6 @@
    "gan": 338.32,
    "neta": 34.51,
    "mediana": 0.072
-  },
-  {
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "n": 299,
-   "gan": 807.21,
-   "neta": 388.42,
-   "mediana": 0.147
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
@@ -372,6 +365,13 @@
    "gan": 175.1,
    "neta": 20.7,
    "mediana": 0.163
+  },
+  {
+   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
+   "n": 158,
+   "gan": 655.84,
+   "neta": 379.82,
+   "mediana": 0.191
   },
   {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797246000000,
-   "n": 8
-  },
   {
    "h": 1797249600000,
    "n": 18
@@ -689,10 +685,110 @@
   },
   {
    "h": 1797526800000,
-   "n": 4
+   "n": 8
+  },
+  {
+   "h": 1797530400000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797531991432,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 7.065,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797531987515,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.22,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797531892009,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.443,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797531750762,
+   "titulo": "Real Ávila CF vs. Real Madrid CF",
+   "dur": 0.236,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797531722116,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.699,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797531455169,
+   "titulo": "Real Ávila CF vs. Real Madrid CF",
+   "dur": 14.409,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797531354271,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 14.339,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797529269139,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1961.19,
+   "gan": 6.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797530974128,
+   "titulo": "Cádiz CF vs. Real Sporting de Gijón",
+   "dur": 0.712,
+   "gan": 0.99,
+   "neta": 0.25,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797529812311,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 23.134,
+   "gan": 0.76,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797529804431,
+   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
+   "dur": 0.66,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797529271034,
+   "titulo": "FC Andorra vs. CD Tenerife",
+   "dur": 437.02,
+   "gan": 2.96,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797528070292,
    "titulo": "FC Andorra vs. CD Tenerife",
@@ -716,102 +812,6 @@
    "gan": 0.86,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797528747441,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 0.99,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797528239382,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 0.341,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797526394525,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 2.987,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797523221841,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3004.46,
-   "gan": 6.45,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797524676407,
-   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 4.972,
-   "gan": 0.8,
-   "neta": 0.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797524654650,
-   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 21.621,
-   "gan": 7.6,
-   "neta": 4.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797524650678,
-   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 3.816,
-   "gan": 3.57,
-   "neta": 1.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797524631384,
-   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
-   "dur": 17.964,
-   "gan": 1.9,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797524190268,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 18.779,
-   "gan": 0.7,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797524185409,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 4.823,
-   "gan": 1.16,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797524170099,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 0.97,
-   "gan": 0.71,
-   "neta": 0.13,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797524168968,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 0.282,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
