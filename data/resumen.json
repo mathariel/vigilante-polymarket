@@ -1,21 +1,21 @@
 {
- "actualizado": 1797514155592,
+ "actualizado": 1797517174124,
  "inicio": 1796584903583,
  "ejecucion": {
-  "inicio": 1797511155219,
-  "fin": 1797514155592,
-  "mensajes": 10265436,
-  "reconexiones": 3,
+  "inicio": 1797514173763,
+  "fin": 1797517174124,
+  "mensajes": 8651688,
+  "reconexiones": 0,
   "eventos": 566,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9365,
- "falsos": 5463,
+ "total": 9363,
+ "falsos": 5472,
  "largos": {
-  "episodios": 20115,
+  "episodios": 20111,
   "eventos": 136,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3747,
-   "gan": 10747.44,
+   "n": 3748,
+   "gan": 10766.43,
    "nNeta": 1457,
-   "neta": 3735.23
+   "neta": 3752.18
   },
   {
    "s": 2,
    "n": 1559,
-   "gan": 4902.84,
-   "nNeta": 518,
-   "neta": 1756.1
+   "gan": 4900.28,
+   "nNeta": 517,
+   "neta": 1753.17
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 110.68
   }
  ],
- "rentables": 3994,
+ "rentables": 3992,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 588,
-   "neta": 234.27,
-   "dias": 10.74,
-   "semana": 152.76
+   "ops": 130,
+   "descartadas": 587,
+   "neta": 231.62,
+   "dias": 10.76,
+   "semana": 150.66
   },
   {
    "capital": 1000,
    "ops": 158,
-   "descartadas": 588,
-   "neta": 647.93,
-   "dias": 10.74,
-   "semana": 422.49
+   "descartadas": 587,
+   "neta": 645.36,
+   "dias": 10.76,
+   "semana": 419.79
   },
   {
    "capital": 2000,
-   "ops": 171,
-   "descartadas": 588,
-   "neta": 898.47,
-   "dias": 10.74,
-   "semana": 585.87
+   "ops": 170,
+   "descartadas": 587,
+   "neta": 895.54,
+   "dias": 10.76,
+   "semana": 582.53
   }
  ],
  "maxBloqueoH": 24,
@@ -171,9 +171,9 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 80,
-   "episodios": 1960,
-   "sospechosas": 6,
+   "horas": 80.8,
+   "episodios": 1964,
+   "sospechosas": 7,
    "realistaNeta": 556.03,
    "capital": {
     "500": 72.31,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 108,
+  "n": 109,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,17 +292,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9257,
-  "n": 2062,
-  "gan": 5799.38,
-  "nNeta": 765,
-  "neta": 1940.01
+  "conDato": 9254,
+  "n": 2061,
+  "gan": 5795.42,
+  "nNeta": 763,
+  "neta": 1936.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2989
+   "n": 2988
   },
   {
    "et": "0.1–1 s",
@@ -312,7 +312,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1792
+   "n": 1791
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797231600000,
-   "n": 1
-  },
   {
    "h": 1797235200000,
    "n": 15
@@ -689,10 +685,46 @@
   },
   {
    "h": 1797512400000,
-   "n": 6
+   "n": 7
+  },
+  {
+   "h": 1797516000000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797517040942,
+   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
+   "dur": 0.95,
+   "gan": 10.49,
+   "neta": 8.88,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797516887264,
+   "titulo": "Bengaluru FC vs. East Bengal FC",
+   "dur": 0.73,
+   "gan": 0.52,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797516158117,
+   "titulo": "Real Ávila CF vs. Real Madrid CF",
+   "dur": 0.738,
+   "gan": 4.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797514348586,
+   "titulo": "PKR Svay Rieng vs. Lion City Sailors FC",
+   "dur": 2.392,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797513976336,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -780,38 +812,6 @@
    "gan": 0.71,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797507560896,
-   "titulo": "Mumbai City FC vs. Mohun Bagan Super Giant",
-   "dur": 6.988,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797507271027,
-   "titulo": "Moik Baku vs. Khankendi FK",
-   "dur": 0.918,
-   "gan": 1.03,
-   "neta": 0.48,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797507203162,
-   "titulo": "Moik Baku vs. Khankendi FK",
-   "dur": 0.403,
-   "gan": 1.94,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797506421329,
-   "titulo": "Moik Baku vs. Khankendi FK",
-   "dur": 0.359,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
