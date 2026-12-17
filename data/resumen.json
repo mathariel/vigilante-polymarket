@@ -1,21 +1,21 @@
 {
- "actualizado": 1797517174124,
+ "actualizado": 1797520189289,
  "inicio": 1796584903583,
  "ejecucion": {
-  "inicio": 1797514173763,
-  "fin": 1797517174124,
-  "mensajes": 8651688,
-  "reconexiones": 0,
-  "eventos": 566,
+  "inicio": 1797517188982,
+  "fin": 1797520189289,
+  "mensajes": 8477177,
+  "reconexiones": 4,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 30,
+  "nuevosRentables": 2,
+  "nuevosNeta": 4.66
  },
- "total": 9363,
- "falsos": 5472,
+ "total": 9360,
+ "falsos": 5510,
  "largos": {
-  "episodios": 20111,
+  "episodios": 20081,
   "eventos": 136,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3748,
-   "gan": 10766.43,
-   "nNeta": 1457,
-   "neta": 3752.18
+   "n": 3740,
+   "gan": 10698.67,
+   "nNeta": 1452,
+   "neta": 3738.37
   },
   {
    "s": 2,
-   "n": 1559,
-   "gan": 4900.28,
-   "nNeta": 517,
-   "neta": 1753.17
+   "n": 1558,
+   "gan": 4885.81,
+   "nNeta": 514,
+   "neta": 1742.02
   },
   {
    "s": 5,
    "n": 790,
-   "gan": 2036.78,
-   "nNeta": 222,
-   "neta": 374
+   "gan": 2028.96,
+   "nNeta": 220,
+   "neta": 368.43
   },
   {
    "s": 30,
    "n": 233,
-   "gan": 594.8,
+   "gan": 597.26,
    "nNeta": 58,
    "neta": 110.68
   }
  ],
- "rentables": 3992,
+ "rentables": 3988,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 587,
-   "neta": 231.62,
-   "dias": 10.76,
-   "semana": 150.66
+   "ops": 132,
+   "descartadas": 588,
+   "neta": 229.22,
+   "dias": 10.77,
+   "semana": 149.02
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 587,
-   "neta": 645.36,
-   "dias": 10.76,
-   "semana": 419.79
+   "ops": 159,
+   "descartadas": 588,
+   "neta": 638.73,
+   "dias": 10.77,
+   "semana": 415.23
   },
   {
    "capital": 2000,
-   "ops": 170,
-   "descartadas": 587,
-   "neta": 895.54,
-   "dias": 10.76,
-   "semana": 582.53
+   "ops": 168,
+   "descartadas": 588,
+   "neta": 884.62,
+   "dias": 10.77,
+   "semana": 575.08
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 80.8,
-   "episodios": 1964,
+   "horas": 81.7,
+   "episodios": 1994,
    "sospechosas": 7,
-   "realistaNeta": 556.03,
+   "realistaNeta": 560.69,
    "capital": {
     "500": 72.31,
     "1000": 103.62,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9254,
-  "n": 2061,
-  "gan": 5795.42,
-  "nNeta": 763,
-  "neta": 1936.91
+  "conDato": 9251,
+  "n": 2062,
+  "gan": 5790.33,
+  "nNeta": 762,
+  "neta": 1930.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2988
+   "n": 2986
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3785
+   "n": 3783
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1791
+   "n": 1792
   },
   {
    "et": "5–30 s",
@@ -340,10 +340,10 @@
   },
   {
    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "n": 329,
-   "gan": 843.95,
-   "neta": 388.71,
-   "mediana": 0.152
+   "n": 317,
+   "gan": 828.28,
+   "neta": 388.42,
+   "mediana": 0.147
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797235200000,
-   "n": 15
-  },
   {
    "h": 1797238800000,
    "n": 2
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797516000000,
-   "n": 3
+   "n": 13
+  },
+  {
+   "h": 1797519600000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1797517040942,
-   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
-   "dur": 0.95,
-   "gan": 10.49,
-   "neta": 8.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797516887264,
-   "titulo": "Bengaluru FC vs. East Bengal FC",
-   "dur": 0.73,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797516158117,
-   "titulo": "Real Ávila CF vs. Real Madrid CF",
-   "dur": 0.738,
-   "gan": 4.59,
+   "inicio": 1797519993858,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 195.127,
+   "gan": 4.1,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797514348586,
-   "titulo": "PKR Svay Rieng vs. Lion City Sailors FC",
-   "dur": 2.392,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797513976336,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.017,
-   "gan": 0.55,
-   "neta": 0.19,
+   "inicio": 1797520128369,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.073,
+   "gan": 0.51,
+   "neta": 0.12,
    "lado": "no"
   },
   {
-   "inicio": 1797513976307,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.005,
-   "gan": 1.58,
-   "neta": 0.91,
+   "inicio": 1797520128365,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0,
+   "gan": 0.54,
+   "neta": 0.13,
    "lado": "no"
   },
   {
-   "inicio": 1797513955647,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.046,
-   "gan": 5.32,
-   "neta": 3.04,
+   "inicio": 1797520128143,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.218,
+   "gan": 0.58,
+   "neta": 0.13,
    "lado": "no"
   },
   {
-   "inicio": 1797513834837,
-   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
-   "dur": 0.608,
-   "gan": 1,
+   "inicio": 1797520127323,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.819,
+   "gan": 1.11,
+   "neta": 0.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797520110219,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.428,
+   "gan": 1.03,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797520108324,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 1.623,
+   "gan": 5.8,
+   "neta": 4.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797520108116,
+   "titulo": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club",
+   "dur": 0.204,
+   "gan": 5.09,
+   "neta": 4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797519993387,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.462,
+   "gan": 2.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797513833791,
-   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
-   "dur": 1.022,
-   "gan": 1.34,
+   "inicio": 1797519992714,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.46,
+   "gan": 2.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797513026396,
-   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
-   "dur": 0.894,
-   "gan": 0.91,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797511690161,
-   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
-   "dur": 2.701,
-   "gan": 1.24,
+   "inicio": 1797519987784,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.718,
+   "gan": 2.2,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797511550221,
-   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
-   "dur": 0.697,
-   "gan": 1.27,
+   "inicio": 1797519986347,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.408,
+   "gan": 2.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797510010815,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.588,
-   "gan": 0.7,
+   "inicio": 1797519985661,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.461,
+   "gan": 2.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797509822189,
-   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
-   "dur": 0.941,
-   "gan": 0.75,
+   "inicio": 1797519984951,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.462,
+   "gan": 2.1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797508495768,
-   "titulo": "Mumbai City FC vs. Mohun Bagan Super Giant",
-   "dur": 0.039,
-   "gan": 0.71,
+   "inicio": 1797519983890,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.46,
+   "gan": 2.1,
    "neta": 0,
    "lado": "no"
   }
