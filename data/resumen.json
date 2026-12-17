@@ -1,84 +1,84 @@
 {
- "actualizado": 1797471896102,
+ "actualizado": 1797474922143,
  "inicio": 1796573119245,
  "ejecucion": {
-  "inicio": 1797468895849,
-  "fin": 1797471896102,
-  "mensajes": 8011069,
-  "reconexiones": 3,
-  "eventos": 505,
+  "inicio": 1797471921873,
+  "fin": 1797474922143,
+  "mensajes": 7635059,
+  "reconexiones": 1,
+  "eventos": 508,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9538,
- "falsos": 5463,
+ "total": 9476,
+ "falsos": 5460,
  "largos": {
-  "episodios": 19889,
-  "eventos": 137,
+  "episodios": 19958,
+  "eventos": 136,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 232,
-  "eventos": 35
+  "episodios": 233,
+  "eventos": 36
  },
- "mediana": 0.279,
+ "mediana": 0.278,
  "captura": [
   {
    "s": 0.5,
-   "n": 3834,
-   "gan": 11235.57,
-   "nNeta": 1492,
-   "neta": 3909.56
+   "n": 3804,
+   "gan": 11136.08,
+   "nNeta": 1479,
+   "neta": 3892.69
   },
   {
    "s": 2,
-   "n": 1588,
-   "gan": 5082.67,
-   "nNeta": 529,
-   "neta": 1774.32
+   "n": 1575,
+   "gan": 5037.26,
+   "nNeta": 524,
+   "neta": 1772.36
   },
   {
    "s": 5,
-   "n": 795,
-   "gan": 2077.84,
-   "nNeta": 225,
-   "neta": 376.54
+   "n": 789,
+   "gan": 2043.5,
+   "nNeta": 222,
+   "neta": 375.47
   },
   {
    "s": 30,
-   "n": 231,
-   "gan": 621.72,
+   "n": 230,
+   "gan": 592.41,
    "nNeta": 57,
    "neta": 110.46
   }
  ],
- "rentables": 4055,
+ "rentables": 4028,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 139,
-   "descartadas": 593,
-   "neta": 243.65,
-   "dias": 10.39,
-   "semana": 164.2
+   "ops": 134,
+   "descartadas": 590,
+   "neta": 241.14,
+   "dias": 10.4,
+   "semana": 162.27
   },
   {
    "capital": 1000,
-   "ops": 167,
-   "descartadas": 593,
-   "neta": 662.72,
-   "dias": 10.39,
-   "semana": 446.61
+   "ops": 163,
+   "descartadas": 590,
+   "neta": 660.18,
+   "dias": 10.4,
+   "semana": 444.26
   },
   {
    "capital": 2000,
-   "ops": 177,
-   "descartadas": 593,
-   "neta": 913.66,
-   "dias": 10.39,
-   "semana": 615.73
+   "ops": 173,
+   "descartadas": 590,
+   "neta": 911.12,
+   "dias": 10.4,
+   "semana": 613.13
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 68.3,
-   "episodios": 1890,
+   "horas": 69.2,
+   "episodios": 1892,
    "sospechosas": 6,
    "realistaNeta": 553.2,
    "capital": {
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 116,
+  "n": 114,
   "top": [
    {
     "inicio": 1796593676729,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9422,
-  "n": 2103,
-  "gan": 6006.94,
-  "nNeta": 776,
-  "neta": 1968.75
+  "conDato": 9362,
+  "n": 2084,
+  "gan": 5956.38,
+  "nNeta": 769,
+  "neta": 1965.85
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3011
+   "n": 2996
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3876
+   "n": 3849
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1846
+   "n": 1832
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 564
+   "n": 559
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 90
+   "n": 89
   }
  ],
  "porEvento": [
@@ -403,14 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797177600000,
-   "n": 95
-  },
-  {
-   "h": 1797181200000,
-   "n": 137
-  },
   {
    "h": 1797184800000,
    "n": 81
@@ -690,9 +682,33 @@
   {
    "h": 1797465600000,
    "n": 1
+  },
+  {
+   "h": 1797469200000,
+   "n": 1
+  },
+  {
+   "h": 1797472800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797472990756,
+   "titulo": "CA Bucaramanga vs. Independiente Santa Fe",
+   "dur": 1.316,
+   "gan": 3.2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797472592009,
+   "titulo": "CA Bucaramanga vs. Independiente Santa Fe",
+   "dur": 8.884,
+   "gan": 1.69,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797468172799,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -796,22 +812,6 @@
    "gan": 0.56,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797456767518,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.435,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797456767490,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.004,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
