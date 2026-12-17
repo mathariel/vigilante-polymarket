@@ -1,21 +1,21 @@
 {
- "actualizado": 1797511134337,
+ "actualizado": 1797514155592,
  "inicio": 1796584903583,
  "ejecucion": {
-  "inicio": 1797508134083,
-  "fin": 1797511134337,
-  "mensajes": 10292138,
-  "reconexiones": 7,
-  "eventos": 569,
+  "inicio": 1797511155219,
+  "fin": 1797514155592,
+  "mensajes": 10265436,
+  "reconexiones": 3,
+  "eventos": 566,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 8,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9361,
- "falsos": 5460,
+ "total": 9365,
+ "falsos": 5463,
  "largos": {
-  "episodios": 20119,
+  "episodios": 20115,
   "eventos": 136,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3743,
-   "gan": 10742.53,
-   "nNeta": 1456,
-   "neta": 3734.79
+   "n": 3747,
+   "gan": 10747.44,
+   "nNeta": 1457,
+   "neta": 3735.23
   },
   {
    "s": 2,
    "n": 1559,
-   "gan": 4902.12,
+   "gan": 4902.84,
    "nNeta": 518,
    "neta": 1756.1
   },
   {
    "s": 5,
-   "n": 791,
-   "gan": 2037.29,
+   "n": 790,
+   "gan": 2036.78,
    "nNeta": 222,
    "neta": 374
   },
@@ -54,31 +54,31 @@
    "neta": 110.68
   }
  ],
- "rentables": 3992,
+ "rentables": 3994,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
    "descartadas": 588,
    "neta": 234.27,
-   "dias": 10.71,
-   "semana": 153.14
+   "dias": 10.74,
+   "semana": 152.76
   },
   {
    "capital": 1000,
    "ops": 158,
    "descartadas": 588,
    "neta": 647.93,
-   "dias": 10.71,
-   "semana": 423.56
+   "dias": 10.74,
+   "semana": 422.49
   },
   {
    "capital": 2000,
    "ops": 171,
    "descartadas": 588,
    "neta": 898.47,
-   "dias": 10.71,
-   "semana": 587.34
+   "dias": 10.74,
+   "semana": 585.87
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 79.2,
-   "episodios": 1952,
+   "horas": 80,
+   "episodios": 1960,
    "sospechosas": 6,
    "realistaNeta": 556.03,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9253,
+  "conDato": 9257,
   "n": 2062,
-  "gan": 5798.66,
+  "gan": 5799.38,
   "nNeta": 765,
   "neta": 1940.01
  },
@@ -302,22 +302,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2987
+   "n": 2989
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3784
+   "n": 3785
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1790
+   "n": 1792
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 558
+   "n": 557
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797228000000,
-   "n": 2
-  },
   {
    "h": 1797231600000,
    "n": 1
@@ -689,10 +685,78 @@
   },
   {
    "h": 1797508800000,
-   "n": 2
+   "n": 4
+  },
+  {
+   "h": 1797512400000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797513976336,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.017,
+   "gan": 0.55,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797513976307,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.005,
+   "gan": 1.58,
+   "neta": 0.91,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797513955647,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.046,
+   "gan": 5.32,
+   "neta": 3.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797513834837,
+   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
+   "dur": 0.608,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797513833791,
+   "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
+   "dur": 1.022,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797513026396,
+   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
+   "dur": 0.894,
+   "gan": 0.91,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797511690161,
+   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
+   "dur": 2.701,
+   "gan": 1.24,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797511550221,
+   "titulo": "Dewa United vs. Isenmulang Kalteng FC",
+   "dur": 0.697,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797510010815,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -746,70 +810,6 @@
    "titulo": "Moik Baku vs. Khankendi FK",
    "dur": 0.359,
    "gan": 1.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797506184568,
-   "titulo": "Moik Baku vs. Khankendi FK",
-   "dur": 0.872,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502921989,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 0.69,
-   "gan": 1.26,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502920804,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 1.074,
-   "gan": 1.23,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502920284,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 0.52,
-   "gan": 0.63,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502918323,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 0.542,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502911938,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 0.15,
-   "gan": 1.47,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502911850,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 0.087,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797502909885,
-   "titulo": "PSM Makassar vs. Garuda Yaksa",
-   "dur": 1.957,
-   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   }
