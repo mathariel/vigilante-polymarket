@@ -1,21 +1,21 @@
 {
- "actualizado": 1797465856331,
+ "actualizado": 1797468871001,
  "inicio": 1796573119245,
  "ejecucion": {
-  "inicio": 1797462855993,
-  "fin": 1797465856332,
-  "mensajes": 6480630,
+  "inicio": 1797465870707,
+  "fin": 1797468871001,
+  "mensajes": 7428368,
   "reconexiones": 0,
-  "eventos": 505,
+  "eventos": 504,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9574,
- "falsos": 5475,
+ "total": 9571,
+ "falsos": 5471,
  "largos": {
-  "episodios": 19834,
+  "episodios": 19844,
   "eventos": 137,
   "dias": 7
  },
@@ -28,7 +28,7 @@
   {
    "s": 0.5,
    "n": 3853,
-   "gan": 11277.43,
+   "gan": 11279.49,
    "nNeta": 1495,
    "neta": 3913.84
   },
@@ -54,31 +54,31 @@
    "neta": 110.46
   }
  ],
- "rentables": 4060,
+ "rentables": 4058,
  "porCapital": [
   {
    "capital": 500,
    "ops": 139,
    "descartadas": 594,
    "neta": 243.65,
-   "dias": 10.32,
-   "semana": 165.25
+   "dias": 10.35,
+   "semana": 164.74
   },
   {
    "capital": 1000,
    "ops": 167,
    "descartadas": 594,
    "neta": 662.72,
-   "dias": 10.32,
-   "semana": 449.48
+   "dias": 10.35,
+   "semana": 448.1
   },
   {
    "capital": 2000,
    "ops": 177,
    "descartadas": 594,
    "neta": 913.66,
-   "dias": 10.32,
-   "semana": 619.68
+   "dias": 10.35,
+   "semana": 617.77
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 3,
-   "horas": 66.7,
-   "episodios": 1889,
+   "horas": 67.5,
+   "episodios": 1890,
    "sospechosas": 6,
    "realistaNeta": 553.2,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9458,
-  "n": 2112,
-  "gan": 6025.08,
+  "conDato": 9455,
+  "n": 2113,
+  "gan": 6028.14,
   "nNeta": 777,
   "neta": 1970.53
  },
@@ -302,17 +302,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3017
+   "n": 3015
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3893
+   "n": 3891
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1857
+   "n": 1858
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797174000000,
-   "n": 194
-  },
   {
    "h": 1797177600000,
    "n": 95
@@ -690,9 +686,21 @@
   {
    "h": 1797454800000,
    "n": 59
+  },
+  {
+   "h": 1797465600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797468172799,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.946,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797458083912,
    "titulo": "Paris Saint-Germain FC vs. Juventus FC",
@@ -802,14 +810,6 @@
    "titulo": "SSC Napoli vs. ACF Fiorentina",
    "dur": 0.004,
    "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797456767429,
-   "titulo": "SSC Napoli vs. ACF Fiorentina",
-   "dur": 0.003,
-   "gan": 0.58,
    "neta": 0,
    "lado": "si"
   }
