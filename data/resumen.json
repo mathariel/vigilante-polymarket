@@ -1,84 +1,84 @@
 {
- "actualizado": 1797532268784,
+ "actualizado": 1797535296070,
  "inicio": 1796591217999,
  "ejecucion": {
-  "inicio": 1797529268427,
-  "fin": 1797532268784,
-  "mensajes": 9350787,
-  "reconexiones": 2,
-  "eventos": 570,
+  "inicio": 1797532295827,
+  "fin": 1797535296070,
+  "mensajes": 9048646,
+  "reconexiones": 1,
+  "eventos": 566,
   "errores": [],
-  "nuevos": 12,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.01
+  "nuevos": 98,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.09
  },
- "total": 9167,
- "falsos": 5548,
+ "total": 9112,
+ "falsos": 5544,
  "largos": {
-  "episodios": 20259,
-  "eventos": 136,
+  "episodios": 20324,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
   "episodios": 226,
   "eventos": 33
  },
- "mediana": 0.279,
+ "mediana": 0.278,
  "captura": [
   {
    "s": 0.5,
-   "n": 3697,
-   "gan": 10546.4,
-   "nNeta": 1443,
-   "neta": 3720.52
+   "n": 3669,
+   "gan": 10051.98,
+   "nNeta": 1438,
+   "neta": 3364.41
   },
   {
    "s": 2,
-   "n": 1550,
-   "gan": 4879.18,
-   "nNeta": 512,
-   "neta": 1742.85
+   "n": 1543,
+   "gan": 4842.53,
+   "nNeta": 510,
+   "neta": 1741.66
   },
   {
    "s": 5,
-   "n": 792,
-   "gan": 2047.04,
-   "nNeta": 220,
-   "neta": 368.37
+   "n": 794,
+   "gan": 2031.57,
+   "nNeta": 221,
+   "neta": 368.03
   },
   {
    "s": 30,
    "n": 237,
-   "gan": 640.32,
-   "nNeta": 57,
-   "neta": 109.99
+   "gan": 640.25,
+   "nNeta": 56,
+   "neta": 109.05
   }
  ],
- "rentables": 3952,
+ "rentables": 3960,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
-   "descartadas": 589,
-   "neta": 225.13,
-   "dias": 10.88,
-   "semana": 144.8
+   "descartadas": 587,
+   "neta": 224.36,
+   "dias": 10.89,
+   "semana": 144.24
   },
   {
    "capital": 1000,
    "ops": 156,
-   "descartadas": 589,
-   "neta": 633.91,
-   "dias": 10.88,
-   "semana": 407.71
+   "descartadas": 587,
+   "neta": 633.14,
+   "dias": 10.89,
+   "semana": 407.03
   },
   {
    "capital": 2000,
    "ops": 165,
-   "descartadas": 589,
-   "neta": 879.8,
-   "dias": 10.88,
-   "semana": 565.86
+   "descartadas": 587,
+   "neta": 879.03,
+   "dias": 10.89,
+   "semana": 565.1
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 85,
-   "episodios": 2038,
+   "horas": 85.8,
+   "episodios": 2136,
    "sospechosas": 7,
-   "realistaNeta": 568.03,
+   "realistaNeta": 569.12,
    "capital": {
-    "500": 72.31,
-    "1000": 103.62,
-    "2000": 150.62
+    "500": 72.48,
+    "1000": 103.79,
+    "2000": 150.79
    },
    "cumple": true
   }
@@ -186,18 +186,8 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 109,
+  "n": 107,
   "top": [
-   {
-    "inicio": 1796593676729,
-    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-    "lado": "no",
-    "dur": 1.407,
-    "gan": 371.58,
-    "neta": 324.05,
-    "costo": 3107.48,
-    "ret": 12
-   },
    {
     "inicio": 1797007622576,
     "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
@@ -249,16 +239,6 @@
     "ret": 23.3
    },
    {
-    "inicio": 1796593308084,
-    "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-    "lado": "si",
-    "dur": 0.203,
-    "gan": 33.33,
-    "neta": 26.03,
-    "costo": 230.34,
-    "ret": 14.5
-   },
-   {
     "inicio": 1796747802917,
     "titulo": "Highest temperature in Hong Kong on December 9?",
     "lado": "si",
@@ -287,47 +267,67 @@
     "neta": 22.61,
     "costo": 38.91,
     "ret": 61.9
+   },
+   {
+    "inicio": 1797182290641,
+    "titulo": "FC Lugano vs. FC Thun",
+    "lado": "si",
+    "dur": 0.12,
+    "gan": 18.35,
+    "neta": 16.99,
+    "costo": 57.65,
+    "ret": 31.8
+   },
+   {
+    "inicio": 1796819714999,
+    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+    "lado": "no",
+    "dur": 1.205,
+    "gan": 15.65,
+    "neta": 14.45,
+    "costo": 86.69,
+    "ret": 18.1
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9058,
-  "n": 2049,
-  "gan": 5711.77,
-  "nNeta": 760,
-  "neta": 1931.25
+  "conDato": 9005,
+  "n": 2037,
+  "gan": 5659.45,
+  "nNeta": 758,
+  "neta": 1930.32
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2918
+   "n": 2887
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3688
+   "n": 3686
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1760
+   "n": 1735
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 555
+   "n": 557
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 141
+   "n": 142
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 96
+   "n": 95
   }
  ],
  "porEvento": [
@@ -367,13 +367,6 @@
    "mediana": 0.163
   },
   {
-   "titulo": "Club Atlético de Madrid vs. Real Betis Balompié",
-   "n": 158,
-   "gan": 655.84,
-   "neta": 379.82,
-   "mediana": 0.191
-  },
-  {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
    "n": 158,
    "gan": 126.75,
@@ -400,13 +393,16 @@
    "gan": 204.08,
    "neta": 59.66,
    "mediana": 0.245
+  },
+  {
+   "titulo": "Sport Lisboa e Benfica vs. SC Braga",
+   "n": 101,
+   "gan": 132.08,
+   "neta": 31.47,
+   "mediana": 0.267
   }
  ],
  "porHora": [
-  {
-   "h": 1797249600000,
-   "n": 18
-  },
   {
    "h": 1797253200000,
    "n": 2
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797530400000,
-   "n": 8
+   "n": 16
+  },
+  {
+   "h": 1797534000000,
+   "n": 90
   }
  ],
  "recientes": [
   {
-   "inicio": 1797531991432,
+   "inicio": 1797535236063,
    "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 7.065,
-   "gan": 0.66,
+   "dur": 0.2,
+   "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797531987515,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.22,
-   "gan": 0.53,
-   "neta": 0,
+   "inicio": 1797534891783,
+   "titulo": "FC Andorra vs. CD Tenerife",
+   "dur": 0.368,
+   "gan": 1.3,
+   "neta": 0.31,
    "lado": "no"
   },
   {
-   "inicio": 1797531892009,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.443,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797531750762,
-   "titulo": "Real Ávila CF vs. Real Madrid CF",
-   "dur": 0.236,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797531722116,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 0.699,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797531455169,
-   "titulo": "Real Ávila CF vs. Real Madrid CF",
-   "dur": 14.409,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797531354271,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 14.339,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797529269139,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1961.19,
-   "gan": 6.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797530974128,
-   "titulo": "Cádiz CF vs. Real Sporting de Gijón",
-   "dur": 0.712,
-   "gan": 0.99,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797529812311,
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "dur": 23.134,
-   "gan": 0.76,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797529804431,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 0.66,
+   "inicio": 1797534891779,
+   "titulo": "FC Andorra vs. CD Tenerife",
+   "dur": -0.001,
    "gan": 0.6,
-   "neta": 0,
+   "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1797529271034,
+   "inicio": 1797534891039,
    "titulo": "FC Andorra vs. CD Tenerife",
-   "dur": 437.02,
-   "gan": 2.96,
+   "dur": 0.735,
+   "gan": 0.62,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534849162,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.499,
+   "gan": 0.82,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534848313,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.55,
+   "gan": 1.05,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534841241,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.12,
+   "gan": 1.17,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534788108,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 6.047,
+   "gan": 1.51,
+   "neta": 0.39,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534764917,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 8.441,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797528070292,
-   "titulo": "FC Andorra vs. CD Tenerife",
-   "dur": 1173.263,
-   "gan": 13.36,
+   "inicio": 1797534755921,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 7.74,
+   "gan": 0.74,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797526244937,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 2998.618,
-   "gan": 8.65,
+   "inicio": 1797534755821,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.093,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797529146622,
-   "titulo": "Al Hilal Saudi Club vs. Abha Saudi Club",
-   "dur": 2.885,
-   "gan": 0.86,
+   "inicio": 1797534755617,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.197,
+   "gan": 0.55,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534746320,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 8.393,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534746259,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 0.013,
+   "gan": 0.5,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797534744742,
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "dur": 1.47,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
