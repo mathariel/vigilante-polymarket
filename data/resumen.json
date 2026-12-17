@@ -1,84 +1,84 @@
 {
- "actualizado": 1797538313197,
- "inicio": 1796594248231,
+ "actualizado": 1797541334041,
+ "inicio": 1796597251188,
  "ejecucion": {
-  "inicio": 1797535312794,
-  "fin": 1797538313197,
-  "mensajes": 11770383,
-  "reconexiones": 2,
-  "eventos": 572,
+  "inicio": 1797538333661,
+  "fin": 1797541334041,
+  "mensajes": 15440917,
+  "reconexiones": 4,
+  "eventos": 581,
   "errores": [],
-  "nuevos": 72,
-  "nuevosRentables": 7,
-  "nuevosNeta": 5.78
+  "nuevos": 66,
+  "nuevosRentables": 1,
+  "nuevosNeta": 8.71
  },
- "total": 9120,
- "falsos": 5551,
+ "total": 9173,
+ "falsos": 5553,
  "largos": {
-  "episodios": 20313,
+  "episodios": 20265,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 226,
+  "episodios": 224,
   "eventos": 33
  },
  "mediana": 0.278,
  "captura": [
   {
    "s": 0.5,
-   "n": 3671,
-   "gan": 10026.98,
+   "n": 3692,
+   "gan": 10086.65,
    "nNeta": 1439,
-   "neta": 3349.43
+   "neta": 3359.84
   },
   {
    "s": 2,
-   "n": 1547,
-   "gan": 4869.87,
-   "nNeta": 512,
-   "neta": 1746.35
+   "n": 1556,
+   "gan": 4897.93,
+   "nNeta": 511,
+   "neta": 1754.14
   },
   {
    "s": 5,
-   "n": 796,
-   "gan": 2052.48,
-   "nNeta": 222,
-   "neta": 372.54
+   "n": 803,
+   "gan": 2063.06,
+   "nNeta": 221,
+   "neta": 372.32
   },
   {
    "s": 30,
-   "n": 238,
-   "gan": 644.17,
-   "nNeta": 56,
-   "neta": 109.05
+   "n": 239,
+   "gan": 648.86,
+   "nNeta": 55,
+   "neta": 108.83
   }
  ],
- "rentables": 3956,
+ "rentables": 3969,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 589,
-   "neta": 228.41,
-   "dias": 10.88,
-   "semana": 146.93
+   "ops": 132,
+   "descartadas": 587,
+   "neta": 232.67,
+   "dias": 10.84,
+   "semana": 150.19
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 589,
-   "neta": 637.19,
-   "dias": 10.88,
-   "semana": 409.88
+   "ops": 158,
+   "descartadas": 587,
+   "neta": 645.9,
+   "dias": 10.84,
+   "semana": 416.93
   },
   {
    "capital": 2000,
-   "ops": 166,
-   "descartadas": 589,
-   "neta": 883.08,
-   "dias": 10.88,
-   "semana": 568.05
+   "ops": 167,
+   "descartadas": 587,
+   "neta": 891.79,
+   "dias": 10.84,
+   "semana": 575.65
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 86.7,
-   "episodios": 2208,
+   "horas": 87.5,
+   "episodios": 2274,
    "sospechosas": 7,
-   "realistaNeta": 574.9,
+   "realistaNeta": 583.61,
    "capital": {
-    "500": 77.21,
-    "1000": 108.52,
-    "2000": 155.52
+    "500": 81.47,
+    "1000": 117.23,
+    "2000": 164.23
    },
    "cumple": true
   }
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9014,
-  "n": 2044,
-  "gan": 5690.32,
-  "nNeta": 761,
-  "neta": 1934.33
+  "conDato": 9067,
+  "n": 2054,
+  "gan": 5719.03,
+  "nNeta": 760,
+  "neta": 1942.12
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2891
+   "n": 2908
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3682
+   "n": 3705
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1740
+   "n": 1746
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 558
+   "n": 564
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 96
+   "n": 97
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797256800000,
-   "n": 3
-  },
   {
    "h": 1797260400000,
    "n": 23
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797537600000,
-   "n": 49
+   "n": 112
+  },
+  {
+   "h": 1797541200000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1797538299297,
-   "titulo": "KAA Gent vs. SK Brann",
-   "dur": 2.701,
-   "gan": 9.07,
-   "neta": 2.91,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797538079818,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 11.28,
-   "gan": 6.14,
+   "inicio": 1797541285089,
+   "titulo": "Crewe Alexandra FC vs. Salford City FC",
+   "dur": 8.023,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797538067143,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.03,
-   "gan": 2.41,
+   "inicio": 1797541263172,
+   "titulo": "Crewe Alexandra FC vs. Salford City FC",
+   "dur": 11.977,
+   "gan": 0.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797538051847,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": -0.01,
-   "gan": 31.36,
-   "neta": 8.69,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797538004425,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.495,
-   "gan": 1.27,
+   "inicio": 1797541261029,
+   "titulo": "Crewe Alexandra FC vs. Salford City FC",
+   "dur": 1.64,
+   "gan": 0.65,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797538004220,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.102,
-   "gan": 1.27,
+   "inicio": 1797541173656,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.698,
+   "gan": 1.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797538003973,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.149,
-   "gan": 1.27,
+   "inicio": 1797541173332,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.022,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797538003676,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.148,
-   "gan": 1.27,
+   "inicio": 1797541173304,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.028,
+   "gan": 2.97,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797537994849,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.034,
-   "gan": 1.1,
+   "inicio": 1797539285951,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 1544.55,
+   "gan": 3.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797540552570,
+   "titulo": "Fleetwood Town FC vs. Everton FC",
+   "dur": 138.681,
+   "gan": 1.31,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797540498477,
+   "titulo": "Fleetwood Town FC vs. Everton FC",
+   "dur": 14.023,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797540347860,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg",
+   "dur": 1.126,
+   "gan": 0.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797537994350,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.046,
-   "gan": 1.1,
+   "inicio": 1797540323148,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg",
+   "dur": 0.084,
+   "gan": 0.76,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797537993845,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.037,
-   "gan": 1.16,
+   "inicio": 1797540322849,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg - Halftime Result",
+   "dur": 0.092,
+   "gan": 1.78,
+   "neta": 1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797540321506,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg",
+   "dur": 0.206,
+   "gan": 0.67,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797537993359,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.034,
-   "gan": 1.16,
+   "inicio": 1797540317744,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg",
+   "dur": 0.074,
+   "gan": 1.37,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797537992878,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.051,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797537992353,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.046,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797537991855,
-   "titulo": "PFK CSKA Sofia vs. FC Thun",
-   "dur": 0.043,
-   "gan": 1.16,
+   "inicio": 1797540312734,
+   "titulo": "FK Kauno Žalgiris vs. SC Freiburg",
+   "dur": 4.993,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   }
