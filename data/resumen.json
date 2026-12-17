@@ -1,21 +1,21 @@
 {
- "actualizado": 1797544348758,
+ "actualizado": 1797547384095,
  "inicio": 1796602940898,
  "ejecucion": {
-  "inicio": 1797541348423,
-  "fin": 1797544348758,
-  "mensajes": 15006946,
-  "reconexiones": 12,
-  "eventos": 582,
+  "inicio": 1797544383840,
+  "fin": 1797547384095,
+  "mensajes": 7924076,
+  "reconexiones": 1,
+  "eventos": 542,
   "errores": [],
-  "nuevos": 103,
-  "nuevosRentables": 10,
-  "nuevosNeta": 10.03
+  "nuevos": 34,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.07
  },
- "total": 9235,
- "falsos": 5640,
+ "total": 9252,
+ "falsos": 5642,
  "largos": {
-  "episodios": 20120,
+  "episodios": 20107,
   "eventos": 134,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 224,
   "eventos": 33
  },
- "mediana": 0.276,
+ "mediana": 0.277,
  "captura": [
   {
    "s": 0.5,
-   "n": 3712,
-   "gan": 10072.73,
-   "nNeta": 1451,
-   "neta": 3357.37
+   "n": 3717,
+   "gan": 10089.28,
+   "nNeta": 1457,
+   "neta": 3371.98
   },
   {
    "s": 2,
-   "n": 1564,
-   "gan": 4855.62,
-   "nNeta": 513,
-   "neta": 1740.97
+   "n": 1565,
+   "gan": 4854.77,
+   "nNeta": 514,
+   "neta": 1741.48
   },
   {
    "s": 5,
-   "n": 807,
-   "gan": 2015.8,
-   "nNeta": 221,
-   "neta": 361.64
+   "n": 809,
+   "gan": 2021.75,
+   "nNeta": 222,
+   "neta": 362.15
   },
   {
    "s": 30,
-   "n": 239,
-   "gan": 648.86,
+   "n": 240,
+   "gan": 652.44,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 3995,
+ "rentables": 4006,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
+   "ops": 131,
    "descartadas": 594,
-   "neta": 217.75,
-   "dias": 10.87,
-   "semana": 140.26
+   "neta": 218.07,
+   "dias": 10.9,
+   "semana": 140.01
   },
   {
    "capital": 1000,
-   "ops": 158,
+   "ops": 159,
    "descartadas": 594,
-   "neta": 634.79,
-   "dias": 10.87,
-   "semana": 408.87
+   "neta": 635.11,
+   "dias": 10.9,
+   "semana": 407.77
   },
   {
    "capital": 2000,
-   "ops": 167,
+   "ops": 169,
    "descartadas": 594,
-   "neta": 884.9,
-   "dias": 10.87,
-   "semana": 569.97
+   "neta": 885.97,
+   "dias": 10.9,
+   "semana": 568.85
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 88.3,
-   "episodios": 2377,
+   "horas": 89.2,
+   "episodios": 2411,
    "sospechosas": 8,
-   "realistaNeta": 593.64,
+   "realistaNeta": 594.71,
    "capital": {
-    "500": 81.47,
-    "1000": 121.03,
-    "2000": 172.26
+    "500": 81.79,
+    "1000": 121.35,
+    "2000": 173.33
    },
    "cumple": true
   }
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9129,
-  "n": 2068,
-  "gan": 5699.57,
-  "nNeta": 767,
-  "neta": 1936.95
+  "conDato": 9146,
+  "n": 2067,
+  "gan": 5696.76,
+  "nNeta": 769,
+  "neta": 1938.02
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2936
+   "n": 2944
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3723
+   "n": 3732
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1758
+   "n": 1756
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 568
+   "n": 569
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 97
+   "n": 98
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797260400000,
-   "n": 23
-  },
   {
    "h": 1797264000000,
    "n": 9
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797541200000,
-   "n": 106
+   "n": 125
+  },
+  {
+   "h": 1797544800000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1797544152025,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 9.135,
-   "gan": 2.8,
+   "inicio": 1797544515753,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 2868.09,
+   "gan": 3.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797546854135,
+   "titulo": "CSD Xelajú MC vs. CSD Municipal",
+   "dur": 1.395,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797546854083,
+   "titulo": "CSD Xelajú MC vs. CSD Municipal",
+   "dur": 0.051,
+   "gan": 1.07,
    "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1797544148563,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 1.639,
-   "gan": 1,
+   "inicio": 1797546853984,
+   "titulo": "CSD Xelajú MC vs. CSD Municipal",
+   "dur": 0.098,
+   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544138745,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 4.485,
-   "gan": 0.74,
+   "inicio": 1797546847097,
+   "titulo": "CSD Xelajú MC vs. CSD Municipal",
+   "dur": 0.009,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544138271,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.415,
-   "gan": 0.58,
+   "inicio": 1797546846418,
+   "titulo": "CSD Xelajú MC vs. CSD Municipal",
+   "dur": 0.018,
+   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544133939,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.996,
-   "gan": 0.73,
+   "inicio": 1797546245359,
+   "titulo": "Highest temperature in Amsterdam on December 18?",
+   "dur": 0.51,
+   "gan": 0.6,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797546245306,
+   "titulo": "Highest temperature in Amsterdam on December 18?",
+   "dur": 0.012,
+   "gan": 1.42,
+   "neta": 1.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797545802545,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.123,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544132034,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.707,
-   "gan": 3.17,
+   "inicio": 1797545802288,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.247,
+   "gan": 0.99,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544130150,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.118,
-   "gan": 1.08,
+   "inicio": 1797545762256,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 7.301,
+   "gan": 0.51,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797545724328,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.832,
+   "gan": 3.18,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797544129530,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.203,
-   "gan": 1.39,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797544129521,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.004,
-   "gan": 1.39,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797544122992,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 4.624,
-   "gan": 1.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797544096141,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.025,
+   "inicio": 1797545376472,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 4.124,
    "gan": 0.6,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797544096048,
-   "titulo": "AFC Ajax vs. Getafe CF",
-   "dur": 0.025,
-   "gan": 0.69,
+   "inicio": 1797545376331,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.05,
+   "gan": 0.54,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797543902324,
-   "titulo": "Panathinaikós AO vs. Brighton & Hove Albion FC",
-   "dur": 0.032,
-   "gan": 3.11,
+   "inicio": 1797545335994,
+   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
+   "dur": 0.789,
+   "gan": 1.35,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797543902253,
-   "titulo": "Panathinaikós AO vs. Brighton & Hove Albion FC",
-   "dur": 0.046,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797543902080,
-   "titulo": "Panathinaikós AO vs. Brighton & Hove Albion FC",
-   "dur": 0.084,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
