@@ -1,21 +1,21 @@
 {
- "actualizado": 1797620014372,
+ "actualizado": 1797623045698,
  "inicio": 1796636509270,
  "ejecucion": {
-  "inicio": 1797617014117,
-  "fin": 1797620014372,
-  "mensajes": 11714172,
-  "reconexiones": 0,
-  "eventos": 608,
+  "inicio": 1797620045440,
+  "fin": 1797623045698,
+  "mensajes": 11452877,
+  "reconexiones": 1,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 81,
-  "nuevosRentables": 10,
-  "nuevosNeta": 24.25
+  "nuevos": 48,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.67
  },
- "total": 9431,
- "falsos": 5314,
+ "total": 9479,
+ "falsos": 5332,
  "largos": {
-  "episodios": 20422,
+  "episodios": 20362,
   "eventos": 140,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 190,
   "eventos": 33
  },
- "mediana": 0.284,
+ "mediana": 0.286,
  "captura": [
   {
    "s": 0.5,
-   "n": 3842,
-   "gan": 10561.65,
-   "nNeta": 1512,
-   "neta": 3476.97
+   "n": 3877,
+   "gan": 10603.22,
+   "nNeta": 1518,
+   "neta": 3480.5
   },
   {
    "s": 2,
-   "n": 1631,
-   "gan": 5151.64,
-   "nNeta": 540,
-   "neta": 1808.21
+   "n": 1654,
+   "gan": 5181.76,
+   "nNeta": 542,
+   "neta": 1809.42
   },
   {
    "s": 5,
-   "n": 845,
-   "gan": 2113.73,
+   "n": 865,
+   "gan": 2139.96,
    "nNeta": 231,
    "neta": 365.71
   },
   {
    "s": 30,
-   "n": 255,
-   "gan": 673.42,
+   "n": 256,
+   "gan": 677.38,
    "nNeta": 60,
    "neta": 110.19
   }
  ],
- "rentables": 4074,
+ "rentables": 4087,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
-   "descartadas": 616,
+   "descartadas": 618,
    "neta": 258.16,
-   "dias": 11.35,
-   "semana": 159.25
+   "dias": 11.38,
+   "semana": 158.76
   },
   {
    "capital": 1000,
    "ops": 165,
-   "descartadas": 616,
+   "descartadas": 618,
    "neta": 676.82,
-   "dias": 11.35,
-   "semana": 417.52
+   "dias": 11.38,
+   "semana": 416.23
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 616,
-   "neta": 928.74,
-   "dias": 11.35,
-   "semana": 572.92
+   "ops": 175,
+   "descartadas": 618,
+   "neta": 929.06,
+   "dias": 11.38,
+   "semana": 571.36
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 108.3,
-   "episodios": 2781,
+   "horas": 109.2,
+   "episodios": 2829,
    "sospechosas": 13,
-   "realistaNeta": 662.76,
+   "realistaNeta": 664.43,
    "capital": {
     "500": 119.76,
     "1000": 164.15,
-    "2000": 217.76
+    "2000": 218.08
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9320,
-  "n": 2143,
-  "gan": 6019.35,
-  "nNeta": 797,
-  "neta": 2003.34
+  "conDato": 9368,
+  "n": 2170,
+  "gan": 6052.98,
+  "nNeta": 800,
+  "neta": 2005.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2967
+   "n": 2972
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3784
+   "n": 3796
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1824
+   "n": 1835
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 590
+   "n": 609
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 154
+   "n": 155
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797343200000,
-   "n": 8
-  },
   {
    "h": 1797346800000,
    "n": 2
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797616800000,
-   "n": 81
+   "n": 82
+  },
+  {
+   "h": 1797620400000,
+   "n": 47
   }
  ],
  "recientes": [
   {
-   "inicio": 1797620004264,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 1.104,
-   "gan": 0.66,
+   "inicio": 1797623043834,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 1.608,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619968502,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 4.713,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619968444,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.003,
-   "gan": 0.79,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619968345,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.099,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619968298,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.004,
-   "gan": 0.63,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619968015,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.279,
-   "gan": 0.78,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619966069,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 1.942,
-   "gan": 1.96,
+   "inicio": 1797623018779,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 17.529,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619965916,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.146,
-   "gan": 2.97,
+   "inicio": 1797622997007,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 10.796,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619965529,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.139,
-   "gan": 0.5,
+   "inicio": 1797622933798,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 1.902,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619963419,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.094,
-   "gan": 1.24,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619962703,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.047,
-   "gan": 0.63,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619962647,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.051,
-   "gan": 0.64,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797619962395,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.118,
-   "gan": 0.74,
+   "inicio": 1797622894056,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 28.166,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619961683,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.68,
-   "gan": 0.95,
-   "neta": 0.18,
+   "inicio": 1797622861979,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 12.432,
+   "gan": 1,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797619960917,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 0.763,
-   "gan": 2.06,
+   "inicio": 1797622824952,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 21.827,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622807449,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 12.037,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622787139,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 13.082,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622764311,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 15.422,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622739755,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 12.263,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622713605,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 13.168,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622687746,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 16.034,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622661833,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 21.097,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797622649831,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 0.982,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   }
