@@ -1,84 +1,84 @@
 {
- "actualizado": 1797626065537,
+ "actualizado": 1797629083344,
  "inicio": 1796636509270,
  "ejecucion": {
-  "inicio": 1797623065114,
-  "fin": 1797626065537,
-  "mensajes": 12113542,
+  "inicio": 1797626083044,
+  "fin": 1797629083344,
+  "mensajes": 12847937,
   "reconexiones": 0,
-  "eventos": 613,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 24,
-  "nuevosRentables": 6,
-  "nuevosNeta": 3.52
+  "nuevos": 61,
+  "nuevosRentables": 5,
+  "nuevosNeta": 19.09
  },
- "total": 9504,
- "falsos": 5351,
+ "total": 9564,
+ "falsos": 5378,
  "largos": {
-  "episodios": 20324,
-  "eventos": 140,
+  "episodios": 20245,
+  "eventos": 141,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 190,
+  "episodios": 189,
   "eventos": 33
  },
- "mediana": 0.287,
+ "mediana": 0.289,
  "captura": [
   {
    "s": 0.5,
-   "n": 3896,
-   "gan": 10629.7,
-   "nNeta": 1527,
-   "neta": 3486.49
+   "n": 3931,
+   "gan": 10701.91,
+   "nNeta": 1534,
+   "neta": 3504.16
   },
   {
    "s": 2,
-   "n": 1666,
-   "gan": 5199.02,
-   "nNeta": 548,
-   "neta": 1812.94
+   "n": 1693,
+   "gan": 5272.9,
+   "nNeta": 553,
+   "neta": 1829.3
   },
   {
    "s": 5,
-   "n": 875,
-   "gan": 2158.42,
-   "nNeta": 235,
-   "neta": 368.23
+   "n": 891,
+   "gan": 2195.24,
+   "nNeta": 237,
+   "neta": 368.74
   },
   {
    "s": 30,
-   "n": 263,
-   "gan": 693.44,
+   "n": 265,
+   "gan": 698.1,
    "nNeta": 63,
    "neta": 112.34
   }
  ],
- "rentables": 4099,
+ "rentables": 4110,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
-   "descartadas": 624,
-   "neta": 258.16,
-   "dias": 11.42,
-   "semana": 158.28
+   "ops": 137,
+   "descartadas": 626,
+   "neta": 269.2,
+   "dias": 11.43,
+   "semana": 164.91
   },
   {
    "capital": 1000,
-   "ops": 165,
-   "descartadas": 624,
-   "neta": 676.82,
-   "dias": 11.42,
-   "semana": 414.96
+   "ops": 167,
+   "descartadas": 626,
+   "neta": 687.97,
+   "dias": 11.43,
+   "semana": 421.43
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 624,
-   "neta": 929.06,
-   "dias": 11.42,
-   "semana": 569.61
+   "ops": 177,
+   "descartadas": 626,
+   "neta": 945.17,
+   "dias": 11.43,
+   "semana": 578.99
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 110,
-   "episodios": 2854,
-   "sospechosas": 14,
-   "realistaNeta": 667.95,
+   "horas": 110.8,
+   "episodios": 2915,
+   "sospechosas": 15,
+   "realistaNeta": 687.04,
    "capital": {
-    "500": 119.76,
-    "1000": 164.15,
-    "2000": 218.08
+    "500": 130.81,
+    "1000": 175.3,
+    "2000": 234.2
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 112,
+  "n": 113,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9392,
-  "n": 2182,
-  "gan": 6070.24,
-  "nNeta": 806,
-  "neta": 2008.53
+  "conDato": 9451,
+  "n": 2210,
+  "gan": 6144.85,
+  "nNeta": 810,
+  "neta": 2024.87
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2975
+   "n": 2988
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3802
+   "n": 3821
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1841
+   "n": 1853
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 612
+   "n": 626
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 162
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 102
+   "n": 103
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797350400000,
-   "n": 12
-  },
   {
    "h": 1797354000000,
    "n": 4
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797624000000,
-   "n": 22
+   "n": 76
+  },
+  {
+   "h": 1797627600000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1797626019967,
+   "inicio": 1797626984341,
    "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 45.15,
-   "gan": 3.87,
+   "dur": 2098.705,
+   "gan": 2.47,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797625894924,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 47.166,
-   "gan": 3.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797625909564,
-   "titulo": "FC Dordrecht vs. FC Den Bosch",
-   "dur": 1,
-   "gan": 0.69,
+   "inicio": 1797628974195,
+   "titulo": "Fath Union Sport vs. Difaâ Hassani El Jadida",
+   "dur": 3.215,
+   "gan": 1.77,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797625037260,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 806.049,
-   "gan": 4.1,
+   "inicio": 1797628274588,
+   "titulo": "Hellas Verona FC vs. US Cremonese",
+   "dur": 1.832,
+   "gan": 0.79,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797625766749,
-   "titulo": "US Lecce vs. FC Internazionale Milano",
-   "dur": 0.944,
+   "inicio": 1797628175311,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 0.024,
+   "gan": 0.51,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797628174326,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 0.803,
+   "gan": 0.62,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797628174238,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 0.043,
+   "gan": 0.51,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797627798376,
+   "titulo": "SS Monopoli vs. AZ Picerno",
+   "dur": 0.804,
    "gan": 0.6,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797625513011,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 0.037,
-   "gan": 0.53,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797625459873,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 1.074,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797625163797,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 31.235,
-   "gan": 0.92,
-   "neta": 0.76,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797625158628,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 4.917,
-   "gan": 0.57,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797625135639,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 22.687,
-   "gan": 0.57,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797625100847,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 34.503,
-   "gan": 0.53,
    "neta": 0.34,
    "lado": "si"
   },
   {
-   "inicio": 1797625125507,
-   "titulo": "FC Bayern München vs. SV Werder Bremen - Halftime Result",
-   "dur": 0.29,
-   "gan": 0.77,
-   "neta": 0.56,
+   "inicio": 1797627789911,
+   "titulo": "US Grosseto vs. Forli FC",
+   "dur": 0.256,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797625098264,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 2.287,
+   "inicio": 1797627420745,
+   "titulo": "US Grosseto vs. Forli FC",
+   "dur": 17.222,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797627425792,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 0.385,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797627420303,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 4.38,
+   "gan": 13.68,
+   "neta": 9.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797627404839,
+   "titulo": "FC Bayern München vs. SV Werder Bremen",
+   "dur": 12.666,
    "gan": 0.89,
-   "neta": 0.63,
+   "neta": 0.21,
    "lado": "si"
   },
   {
-   "inicio": 1797625067063,
-   "titulo": "# of views of next MrBeast Gaming video on day 1?",
-   "dur": 30.779,
-   "gan": 0.92,
-   "neta": 0.76,
+   "inicio": 1797627329746,
+   "titulo": "US Grosseto vs. Forli FC",
+   "dur": 3.027,
+   "gan": 0.76,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797625084056,
-   "titulo": "FC Bayern München vs. SV Werder Bremen - Halftime Result",
-   "dur": 0.171,
-   "gan": 0.73,
-   "neta": 0.65,
+   "inicio": 1797627286793,
+   "titulo": "US Grosseto vs. Forli FC",
+   "dur": 13.357,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797627259040,
+   "titulo": "US Grosseto vs. Forli FC",
+   "dur": 16.807,
+   "gan": 1.44,
+   "neta": 0,
    "lado": "si"
   }
  ]
