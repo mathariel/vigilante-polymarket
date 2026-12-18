@@ -1,21 +1,21 @@
 {
- "actualizado": 1797580712431,
+ "actualizado": 1797583737645,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797577712035,
-  "fin": 1797580712431,
-  "mensajes": 8705661,
-  "reconexiones": 7,
-  "eventos": 557,
+  "inicio": 1797580737387,
+  "fin": 1797583737645,
+  "mensajes": 9039116,
+  "reconexiones": 0,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 5,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.47
  },
- "total": 9141,
- "falsos": 5417,
+ "total": 9146,
+ "falsos": 5370,
  "largos": {
-  "episodios": 20517,
+  "episodios": 20566,
   "eventos": 136,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3688,
-   "gan": 10070.84,
-   "nNeta": 1445,
-   "neta": 3369.1
+   "n": 3692,
+   "gan": 10089.21,
+   "nNeta": 1448,
+   "neta": 3369.65
   },
   {
    "s": 2,
-   "n": 1556,
-   "gan": 4853.07,
-   "nNeta": 509,
-   "neta": 1740.81
+   "n": 1558,
+   "gan": 4860.92,
+   "nNeta": 511,
+   "neta": 1741.28
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 108.83
   }
  ],
- "rentables": 3970,
+ "rentables": 3972,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
-   "descartadas": 586,
+   "descartadas": 588,
    "neta": 219.8,
-   "dias": 11.16,
-   "semana": 137.83
+   "dias": 11.2,
+   "semana": 137.4
   },
   {
    "capital": 1000,
    "ops": 158,
-   "descartadas": 586,
+   "descartadas": 588,
    "neta": 635.29,
-   "dias": 11.16,
-   "semana": 398.38
+   "dias": 11.2,
+   "semana": 397.14
   },
   {
    "capital": 2000,
    "ops": 168,
-   "descartadas": 586,
+   "descartadas": 588,
    "neta": 885.75,
-   "dias": 11.16,
-   "semana": 555.44
+   "dias": 11.2,
+   "semana": 553.71
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 98.3,
-   "episodios": 2431,
+   "horas": 99.2,
+   "episodios": 2436,
    "sospechosas": 9,
-   "realistaNeta": 594.71,
+   "realistaNeta": 595.18,
    "capital": {
     "500": 81.79,
     "1000": 121.35,
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9034,
-  "n": 2052,
-  "gan": 5691.22,
-  "nNeta": 760,
-  "neta": 1936.45
+  "conDato": 9039,
+  "n": 2054,
+  "gan": 5699.07,
+  "nNeta": 762,
+  "neta": 1936.92
  },
  "duraciones": [
   {
@@ -307,12 +307,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3689
+   "n": 3690
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1738
+   "n": 1742
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797289200000,
-   "n": 1
-  },
   {
    "h": 1797296400000,
    "n": 1
@@ -690,9 +686,53 @@
   {
    "h": 1797577200000,
    "n": 3
+  },
+  {
+   "h": 1797580800000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797583598644,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.392,
+   "gan": 2.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797581947446,
+   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
+   "dur": 1.139,
+   "gan": 9.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797581145644,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 2.626,
+   "gan": 2.49,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797581138307,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 1.051,
+   "gan": 1.46,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797581123253,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 2.399,
+   "gan": 1.07,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797577701250,
    "titulo": "Hellas Verona FC vs. US Cremonese",
@@ -772,46 +812,6 @@
    "gan": 0.51,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797562511210,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 0.059,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797559450875,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 12.435,
-   "gan": 1.26,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797556483535,
-   "titulo": "FC Alverca vs. Gil Vicente FC",
-   "dur": 205.339,
-   "gan": 1.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797553444256,
-   "titulo": "FC Alverca vs. Gil Vicente FC",
-   "dur": 3047.219,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797550393076,
-   "titulo": "FC Alverca vs. Gil Vicente FC",
-   "dur": 3074.931,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
