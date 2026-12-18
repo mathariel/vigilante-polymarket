@@ -1,26 +1,26 @@
 {
- "actualizado": 1797562543251,
- "inicio": 1796606051863,
+ "actualizado": 1797565563957,
+ "inicio": 1796609292465,
  "ejecucion": {
-  "inicio": 1797559542984,
-  "fin": 1797562543251,
-  "mensajes": 7581885,
+  "inicio": 1797562563601,
+  "fin": 1797565563957,
+  "mensajes": 8412291,
   "reconexiones": 0,
-  "eventos": 531,
+  "eventos": 529,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9154,
- "falsos": 5659,
+ "total": 9153,
+ "falsos": 5536,
  "largos": {
-  "episodios": 20219,
+  "episodios": 20353,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 223,
+  "episodios": 220,
   "eventos": 34
  },
  "mediana": 0.278,
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 3690,
-   "gan": 10072.46,
-   "nNeta": 1448,
-   "neta": 3370.55
+   "gan": 10072.53,
+   "nNeta": 1447,
+   "neta": 3369.93
   },
   {
    "s": 2,
-   "n": 1554,
-   "gan": 4850.55,
+   "n": 1555,
+   "gan": 4851.51,
    "nNeta": 509,
    "neta": 1740.81
   },
   {
    "s": 5,
-   "n": 809,
-   "gan": 2030.43,
+   "n": 810,
+   "gan": 2031.39,
    "nNeta": 219,
    "neta": 361.63
   },
   {
    "s": 30,
-   "n": 247,
-   "gan": 669.5,
+   "n": 248,
+   "gan": 670.46,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 3980,
+ "rentables": 3979,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
+   "ops": 128,
    "descartadas": 586,
-   "neta": 218.07,
-   "dias": 11.02,
-   "semana": 138.53
+   "neta": 219.8,
+   "dias": 11.03,
+   "semana": 139.53
   },
   {
    "capital": 1000,
-   "ops": 159,
+   "ops": 158,
    "descartadas": 586,
-   "neta": 635.11,
-   "dias": 11.02,
-   "semana": 403.45
+   "neta": 635.29,
+   "dias": 11.03,
+   "semana": 403.28
   },
   {
    "capital": 2000,
-   "ops": 169,
+   "ops": 168,
    "descartadas": 586,
-   "neta": 885.97,
-   "dias": 11.02,
-   "semana": 562.81
+   "neta": 885.75,
+   "dias": 11.03,
+   "semana": 562.27
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 93.3,
-   "episodios": 2423,
+   "horas": 94.2,
+   "episodios": 2424,
    "sospechosas": 8,
    "realistaNeta": 594.71,
    "capital": {
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9048,
+  "conDato": 9047,
   "n": 2052,
-  "gan": 5690.11,
-  "nNeta": 761,
-  "neta": 1937.07
+  "gan": 5690.18,
+  "nNeta": 760,
+  "neta": 1936.45
  },
  "duraciones": [
   {
@@ -307,7 +307,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3694
+   "n": 3692
   },
   {
    "et": "1–5 s",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 103
+   "n": 104
   }
  ],
  "porEvento": [
@@ -689,10 +689,18 @@
   },
   {
    "h": 1797559200000,
-   "n": 4
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797562565358,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 909.394,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797562541912,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -803,14 +811,6 @@
    "dur": 1.395,
    "gan": 0.72,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797546854083,
-   "titulo": "CSD Xelajú MC vs. CSD Municipal",
-   "dur": 0.051,
-   "gan": 1.07,
-   "neta": 0.02,
    "lado": "si"
   }
  ]
