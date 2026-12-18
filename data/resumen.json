@@ -1,21 +1,21 @@
 {
- "actualizado": 1797556491840,
+ "actualizado": 1797559507389,
  "inicio": 1796602940898,
  "ejecucion": {
-  "inicio": 1797553491472,
-  "fin": 1797556491840,
-  "mensajes": 7123855,
-  "reconexiones": 0,
-  "eventos": 534,
+  "inicio": 1797556507000,
+  "fin": 1797559507389,
+  "mensajes": 7441702,
+  "reconexiones": 1,
+  "eventos": 528,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9192,
- "falsos": 5653,
+ "total": 9182,
+ "falsos": 5655,
  "largos": {
-  "episodios": 20173,
+  "episodios": 20186,
   "eventos": 135,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3698,
-   "gan": 10084.03,
-   "nNeta": 1452,
-   "neta": 3371.38
+   "n": 3696,
+   "gan": 10081.15,
+   "nNeta": 1451,
+   "neta": 3370.9
   },
   {
    "s": 2,
    "n": 1555,
-   "gan": 4856.14,
+   "gan": 4855.29,
    "nNeta": 509,
    "neta": 1740.81
   },
   {
    "s": 5,
-   "n": 809,
-   "gan": 2033.91,
+   "n": 810,
+   "gan": 2035.17,
    "nNeta": 219,
    "neta": 361.63
   },
   {
    "s": 30,
-   "n": 246,
-   "gan": 667.72,
+   "n": 247,
+   "gan": 669.5,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 3997,
+ "rentables": 3993,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
    "descartadas": 589,
    "neta": 218.07,
-   "dias": 11,
-   "semana": 138.72
+   "dias": 11.02,
+   "semana": 138.53
   },
   {
    "capital": 1000,
    "ops": 159,
    "descartadas": 589,
    "neta": 635.11,
-   "dias": 11,
-   "semana": 404
+   "dias": 11.02,
+   "semana": 403.44
   },
   {
    "capital": 2000,
    "ops": 169,
    "descartadas": 589,
    "neta": 885.97,
-   "dias": 11,
-   "semana": 563.58
+   "dias": 11.02,
+   "semana": 562.8
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 91.7,
-   "episodios": 2418,
+   "horas": 92.5,
+   "episodios": 2420,
    "sospechosas": 8,
    "realistaNeta": 594.71,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9086,
+  "conDato": 9076,
   "n": 2056,
-  "gan": 5697.67,
+  "gan": 5696.82,
   "nNeta": 764,
   "neta": 1937.42
  },
@@ -302,17 +302,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2913
+   "n": 2911
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3717
+   "n": 3710
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1742
+   "n": 1740
   },
   {
    "et": "5–30 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 143
+   "n": 144
   },
   {
    "et": "> 5 min",
@@ -403,14 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797271200000,
-   "n": 49
-  },
-  {
-   "h": 1797274800000,
-   "n": 110
-  },
   {
    "h": 1797278400000,
    "n": 36
@@ -690,9 +682,33 @@
   {
    "h": 1797552000000,
    "n": 1
+  },
+  {
+   "h": 1797555600000,
+   "n": 1
+  },
+  {
+   "h": 1797559200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797559450875,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 12.435,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797556483535,
+   "titulo": "FC Alverca vs. Gil Vicente FC",
+   "dur": 205.339,
+   "gan": 1.78,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797553444256,
    "titulo": "FC Alverca vs. Gil Vicente FC",
@@ -795,22 +811,6 @@
    "dur": 0.018,
    "gan": 0.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797546245359,
-   "titulo": "Highest temperature in Amsterdam on December 18?",
-   "dur": 0.51,
-   "gan": 0.6,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797546245306,
-   "titulo": "Highest temperature in Amsterdam on December 18?",
-   "dur": 0.012,
-   "gan": 1.42,
-   "neta": 1.33,
    "lado": "si"
   }
  ]
