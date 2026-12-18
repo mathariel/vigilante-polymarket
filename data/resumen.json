@@ -1,21 +1,21 @@
 {
- "actualizado": 1797586757775,
+ "actualizado": 1797589792071,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797583757391,
-  "fin": 1797586757775,
-  "mensajes": 9396606,
-  "reconexiones": 5,
-  "eventos": 569,
+  "inicio": 1797586791819,
+  "fin": 1797589792071,
+  "mensajes": 9576427,
+  "reconexiones": 3,
+  "eventos": 578,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 26,
+  "nuevosRentables": 3,
+  "nuevosNeta": 9.56
  },
- "total": 9151,
- "falsos": 5370,
+ "total": 9172,
+ "falsos": 5346,
  "largos": {
-  "episodios": 20567,
+  "episodios": 20570,
   "eventos": 136,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3694,
-   "gan": 10090.57,
-   "nNeta": 1449,
-   "neta": 3369.76
+   "n": 3703,
+   "gan": 10122.26,
+   "nNeta": 1453,
+   "neta": 3380.52
   },
   {
    "s": 2,
-   "n": 1558,
-   "gan": 4860.92,
-   "nNeta": 511,
-   "neta": 1741.28
+   "n": 1561,
+   "gan": 4865.55,
+   "nNeta": 513,
+   "neta": 1741.77
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 108.83
   }
  ],
- "rentables": 3976,
+ "rentables": 3982,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 588,
-   "neta": 219.8,
-   "dias": 11.23,
-   "semana": 136.97
+   "ops": 130,
+   "descartadas": 589,
+   "neta": 229.1,
+   "dias": 11.27,
+   "semana": 142.32
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 588,
-   "neta": 635.29,
-   "dias": 11.23,
-   "semana": 395.9
+   "ops": 160,
+   "descartadas": 589,
+   "neta": 644.59,
+   "dias": 11.27,
+   "semana": 400.44
   },
   {
    "capital": 2000,
-   "ops": 168,
-   "descartadas": 588,
-   "neta": 885.75,
-   "dias": 11.23,
-   "semana": 551.98
+   "ops": 170,
+   "descartadas": 589,
+   "neta": 895.05,
+   "dias": 11.27,
+   "semana": 556.04
   }
  ],
  "maxBloqueoH": 24,
@@ -172,13 +172,13 @@
    "lunes": "2026-12-14",
    "dias": 5,
    "horas": 100,
-   "episodios": 2441,
+   "episodios": 2462,
    "sospechosas": 9,
-   "realistaNeta": 595.18,
+   "realistaNeta": 604.74,
    "capital": {
-    "500": 81.79,
-    "1000": 121.35,
-    "2000": 173.33
+    "500": 91.09,
+    "1000": 130.65,
+    "2000": 182.63
    },
    "cumple": true
   }
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9044,
-  "n": 2055,
-  "gan": 5699.71,
-  "nNeta": 762,
-  "neta": 1936.92
+  "conDato": 9065,
+  "n": 2059,
+  "gan": 5721.13,
+  "nNeta": 765,
+  "neta": 1946.48
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2894
+   "n": 2901
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3692
+   "n": 3700
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1743
+   "n": 1749
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797300000000,
-   "n": 2
-  },
   {
    "h": 1797310800000,
    "n": 6
@@ -685,132 +681,136 @@
   },
   {
    "h": 1797580800000,
-   "n": 7
+   "n": 5
   },
   {
    "h": 1797584400000,
-   "n": 3
+   "n": 8
+  },
+  {
+   "h": 1797588000000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1797586201662,
-   "titulo": "Highest temperature in Lucknow on December 18?",
-   "dur": 0.133,
-   "gan": 2.39,
-   "neta": 2.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797585626473,
-   "titulo": "Highest temperature in Karachi on December 18?",
-   "dur": 0.013,
-   "gan": 1.75,
-   "neta": 1.61,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797584651467,
-   "titulo": "Highest temperature in Miami on December 20?",
-   "dur": 0.004,
-   "gan": 0.57,
-   "neta": 0.23,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797584096514,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.902,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797583848527,
-   "titulo": "Persik Kediri vs. Java United FC",
-   "dur": 0.842,
-   "gan": 0.72,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797583598644,
+   "inicio": 1797589607366,
    "titulo": "Sydney FC vs. Perth Glory FC",
-   "dur": 0.392,
-   "gan": 2.46,
+   "dur": 1.783,
+   "gan": 2.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797589557967,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.29,
+   "gan": 1.45,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797589556199,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.459,
+   "gan": 4.32,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797589553268,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.613,
+   "gan": 2.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797589520092,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 2.227,
+   "gan": 0.61,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588832249,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 1.975,
+   "gan": 16.62,
+   "neta": 9.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797588829276,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 2.786,
+   "gan": 2.45,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797588823261,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.25,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797581947446,
-   "titulo": "1. FC Nürnberg vs. VfL Osnabrück",
-   "dur": 1.139,
-   "gan": 9.06,
+   "inicio": 1797588815613,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 3.191,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588815377,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.052,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588815179,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.094,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588810912,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.401,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588807269,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 1.351,
+   "gan": 4.26,
+   "neta": 0.87,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797588786965,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.111,
+   "gan": 0.91,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797581145644,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 2.626,
-   "gan": 2.49,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797581138307,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 1.051,
-   "gan": 1.46,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797581123253,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 2.399,
-   "gan": 1.07,
+   "inicio": 1797588702896,
+   "titulo": "Sydney FC vs. Perth Glory FC",
+   "dur": 0.008,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797577701250,
-   "titulo": "Hellas Verona FC vs. US Cremonese",
-   "dur": 2858.023,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797579021316,
-   "titulo": "Lowest temperature in Hong Kong on December 20?",
-   "dur": 0.271,
-   "gan": 0.66,
-   "neta": 0.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797579021051,
-   "titulo": "Lowest temperature in Hong Kong on December 20?",
-   "dur": 0.234,
-   "gan": 1.4,
-   "neta": 1.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797575651288,
-   "titulo": "Hellas Verona FC vs. US Cremonese",
-   "dur": 1997.144,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797573625462,
-   "titulo": "Highest temperature in Toronto on December 18?",
-   "dur": 0.004,
-   "gan": 16.24,
-   "neta": 15.94,
    "lado": "si"
   }
  ]
