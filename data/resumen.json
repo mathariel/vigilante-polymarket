@@ -1,84 +1,84 @@
 {
- "actualizado": 1797601888175,
+ "actualizado": 1797604903379,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797598887814,
-  "fin": 1797601888175,
-  "mensajes": 10077306,
-  "reconexiones": 7,
-  "eventos": 581,
+  "inicio": 1797601902981,
+  "fin": 1797604903379,
+  "mensajes": 8932530,
+  "reconexiones": 0,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.08
+  "nuevos": 21,
+  "nuevosRentables": 6,
+  "nuevosNeta": 6.61
  },
- "total": 9222,
- "falsos": 5223,
+ "total": 9239,
+ "falsos": 5214,
  "largos": {
-  "episodios": 20670,
-  "eventos": 139,
+  "episodios": 20682,
+  "eventos": 140,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 218,
-  "eventos": 34
+  "episodios": 203,
+  "eventos": 33
  },
- "mediana": 0.281,
+ "mediana": 0.282,
  "captura": [
   {
    "s": 0.5,
-   "n": 3729,
-   "gan": 10160.07,
-   "nNeta": 1462,
-   "neta": 3386.89
+   "n": 3743,
+   "gan": 10180.48,
+   "nNeta": 1467,
+   "neta": 3395.32
   },
   {
    "s": 2,
-   "n": 1577,
-   "gan": 4881.87,
-   "nNeta": 517,
-   "neta": 1741.94
+   "n": 1590,
+   "gan": 4898.68,
+   "nNeta": 521,
+   "neta": 1744.02
   },
   {
    "s": 5,
-   "n": 822,
-   "gan": 2045.18,
-   "nNeta": 220,
-   "neta": 361.71
+   "n": 830,
+   "gan": 2056.01,
+   "nNeta": 222,
+   "neta": 363.43
   },
   {
    "s": 30,
-   "n": 258,
-   "gan": 681.98,
-   "nNeta": 55,
-   "neta": 108.83
+   "n": 261,
+   "gan": 684.07,
+   "nNeta": 56,
+   "neta": 108.88
   }
  ],
- "rentables": 3998,
+ "rentables": 4005,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 593,
-   "neta": 229.1,
-   "dias": 11.41,
-   "semana": 140.58
+   "ops": 131,
+   "descartadas": 598,
+   "neta": 233.77,
+   "dias": 11.37,
+   "semana": 143.98
   },
   {
    "capital": 1000,
-   "ops": 160,
-   "descartadas": 593,
-   "neta": 644.59,
-   "dias": 11.41,
-   "semana": 395.53
+   "ops": 161,
+   "descartadas": 598,
+   "neta": 649.26,
+   "dias": 11.37,
+   "semana": 399.89
   },
   {
    "capital": 2000,
-   "ops": 170,
-   "descartadas": 593,
-   "neta": 895.05,
-   "dias": 11.41,
-   "semana": 549.22
+   "ops": 171,
+   "descartadas": 598,
+   "neta": 899.72,
+   "dias": 11.37,
+   "semana": 554.15
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 103.3,
-   "episodios": 2512,
+   "horas": 104.2,
+   "episodios": 2533,
    "sospechosas": 9,
-   "realistaNeta": 604.91,
+   "realistaNeta": 611.52,
    "capital": {
-    "500": 91.09,
-    "1000": 130.65,
-    "2000": 182.63
+    "500": 95.76,
+    "1000": 135.32,
+    "2000": 187.3
    },
    "cumple": true
   }
@@ -292,17 +292,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9115,
-  "n": 2076,
-  "gan": 5738.45,
-  "nNeta": 769,
-  "neta": 1946.65
+  "conDato": 9132,
+  "n": 2090,
+  "gan": 5761.15,
+  "nNeta": 775,
+  "neta": 1953.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2911
+   "n": 2913
   },
   {
    "et": "0.1–1 s",
@@ -312,17 +312,17 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1758
+   "n": 1765
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 564
+   "n": 569
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 149
+   "n": 152
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797321600000,
-   "n": 4
-  },
   {
    "h": 1797325200000,
    "n": 5
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797598800000,
-   "n": 19
+   "n": 24
+  },
+  {
+   "h": 1797602400000,
+   "n": 16
   }
  ],
  "recientes": [
   {
-   "inicio": 1797601495151,
-   "titulo": "Hapoel Jerusalem FC vs. Hapoel Petah Tikva FC",
-   "dur": 0.768,
-   "gan": 3.26,
+   "inicio": 1797604581688,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 7.933,
+   "gan": 0.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797601432782,
-   "titulo": "Semen Padang FC vs. PSGC Ciamis",
-   "dur": 0.099,
+   "inicio": 1797604574842,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.813,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604565816,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.867,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604559026,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.422,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604558674,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.095,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604553836,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.813,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604548510,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.074,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604543709,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.765,
+   "gan": 1.18,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604533583,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 10.097,
+   "gan": 1.07,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604528739,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.813,
    "gan": 0.5,
-   "neta": 0.13,
+   "neta": 0.04,
    "lado": "no"
   },
   {
-   "inicio": 1797601427147,
+   "inicio": 1797604523597,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.106,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797604512595,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 10.971,
+   "gan": 4.9,
+   "neta": 2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797602639900,
    "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 0.121,
-   "gan": 1.2,
+   "dur": 263.877,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797602659196,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 32.282,
+   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797601420515,
+   "inicio": 1797602625428,
    "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 0.49,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797601407443,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 0.178,
-   "gan": 3.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797601372130,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 0.033,
-   "gan": 1.2,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797601291862,
-   "titulo": "Semen Padang FC vs. PSGC Ciamis",
-   "dur": 0.055,
-   "gan": 0.5,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797600738257,
-   "titulo": "Al Khaleej Saudi Club vs. Al Diraiyah Saudi Club",
-   "dur": 1.026,
-   "gan": 1.2,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797600660012,
-   "titulo": "Persita Tangerang vs. Persebaya Surabaya",
-   "dur": 0.584,
-   "gan": 1.72,
+   "dur": 14.427,
+   "gan": 1.12,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797600655548,
-   "titulo": "Bali United vs. Psim Yogyakarta",
-   "dur": 0.557,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797600604602,
-   "titulo": "Bali United vs. Psim Yogyakarta",
-   "dur": 0.111,
-   "gan": 0.73,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797600321494,
-   "titulo": "Persita Tangerang vs. Persebaya Surabaya",
-   "dur": 0.692,
-   "gan": 0.59,
-   "neta": 0.25,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797599782981,
-   "titulo": "Al Khaleej Saudi Club vs. Al Diraiyah Saudi Club",
-   "dur": 1.229,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797599711269,
-   "titulo": "Al Khaleej Saudi Club vs. Al Diraiyah Saudi Club",
-   "dur": 0.488,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797599706505,
-   "titulo": "Al Khaleej Saudi Club vs. Al Diraiyah Saudi Club",
-   "dur": 0.035,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
