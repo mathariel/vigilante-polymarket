@@ -1,84 +1,84 @@
 {
- "actualizado": 1797632103512,
+ "actualizado": 1797635133562,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797629103141,
-  "fin": 1797632103512,
-  "mensajes": 9664863,
+  "inicio": 1797632133287,
+  "fin": 1797635133562,
+  "mensajes": 8076301,
   "reconexiones": 0,
-  "eventos": 580,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 35,
-  "nuevosRentables": 4,
-  "nuevosNeta": 0.97
+  "nuevos": 5,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9600,
- "falsos": 5388,
+ "total": 9605,
+ "falsos": 5392,
  "largos": {
-  "episodios": 20206,
+  "episodios": 20204,
   "eventos": 141,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 189,
-  "eventos": 33
+  "episodios": 190,
+  "eventos": 34
  },
  "mediana": 0.29,
  "captura": [
   {
    "s": 0.5,
-   "n": 3951,
-   "gan": 10730.02,
+   "n": 3954,
+   "gan": 10733.23,
    "nNeta": 1546,
    "neta": 3511.27
   },
   {
    "s": 2,
-   "n": 1702,
-   "gan": 5285.71,
+   "n": 1705,
+   "gan": 5288.97,
    "nNeta": 556,
    "neta": 1830.15
   },
   {
    "s": 5,
-   "n": 895,
-   "gan": 2202.27,
+   "n": 898,
+   "gan": 2205.53,
    "nNeta": 238,
    "neta": 368.95
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 703.71,
+   "n": 269,
+   "gan": 705.92,
    "nNeta": 63,
    "neta": 112.34
   }
  ],
- "rentables": 4128,
+ "rentables": 4130,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
    "descartadas": 630,
    "neta": 269.2,
-   "dias": 11.46,
-   "semana": 164.41
+   "dias": 11.5,
+   "semana": 163.9
   },
   {
    "capital": 1000,
    "ops": 167,
    "descartadas": 630,
    "neta": 687.97,
-   "dias": 11.46,
-   "semana": 420.15
+   "dias": 11.5,
+   "semana": 418.87
   },
   {
    "capital": 2000,
    "ops": 177,
    "descartadas": 630,
    "neta": 945.17,
-   "dias": 11.46,
-   "semana": 577.22
+   "dias": 11.5,
+   "semana": 575.46
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 111.7,
-   "episodios": 2951,
+   "horas": 112.5,
+   "episodios": 2956,
    "sospechosas": 16,
    "realistaNeta": 688.01,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9486,
-  "n": 2221,
-  "gan": 6159.7,
+  "conDato": 9491,
+  "n": 2224,
+  "gan": 6162.96,
   "nNeta": 814,
   "neta": 2025.84
  },
@@ -302,7 +302,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2995
+   "n": 2997
   },
   {
    "et": "0.1–1 s",
@@ -317,17 +317,17 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 628
+   "n": 629
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 163
+   "n": 164
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 104
+   "n": 105
   }
  ],
  "porEvento": [
@@ -689,10 +689,50 @@
   },
   {
    "h": 1797631200000,
-   "n": 4
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797632262985,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 2870.305,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797633990588,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.005,
+   "gan": 0.57,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797633458687,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "dur": 0.091,
+   "gan": 0.86,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797632341362,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 78.847,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797632316709,
+   "titulo": "RC France Football vs. Le Havre AC",
+   "dur": 11.404,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797631808259,
    "titulo": "Hornchurch FC vs. Harrogate Town AFC",
@@ -772,46 +812,6 @@
    "gan": 1.75,
    "neta": 0.48,
    "lado": "no"
-  },
-  {
-   "inicio": 1797630201619,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 1.74,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797630184592,
-   "titulo": "CA Pontarlier vs. AS Saint-Étienne",
-   "dur": 0.569,
-   "gan": 0.72,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797630184538,
-   "titulo": "CA Pontarlier vs. AS Saint-Étienne",
-   "dur": 0,
-   "gan": 0.57,
-   "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797630184502,
-   "titulo": "CA Pontarlier vs. AS Saint-Étienne",
-   "dur": 0.035,
-   "gan": 0.62,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797630101448,
-   "titulo": "CA Pontarlier vs. AS Saint-Étienne",
-   "dur": 3.039,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
