@@ -1,84 +1,84 @@
 {
- "actualizado": 1797604903379,
- "inicio": 1796612340365,
+ "actualizado": 1797607921949,
+ "inicio": 1796621410371,
  "ejecucion": {
-  "inicio": 1797601902981,
-  "fin": 1797604903379,
-  "mensajes": 8932530,
-  "reconexiones": 0,
-  "eventos": 561,
+  "inicio": 1797604921618,
+  "fin": 1797607921949,
+  "mensajes": 8136707,
+  "reconexiones": 2,
+  "eventos": 584,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 6,
-  "nuevosNeta": 6.61
+  "nuevos": 47,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.23
  },
- "total": 9239,
- "falsos": 5214,
+ "total": 9256,
+ "falsos": 5229,
  "largos": {
-  "episodios": 20682,
-  "eventos": 140,
+  "episodios": 20655,
+  "eventos": 141,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 203,
+  "episodios": 201,
   "eventos": 33
  },
- "mediana": 0.282,
+ "mediana": 0.283,
  "captura": [
   {
    "s": 0.5,
-   "n": 3743,
-   "gan": 10180.48,
-   "nNeta": 1467,
-   "neta": 3395.32
+   "n": 3759,
+   "gan": 10228.43,
+   "nNeta": 1474,
+   "neta": 3396.63
   },
   {
    "s": 2,
-   "n": 1590,
-   "gan": 4898.68,
-   "nNeta": 521,
-   "neta": 1744.02
+   "n": 1593,
+   "gan": 4914.53,
+   "nNeta": 523,
+   "neta": 1744.25
   },
   {
    "s": 5,
    "n": 830,
-   "gan": 2056.01,
-   "nNeta": 222,
-   "neta": 363.43
+   "gan": 2060.19,
+   "nNeta": 223,
+   "neta": 363.46
   },
   {
    "s": 30,
-   "n": 261,
-   "gan": 684.07,
+   "n": 259,
+   "gan": 679.62,
    "nNeta": 56,
    "neta": 108.88
   }
  ],
- "rentables": 4005,
+ "rentables": 3991,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 598,
-   "neta": 233.77,
-   "dias": 11.37,
-   "semana": 143.98
+   "ops": 130,
+   "descartadas": 600,
+   "neta": 234.16,
+   "dias": 11.38,
+   "semana": 144
   },
   {
    "capital": 1000,
-   "ops": 161,
-   "descartadas": 598,
-   "neta": 649.26,
-   "dias": 11.37,
-   "semana": 399.89
+   "ops": 160,
+   "descartadas": 600,
+   "neta": 647.99,
+   "dias": 11.38,
+   "semana": 398.49
   },
   {
    "capital": 2000,
-   "ops": 171,
-   "descartadas": 598,
-   "neta": 899.72,
-   "dias": 11.37,
-   "semana": 554.15
+   "ops": 169,
+   "descartadas": 600,
+   "neta": 898.28,
+   "dias": 11.38,
+   "semana": 552.41
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 104.2,
-   "episodios": 2533,
+   "horas": 105,
+   "episodios": 2580,
    "sospechosas": 9,
-   "realistaNeta": 611.52,
+   "realistaNeta": 611.75,
    "capital": {
     "500": 95.76,
     "1000": 135.32,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9132,
-  "n": 2090,
-  "gan": 5761.15,
-  "nNeta": 775,
-  "neta": 1953.26
+  "conDato": 9149,
+  "n": 2095,
+  "gan": 5781.01,
+  "nNeta": 776,
+  "neta": 1952.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2913
+   "n": 2917
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3720
+   "n": 3721
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1765
+   "n": 1777
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 569
+   "n": 571
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 152
+   "n": 151
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 109
+   "n": 108
   }
  ],
  "porEvento": [
@@ -367,18 +367,18 @@
    "mediana": 0.163
   },
   {
-   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 158,
-   "gan": 126.75,
-   "neta": 1.26,
-   "mediana": 0.361
-  },
-  {
    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
    "n": 158,
    "gan": 194.43,
    "neta": 56.25,
    "mediana": 0.147
+  },
+  {
+   "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
+   "n": 155,
+   "gan": 121.3,
+   "neta": 1.26,
+   "mediana": 0.35
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797325200000,
-   "n": 5
-  },
   {
    "h": 1797328800000,
    "n": 4
@@ -690,128 +686,132 @@
   {
    "h": 1797602400000,
    "n": 16
+  },
+  {
+   "h": 1797606000000,
+   "n": 47
   }
  ],
  "recientes": [
   {
-   "inicio": 1797604581688,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 7.933,
-   "gan": 0.75,
+   "inicio": 1797607899483,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 22.138,
+   "gan": 2.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797607890043,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 4.881,
+   "gan": 1.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797607870448,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.054,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797604574842,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.813,
-   "gan": 0.98,
+   "inicio": 1797607870424,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.021,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797604565816,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2.867,
-   "gan": 0.99,
+   "inicio": 1797607870387,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.033,
+   "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797604559026,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.422,
-   "gan": 0.6,
-   "neta": 0,
+   "inicio": 1797607869721,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.658,
+   "gan": 4.97,
+   "neta": 1.82,
    "lado": "no"
   },
   {
-   "inicio": 1797604558674,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.095,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604553836,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.813,
-   "gan": 0.86,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604548510,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.074,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604543709,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.765,
-   "gan": 1.18,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604533583,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 10.097,
-   "gan": 1.07,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604528739,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.813,
+   "inicio": 1797607869163,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.09,
    "gan": 0.5,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604523597,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.106,
-   "gan": 0.52,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797604512595,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 10.971,
-   "gan": 4.9,
-   "neta": 2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797602639900,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 263.877,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797602659196,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 32.282,
-   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797602625428,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 14.427,
-   "gan": 1.12,
+   "inicio": 1797607868880,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.248,
+   "gan": 0.65,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607865824,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.94,
+   "gan": 6.71,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607863699,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 1.981,
+   "gan": 3.3,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607856349,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 1.307,
+   "gan": 3.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607850366,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 1.673,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607842887,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 7.203,
+   "gan": 4.4,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607835072,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 6.73,
+   "gan": 2.43,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797607835007,
+   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
+   "dur": 0.021,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
