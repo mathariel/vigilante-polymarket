@@ -1,84 +1,84 @@
 {
- "actualizado": 1797553468275,
+ "actualizado": 1797556491840,
  "inicio": 1796602940898,
  "ejecucion": {
-  "inicio": 1797550468004,
-  "fin": 1797553468275,
-  "mensajes": 7709890,
-  "reconexiones": 2,
-  "eventos": 533,
+  "inicio": 1797553491472,
+  "fin": 1797556491840,
+  "mensajes": 7123855,
+  "reconexiones": 0,
+  "eventos": 534,
   "errores": [],
   "nuevos": 0,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9224,
- "falsos": 5644,
+ "total": 9192,
+ "falsos": 5653,
  "largos": {
-  "episodios": 20144,
-  "eventos": 134,
+  "episodios": 20173,
+  "eventos": 135,
   "dias": 7
  },
  "enEspera": {
   "episodios": 225,
   "eventos": 34
  },
- "mediana": 0.277,
+ "mediana": 0.278,
  "captura": [
   {
    "s": 0.5,
-   "n": 3705,
-   "gan": 10088.1,
-   "nNeta": 1453,
-   "neta": 3371.46
+   "n": 3698,
+   "gan": 10084.03,
+   "nNeta": 1452,
+   "neta": 3371.38
   },
   {
    "s": 2,
-   "n": 1558,
-   "gan": 4857.7,
-   "nNeta": 510,
-   "neta": 1740.89
+   "n": 1555,
+   "gan": 4856.14,
+   "nNeta": 509,
+   "neta": 1740.81
   },
   {
    "s": 5,
-   "n": 810,
-   "gan": 2033.63,
-   "nNeta": 220,
-   "neta": 361.71
+   "n": 809,
+   "gan": 2033.91,
+   "nNeta": 219,
+   "neta": 361.63
   },
   {
    "s": 30,
-   "n": 245,
-   "gan": 666.24,
+   "n": 246,
+   "gan": 667.72,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 4000,
+ "rentables": 3997,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 590,
+   "descartadas": 589,
    "neta": 218.07,
-   "dias": 10.97,
-   "semana": 139.14
+   "dias": 11,
+   "semana": 138.72
   },
   {
    "capital": 1000,
    "ops": 159,
-   "descartadas": 590,
+   "descartadas": 589,
    "neta": 635.11,
-   "dias": 10.97,
-   "semana": 405.23
+   "dias": 11,
+   "semana": 404
   },
   {
    "capital": 2000,
    "ops": 169,
-   "descartadas": 590,
+   "descartadas": 589,
    "neta": 885.97,
-   "dias": 10.97,
-   "semana": 565.3
+   "dias": 11,
+   "semana": 563.58
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 4,
-   "horas": 90.8,
-   "episodios": 2417,
+   "horas": 91.7,
+   "episodios": 2418,
    "sospechosas": 8,
    "realistaNeta": 594.71,
    "capital": {
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9118,
-  "n": 2059,
-  "gan": 5699.23,
-  "nNeta": 765,
-  "neta": 1937.5
+  "conDato": 9086,
+  "n": 2056,
+  "gan": 5697.67,
+  "nNeta": 764,
+  "neta": 1937.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2930
+   "n": 2913
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3728
+   "n": 3717
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1745
+   "n": 1742
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 565
+   "n": 563
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 102
+   "n": 103
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797267600000,
-   "n": 62
-  },
   {
    "h": 1797271200000,
    "n": 49
@@ -690,9 +686,21 @@
   {
    "h": 1797548400000,
    "n": 4
+  },
+  {
+   "h": 1797552000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797553444256,
+   "titulo": "FC Alverca vs. Gil Vicente FC",
+   "dur": 3047.219,
+   "gan": 1.48,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797550393076,
    "titulo": "FC Alverca vs. Gil Vicente FC",
@@ -803,14 +811,6 @@
    "dur": 0.012,
    "gan": 1.42,
    "neta": 1.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797545802545,
-   "titulo": "Sport Lisboa e Benfica vs. CD Tondela",
-   "dur": 0.123,
-   "gan": 0.66,
-   "neta": 0,
    "lado": "si"
   }
  ]
