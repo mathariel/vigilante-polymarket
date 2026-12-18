@@ -1,84 +1,84 @@
 {
- "actualizado": 1797607921949,
- "inicio": 1796621410371,
+ "actualizado": 1797610942314,
+ "inicio": 1796624375093,
  "ejecucion": {
-  "inicio": 1797604921618,
-  "fin": 1797607921949,
-  "mensajes": 8136707,
-  "reconexiones": 2,
-  "eventos": 584,
+  "inicio": 1797607941930,
+  "fin": 1797610942314,
+  "mensajes": 8580946,
+  "reconexiones": 5,
+  "eventos": 588,
   "errores": [],
-  "nuevos": 47,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.23
+  "nuevos": 49,
+  "nuevosRentables": 5,
+  "nuevosNeta": 2.35
  },
- "total": 9256,
- "falsos": 5229,
+ "total": 9281,
+ "falsos": 5242,
  "largos": {
-  "episodios": 20655,
+  "episodios": 20631,
   "eventos": 141,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 201,
+  "episodios": 191,
   "eventos": 33
  },
- "mediana": 0.283,
+ "mediana": 0.284,
  "captura": [
   {
    "s": 0.5,
-   "n": 3759,
-   "gan": 10228.43,
-   "nNeta": 1474,
-   "neta": 3396.63
+   "n": 3774,
+   "gan": 10268.84,
+   "nNeta": 1481,
+   "neta": 3399.92
   },
   {
    "s": 2,
-   "n": 1593,
-   "gan": 4914.53,
-   "nNeta": 523,
-   "neta": 1744.25
+   "n": 1594,
+   "gan": 4924.48,
+   "nNeta": 526,
+   "neta": 1745.31
   },
   {
    "s": 5,
-   "n": 830,
-   "gan": 2060.19,
-   "nNeta": 223,
-   "neta": 363.46
+   "n": 826,
+   "gan": 2056.52,
+   "nNeta": 224,
+   "neta": 364.14
   },
   {
    "s": 30,
-   "n": 259,
-   "gan": 679.62,
-   "nNeta": 56,
-   "neta": 108.88
+   "n": 253,
+   "gan": 671.87,
+   "nNeta": 57,
+   "neta": 109.56
   }
  ],
- "rentables": 3991,
+ "rentables": 3995,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
-   "descartadas": 600,
+   "descartadas": 605,
    "neta": 234.16,
-   "dias": 11.38,
-   "semana": 144
+   "dias": 11.27,
+   "semana": 145.38
   },
   {
    "capital": 1000,
    "ops": 160,
-   "descartadas": 600,
+   "descartadas": 605,
    "neta": 647.99,
-   "dias": 11.38,
-   "semana": 398.49
+   "dias": 11.27,
+   "semana": 402.31
   },
   {
    "capital": 2000,
    "ops": 169,
-   "descartadas": 600,
+   "descartadas": 605,
    "neta": 898.28,
-   "dias": 11.38,
-   "semana": 552.41
+   "dias": 11.27,
+   "semana": 557.7
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 105,
-   "episodios": 2580,
+   "horas": 105.8,
+   "episodios": 2629,
    "sospechosas": 9,
-   "realistaNeta": 611.75,
+   "realistaNeta": 614.1,
    "capital": {
     "500": 95.76,
     "1000": 135.32,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9149,
-  "n": 2095,
-  "gan": 5781.01,
-  "nNeta": 776,
-  "neta": 1952.33
+  "conDato": 9174,
+  "n": 2101,
+  "gan": 5800.44,
+  "nNeta": 781,
+  "neta": 1954.68
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2917
+   "n": 2921
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3721
+   "n": 3732
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1777
+   "n": 1791
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 571
+   "n": 573
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 151
+   "n": 150
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 103
   }
  ],
  "porEvento": [
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club",
-   "n": 155,
-   "gan": 121.3,
+   "n": 150,
+   "gan": 116.24,
    "neta": 1.26,
-   "mediana": 0.35
+   "mediana": 0.337
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797328800000,
-   "n": 4
-  },
   {
    "h": 1797332400000,
    "n": 1
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797606000000,
-   "n": 47
+   "n": 62
+  },
+  {
+   "h": 1797609600000,
+   "n": 34
   }
  ],
  "recientes": [
   {
-   "inicio": 1797607899483,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 22.138,
-   "gan": 2.8,
+   "inicio": 1797610938469,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 3.465,
+   "gan": 0.85,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610933159,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 3.768,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610932330,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.115,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610926682,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 1.362,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610921433,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.598,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610918042,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 2.022,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610917405,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.626,
+   "gan": 1.33,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610917045,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.226,
+   "gan": 1.12,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610916827,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.154,
+   "gan": 10.95,
+   "neta": 1.63,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610914517,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 0.497,
+   "gan": 0.94,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610913031,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 1.48,
+   "gan": 4.42,
+   "neta": 0.27,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610905681,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 1.982,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610881021,
+   "titulo": "FCV Farul Constanţa vs. FC Argeș Pitești",
+   "dur": 3.537,
+   "gan": 4.06,
+   "neta": 0.29,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797610767598,
+   "titulo": "Highest temperature in Wuhan on December 19?",
+   "dur": 0.026,
+   "gan": 0.87,
+   "neta": 0.81,
    "lado": "si"
   },
   {
-   "inicio": 1797607890043,
+   "inicio": 1797610639969,
    "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 4.881,
-   "gan": 1.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797607870448,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.054,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607870424,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.021,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607870387,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.033,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607869721,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.658,
-   "gan": 4.97,
-   "neta": 1.82,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607869163,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.09,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607868880,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.248,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607865824,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.94,
-   "gan": 6.71,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607863699,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 1.981,
-   "gan": 3.3,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607856349,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 1.307,
-   "gan": 3.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607850366,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 1.673,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607842887,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 7.203,
-   "gan": 4.4,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607835072,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 6.73,
-   "gan": 2.43,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797607835007,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 0.021,
-   "gan": 0.58,
+   "dur": 10.735,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   }
