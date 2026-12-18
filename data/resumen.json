@@ -1,21 +1,21 @@
 {
- "actualizado": 1797623045698,
+ "actualizado": 1797626065537,
  "inicio": 1796636509270,
  "ejecucion": {
-  "inicio": 1797620045440,
-  "fin": 1797623045698,
-  "mensajes": 11452877,
-  "reconexiones": 1,
-  "eventos": 612,
+  "inicio": 1797623065114,
+  "fin": 1797626065537,
+  "mensajes": 12113542,
+  "reconexiones": 0,
+  "eventos": 613,
   "errores": [],
-  "nuevos": 48,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.67
+  "nuevos": 24,
+  "nuevosRentables": 6,
+  "nuevosNeta": 3.52
  },
- "total": 9479,
- "falsos": 5332,
+ "total": 9504,
+ "falsos": 5351,
  "largos": {
-  "episodios": 20362,
+  "episodios": 20324,
   "eventos": 140,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 190,
   "eventos": 33
  },
- "mediana": 0.286,
+ "mediana": 0.287,
  "captura": [
   {
    "s": 0.5,
-   "n": 3877,
-   "gan": 10603.22,
-   "nNeta": 1518,
-   "neta": 3480.5
+   "n": 3896,
+   "gan": 10629.7,
+   "nNeta": 1527,
+   "neta": 3486.49
   },
   {
    "s": 2,
-   "n": 1654,
-   "gan": 5181.76,
-   "nNeta": 542,
-   "neta": 1809.42
+   "n": 1666,
+   "gan": 5199.02,
+   "nNeta": 548,
+   "neta": 1812.94
   },
   {
    "s": 5,
-   "n": 865,
-   "gan": 2139.96,
-   "nNeta": 231,
-   "neta": 365.71
+   "n": 875,
+   "gan": 2158.42,
+   "nNeta": 235,
+   "neta": 368.23
   },
   {
    "s": 30,
-   "n": 256,
-   "gan": 677.38,
-   "nNeta": 60,
-   "neta": 110.19
+   "n": 263,
+   "gan": 693.44,
+   "nNeta": 63,
+   "neta": 112.34
   }
  ],
- "rentables": 4087,
+ "rentables": 4099,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
-   "descartadas": 618,
+   "descartadas": 624,
    "neta": 258.16,
-   "dias": 11.38,
-   "semana": 158.76
+   "dias": 11.42,
+   "semana": 158.28
   },
   {
    "capital": 1000,
    "ops": 165,
-   "descartadas": 618,
+   "descartadas": 624,
    "neta": 676.82,
-   "dias": 11.38,
-   "semana": 416.23
+   "dias": 11.42,
+   "semana": 414.96
   },
   {
    "capital": 2000,
    "ops": 175,
-   "descartadas": 618,
+   "descartadas": 624,
    "neta": 929.06,
-   "dias": 11.38,
-   "semana": 571.36
+   "dias": 11.42,
+   "semana": 569.61
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 109.2,
-   "episodios": 2829,
-   "sospechosas": 13,
-   "realistaNeta": 664.43,
+   "horas": 110,
+   "episodios": 2854,
+   "sospechosas": 14,
+   "realistaNeta": 667.95,
    "capital": {
     "500": 119.76,
     "1000": 164.15,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 111,
+  "n": 112,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9368,
-  "n": 2170,
-  "gan": 6052.98,
-  "nNeta": 800,
-  "neta": 2005.01
+  "conDato": 9392,
+  "n": 2182,
+  "gan": 6070.24,
+  "nNeta": 806,
+  "neta": 2008.53
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2972
+   "n": 2975
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3796
+   "n": 3802
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1835
+   "n": 1841
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 609
+   "n": 612
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 155
+   "n": 161
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 101
+   "n": 102
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797346800000,
-   "n": 2
-  },
   {
    "h": 1797350400000,
    "n": 12
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797620400000,
-   "n": 47
+   "n": 50
+  },
+  {
+   "h": 1797624000000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1797623043834,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 1.608,
-   "gan": 1,
+   "inicio": 1797626019967,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 45.15,
+   "gan": 3.87,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797625894924,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 47.166,
+   "gan": 3.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797625909564,
+   "titulo": "FC Dordrecht vs. FC Den Bosch",
+   "dur": 1,
+   "gan": 0.69,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797623018779,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 17.529,
-   "gan": 1,
+   "inicio": 1797625037260,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 806.049,
+   "gan": 4.1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797625766749,
+   "titulo": "US Lecce vs. FC Internazionale Milano",
+   "dur": 0.944,
+   "gan": 0.6,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797625513011,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 0.037,
+   "gan": 0.53,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797625459873,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 1.074,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797622997007,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 10.796,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625163797,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 31.235,
+   "gan": 0.92,
+   "neta": 0.76,
    "lado": "si"
   },
   {
-   "inicio": 1797622933798,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 1.902,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625158628,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 4.917,
+   "gan": 0.57,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1797622894056,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 28.166,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625135639,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 22.687,
+   "gan": 0.57,
+   "neta": 0.37,
    "lado": "si"
   },
   {
-   "inicio": 1797622861979,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 12.432,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625100847,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 34.503,
+   "gan": 0.53,
+   "neta": 0.34,
    "lado": "si"
   },
   {
-   "inicio": 1797622824952,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 21.827,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625125507,
+   "titulo": "FC Bayern München vs. SV Werder Bremen - Halftime Result",
+   "dur": 0.29,
+   "gan": 0.77,
+   "neta": 0.56,
    "lado": "si"
   },
   {
-   "inicio": 1797622807449,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 12.037,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625098264,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 2.287,
+   "gan": 0.89,
+   "neta": 0.63,
    "lado": "si"
   },
   {
-   "inicio": 1797622787139,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 13.082,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625067063,
+   "titulo": "# of views of next MrBeast Gaming video on day 1?",
+   "dur": 30.779,
+   "gan": 0.92,
+   "neta": 0.76,
    "lado": "si"
   },
   {
-   "inicio": 1797622764311,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 15.422,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797622739755,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 12.263,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797622713605,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 13.168,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797622687746,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 16.034,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797622661833,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 21.097,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797622649831,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 0.982,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797625084056,
+   "titulo": "FC Bayern München vs. SV Werder Bremen - Halftime Result",
+   "dur": 0.171,
+   "gan": 0.73,
+   "neta": 0.65,
    "lado": "si"
   }
  ]
