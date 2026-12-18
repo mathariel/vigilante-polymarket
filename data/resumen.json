@@ -1,36 +1,36 @@
 {
- "actualizado": 1797571589916,
+ "actualizado": 1797574607721,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797568589608,
-  "fin": 1797571589916,
-  "mensajes": 9254969,
+  "inicio": 1797571607395,
+  "fin": 1797574607721,
+  "mensajes": 8869844,
   "reconexiones": 0,
-  "eventos": 541,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9153,
- "falsos": 5469,
+ "total": 9137,
+ "falsos": 5456,
  "largos": {
-  "episodios": 20434,
-  "eventos": 134,
+  "episodios": 20469,
+  "eventos": 135,
   "dias": 7
  },
  "enEspera": {
   "episodios": 218,
   "eventos": 34
  },
- "mediana": 0.278,
+ "mediana": 0.279,
  "captura": [
   {
    "s": 0.5,
-   "n": 3688,
-   "gan": 10071.5,
-   "nNeta": 1447,
-   "neta": 3369.93
+   "n": 3686,
+   "gan": 10068.77,
+   "nNeta": 1445,
+   "neta": 3369.1
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 108.83
   }
  ],
- "rentables": 3981,
+ "rentables": 3968,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
    "descartadas": 586,
    "neta": 219.8,
-   "dias": 11.08,
-   "semana": 138.9
+   "dias": 11.09,
+   "semana": 138.71
   },
   {
    "capital": 1000,
    "ops": 158,
    "descartadas": 586,
    "neta": 635.29,
-   "dias": 11.08,
-   "semana": 401.47
+   "dias": 11.09,
+   "semana": 400.92
   },
   {
    "capital": 2000,
    "ops": 168,
    "descartadas": 586,
    "neta": 885.75,
-   "dias": 11.08,
-   "semana": 559.74
+   "dias": 11.09,
+   "semana": 558.98
   }
  ],
  "maxBloqueoH": 24,
@@ -171,9 +171,9 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 95.8,
-   "episodios": 2426,
-   "sospechosas": 8,
+   "horas": 96.7,
+   "episodios": 2427,
+   "sospechosas": 9,
    "realistaNeta": 594.71,
    "capital": {
     "500": 81.79,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 106,
+  "n": 107,
   "top": [
    {
     "inicio": 1797007622576,
@@ -279,20 +279,20 @@
     "ret": 31.8
    },
    {
-    "inicio": 1796819714999,
-    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
-    "lado": "no",
-    "dur": 1.205,
-    "gan": 15.65,
-    "neta": 14.45,
-    "costo": 86.69,
-    "ret": 18.1
+    "inicio": 1797573625462,
+    "titulo": "Highest temperature in Toronto on December 18?",
+    "lado": "si",
+    "dur": 0.004,
+    "gan": 16.24,
+    "neta": 15.94,
+    "costo": 116.82,
+    "ret": 13.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9047,
+  "conDato": 9030,
   "n": 2050,
   "gan": 5689.15,
   "nNeta": 760,
@@ -302,12 +302,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2904
+   "n": 2892
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3691
+   "n": 3687
   },
   {
    "et": "1–5 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797282000000,
-   "n": 160
-  },
   {
    "h": 1797285600000,
    "n": 65
@@ -690,9 +686,21 @@
   {
    "h": 1797566400000,
    "n": 2
+  },
+  {
+   "h": 1797573600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797573625462,
+   "titulo": "Highest temperature in Toronto on December 18?",
+   "dur": 0.004,
+   "gan": 16.24,
+   "neta": 15.94,
+   "lado": "si"
+  },
   {
    "inicio": 1797567463103,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
@@ -801,14 +809,6 @@
    "inicio": 1797548235173,
    "titulo": "Hellas Verona FC vs. US Cremonese",
    "dur": 621.705,
-   "gan": 3.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797547423262,
-   "titulo": "Hellas Verona FC vs. US Cremonese",
-   "dur": 11.294,
    "gan": 3.53,
    "neta": 0,
    "lado": "no"
