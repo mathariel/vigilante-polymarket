@@ -1,21 +1,21 @@
 {
- "actualizado": 1797595837216,
+ "actualizado": 1797598864873,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797592836819,
-  "fin": 1797595837216,
-  "mensajes": 9035891,
-  "reconexiones": 18,
-  "eventos": 570,
+  "inicio": 1797595864511,
+  "fin": 1797598864873,
+  "mensajes": 9381388,
+  "reconexiones": 4,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 13,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 7,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.09
  },
- "total": 9195,
- "falsos": 5262,
+ "total": 9203,
+ "falsos": 5257,
  "largos": {
-  "episodios": 20645,
+  "episodios": 20649,
   "eventos": 138,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 218,
   "eventos": 34
  },
- "mediana": 0.28,
+ "mediana": 0.281,
  "captura": [
   {
    "s": 0.5,
-   "n": 3717,
-   "gan": 10138.23,
-   "nNeta": 1456,
-   "neta": 3386.24
+   "n": 3721,
+   "gan": 10148.46,
+   "nNeta": 1459,
+   "neta": 3386.33
   },
   {
    "s": 2,
-   "n": 1571,
-   "gan": 4873.54,
-   "nNeta": 513,
-   "neta": 1741.77
+   "n": 1575,
+   "gan": 4879.66,
+   "nNeta": 516,
+   "neta": 1741.86
   },
   {
    "s": 5,
-   "n": 820,
-   "gan": 2042.97,
+   "n": 821,
+   "gan": 2043.54,
    "nNeta": 219,
    "neta": 361.63
   },
   {
    "s": 30,
-   "n": 257,
-   "gan": 681.41,
+   "n": 258,
+   "gan": 681.98,
    "nNeta": 55,
    "neta": 108.83
   }
  ],
- "rentables": 3990,
+ "rentables": 3992,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
-   "descartadas": 589,
+   "descartadas": 592,
    "neta": 229.1,
-   "dias": 11.34,
-   "semana": 141.45
+   "dias": 11.37,
+   "semana": 141.01
   },
   {
    "capital": 1000,
    "ops": 160,
-   "descartadas": 589,
+   "descartadas": 592,
    "neta": 644.59,
-   "dias": 11.34,
-   "semana": 397.97
+   "dias": 11.37,
+   "semana": 396.75
   },
   {
    "capital": 2000,
    "ops": 170,
-   "descartadas": 589,
+   "descartadas": 592,
    "neta": 895.05,
-   "dias": 11.34,
-   "semana": 552.61
+   "dias": 11.37,
+   "semana": 550.91
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 101.7,
-   "episodios": 2485,
+   "horas": 102.5,
+   "episodios": 2493,
    "sospechosas": 9,
-   "realistaNeta": 604.74,
+   "realistaNeta": 604.83,
    "capital": {
     "500": 91.09,
     "1000": 130.65,
@@ -292,27 +292,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9088,
-  "n": 2070,
-  "gan": 5730.12,
-  "nNeta": 765,
-  "neta": 1946.48
+  "conDato": 9096,
+  "n": 2074,
+  "gan": 5736.24,
+  "nNeta": 768,
+  "neta": 1946.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2904
+   "n": 2906
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3708
+   "n": 3710
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1752
+   "n": 1755
   },
   {
    "et": "5–30 s",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 109
   }
  ],
  "porEvento": [
@@ -689,10 +689,74 @@
   },
   {
    "h": 1797595200000,
-   "n": 1
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797595787872,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 984.781,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797596279797,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.19,
+   "gan": 1.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596279506,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.232,
+   "gan": 3.1,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596278016,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.024,
+   "gan": 3.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596275368,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.16,
+   "gan": 3.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596274068,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.309,
+   "gan": 3.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596273131,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.074,
+   "gan": 3.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797596270894,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.018,
+   "gan": 0.83,
+   "neta": 0.03,
+   "lado": "si"
+  },
   {
    "inicio": 1797595618264,
    "titulo": "CF Estrela da Amadora vs. CS Marítimo",
@@ -748,70 +812,6 @@
    "gan": 0.57,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797594937808,
-   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
-   "dur": 5.977,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797594876311,
-   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
-   "dur": 13.167,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797594785144,
-   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
-   "dur": 45.018,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797594692549,
-   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
-   "dur": 45.849,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797594652626,
-   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
-   "dur": 0.283,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797593502724,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797590274230,
-   "titulo": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "dur": 1281.588,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797590288014,
-   "titulo": "Sydney FC vs. Perth Glory FC",
-   "dur": 0.279,
-   "gan": 0.79,
-   "neta": 0.57,
-   "lado": "si"
   }
  ]
 }
