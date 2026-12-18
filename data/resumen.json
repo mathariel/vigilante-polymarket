@@ -1,21 +1,21 @@
 {
- "actualizado": 1797583737645,
+ "actualizado": 1797586757775,
  "inicio": 1796612340365,
  "ejecucion": {
-  "inicio": 1797580737387,
-  "fin": 1797583737645,
-  "mensajes": 9039116,
-  "reconexiones": 0,
-  "eventos": 568,
+  "inicio": 1797583757391,
+  "fin": 1797586757775,
+  "mensajes": 9396606,
+  "reconexiones": 5,
+  "eventos": 569,
   "errores": [],
   "nuevos": 5,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.47
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9146,
+ "total": 9151,
  "falsos": 5370,
  "largos": {
-  "episodios": 20566,
+  "episodios": 20567,
   "eventos": 136,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3692,
-   "gan": 10089.21,
-   "nNeta": 1448,
-   "neta": 3369.65
+   "n": 3694,
+   "gan": 10090.57,
+   "nNeta": 1449,
+   "neta": 3369.76
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 108.83
   }
  ],
- "rentables": 3972,
+ "rentables": 3976,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
    "descartadas": 588,
    "neta": 219.8,
-   "dias": 11.2,
-   "semana": 137.4
+   "dias": 11.23,
+   "semana": 136.97
   },
   {
    "capital": 1000,
    "ops": 158,
    "descartadas": 588,
    "neta": 635.29,
-   "dias": 11.2,
-   "semana": 397.14
+   "dias": 11.23,
+   "semana": 395.9
   },
   {
    "capital": 2000,
    "ops": 168,
    "descartadas": 588,
    "neta": 885.75,
-   "dias": 11.2,
-   "semana": 553.71
+   "dias": 11.23,
+   "semana": 551.98
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 99.2,
-   "episodios": 2436,
+   "horas": 100,
+   "episodios": 2441,
    "sospechosas": 9,
    "realistaNeta": 595.18,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9039,
-  "n": 2054,
-  "gan": 5699.07,
+  "conDato": 9044,
+  "n": 2055,
+  "gan": 5699.71,
   "nNeta": 762,
   "neta": 1936.92
  },
@@ -302,17 +302,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2892
+   "n": 2894
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3690
+   "n": 3692
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1742
+   "n": 1743
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797296400000,
-   "n": 1
-  },
   {
    "h": 1797300000000,
    "n": 2
@@ -689,10 +685,54 @@
   },
   {
    "h": 1797580800000,
-   "n": 5
+   "n": 7
+  },
+  {
+   "h": 1797584400000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797586201662,
+   "titulo": "Highest temperature in Lucknow on December 18?",
+   "dur": 0.133,
+   "gan": 2.39,
+   "neta": 2.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797585626473,
+   "titulo": "Highest temperature in Karachi on December 18?",
+   "dur": 0.013,
+   "gan": 1.75,
+   "neta": 1.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797584651467,
+   "titulo": "Highest temperature in Miami on December 20?",
+   "dur": 0.004,
+   "gan": 0.57,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797584096514,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.902,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797583848527,
+   "titulo": "Persik Kediri vs. Java United FC",
+   "dur": 0.842,
+   "gan": 0.72,
+   "neta": 0.11,
+   "lado": "no"
+  },
   {
    "inicio": 1797583598644,
    "titulo": "Sydney FC vs. Perth Glory FC",
@@ -771,46 +811,6 @@
    "dur": 0.004,
    "gan": 16.24,
    "neta": 15.94,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797567463103,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
-   "dur": 0.009,
-   "gan": 0.55,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797567463085,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
-   "dur": 0.006,
-   "gan": 0.58,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797562565358,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 909.394,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797562541912,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 1.074,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797562521913,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 1.485,
-   "gan": 0.51,
-   "neta": 0,
    "lado": "si"
   }
  ]
