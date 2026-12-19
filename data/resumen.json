@@ -1,21 +1,21 @@
 {
- "actualizado": 1797688272096,
+ "actualizado": 1797691293788,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797685271824,
-  "fin": 1797688272096,
-  "mensajes": 14567486,
+  "inicio": 1797688293422,
+  "fin": 1797691293788,
+  "mensajes": 12920082,
   "reconexiones": 0,
-  "eventos": 654,
+  "eventos": 648,
   "errores": [],
-  "nuevos": 68,
-  "nuevosRentables": 4,
-  "nuevosNeta": 4.36
+  "nuevos": 49,
+  "nuevosRentables": 2,
+  "nuevosNeta": 20.87
  },
- "total": 9898,
- "falsos": 5540,
+ "total": 9947,
+ "falsos": 5572,
  "largos": {
-  "episodios": 19887,
+  "episodios": 19813,
   "eventos": 147,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.297,
+ "mediana": 0.298,
  "captura": [
   {
    "s": 0.5,
-   "n": 4128,
-   "gan": 11868.48,
-   "nNeta": 1595,
-   "neta": 3687.34
+   "n": 4151,
+   "gan": 11975.35,
+   "nNeta": 1601,
+   "neta": 3737.68
   },
   {
    "s": 2,
-   "n": 1785,
-   "gan": 6109.95,
-   "nNeta": 573,
-   "neta": 1890.51
+   "n": 1792,
+   "gan": 6161.66,
+   "nNeta": 575,
+   "neta": 1911.38
   },
   {
    "s": 5,
-   "n": 948,
-   "gan": 2332.71,
+   "n": 951,
+   "gan": 2341.79,
    "nNeta": 247,
    "neta": 375
   },
   {
    "s": 30,
-   "n": 299,
-   "gan": 808.85,
+   "n": 300,
+   "gan": 815.68,
    "nNeta": 64,
    "neta": 113.33
   }
  ],
- "rentables": 4223,
+ "rentables": 4237,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 139,
-   "descartadas": 648,
-   "neta": 273.49,
-   "dias": 12.11,
-   "semana": 158.06
+   "ops": 140,
+   "descartadas": 649,
+   "neta": 294.12,
+   "dias": 12.15,
+   "semana": 169.49
   },
   {
    "capital": 1000,
-   "ops": 169,
-   "descartadas": 648,
-   "neta": 692.26,
-   "dias": 12.11,
-   "semana": 400.08
+   "ops": 170,
+   "descartadas": 649,
+   "neta": 712.89,
+   "dias": 12.15,
+   "semana": 410.81
   },
   {
    "capital": 2000,
-   "ops": 179,
-   "descartadas": 648,
-   "neta": 949.46,
-   "dias": 12.11,
-   "semana": 548.72
+   "ops": 180,
+   "descartadas": 649,
+   "neta": 970.09,
+   "dias": 12.15,
+   "semana": 559.03
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 125.8,
-   "episodios": 3249,
+   "horas": 126.7,
+   "episodios": 3298,
    "sospechosas": 22,
-   "realistaNeta": 748.57,
+   "realistaNeta": 769.44,
    "capital": {
-    "500": 135.1,
-    "1000": 179.59,
-    "2000": 238.49
+    "500": 155.73,
+    "1000": 200.22,
+    "2000": 259.12
    },
    "cumple": true
   }
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9778,
-  "n": 2327,
-  "gan": 7027.51,
-  "nNeta": 834,
-  "neta": 2086.4
+  "conDato": 9827,
+  "n": 2337,
+  "gan": 7090.1,
+  "nNeta": 836,
+  "neta": 2107.27
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3055
+   "n": 3067
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3950
+   "n": 3971
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1934
+   "n": 1947
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 649
+   "n": 651
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 128
+   "n": 129
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797411600000,
-   "n": 14
-  },
   {
    "h": 1797415200000,
    "n": 5
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797685200000,
-   "n": 70
+   "n": 75
+  },
+  {
+   "h": 1797688800000,
+   "n": 44
   }
  ],
  "recientes": [
   {
-   "inicio": 1797685272682,
+   "inicio": 1797691291812,
+   "titulo": "Kayserispor vs. Boluspor",
+   "dur": 1.613,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797688296419,
    "titulo": "AE Kifisia FC vs. Atromitos Athinon",
-   "dur": 2999.144,
-   "gan": 8.04,
+   "dur": 2997.006,
+   "gan": 6.83,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797688081413,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.784,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "no"
+   "inicio": 1797691291803,
+   "titulo": "Kayserispor vs. Boluspor",
+   "dur": 0.005,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1797688079416,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.45,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797687871387,
-   "titulo": "Watford FC vs. Bolton Wanderers FC",
-   "dur": 0.811,
-   "gan": 0.62,
-   "neta": 0.26,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797687871380,
-   "titulo": "Watford FC vs. Bolton Wanderers FC",
-   "dur": 0.004,
-   "gan": 1.03,
-   "neta": 0.64,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797687866607,
-   "titulo": "Northampton Town FC vs. Exeter City FC",
-   "dur": 1.044,
+   "inicio": 1797691289662,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 0.455,
    "gan": 1,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797687837473,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.348,
-   "gan": 1.63,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797687837119,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.008,
-   "gan": 0.78,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797687837025,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.089,
-   "gan": 0.94,
+   "inicio": 1797691286402,
+   "titulo": "Kayserispor vs. Boluspor",
+   "dur": 3.053,
+   "gan": 1.22,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797687829344,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.951,
-   "gan": 0.54,
+   "inicio": 1797691281120,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 5.034,
+   "gan": 0.58,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797687829046,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.295,
-   "gan": 0.54,
+   "inicio": 1797691260177,
+   "titulo": "US Sassuolo Calcio vs. Parma Calcio 1913",
+   "dur": 11.124,
+   "gan": 1.49,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797687818167,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.882,
-   "gan": 0.7,
-   "neta": 0.11,
+   "inicio": 1797691265264,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 2.108,
+   "gan": 3.98,
+   "neta": 2.9,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797691256773,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 0.328,
+   "gan": 1.52,
+   "neta": 0.89,
    "lado": "si"
   },
   {
-   "inicio": 1797687817856,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.008,
-   "gan": 0.75,
+   "inicio": 1797691256481,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 0.281,
+   "gan": 1.31,
+   "neta": 0.53,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797691256402,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 0.073,
+   "gan": 3.49,
+   "neta": 2.83,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797691256298,
+   "titulo": "CE Sabadell FC vs. UD Las Palmas",
+   "dur": 0.005,
+   "gan": 4.14,
+   "neta": 3.37,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797691190058,
+   "titulo": "US Sassuolo Calcio vs. Parma Calcio 1913",
+   "dur": 0.805,
+   "gan": 3,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797687816201,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.261,
-   "gan": 0.81,
+   "inicio": 1797691177613,
+   "titulo": "L.R. Vicenza vs. FC Südtirol",
+   "dur": 0.934,
+   "gan": 1.71,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797687816032,
-   "titulo": "VfL Wolfsburg vs. DSC Arminia Bielefeld",
-   "dur": 0.006,
-   "gan": 0.64,
-   "neta": 0.11,
-   "lado": "si"
+   "inicio": 1797691177471,
+   "titulo": "L.R. Vicenza vs. FC Südtirol",
+   "dur": 0.067,
+   "gan": 2.01,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
