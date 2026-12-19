@@ -1,21 +1,21 @@
 {
- "actualizado": 1797700354798,
+ "actualizado": 1797703373945,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797697354369,
-  "fin": 1797700354798,
-  "mensajes": 13318354,
+  "inicio": 1797700373568,
+  "fin": 1797703373945,
+  "mensajes": 10402726,
   "reconexiones": 0,
-  "eventos": 623,
+  "eventos": 569,
   "errores": [],
-  "nuevos": 100,
-  "nuevosRentables": 5,
-  "nuevosNeta": 5.55
+  "nuevos": 110,
+  "nuevosRentables": 18,
+  "nuevosNeta": 13.37
  },
- "total": 10393,
- "falsos": 5752,
+ "total": 10503,
+ "falsos": 5785,
  "largos": {
-  "episodios": 19199,
+  "episodios": 19060,
   "eventos": 148,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.304,
+ "mediana": 0.31,
  "captura": [
   {
    "s": 0.5,
-   "n": 4343,
-   "gan": 12356.9,
-   "nNeta": 1654,
-   "neta": 3781.28
+   "n": 4413,
+   "gan": 12545.43,
+   "nNeta": 1681,
+   "neta": 3820.1
   },
   {
    "s": 2,
-   "n": 1860,
-   "gan": 6303.04,
-   "nNeta": 590,
-   "neta": 1919.53
+   "n": 1894,
+   "gan": 6371.74,
+   "nNeta": 607,
+   "neta": 1932.64
   },
   {
    "s": 5,
-   "n": 990,
-   "gan": 2415.96,
-   "nNeta": 252,
-   "neta": 376.86
+   "n": 1006,
+   "gan": 2459.74,
+   "nNeta": 262,
+   "neta": 387.63
   },
   {
    "s": 30,
-   "n": 308,
-   "gan": 836.24,
-   "nNeta": 65,
-   "neta": 113.79
+   "n": 310,
+   "gan": 844.41,
+   "nNeta": 66,
+   "neta": 120.82
   }
  ],
- "rentables": 4350,
+ "rentables": 4386,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 146,
-   "descartadas": 660,
-   "neta": 297.34,
-   "dias": 12.25,
-   "semana": 169.88
+   "ops": 147,
+   "descartadas": 677,
+   "neta": 304.37,
+   "dias": 12.29,
+   "semana": 173.4
   },
   {
    "capital": 1000,
-   "ops": 176,
-   "descartadas": 660,
-   "neta": 716.69,
-   "dias": 12.25,
-   "semana": 409.47
+   "ops": 177,
+   "descartadas": 677,
+   "neta": 723.72,
+   "dias": 12.29,
+   "semana": 412.31
   },
   {
    "capital": 2000,
-   "ops": 186,
-   "descartadas": 660,
-   "neta": 973.89,
-   "dias": 12.25,
-   "semana": 556.42
+   "ops": 187,
+   "descartadas": 677,
+   "neta": 980.92,
+   "dias": 12.29,
+   "semana": 558.84
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 129.2,
-   "episodios": 3744,
+   "horas": 130,
+   "episodios": 3854,
    "sospechosas": 27,
-   "realistaNeta": 780.95,
+   "realistaNeta": 794.32,
    "capital": {
-    "500": 158.95,
-    "1000": 204.02,
-    "2000": 262.92
+    "500": 165.98,
+    "1000": 211.05,
+    "2000": 269.95
    },
    "cumple": true
   }
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10268,
-  "n": 2430,
-  "gan": 7263.18,
-  "nNeta": 853,
-  "neta": 2118.78
+  "conDato": 10378,
+  "n": 2471,
+  "gan": 7344.98,
+  "nNeta": 871,
+  "neta": 2132.15
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3151
+   "n": 3166
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4214
+   "n": 4259
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2026
+   "n": 2060
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 682
+   "n": 696
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 176
+   "n": 177
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 132
+   "n": 133
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797429600000,
-   "n": 28
-  },
   {
    "h": 1797433200000,
    "n": 41
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797699600000,
-   "n": 5
+   "n": 114
+  },
+  {
+   "h": 1797703200000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1797700246479,
-   "titulo": "Cosne USC Football vs. AJ Auxerre",
-   "dur": 0.197,
-   "gan": 0.52,
-   "neta": 0.16,
+   "inicio": 1797702523951,
+   "titulo": "FC Botoşani vs. FCSB - Halftime Result",
+   "dur": 849.621,
+   "gan": 0.5,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1797699969223,
-   "titulo": "AC Milan vs. Como 1907",
-   "dur": 1.529,
-   "gan": 1.01,
+   "inicio": 1797703318899,
+   "titulo": "Liverpool FC vs. Tottenham Hotspur FC",
+   "dur": 0.29,
+   "gan": 0.54,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699969167,
-   "titulo": "AC Milan vs. Como 1907",
-   "dur": 0.026,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699964605,
-   "titulo": "AC Milan vs. Como 1907",
-   "dur": 1.128,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699963056,
-   "titulo": "AC Milan vs. Como 1907",
-   "dur": 1.542,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699399435,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 3.946,
-   "gan": 1.44,
-   "neta": 1.2,
    "lado": "si"
   },
   {
-   "inicio": 1797699312424,
-   "titulo": "Wycombe Wanderers FC vs. Doncaster Rovers FC",
-   "dur": 0.317,
-   "gan": 0.94,
-   "neta": 0.78,
+   "inicio": 1797703081444,
+   "titulo": "Lannion FC vs. Le Mans FC",
+   "dur": 17.36,
+   "gan": 0.55,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797699263042,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 1.317,
-   "gan": 10.56,
-   "neta": 1.67,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699261130,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 1.557,
-   "gan": 3.27,
-   "neta": 0.29,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699257297,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 1.032,
-   "gan": 16.02,
-   "neta": 6.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699255416,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 0.066,
-   "gan": 0.63,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699254723,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 0.537,
-   "gan": 2.75,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699253540,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 0.983,
-   "gan": 2.6,
-   "neta": 0.28,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699247860,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 0.927,
-   "gan": 1.13,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797699246941,
-   "titulo": "SBV Excelsior vs. AZ",
-   "dur": 0.743,
-   "gan": 0.68,
+   "inicio": 1797703059726,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.509,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1797703059477,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.151,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703059173,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.102,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703058533,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.54,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703058029,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.147,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703057823,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.106,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703057274,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.247,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797703009805,
+   "titulo": "CA Osasuna vs. Villarreal CF",
+   "dur": 36.775,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797703033703,
+   "titulo": "Lannion FC vs. Le Mans FC",
+   "dur": 1.021,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797703027734,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 1.926,
+   "gan": 1.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797703025658,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.348,
+   "gan": 1.17,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797703025076,
+   "titulo": "RB Leipzig vs. BV Borussia 09 Dortmund",
+   "dur": 0.548,
+   "gan": 1.95,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
