@@ -1,21 +1,21 @@
 {
- "actualizado": 1797670143802,
+ "actualizado": 1797673163214,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797667143509,
-  "fin": 1797670143802,
-  "mensajes": 10138250,
-  "reconexiones": 0,
-  "eventos": 614,
+  "inicio": 1797670162833,
+  "fin": 1797673163214,
+  "mensajes": 9679885,
+  "reconexiones": 15,
+  "eventos": 620,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.06
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9735,
- "falsos": 5452,
+ "total": 9740,
+ "falsos": 5454,
  "largos": {
-  "episodios": 20104,
+  "episodios": 20105,
   "eventos": 146,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4029,
-   "gan": 11495.02,
+   "n": 4032,
+   "gan": 11524.37,
    "nNeta": 1559,
    "neta": 3585.73
   },
   {
    "s": 2,
-   "n": 1752,
-   "gan": 5959.96,
+   "n": 1753,
+   "gan": 5961.25,
    "nNeta": 563,
    "neta": 1881.13
   },
   {
    "s": 5,
-   "n": 931,
-   "gan": 2289.08,
+   "n": 932,
+   "gan": 2290.37,
    "nNeta": 241,
    "neta": 369.98
   },
   {
    "s": 30,
-   "n": 292,
-   "gan": 778.78,
+   "n": 293,
+   "gan": 780.07,
    "nNeta": 64,
    "neta": 113.33
   }
  ],
- "rentables": 4164,
+ "rentables": 4165,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
    "descartadas": 638,
    "neta": 269.2,
-   "dias": 11.9,
-   "semana": 158.32
+   "dias": 11.94,
+   "semana": 157.86
   },
   {
    "capital": 1000,
    "ops": 167,
    "descartadas": 638,
    "neta": 687.97,
-   "dias": 11.9,
-   "semana": 404.61
+   "dias": 11.94,
+   "semana": 403.42
   },
   {
    "capital": 2000,
    "ops": 177,
    "descartadas": 638,
    "neta": 945.17,
-   "dias": 11.9,
-   "semana": 555.87
+   "dias": 11.94,
+   "semana": 554.25
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 120.8,
-   "episodios": 3086,
+   "horas": 121.7,
+   "episodios": 3091,
    "sospechosas": 19,
    "realistaNeta": 739.01,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9618,
-  "n": 2275,
-  "gan": 6852.92,
+  "conDato": 9623,
+  "n": 2277,
+  "gan": 6863.67,
   "nNeta": 822,
   "neta": 2076.84
  },
@@ -302,17 +302,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3026
+   "n": 3027
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3881
+   "n": 3882
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1886
+   "n": 1888
   },
   {
    "et": "5–30 s",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 124
+   "n": 125
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797393600000,
-   "n": 5
-  },
   {
    "h": 1797397200000,
    "n": 1
@@ -689,10 +685,54 @@
   },
   {
    "h": 1797667200000,
-   "n": 10
+   "n": 13
+  },
+  {
+   "h": 1797670800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797672919321,
+   "titulo": "Cercle Brugge vs. SV Zulte Waregem",
+   "dur": 1.672,
+   "gan": 9.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797672901693,
+   "titulo": "Cercle Brugge vs. SV Zulte Waregem",
+   "dur": 1.37,
+   "gan": 19.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797670139843,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 539.833,
+   "gan": 1.29,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797670459576,
+   "titulo": "Melbourne City FC vs. Melbourne Victory FC",
+   "dur": 0.466,
+   "gan": 0.64,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797670459548,
+   "titulo": "Melbourne City FC vs. Melbourne Victory FC",
+   "dur": 0.019,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797668209211,
    "titulo": "Woking FC vs. Eastleigh FC",
@@ -772,46 +812,6 @@
    "gan": 1.13,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797667842752,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 18.646,
-   "gan": 0.57,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797667591097,
-   "titulo": "Kawasaki Frontale vs. Kashiwa Reysol",
-   "dur": 0.745,
-   "gan": 1.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797666806769,
-   "titulo": "Vissel Kōbe vs. Yokohama F·Marinos",
-   "dur": 0.139,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797666019141,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 596.372,
-   "gan": 1.02,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797666323923,
-   "titulo": "Vissel Kōbe vs. Yokohama F·Marinos",
-   "dur": 0.139,
-   "gan": 0.55,
-   "neta": 0.04,
-   "lado": "no"
   }
  ]
 }
