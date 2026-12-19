@@ -1,21 +1,21 @@
 {
- "actualizado": 1797712448690,
- "inicio": 1796639490327,
+ "actualizado": 1797715468167,
+ "inicio": 1796644880683,
  "ejecucion": {
-  "inicio": 1797709448271,
-  "fin": 1797712448690,
-  "mensajes": 8882739,
+  "inicio": 1797712467888,
+  "fin": 1797715468167,
+  "mensajes": 8389953,
   "reconexiones": 0,
-  "eventos": 545,
+  "eventos": 541,
   "errores": [],
-  "nuevos": 323,
-  "nuevosRentables": 41,
-  "nuevosNeta": 128.02
+  "nuevos": 191,
+  "nuevosRentables": 32,
+  "nuevosNeta": 93.76
  },
- "total": 11112,
- "falsos": 5652,
+ "total": 11301,
+ "falsos": 5532,
  "largos": {
-  "episodios": 18602,
+  "episodios": 18540,
   "eventos": 148,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 184,
   "eventos": 34
  },
- "mediana": 0.301,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 4632,
-   "gan": 13188.32,
-   "nNeta": 1774,
-   "neta": 3981.34
+   "n": 4728,
+   "gan": 13455.22,
+   "nNeta": 1817,
+   "neta": 4084.73
   },
   {
    "s": 2,
-   "n": 1975,
-   "gan": 6715.7,
-   "nNeta": 645,
-   "neta": 2028.43
+   "n": 2034,
+   "gan": 6890.77,
+   "nNeta": 672,
+   "neta": 2108.68
   },
   {
    "s": 5,
-   "n": 1032,
-   "gan": 2529.89,
-   "nNeta": 275,
-   "neta": 388.55
+   "n": 1055,
+   "gan": 2587.7,
+   "nNeta": 285,
+   "neta": 410.18
   },
   {
    "s": 30,
-   "n": 310,
-   "gan": 844.41,
+   "n": 314,
+   "gan": 849.77,
    "nNeta": 66,
    "neta": 120.82
   }
  ],
- "rentables": 4617,
+ "rentables": 4679,
  "porCapital": [
   {
    "capital": 500,
    "ops": 147,
-   "descartadas": 718,
+   "descartadas": 731,
    "neta": 292.02,
-   "dias": 12.34,
-   "semana": 165.61
+   "dias": 12.37,
+   "semana": 165.21
   },
   {
    "capital": 1000,
    "ops": 177,
-   "descartadas": 718,
+   "descartadas": 731,
    "neta": 717.42,
-   "dias": 12.34,
-   "semana": 406.87
+   "dias": 12.37,
+   "semana": 405.87
   },
   {
    "capital": 2000,
    "ops": 188,
-   "descartadas": 718,
+   "descartadas": 731,
    "neta": 990.77,
-   "dias": 12.34,
-   "semana": 561.9
+   "dias": 12.37,
+   "semana": 560.52
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 132.5,
-   "episodios": 4468,
+   "horas": 133.3,
+   "episodios": 4659,
    "sospechosas": 29,
-   "realistaNeta": 925.68,
+   "realistaNeta": 1019.44,
    "capital": {
     "500": 174.1,
     "1000": 227.46,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10985,
-  "n": 2575,
-  "gan": 7748.56,
-  "nNeta": 921,
-  "neta": 2240.8
+  "conDato": 11174,
+  "n": 2640,
+  "gan": 7954.55,
+  "nNeta": 953,
+  "neta": 2334.56
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3371
+   "n": 3418
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4511
+   "n": 4576
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2186
+   "n": 2240
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 722
+   "n": 741
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 177
+   "n": 181
   },
   {
    "et": "> 5 min",
@@ -339,6 +339,13 @@
    "mediana": 0.072
   },
   {
+   "titulo": "FC Basel 1893 vs. FC Zurich",
+   "n": 288,
+   "gan": 719,
+   "neta": 258.63,
+   "mediana": 0.333
+  },
+  {
    "titulo": "Highest temperature in Madrid on December 12?",
    "n": 281,
    "gan": 224.33,
@@ -351,13 +358,6 @@
    "gan": 331.95,
    "neta": 47.75,
    "mediana": 0.222
-  },
-  {
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "n": 219,
-   "gan": 535.16,
-   "neta": 161.27,
-   "mediana": 0.183
   },
   {
    "titulo": "Mardin 1969 Spor vs. Sariyer SK",
@@ -395,18 +395,14 @@
    "mediana": 0.383
   },
   {
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "n": 110,
-   "gan": 204.08,
-   "neta": 59.66,
-   "mediana": 0.245
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "n": 114,
+   "gan": 111.24,
+   "neta": 0.05,
+   "mediana": 0.147
   }
  ],
  "porHora": [
-  {
-   "h": 1797440400000,
-   "n": 31
-  },
   {
    "h": 1797444000000,
    "n": 33
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797710400000,
-   "n": 311
+   "n": 482
+  },
+  {
+   "h": 1797714000000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1797712442252,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.007,
-   "gan": 0.54,
-   "neta": 0.31,
+   "inicio": 1797715427882,
+   "titulo": "FC Utrecht vs. SC Heerenveen",
+   "dur": 0.24,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797715426696,
+   "titulo": "FC Utrecht vs. SC Heerenveen",
+   "dur": 0.023,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797715407613,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 0.58,
+   "gan": 0.58,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712440005,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 2.222,
-   "gan": 2.4,
-   "neta": 0.55,
+   "inicio": 1797715334526,
+   "titulo": "Deportivo Madryn vs. Colon de Santa Fe",
+   "dur": 0.09,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797715328421,
+   "titulo": "Lommel SK vs. RAAL La Louviere",
+   "dur": 0.273,
+   "gan": 0.58,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712437414,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 2.587,
-   "gan": 1.09,
-   "neta": 0.29,
+   "inicio": 1797715328354,
+   "titulo": "Lommel SK vs. RAAL La Louviere",
+   "dur": 0.051,
+   "gan": 0.58,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712436194,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.068,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435698,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.466,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435483,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.19,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435411,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.027,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435362,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.024,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435295,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.042,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435243,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.026,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797712435162,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.056,
+   "inicio": 1797714901247,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 2.588,
    "gan": 1.1,
-   "neta": 0.13,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797714900692,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 0.52,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797714893279,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 1.691,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797714893115,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 0.13,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797714779406,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 2.353,
+   "gan": 0.51,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712435092,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.047,
-   "gan": 1.3,
-   "neta": 0.32,
+   "inicio": 1797714656112,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 22.003,
+   "gan": 1.31,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712434880,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.183,
-   "gan": 1.2,
-   "neta": 0.22,
+   "inicio": 1797714601459,
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "dur": 30.762,
+   "gan": 1.09,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712434825,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 0.024,
-   "gan": 1.2,
-   "neta": 0.22,
+   "inicio": 1797714576917,
+   "titulo": "AS Roma vs. Juventus FC",
+   "dur": 0.767,
+   "gan": 1.12,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797712417612,
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "dur": 2.323,
-   "gan": 7.56,
-   "neta": 0.94,
+   "inicio": 1797714576451,
+   "titulo": "AS Roma vs. Juventus FC",
+   "dur": 0.356,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "no"
   }
  ]
