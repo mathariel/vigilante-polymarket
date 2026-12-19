@@ -1,21 +1,21 @@
 {
- "actualizado": 1797659313699,
+ "actualizado": 1797662332927,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797656313305,
-  "fin": 1797659313699,
-  "mensajes": 9946989,
+  "inicio": 1797659332526,
+  "fin": 1797662332927,
+  "mensajes": 11406147,
   "reconexiones": 0,
-  "eventos": 606,
+  "eventos": 617,
   "errores": [],
-  "nuevos": 8,
+  "nuevos": 14,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.49
+  "nuevosNeta": 0.69
  },
- "total": 9688,
- "falsos": 5432,
+ "total": 9705,
+ "falsos": 5441,
  "largos": {
-  "episodios": 20157,
+  "episodios": 20139,
   "eventos": 144,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 190,
   "eventos": 34
  },
- "mediana": 0.291,
+ "mediana": 0.292,
  "captura": [
   {
    "s": 0.5,
-   "n": 4006,
-   "gan": 11422.17,
-   "nNeta": 1553,
-   "neta": 3576.68
+   "n": 4019,
+   "gan": 11540.1,
+   "nNeta": 1556,
+   "neta": 3679.72
   },
   {
    "s": 2,
-   "n": 1740,
-   "gan": 5914.31,
+   "n": 1747,
+   "gan": 5921.51,
    "nNeta": 561,
    "neta": 1881.09
   },
   {
    "s": 5,
-   "n": 920,
-   "gan": 2243.76,
+   "n": 927,
+   "gan": 2251.01,
    "nNeta": 239,
    "neta": 369.94
   },
   {
    "s": 30,
-   "n": 286,
-   "gan": 737.05,
+   "n": 290,
+   "gan": 740.85,
    "nNeta": 64,
    "neta": 113.33
   }
  ],
- "rentables": 4140,
+ "rentables": 4144,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 137,
+   "ops": 138,
    "descartadas": 635,
-   "neta": 269.2,
-   "dias": 11.78,
-   "semana": 160.01
+   "neta": 269.89,
+   "dias": 11.81,
+   "semana": 159.94
   },
   {
    "capital": 1000,
-   "ops": 167,
+   "ops": 168,
    "descartadas": 635,
-   "neta": 687.97,
-   "dias": 11.78,
-   "semana": 408.91
+   "neta": 688.66,
+   "dias": 11.81,
+   "semana": 408.11
   },
   {
    "capital": 2000,
-   "ops": 177,
+   "ops": 178,
    "descartadas": 635,
-   "neta": 945.17,
-   "dias": 11.78,
-   "semana": 561.79
+   "neta": 945.86,
+   "dias": 11.81,
+   "semana": 560.54
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 119.2,
-   "episodios": 3039,
-   "sospechosas": 16,
-   "realistaNeta": 738.95,
+   "horas": 120,
+   "episodios": 3056,
+   "sospechosas": 18,
+   "realistaNeta": 739.64,
    "capital": {
-    "500": 130.81,
-    "1000": 175.3,
-    "2000": 234.2
+    "500": 131.5,
+    "1000": 175.99,
+    "2000": 234.89
    },
    "cumple": true
   }
@@ -186,8 +186,18 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 114,
+  "n": 116,
   "top": [
+   {
+    "inicio": 1797659541510,
+    "titulo": "Highest temperature in NYC on December 19?",
+    "lado": "si",
+    "dur": 1.095,
+    "gan": 112.65,
+    "neta": 111.86,
+    "costo": 173.46,
+    "ret": 64.9
+   },
    {
     "inicio": 1797007622576,
     "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
@@ -277,47 +287,37 @@
     "neta": 22.61,
     "costo": 38.91,
     "ret": 61.9
-   },
-   {
-    "inicio": 1797182290641,
-    "titulo": "FC Lugano vs. FC Thun",
-    "lado": "si",
-    "dur": 0.12,
-    "gan": 18.35,
-    "neta": 16.99,
-    "costo": 57.65,
-    "ret": 31.8
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9574,
-  "n": 2262,
-  "gan": 6806.76,
-  "nNeta": 819,
-  "neta": 2076.78
+  "conDato": 9589,
+  "n": 2270,
+  "gan": 6814.62,
+  "nNeta": 820,
+  "neta": 2077.47
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3013
+   "n": 3014
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3860
+   "n": 3867
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1884
+   "n": 1886
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 634
+   "n": 637
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 119
+   "n": 123
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797382800000,
-   "n": 612
-  },
   {
    "h": 1797386400000,
    "n": 26
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797656400000,
-   "n": 7
+   "n": 12
+  },
+  {
+   "h": 1797660000000,
+   "n": 12
   }
  ],
  "recientes": [
   {
-   "inicio": 1797658302828,
+   "inicio": 1797659330173,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 3002.356,
+   "gan": 1.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661902367,
+   "titulo": "Brisbane Roar FC vs. Western Sydney Wanderers FC",
+   "dur": 0.573,
+   "gan": 2.29,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797659306963,
+   "titulo": "Calcio Padova vs. Cesena FC",
+   "dur": 2582.337,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661864807,
+   "titulo": "Brisbane Roar FC vs. Western Sydney Wanderers FC",
+   "dur": 0.222,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661460174,
    "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 1010.48,
+   "dur": 362.298,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661391690,
+   "titulo": "Highest temperature in Tel Aviv on December 21?",
+   "dur": 0.291,
+   "gan": 0.8,
+   "neta": 0.67,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661073016,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.515,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661072981,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.012,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797661072597,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds - Halftime Result",
+   "dur": 0.352,
+   "gan": 1.2,
+   "neta": 0.96,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797660982045,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 11.159,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797660967425,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 11.082,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797660656954,
+   "titulo": "Vissel Kōbe vs. Yokohama F·Marinos",
+   "dur": 0.515,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797659323069,
+   "titulo": "Woking FC vs. Eastleigh FC",
+   "dur": 1119.439,
    "gan": 0.61,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797656264478,
-   "titulo": "Calcio Padova vs. Cesena FC",
-   "dur": 3048.83,
-   "gan": 1.02,
+   "inicio": 1797660286970,
+   "titulo": "Kashima Antlers vs. Tōkyō Verdy",
+   "dur": 12.422,
+   "gan": 2.33,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797656314270,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 2999.038,
-   "gan": 3.8,
+   "inicio": 1797660280040,
+   "titulo": "Kashima Antlers vs. Tōkyō Verdy",
+   "dur": 1.033,
+   "gan": 2.33,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797659135623,
-   "titulo": "Lowest temperature in Hong Kong on December 21?",
-   "dur": 3.191,
-   "gan": 1.44,
-   "neta": 1.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797657994997,
-   "titulo": "Nagoya Grampus vs. Sanfrecce Hiroshima",
-   "dur": 0.336,
-   "gan": 1.03,
-   "neta": 0.85,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797657765157,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 0.018,
-   "gan": 17.71,
-   "neta": 6.28,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797657456900,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 15.446,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797657456766,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 0.105,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797656771492,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797655801479,
-   "titulo": "Calcio Padova vs. Cesena FC",
-   "dur": 492.388,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797655148953,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 1144.914,
-   "gan": 1.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797655277375,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 14.932,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797655149029,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 3.593,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797655147995,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 1.027,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797655147179,
-   "titulo": "Wellington Phoenix FC vs. Auckland FC",
-   "dur": 0.553,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
