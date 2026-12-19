@@ -1,21 +1,21 @@
 {
- "actualizado": 1797638158659,
+ "actualizado": 1797641179677,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797635158242,
-  "fin": 1797638158659,
-  "mensajes": 7076289,
+  "inicio": 1797638179307,
+  "fin": 1797641179677,
+  "mensajes": 7834180,
   "reconexiones": 0,
-  "eventos": 566,
+  "eventos": 567,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.99
  },
- "total": 9607,
- "falsos": 5393,
+ "total": 9609,
+ "falsos": 5395,
  "largos": {
-  "episodios": 20210,
+  "episodios": 20216,
   "eventos": 143,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3956,
-   "gan": 10734.39,
-   "nNeta": 1546,
-   "neta": 3511.27
+   "n": 3958,
+   "gan": 10736.51,
+   "nNeta": 1547,
+   "neta": 3512.26
   },
   {
    "s": 2,
-   "n": 1707,
-   "gan": 5290.13,
-   "nNeta": 556,
-   "neta": 1830.15
+   "n": 1709,
+   "gan": 5292.25,
+   "nNeta": 557,
+   "neta": 1831.14
   },
   {
    "s": 5,
-   "n": 900,
-   "gan": 2206.69,
-   "nNeta": 238,
-   "neta": 368.95
+   "n": 902,
+   "gan": 2208.81,
+   "nNeta": 239,
+   "neta": 369.94
   },
   {
    "s": 30,
-   "n": 271,
-   "gan": 707.08,
-   "nNeta": 63,
-   "neta": 112.34
+   "n": 273,
+   "gan": 709.2,
+   "nNeta": 64,
+   "neta": 113.33
   }
  ],
- "rentables": 4130,
+ "rentables": 4131,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
-   "descartadas": 630,
+   "descartadas": 631,
    "neta": 269.2,
-   "dias": 11.53,
-   "semana": 163.41
+   "dias": 11.57,
+   "semana": 162.91
   },
   {
    "capital": 1000,
    "ops": 167,
-   "descartadas": 630,
+   "descartadas": 631,
    "neta": 687.97,
-   "dias": 11.53,
-   "semana": 417.59
+   "dias": 11.57,
+   "semana": 416.33
   },
   {
    "capital": 2000,
    "ops": 177,
-   "descartadas": 630,
+   "descartadas": 631,
    "neta": 945.17,
-   "dias": 11.53,
-   "semana": 573.72
+   "dias": 11.57,
+   "semana": 571.98
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 113.3,
-   "episodios": 2958,
+   "horas": 114.2,
+   "episodios": 2960,
    "sospechosas": 16,
-   "realistaNeta": 688.01,
+   "realistaNeta": 689,
    "capital": {
     "500": 130.81,
     "1000": 175.3,
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9493,
-  "n": 2226,
-  "gan": 6164.12,
-  "nNeta": 814,
-  "neta": 2025.84
+  "conDato": 9495,
+  "n": 2228,
+  "gan": 6166.24,
+  "nNeta": 815,
+  "neta": 2026.83
  },
  "duraciones": [
   {
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 107
+   "n": 109
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797361200000,
-   "n": 60
-  },
   {
    "h": 1797364800000,
    "n": 24
@@ -689,10 +685,30 @@
   },
   {
    "h": 1797634800000,
-   "n": 2
+   "n": 3
+  },
+  {
+   "h": 1797638400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797640521943,
+   "titulo": "United Rugby Championship: Ulster vs Ospreys",
+   "dur": 657.366,
+   "gan": 1.09,
+   "neta": 0.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797638147114,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 3032.195,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797636550847,
    "titulo": "Hornchurch FC vs. Harrogate Town AFC",
@@ -796,22 +812,6 @@
    "gan": 0.82,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797630384192,
-   "titulo": "Academica de Coimbra vs. AVS Futebol SAD",
-   "dur": 0.024,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797630264033,
-   "titulo": "CA Pontarlier vs. AS Saint-Étienne",
-   "dur": 7.568,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
