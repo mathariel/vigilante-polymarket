@@ -1,21 +1,21 @@
 {
- "actualizado": 1797715468167,
+ "actualizado": 1797718488634,
  "inicio": 1796644880683,
  "ejecucion": {
-  "inicio": 1797712467888,
-  "fin": 1797715468167,
-  "mensajes": 8389953,
+  "inicio": 1797715488214,
+  "fin": 1797718488634,
+  "mensajes": 7480553,
   "reconexiones": 0,
-  "eventos": 541,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 191,
-  "nuevosRentables": 32,
-  "nuevosNeta": 93.76
+  "nuevos": 89,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11301,
- "falsos": 5532,
+ "total": 11389,
+ "falsos": 5545,
  "largos": {
-  "episodios": 18540,
+  "episodios": 18445,
   "eventos": 148,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 184,
   "eventos": 34
  },
- "mediana": 0.305,
+ "mediana": 0.301,
  "captura": [
   {
    "s": 0.5,
-   "n": 4728,
-   "gan": 13455.22,
-   "nNeta": 1817,
-   "neta": 4084.73
+   "n": 4750,
+   "gan": 13705.85,
+   "nNeta": 1825,
+   "neta": 4128.57
   },
   {
    "s": 2,
-   "n": 2034,
-   "gan": 6890.77,
+   "n": 2038,
+   "gan": 6894.24,
    "nNeta": 672,
    "neta": 2108.68
   },
   {
    "s": 5,
-   "n": 1055,
-   "gan": 2587.7,
+   "n": 1058,
+   "gan": 2590.72,
    "nNeta": 285,
    "neta": 410.18
   },
   {
    "s": 30,
-   "n": 314,
-   "gan": 849.77,
+   "n": 315,
+   "gan": 851.62,
    "nNeta": 66,
    "neta": 120.82
   }
  ],
- "rentables": 4679,
+ "rentables": 4734,
  "porCapital": [
   {
    "capital": 500,
    "ops": 147,
    "descartadas": 731,
    "neta": 292.02,
-   "dias": 12.37,
-   "semana": 165.21
+   "dias": 12.39,
+   "semana": 164.92
   },
   {
    "capital": 1000,
    "ops": 177,
    "descartadas": 731,
    "neta": 717.42,
-   "dias": 12.37,
-   "semana": 405.87
+   "dias": 12.39,
+   "semana": 405.16
   },
   {
    "capital": 2000,
    "ops": 188,
    "descartadas": 731,
    "neta": 990.77,
-   "dias": 12.37,
-   "semana": 560.52
+   "dias": 12.39,
+   "semana": 559.54
   }
  ],
  "maxBloqueoH": 24,
@@ -171,9 +171,9 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 133.3,
-   "episodios": 4659,
-   "sospechosas": 29,
+   "horas": 134.2,
+   "episodios": 4748,
+   "sospechosas": 30,
    "realistaNeta": 1019.44,
    "capital": {
     "500": 174.1,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 127,
+  "n": 128,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11174,
-  "n": 2640,
-  "gan": 7954.55,
+  "conDato": 11261,
+  "n": 2646,
+  "gan": 7962.08,
   "nNeta": 953,
   "neta": 2334.56
  },
@@ -302,22 +302,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3418
+   "n": 3467
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4576
+   "n": 4602
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2240
+   "n": 2250
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 741
+   "n": 743
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 133
+   "n": 134
   }
  ],
  "porEvento": [
@@ -396,9 +396,9 @@
   },
   {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "n": 114,
-   "gan": 111.24,
-   "neta": 0.05,
+   "n": 119,
+   "gan": 114.8,
+   "neta": 1.43,
    "mediana": 0.147
   }
  ],
@@ -689,127 +689,127 @@
   },
   {
    "h": 1797714000000,
-   "n": 20
+   "n": 109
   }
  ],
  "recientes": [
   {
-   "inicio": 1797715427882,
+   "inicio": 1797716212659,
+   "titulo": "Royal Charleroi SC vs. KRC Genk",
+   "dur": 2275.558,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717249161,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 1.561,
+   "gan": 4.15,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797717164886,
    "titulo": "FC Utrecht vs. SC Heerenveen",
-   "dur": 0.24,
-   "gan": 1.46,
+   "dur": 0.843,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797715426696,
-   "titulo": "FC Utrecht vs. SC Heerenveen",
-   "dur": 0.023,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1797717153025,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 1.003,
+   "gan": 350.07,
+   "neta": 100.19,
+   "lado": "no"
   },
   {
-   "inicio": 1797715407613,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 0.58,
+   "inicio": 1797717144463,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.027,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717143941,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.07,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717142468,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.093,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717134570,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.027,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717134515,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.028,
+   "gan": 1.08,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717132286,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 2.201,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797717119099,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 5.636,
    "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797715334526,
-   "titulo": "Deportivo Madryn vs. Colon de Santa Fe",
-   "dur": 0.09,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797715328421,
-   "titulo": "Lommel SK vs. RAAL La Louviere",
-   "dur": 0.273,
-   "gan": 0.58,
+   "inicio": 1797717099470,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 1.122,
+   "gan": 0.84,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797715328354,
-   "titulo": "Lommel SK vs. RAAL La Louviere",
-   "dur": 0.051,
-   "gan": 0.58,
+   "inicio": 1797717096189,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.879,
+   "gan": 0.72,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797714901247,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 2.588,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797714900692,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 0.52,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797714893279,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 1.691,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797714893115,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 0.13,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797714779406,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 2.353,
-   "gan": 0.51,
+   "inicio": 1797717093630,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 1.08,
+   "gan": 0.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797714656112,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 22.003,
-   "gan": 1.31,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797714601459,
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "dur": 30.762,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797714576917,
-   "titulo": "AS Roma vs. Juventus FC",
-   "dur": 0.767,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797714576451,
-   "titulo": "AS Roma vs. Juventus FC",
-   "dur": 0.356,
-   "gan": 0.6,
+   "inicio": 1797717091157,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 1.016,
+   "gan": 0.96,
    "neta": 0,
    "lado": "no"
   }
