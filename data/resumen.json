@@ -1,21 +1,21 @@
 {
- "actualizado": 1797694314619,
+ "actualizado": 1797697334775,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797691314220,
-  "fin": 1797694314619,
-  "mensajes": 13072202,
+  "inicio": 1797694334383,
+  "fin": 1797697334775,
+  "mensajes": 14374507,
   "reconexiones": 0,
-  "eventos": 634,
+  "eventos": 636,
   "errores": [],
-  "nuevos": 167,
-  "nuevosRentables": 8,
-  "nuevosNeta": 2.82
+  "nuevos": 177,
+  "nuevosRentables": 4,
+  "nuevosNeta": 3.14
  },
- "total": 10115,
- "falsos": 5633,
+ "total": 10293,
+ "falsos": 5696,
  "largos": {
-  "episodios": 19589,
+  "episodios": 19351,
   "eventos": 148,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.299,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 4220,
-   "gan": 12082.89,
-   "nNeta": 1618,
-   "neta": 3749.04
+   "n": 4295,
+   "gan": 12219.02,
+   "nNeta": 1635,
+   "neta": 3759.3
   },
   {
    "s": 2,
-   "n": 1817,
-   "gan": 6208.92,
-   "nNeta": 583,
-   "neta": 1914.47
+   "n": 1850,
+   "gan": 6285.11,
+   "nNeta": 586,
+   "neta": 1917.52
   },
   {
    "s": 5,
-   "n": 965,
-   "gan": 2367.65,
-   "nNeta": 251,
-   "neta": 376.11
+   "n": 987,
+   "gan": 2406.98,
+   "nNeta": 252,
+   "neta": 376.86
   },
   {
    "s": 30,
-   "n": 303,
-   "gan": 827.2,
+   "n": 308,
+   "gan": 836.24,
    "nNeta": 65,
    "neta": 113.79
   }
  ],
- "rentables": 4265,
+ "rentables": 4314,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 143,
-   "descartadas": 654,
-   "neta": 295.16,
-   "dias": 12.18,
-   "semana": 169.6
+   "ops": 145,
+   "descartadas": 656,
+   "neta": 296.47,
+   "dias": 12.22,
+   "semana": 169.87
   },
   {
    "capital": 1000,
-   "ops": 173,
-   "descartadas": 654,
-   "neta": 713.93,
-   "dias": 12.18,
-   "semana": 410.23
+   "ops": 175,
+   "descartadas": 656,
+   "neta": 715.49,
+   "dias": 12.22,
+   "semana": 409.95
   },
   {
    "capital": 2000,
-   "ops": 183,
-   "descartadas": 654,
-   "neta": 971.13,
-   "dias": 12.18,
-   "semana": 558.02
+   "ops": 185,
+   "descartadas": 656,
+   "neta": 972.69,
+   "dias": 12.22,
+   "semana": 557.32
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 127.5,
-   "episodios": 3466,
-   "sospechosas": 23,
-   "realistaNeta": 772.26,
+   "horas": 128.3,
+   "episodios": 3644,
+   "sospechosas": 25,
+   "realistaNeta": 775.4,
    "capital": {
-    "500": 156.77,
-    "1000": 201.26,
-    "2000": 260.16
+    "500": 158.07,
+    "1000": 202.82,
+    "2000": 261.72
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 121,
+  "n": 123,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9994,
-  "n": 2369,
-  "gan": 7148.24,
-  "nNeta": 844,
-  "neta": 2110.09
+  "conDato": 10170,
+  "n": 2411,
+  "gan": 7232.29,
+  "nNeta": 848,
+  "neta": 2113.23
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3104
+   "n": 3126
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4063
+   "n": 4164
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1972
+   "n": 2004
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 662
+   "n": 679
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 172
+   "n": 176
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 131
+   "n": 132
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797418800000,
-   "n": 7
-  },
   {
    "h": 1797422400000,
    "n": 13
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797692400000,
-   "n": 123
+   "n": 213
+  },
+  {
+   "h": 1797696000000,
+   "n": 88
   }
  ],
  "recientes": [
   {
-   "inicio": 1797692166670,
-   "titulo": "Hapoel Tel Aviv FC vs. Hapoel Haifa FC",
-   "dur": 2147.554,
-   "gan": 0.91,
-   "neta": 0.78,
+   "inicio": 1797697318779,
+   "titulo": "Southampton FC vs. Blackburn Rovers FC",
+   "dur": 0.16,
+   "gan": 0.66,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797691287997,
-   "titulo": "AE Kifisia FC vs. Atromitos Athinon",
-   "dur": 3026.227,
-   "gan": 6.83,
+   "inicio": 1797697253676,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 12.261,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797694309151,
-   "titulo": "Burnley FC vs. Stoke City FC",
-   "dur": 0.006,
+   "inicio": 1797697251926,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 0.056,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697251114,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 0.164,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697250164,
+   "titulo": "1. FSV Mainz 05 vs. 1. FC Köln",
+   "dur": 0.325,
+   "gan": 0.96,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797697249927,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 0.102,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697246177,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 1.212,
+   "gan": 1.18,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697243229,
+   "titulo": "Manchester City FC vs. Hull City AFC",
+   "dur": 2.846,
+   "gan": 3.82,
+   "neta": 1.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697243639,
+   "titulo": "Elon Musk # tweets December 17 - December 19, 2026?",
+   "dur": 0.791,
+   "gan": 0.75,
+   "neta": 0.71,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797697230632,
+   "titulo": "FCV Dender EH vs. KAS Eupen",
+   "dur": 0.149,
+   "gan": 11.3,
+   "neta": 4.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797697181961,
+   "titulo": "SV 07 Elversberg vs. Hamburger SV",
+   "dur": 0.324,
+   "gan": 0.96,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797697134106,
+   "titulo": "SV 07 Elversberg vs. Hamburger SV",
+   "dur": 2.042,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797697128231,
+   "titulo": "SV 07 Elversberg vs. Hamburger SV",
+   "dur": 0.047,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797697118440,
+   "titulo": "FC Augsburg vs. SC Paderborn 07",
+   "dur": 0.932,
    "gan": 0.54,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797694284797,
-   "titulo": "US Sassuolo Calcio vs. Parma Calcio 1913",
-   "dur": 0.325,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694267513,
-   "titulo": "Southampton FC vs. Blackburn Rovers FC",
-   "dur": 0.331,
-   "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797694193184,
-   "titulo": "Valencia CF vs. RCD Espanyol de Barcelona",
-   "dur": 0.327,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694162711,
-   "titulo": "AFC Bournemouth vs. Coventry City FC",
-   "dur": 0.401,
-   "gan": 0.71,
-   "neta": 0,
+   "inicio": 1797697118556,
+   "titulo": "SV 07 Elversberg vs. Hamburger SV",
+   "dur": 0.132,
+   "gan": 0.64,
+   "neta": 0.02,
    "lado": "no"
-  },
-  {
-   "inicio": 1797694155089,
-   "titulo": "SK Beveren vs. Yellow-Red KV Mechelen",
-   "dur": 0.592,
-   "gan": 3.2,
-   "neta": 2.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694140839,
-   "titulo": "Calcio Padova vs. Cesena FC",
-   "dur": 0.695,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694093900,
-   "titulo": "Middlesbrough FC vs. Portsmouth FC",
-   "dur": 0.048,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694091076,
-   "titulo": "Norwich City FC vs. Wolverhampton Wanderers FC",
-   "dur": 0.318,
-   "gan": 1.76,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694089181,
-   "titulo": "US Sassuolo Calcio vs. Parma Calcio 1913",
-   "dur": 0.828,
-   "gan": 1.11,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694071390,
-   "titulo": "Wrexham AFC vs. Queens Park Rangers FC",
-   "dur": 0.127,
-   "gan": 2.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694062055,
-   "titulo": "Wrexham AFC vs. Queens Park Rangers FC",
-   "dur": 0.325,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797694044156,
-   "titulo": "Southampton FC vs. Blackburn Rovers FC",
-   "dur": 0.339,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
