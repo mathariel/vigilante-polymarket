@@ -1,21 +1,21 @@
 {
- "actualizado": 1797706409866,
+ "actualizado": 1797709428977,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797703409600,
-  "fin": 1797706409866,
-  "mensajes": 11288362,
+  "inicio": 1797706428623,
+  "fin": 1797709428977,
+  "mensajes": 9439819,
   "reconexiones": 0,
-  "eventos": 574,
+  "eventos": 569,
   "errores": [],
-  "nuevos": 191,
+  "nuevos": 100,
   "nuevosRentables": 5,
-  "nuevosNeta": 1.8
+  "nuevosNeta": 1.54
  },
- "total": 10692,
- "falsos": 5862,
+ "total": 10792,
+ "falsos": 5906,
  "largos": {
-  "episodios": 18797,
+  "episodios": 18659,
   "eventos": 148,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.305,
+ "mediana": 0.308,
  "captura": [
   {
    "s": 0.5,
-   "n": 4479,
-   "gan": 12689.31,
-   "nNeta": 1696,
-   "neta": 3824.77
+   "n": 4533,
+   "gan": 12766.59,
+   "nNeta": 1711,
+   "neta": 3831.17
   },
   {
    "s": 2,
-   "n": 1911,
-   "gan": 6434.41,
-   "nNeta": 611,
-   "neta": 1933.44
+   "n": 1929,
+   "gan": 6462.84,
+   "nNeta": 614,
+   "neta": 1933.8
   },
   {
    "s": 5,
-   "n": 1012,
-   "gan": 2495.34,
+   "n": 1019,
+   "gan": 2500.49,
    "nNeta": 264,
    "neta": 388.21
   },
@@ -54,31 +54,31 @@
    "neta": 120.82
   }
  ],
- "rentables": 4421,
+ "rentables": 4441,
  "porCapital": [
   {
    "capital": 500,
    "ops": 147,
-   "descartadas": 682,
+   "descartadas": 687,
    "neta": 304.37,
-   "dias": 12.32,
-   "semana": 172.99
+   "dias": 12.35,
+   "semana": 172.5
   },
   {
    "capital": 1000,
    "ops": 177,
-   "descartadas": 682,
+   "descartadas": 687,
    "neta": 723.72,
-   "dias": 12.32,
-   "semana": 411.33
+   "dias": 12.35,
+   "semana": 410.17
   },
   {
    "capital": 2000,
    "ops": 187,
-   "descartadas": 682,
+   "descartadas": 687,
    "neta": 980.92,
-   "dias": 12.32,
-   "semana": 557.52
+   "dias": 12.35,
+   "semana": 555.94
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 130.8,
-   "episodios": 4045,
+   "horas": 131.7,
+   "episodios": 4145,
    "sospechosas": 29,
-   "realistaNeta": 796.12,
+   "realistaNeta": 797.66,
    "capital": {
     "500": 165.98,
     "1000": 211.05,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10565,
-  "n": 2493,
-  "gan": 7420.88,
-  "nNeta": 876,
-  "neta": 2133.95
+  "conDato": 10665,
+  "n": 2517,
+  "gan": 7458.16,
+  "nNeta": 881,
+  "neta": 2135.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3217
+   "n": 3244
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4363
+   "n": 4396
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2088
+   "n": 2121
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 702
+   "n": 709
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797433200000,
-   "n": 41
-  },
   {
    "h": 1797436800000,
    "n": 74
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797703200000,
-   "n": 192
+   "n": 207
+  },
+  {
+   "h": 1797706800000,
+   "n": 85
   }
  ],
  "recientes": [
   {
-   "inicio": 1797706406367,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.913,
-   "gan": 0.6,
+   "inicio": 1797709002453,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.909,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797708999517,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 1.136,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797708962387,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 1.254,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797708621691,
+   "titulo": "Almere City FC vs. Vitesse Arnhem",
+   "dur": 0.721,
+   "gan": 1,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797706403376,
-   "titulo": "CA Osasuna vs. Villarreal CF",
-   "dur": 0.101,
-   "gan": 0.61,
-   "neta": 0.24,
+   "inicio": 1797708608315,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 2.015,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708608269,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.03,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708608119,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.121,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708607774,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.064,
+   "gan": 1.2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708604728,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 2.935,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708603758,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.875,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708409306,
+   "titulo": "Ujpest FC Budapest vs. Ferencvarosi Budapest",
+   "dur": 1.464,
+   "gan": 0.65,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797708253163,
+   "titulo": "Fortuna Sittard vs. Sparta Rotterdam",
+   "dur": 0.434,
+   "gan": 0.72,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797706378236,
+   "inicio": 1797708112303,
    "titulo": "Liverpool FC vs. Tottenham Hotspur FC",
-   "dur": 0.702,
-   "gan": 2.32,
-   "neta": 0,
+   "dur": 1.122,
+   "gan": 0.79,
+   "neta": 0.41,
    "lado": "si"
   },
   {
-   "inicio": 1797706377253,
-   "titulo": "Real Sociedad de Fútbol B vs. Córdoba CF",
-   "dur": 0.217,
-   "gan": 1.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797706315629,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.265,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797706312748,
+   "inicio": 1797708049260,
    "titulo": "Liverpool FC vs. Tottenham Hotspur FC",
-   "dur": 0.605,
-   "gan": 2.01,
-   "neta": 0,
-   "lado": "no"
+   "dur": 1.385,
+   "gan": 1.01,
+   "neta": 0.04,
+   "lado": "si"
   },
   {
-   "inicio": 1797706310169,
+   "inicio": 1797708045833,
    "titulo": "Liverpool FC vs. Tottenham Hotspur FC",
-   "dur": 2.546,
-   "gan": 1.97,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706239185,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.092,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706239092,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.091,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706232035,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 5.947,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706231883,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.151,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706231734,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.147,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706230678,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.247,
-   "gan": 1.37,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706230580,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.096,
-   "gan": 1.18,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797706230424,
-   "titulo": "Burgos CF vs. Girona FC",
-   "dur": 0.153,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "no"
+   "dur": 3.424,
+   "gan": 2.35,
+   "neta": 0.09,
+   "lado": "si"
   }
  ]
 }
