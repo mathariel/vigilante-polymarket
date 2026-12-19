@@ -1,21 +1,21 @@
 {
- "actualizado": 1797697334775,
+ "actualizado": 1797700354798,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797694334383,
-  "fin": 1797697334775,
-  "mensajes": 14374507,
+  "inicio": 1797697354369,
+  "fin": 1797700354798,
+  "mensajes": 13318354,
   "reconexiones": 0,
-  "eventos": 636,
+  "eventos": 623,
   "errores": [],
-  "nuevos": 177,
-  "nuevosRentables": 4,
-  "nuevosNeta": 3.14
+  "nuevos": 100,
+  "nuevosRentables": 5,
+  "nuevosNeta": 5.55
  },
- "total": 10293,
- "falsos": 5696,
+ "total": 10393,
+ "falsos": 5752,
  "largos": {
-  "episodios": 19351,
+  "episodios": 19199,
   "eventos": 148,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.302,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 4295,
-   "gan": 12219.02,
-   "nNeta": 1635,
-   "neta": 3759.3
+   "n": 4343,
+   "gan": 12356.9,
+   "nNeta": 1654,
+   "neta": 3781.28
   },
   {
    "s": 2,
-   "n": 1850,
-   "gan": 6285.11,
-   "nNeta": 586,
-   "neta": 1917.52
+   "n": 1860,
+   "gan": 6303.04,
+   "nNeta": 590,
+   "neta": 1919.53
   },
   {
    "s": 5,
-   "n": 987,
-   "gan": 2406.98,
+   "n": 990,
+   "gan": 2415.96,
    "nNeta": 252,
    "neta": 376.86
   },
@@ -54,31 +54,31 @@
    "neta": 113.79
   }
  ],
- "rentables": 4314,
+ "rentables": 4350,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 145,
-   "descartadas": 656,
-   "neta": 296.47,
-   "dias": 12.22,
-   "semana": 169.87
+   "ops": 146,
+   "descartadas": 660,
+   "neta": 297.34,
+   "dias": 12.25,
+   "semana": 169.88
   },
   {
    "capital": 1000,
-   "ops": 175,
-   "descartadas": 656,
-   "neta": 715.49,
-   "dias": 12.22,
-   "semana": 409.95
+   "ops": 176,
+   "descartadas": 660,
+   "neta": 716.69,
+   "dias": 12.25,
+   "semana": 409.47
   },
   {
    "capital": 2000,
-   "ops": 185,
-   "descartadas": 656,
-   "neta": 972.69,
-   "dias": 12.22,
-   "semana": 557.32
+   "ops": 186,
+   "descartadas": 660,
+   "neta": 973.89,
+   "dias": 12.25,
+   "semana": 556.42
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 128.3,
-   "episodios": 3644,
-   "sospechosas": 25,
-   "realistaNeta": 775.4,
+   "horas": 129.2,
+   "episodios": 3744,
+   "sospechosas": 27,
+   "realistaNeta": 780.95,
    "capital": {
-    "500": 158.07,
-    "1000": 202.82,
-    "2000": 261.72
+    "500": 158.95,
+    "1000": 204.02,
+    "2000": 262.92
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 123,
+  "n": 125,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10170,
-  "n": 2411,
-  "gan": 7232.29,
-  "nNeta": 848,
-  "neta": 2113.23
+  "conDato": 10268,
+  "n": 2430,
+  "gan": 7263.18,
+  "nNeta": 853,
+  "neta": 2118.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3126
+   "n": 3151
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4164
+   "n": 4214
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2004
+   "n": 2026
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 679
+   "n": 682
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797422400000,
-   "n": 13
-  },
   {
    "h": 1797429600000,
    "n": 28
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797696000000,
-   "n": 88
+   "n": 183
+  },
+  {
+   "h": 1797699600000,
+   "n": 5
   }
  ],
  "recientes": [
   {
-   "inicio": 1797697318779,
-   "titulo": "Southampton FC vs. Blackburn Rovers FC",
-   "dur": 0.16,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797697253676,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 12.261,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797697251926,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 0.056,
+   "inicio": 1797700246479,
+   "titulo": "Cosne USC Football vs. AJ Auxerre",
+   "dur": 0.197,
    "gan": 0.52,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797699969223,
+   "titulo": "AC Milan vs. Como 1907",
+   "dur": 1.529,
+   "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797697251114,
+   "inicio": 1797699969167,
+   "titulo": "AC Milan vs. Como 1907",
+   "dur": 0.026,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699964605,
+   "titulo": "AC Milan vs. Como 1907",
+   "dur": 1.128,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699963056,
+   "titulo": "AC Milan vs. Como 1907",
+   "dur": 1.542,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699399435,
    "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 0.164,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797697250164,
-   "titulo": "1. FSV Mainz 05 vs. 1. FC Köln",
-   "dur": 0.325,
-   "gan": 0.96,
-   "neta": 0.13,
+   "dur": 3.946,
+   "gan": 1.44,
+   "neta": 1.2,
    "lado": "si"
   },
   {
-   "inicio": 1797697249927,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 0.102,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797697246177,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 1.212,
-   "gan": 1.18,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797697243229,
-   "titulo": "Manchester City FC vs. Hull City AFC",
-   "dur": 2.846,
-   "gan": 3.82,
-   "neta": 1.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797697243639,
-   "titulo": "Elon Musk # tweets December 17 - December 19, 2026?",
-   "dur": 0.791,
-   "gan": 0.75,
-   "neta": 0.71,
+   "inicio": 1797699312424,
+   "titulo": "Wycombe Wanderers FC vs. Doncaster Rovers FC",
+   "dur": 0.317,
+   "gan": 0.94,
+   "neta": 0.78,
    "lado": "si"
   },
   {
-   "inicio": 1797697230632,
-   "titulo": "FCV Dender EH vs. KAS Eupen",
-   "dur": 0.149,
-   "gan": 11.3,
-   "neta": 4.99,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797697181961,
-   "titulo": "SV 07 Elversberg vs. Hamburger SV",
-   "dur": 0.324,
-   "gan": 0.96,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797697134106,
-   "titulo": "SV 07 Elversberg vs. Hamburger SV",
-   "dur": 2.042,
-   "gan": 0.62,
-   "neta": 0,
+   "inicio": 1797699263042,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 1.317,
+   "gan": 10.56,
+   "neta": 1.67,
    "lado": "no"
   },
   {
-   "inicio": 1797697128231,
-   "titulo": "SV 07 Elversberg vs. Hamburger SV",
-   "dur": 0.047,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797697118440,
-   "titulo": "FC Augsburg vs. SC Paderborn 07",
-   "dur": 0.932,
-   "gan": 0.54,
-   "neta": 0,
+   "inicio": 1797699261130,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 1.557,
+   "gan": 3.27,
+   "neta": 0.29,
    "lado": "no"
   },
   {
-   "inicio": 1797697118556,
-   "titulo": "SV 07 Elversberg vs. Hamburger SV",
-   "dur": 0.132,
-   "gan": 0.64,
-   "neta": 0.02,
+   "inicio": 1797699257297,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 1.032,
+   "gan": 16.02,
+   "neta": 6.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699255416,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 0.066,
+   "gan": 0.63,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699254723,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 0.537,
+   "gan": 2.75,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699253540,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 0.983,
+   "gan": 2.6,
+   "neta": 0.28,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699247860,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 0.927,
+   "gan": 1.13,
+   "neta": 0.39,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797699246941,
+   "titulo": "SBV Excelsior vs. AZ",
+   "dur": 0.743,
+   "gan": 0.68,
+   "neta": 0,
    "lado": "no"
   }
  ]
