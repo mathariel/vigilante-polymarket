@@ -1,21 +1,21 @@
 {
- "actualizado": 1797682218375,
+ "actualizado": 1797685235793,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797679218073,
-  "fin": 1797682218375,
-  "mensajes": 9214162,
+  "inicio": 1797682235495,
+  "fin": 1797685235793,
+  "mensajes": 12259311,
   "reconexiones": 0,
-  "eventos": 623,
+  "eventos": 644,
   "errores": [],
-  "nuevos": 30,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.14
+  "nuevos": 45,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.74
  },
- "total": 9784,
- "falsos": 5473,
+ "total": 9830,
+ "falsos": 5497,
  "largos": {
-  "episodios": 20057,
+  "episodios": 19993,
   "eventos": 147,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.294,
+ "mediana": 0.296,
  "captura": [
   {
    "s": 0.5,
-   "n": 4066,
-   "gan": 11586.78,
-   "nNeta": 1565,
-   "neta": 3610.31
+   "n": 4094,
+   "gan": 11752.85,
+   "nNeta": 1579,
+   "neta": 3658.75
   },
   {
    "s": 2,
-   "n": 1767,
-   "gan": 5980.23,
-   "nNeta": 567,
-   "neta": 1884.45
+   "n": 1776,
+   "gan": 6054.89,
+   "nNeta": 569,
+   "neta": 1886.15
   },
   {
    "s": 5,
-   "n": 942,
-   "gan": 2307.68,
-   "nNeta": 245,
-   "neta": 373.3
+   "n": 946,
+   "gan": 2323.52,
+   "nNeta": 247,
+   "neta": 375
   },
   {
    "s": 30,
-   "n": 296,
-   "gan": 788.3,
+   "n": 298,
+   "gan": 800.89,
    "nNeta": 64,
    "neta": 113.33
   }
  ],
- "rentables": 4178,
+ "rentables": 4192,
  "porCapital": [
   {
    "capital": 500,
    "ops": 137,
-   "descartadas": 643,
+   "descartadas": 646,
    "neta": 269.2,
-   "dias": 12.04,
-   "semana": 156.49
+   "dias": 12.08,
+   "semana": 156.03
   },
   {
    "capital": 1000,
    "ops": 167,
-   "descartadas": 643,
+   "descartadas": 646,
    "neta": 687.97,
-   "dias": 12.04,
-   "semana": 399.91
+   "dias": 12.08,
+   "semana": 398.75
   },
   {
    "capital": 2000,
    "ops": 177,
-   "descartadas": 643,
+   "descartadas": 646,
    "neta": 945.17,
-   "dias": 12.04,
-   "semana": 549.42
+   "dias": 12.08,
+   "semana": 547.83
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 124.2,
-   "episodios": 3135,
-   "sospechosas": 20,
-   "realistaNeta": 742.47,
+   "horas": 125,
+   "episodios": 3181,
+   "sospechosas": 22,
+   "realistaNeta": 744.21,
    "capital": {
     "500": 130.81,
     "1000": 175.3,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 118,
+  "n": 120,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9666,
-  "n": 2305,
-  "gan": 6890.97,
-  "nNeta": 827,
-  "neta": 2080.3
+  "conDato": 9710,
+  "n": 2316,
+  "gan": 6968.48,
+  "nNeta": 830,
+  "neta": 2082.04
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3033
+   "n": 3042
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3890
+   "n": 3912
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1908
+   "n": 1919
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 646
+   "n": 648
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 170
+   "n": 171
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 126
+   "n": 127
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797408000000,
-   "n": 8
-  },
   {
    "h": 1797411600000,
    "n": 14
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797681600000,
-   "n": 21
+   "n": 65
+  },
+  {
+   "h": 1797685200000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1797680490792,
+   "inicio": 1797682207234,
    "titulo": "AE Kifisia FC vs. Atromitos Athinon",
-   "dur": 1727.284,
-   "gan": 6.01,
+   "dur": 3028.265,
+   "gan": 11.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797681930318,
-   "titulo": "Konyaspor vs. Eyüpspor",
-   "dur": 1.77,
-   "gan": 1.69,
+   "inicio": 1797685234586,
+   "titulo": "Sheffield Wednesday FC vs. Luton Town FC",
+   "dur": 0.686,
+   "gan": 1.5,
+   "neta": 1.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797685221258,
+   "titulo": "Brentford FC vs. Newcastle United FC",
+   "dur": 0.266,
+   "gan": 0.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797681925798,
-   "titulo": "NK Rudeš vs. HNK Gorica",
-   "dur": 1.004,
-   "gan": 1.65,
+   "inicio": 1797685053952,
+   "titulo": "Sepsi OSK vs. FK Csíkszereda Miercurea Ciuc",
+   "dur": 0.808,
+   "gan": 0.72,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797685018015,
+   "titulo": "Rayong FC vs. Bangkok United FC",
+   "dur": 0.528,
+   "gan": 1.66,
+   "neta": 1.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684507564,
+   "titulo": "Northampton Town FC vs. Exeter City FC",
+   "dur": 31.457,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684521575,
+   "titulo": "Millwall FC vs. Charlton Athletic FC",
+   "dur": 0.33,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684387594,
+   "titulo": "Watford FC vs. Bolton Wanderers FC",
+   "dur": 0.967,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684324502,
+   "titulo": "FC St. Pauli 1910 vs. Hertha BSC",
+   "dur": 0.832,
+   "gan": 2.4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684242409,
+   "titulo": "FC St. Pauli 1910 vs. Hertha BSC",
+   "dur": 3.587,
+   "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797681924971,
-   "titulo": "NK Rudeš vs. HNK Gorica",
-   "dur": 0.806,
-   "gan": 1.65,
+   "inicio": 1797684162655,
+   "titulo": "Bristol City FC vs. Cardiff City FC",
+   "dur": 0.779,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797684031414,
+   "titulo": "Rayong FC vs. Bangkok United FC",
+   "dur": 0.91,
+   "gan": 1.18,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797681871177,
-   "titulo": "NK Rudeš vs. HNK Gorica",
-   "dur": 1.669,
-   "gan": 0.6,
-   "neta": 0.14,
-   "lado": "no"
+   "inicio": 1797683992783,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 0.735,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1797681864196,
-   "titulo": "NK Rudeš vs. HNK Gorica",
-   "dur": 0.075,
-   "gan": 1.42,
+   "inicio": 1797683992752,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 0.003,
+   "gan": 0.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797681785942,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.655,
-   "gan": 0.52,
+   "inicio": 1797683955424,
+   "titulo": "Rayong FC vs. Bangkok United FC",
+   "dur": 0.613,
+   "gan": 0.59,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681781937,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2.001,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681777936,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681773933,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2.003,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681769930,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2.001,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681765932,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.997,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681761927,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.999,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681757927,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.998,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797681753923,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.999,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
