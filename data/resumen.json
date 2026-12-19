@@ -1,21 +1,21 @@
 {
- "actualizado": 1797647220599,
+ "actualizado": 1797650242490,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797644220196,
-  "fin": 1797647220599,
-  "mensajes": 7820434,
+  "inicio": 1797647242065,
+  "fin": 1797650242490,
+  "mensajes": 7866455,
   "reconexiones": 0,
-  "eventos": 585,
+  "eventos": 587,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 5,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9611,
- "falsos": 5400,
+ "total": 9617,
+ "falsos": 5401,
  "largos": {
-  "episodios": 20228,
+  "episodios": 20231,
   "eventos": 143,
   "dias": 7
  },
@@ -27,29 +27,29 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3960,
-   "gan": 10741.75,
+   "n": 3966,
+   "gan": 10752.66,
    "nNeta": 1547,
    "neta": 3512.26
   },
   {
    "s": 2,
-   "n": 1711,
-   "gan": 5297.49,
+   "n": 1717,
+   "gan": 5308.4,
    "nNeta": 557,
    "neta": 1831.14
   },
   {
    "s": 5,
-   "n": 904,
-   "gan": 2214.05,
+   "n": 907,
+   "gan": 2222.38,
    "nNeta": 239,
    "neta": 369.94
   },
   {
    "s": 30,
-   "n": 275,
-   "gan": 712.41,
+   "n": 278,
+   "gan": 720.74,
    "nNeta": 64,
    "neta": 113.33
   }
@@ -61,24 +61,24 @@
    "ops": 137,
    "descartadas": 631,
    "neta": 269.2,
-   "dias": 11.64,
-   "semana": 161.93
+   "dias": 11.67,
+   "semana": 161.45
   },
   {
    "capital": 1000,
    "ops": 167,
    "descartadas": 631,
    "neta": 687.97,
-   "dias": 11.64,
-   "semana": 413.83
+   "dias": 11.67,
+   "semana": 412.59
   },
   {
    "capital": 2000,
    "ops": 177,
    "descartadas": 631,
    "neta": 945.17,
-   "dias": 11.64,
-   "semana": 568.55
+   "dias": 11.67,
+   "semana": 566.84
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 5,
-   "horas": 115.8,
-   "episodios": 2962,
+   "horas": 116.7,
+   "episodios": 2968,
    "sospechosas": 16,
    "realistaNeta": 689,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9497,
-  "n": 2230,
-  "gan": 6171.48,
+  "conDato": 9503,
+  "n": 2236,
+  "gan": 6182.39,
   "nNeta": 815,
   "neta": 2026.83
  },
@@ -312,7 +312,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1862
+   "n": 1865
   },
   {
    "et": "5–30 s",
@@ -322,12 +322,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 164
+   "n": 166
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 111
+   "n": 112
   }
  ],
  "porEvento": [
@@ -403,14 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797368400000,
-   "n": 42
-  },
-  {
-   "h": 1797372000000,
-   "n": 6
-  },
   {
    "h": 1797375600000,
    "n": 1
@@ -690,9 +682,65 @@
   {
    "h": 1797642000000,
    "n": 1
+  },
+  {
+   "h": 1797645600000,
+   "n": 4
+  },
+  {
+   "h": 1797649200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797650057781,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 184.287,
+   "gan": 2.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797649926151,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 131.57,
+   "gan": 3.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797647091447,
+   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
+   "dur": 1504.294,
+   "gan": 1.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797648174217,
+   "titulo": "Vancouver Whitecaps FC vs. New England Revolution",
+   "dur": 2.1,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797647645637,
+   "titulo": "Vancouver Whitecaps FC vs. New England Revolution",
+   "dur": 3.481,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797647641411,
+   "titulo": "Vancouver Whitecaps FC vs. New England Revolution",
+   "dur": 4.223,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797644160526,
    "titulo": "Hornchurch FC vs. Harrogate Town AFC",
@@ -764,54 +812,6 @@
    "gan": 0.86,
    "neta": 0.46,
    "lado": "si"
-  },
-  {
-   "inicio": 1797632341362,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 78.847,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797632316709,
-   "titulo": "RC France Football vs. Le Havre AC",
-   "dur": 11.404,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797631808259,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 0.02,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797631807913,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 0.288,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797631646049,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 160.98,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797631587916,
-   "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 2.868,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
