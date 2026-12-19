@@ -1,84 +1,84 @@
 {
- "actualizado": 1797662332927,
+ "actualizado": 1797665373411,
  "inicio": 1796639490327,
  "ejecucion": {
-  "inicio": 1797659332526,
-  "fin": 1797662332927,
-  "mensajes": 11406147,
-  "reconexiones": 0,
-  "eventos": 617,
+  "inicio": 1797662373138,
+  "fin": 1797665373411,
+  "mensajes": 12414340,
+  "reconexiones": 1,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.69
+  "nuevos": 22,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9705,
- "falsos": 5441,
+ "total": 9711,
+ "falsos": 5446,
  "largos": {
-  "episodios": 20139,
-  "eventos": 144,
+  "episodios": 20127,
+  "eventos": 145,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 190,
+  "episodios": 189,
   "eventos": 34
  },
- "mediana": 0.292,
+ "mediana": 0.291,
  "captura": [
   {
    "s": 0.5,
-   "n": 4019,
-   "gan": 11540.1,
-   "nNeta": 1556,
-   "neta": 3679.72
+   "n": 4014,
+   "gan": 11437.74,
+   "nNeta": 1555,
+   "neta": 3584.7
   },
   {
    "s": 2,
-   "n": 1747,
-   "gan": 5921.51,
+   "n": 1743,
+   "gan": 5917.08,
    "nNeta": 561,
    "neta": 1881.09
   },
   {
    "s": 5,
-   "n": 927,
-   "gan": 2251.01,
+   "n": 923,
+   "gan": 2246.53,
    "nNeta": 239,
    "neta": 369.94
   },
   {
    "s": 30,
-   "n": 290,
-   "gan": 740.85,
+   "n": 287,
+   "gan": 738.73,
    "nNeta": 64,
    "neta": 113.33
   }
  ],
- "rentables": 4144,
+ "rentables": 4153,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 138,
+   "ops": 137,
    "descartadas": 635,
-   "neta": 269.89,
-   "dias": 11.81,
-   "semana": 159.94
+   "neta": 269.2,
+   "dias": 11.85,
+   "semana": 159.06
   },
   {
    "capital": 1000,
-   "ops": 168,
+   "ops": 167,
    "descartadas": 635,
-   "neta": 688.66,
-   "dias": 11.81,
-   "semana": 408.11
+   "neta": 687.97,
+   "dias": 11.85,
+   "semana": 406.49
   },
   {
    "capital": 2000,
-   "ops": 178,
+   "ops": 177,
    "descartadas": 635,
-   "neta": 945.86,
-   "dias": 11.81,
-   "semana": 560.54
+   "neta": 945.17,
+   "dias": 11.85,
+   "semana": 558.46
   }
  ],
  "maxBloqueoH": 24,
@@ -172,13 +172,13 @@
    "lunes": "2026-12-14",
    "dias": 6,
    "horas": 120,
-   "episodios": 3056,
+   "episodios": 3062,
    "sospechosas": 18,
-   "realistaNeta": 739.64,
+   "realistaNeta": 738.95,
    "capital": {
-    "500": 131.5,
-    "1000": 175.99,
-    "2000": 234.89
+    "500": 130.81,
+    "1000": 175.3,
+    "2000": 234.2
    },
    "cumple": true
   }
@@ -188,16 +188,6 @@
   "umbral": 0.1,
   "n": 116,
   "top": [
-   {
-    "inicio": 1797659541510,
-    "titulo": "Highest temperature in NYC on December 19?",
-    "lado": "si",
-    "dur": 1.095,
-    "gan": 112.65,
-    "neta": 111.86,
-    "costo": 173.46,
-    "ret": 64.9
-   },
    {
     "inicio": 1797007622576,
     "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
@@ -287,37 +277,47 @@
     "neta": 22.61,
     "costo": 38.91,
     "ret": 61.9
+   },
+   {
+    "inicio": 1797182290641,
+    "titulo": "FC Lugano vs. FC Thun",
+    "lado": "si",
+    "dur": 0.12,
+    "gan": 18.35,
+    "neta": 16.99,
+    "costo": 57.65,
+    "ret": 31.8
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9589,
-  "n": 2270,
-  "gan": 6814.62,
-  "nNeta": 820,
-  "neta": 2077.47
+  "conDato": 9595,
+  "n": 2265,
+  "gan": 6809.53,
+  "nNeta": 819,
+  "neta": 2076.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3014
+   "n": 3022
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3867
+   "n": 3871
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1886
+   "n": 1884
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 637
+   "n": 636
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 123
+   "n": 120
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797386400000,
-   "n": 26
-  },
   {
    "h": 1797390000000,
    "n": 5
@@ -685,133 +681,137 @@
   },
   {
    "h": 1797656400000,
-   "n": 12
+   "n": 7
   },
   {
    "h": 1797660000000,
-   "n": 12
+   "n": 10
+  },
+  {
+   "h": 1797663600000,
+   "n": 13
   }
  ],
  "recientes": [
   {
-   "inicio": 1797659330173,
+   "inicio": 1797662336317,
    "titulo": "Hornchurch FC vs. Harrogate Town AFC",
-   "dur": 3002.356,
-   "gan": 1.91,
+   "dur": 3036.823,
+   "gan": 1.68,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797661902367,
-   "titulo": "Brisbane Roar FC vs. Western Sydney Wanderers FC",
-   "dur": 0.573,
-   "gan": 2.29,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797659306963,
-   "titulo": "Calcio Padova vs. Cesena FC",
-   "dur": 2582.337,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661864807,
-   "titulo": "Brisbane Roar FC vs. Western Sydney Wanderers FC",
-   "dur": 0.222,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661460174,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 362.298,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661391690,
-   "titulo": "Highest temperature in Tel Aviv on December 21?",
-   "dur": 0.291,
-   "gan": 0.8,
-   "neta": 0.67,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661073016,
-   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
-   "dur": 0.515,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661072981,
-   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
-   "dur": 0.012,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797661072597,
-   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds - Halftime Result",
-   "dur": 0.352,
-   "gan": 1.2,
-   "neta": 0.96,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797660982045,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 11.159,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797660967425,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 11.082,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797660656954,
-   "titulo": "Vissel Kōbe vs. Yokohama F·Marinos",
-   "dur": 0.515,
-   "gan": 1.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797659323069,
-   "titulo": "Woking FC vs. Eastleigh FC",
-   "dur": 1119.439,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797660286970,
+   "inicio": 1797665361533,
    "titulo": "Kashima Antlers vs. Tōkyō Verdy",
-   "dur": 12.422,
-   "gan": 2.33,
+   "dur": 0.066,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665342107,
+   "titulo": "Kashima Antlers vs. Tōkyō Verdy",
+   "dur": 0.531,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665340367,
+   "titulo": "Kashima Antlers vs. Tōkyō Verdy",
+   "dur": 0.236,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665324091,
+   "titulo": "Highest temperature in Chengdu on December 19?",
+   "dur": 0.013,
+   "gan": 1.81,
+   "neta": 1.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665279360,
+   "titulo": "Highest temperature in Chengdu on December 19?",
+   "dur": 0.01,
+   "gan": 1.03,
+   "neta": 0.98,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665047365,
+   "titulo": "Gamba Ōsaka vs. FC Machida Zelvia",
+   "dur": 0.868,
+   "gan": 0.76,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797665005565,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.368,
+   "gan": 3.16,
+   "neta": 1.84,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797665002885,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.024,
+   "gan": 1.72,
+   "neta": 1.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797664786459,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.285,
+   "gan": 0.53,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797664688720,
+   "titulo": "FC Arouca vs. Casa Pia AC",
+   "dur": 0.421,
+   "gan": 53.42,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797660280040,
-   "titulo": "Kashima Antlers vs. Tōkyō Verdy",
-   "dur": 1.033,
-   "gan": 2.33,
+   "inicio": 1797664203182,
+   "titulo": "Avispa Fukuoka vs. Shimizu S-Pulse",
+   "dur": 0.72,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797663818194,
+   "titulo": "Avispa Fukuoka vs. Shimizu S-Pulse",
+   "dur": 8.636,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797663772711,
+   "titulo": "Avispa Fukuoka vs. Shimizu S-Pulse",
+   "dur": 7.196,
+   "gan": 1.11,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1797663370703,
+   "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+   "dur": 0.721,
+   "gan": 8.76,
+   "neta": 6.7,
+   "lado": "si"
   }
  ]
 }
