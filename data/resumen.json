@@ -1,84 +1,84 @@
 {
- "actualizado": 1797775891532,
- "inicio": 1796687799585,
+ "actualizado": 1797778911844,
+ "inicio": 1796696802475,
  "ejecucion": {
-  "inicio": 1797772891250,
-  "fin": 1797775891532,
-  "mensajes": 13205653,
-  "reconexiones": 1,
-  "eventos": 612,
+  "inicio": 1797775911536,
+  "fin": 1797778911844,
+  "mensajes": 15471130,
+  "reconexiones": 2,
+  "eventos": 601,
   "errores": [],
-  "nuevos": 88,
-  "nuevosRentables": 9,
-  "nuevosNeta": 4.58
+  "nuevos": 222,
+  "nuevosRentables": 13,
+  "nuevosNeta": 7.01
  },
- "total": 11039,
+ "total": 11200,
  "falsos": 4804,
  "largos": {
-  "episodios": 19636,
-  "eventos": 149,
+  "episodios": 19479,
+  "eventos": 146,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 176,
-  "eventos": 30
+  "episodios": 175,
+  "eventos": 29
  },
  "mediana": 0.311,
  "captura": [
   {
    "s": 0.5,
-   "n": 4670,
-   "gan": 13559.12,
-   "nNeta": 1761,
-   "neta": 3990.9
+   "n": 4737,
+   "gan": 13674.23,
+   "nNeta": 1766,
+   "neta": 3986.18
   },
   {
    "s": 2,
-   "n": 2038,
-   "gan": 6934.46,
-   "nNeta": 666,
-   "neta": 2057.85
+   "n": 2063,
+   "gan": 6967.16,
+   "nNeta": 665,
+   "neta": 2055.38
   },
   {
    "s": 5,
-   "n": 1083,
-   "gan": 2734.37,
-   "nNeta": 300,
-   "neta": 424.02
+   "n": 1089,
+   "gan": 2746.81,
+   "nNeta": 297,
+   "neta": 425.17
   },
   {
    "s": 30,
-   "n": 332,
-   "gan": 959.77,
-   "nNeta": 72,
-   "neta": 134.49
+   "n": 325,
+   "gan": 940.64,
+   "nNeta": 67,
+   "neta": 133.28
   }
  ],
- "rentables": 4487,
+ "rentables": 4512,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 134,
-   "descartadas": 720,
-   "neta": 277.1,
-   "dias": 12.46,
-   "semana": 155.62
+   "ops": 129,
+   "descartadas": 716,
+   "neta": 274.76,
+   "dias": 12.08,
+   "semana": 159.18
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 720,
-   "neta": 695.35,
-   "dias": 12.46,
-   "semana": 390.5
+   "ops": 152,
+   "descartadas": 716,
+   "neta": 693,
+   "dias": 12.08,
+   "semana": 401.48
   },
   {
    "capital": 2000,
-   "ops": 176,
-   "descartadas": 720,
-   "neta": 974.81,
-   "dias": 12.46,
-   "semana": 547.44
+   "ops": 175,
+   "descartadas": 716,
+   "neta": 974.83,
+   "dias": 12.08,
+   "semana": 564.75
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 150,
-   "episodios": 5310,
-   "sospechosas": 33,
-   "realistaNeta": 1071.58,
+   "horas": 150.8,
+   "episodios": 5532,
+   "sospechosas": 36,
+   "realistaNeta": 1078.59,
    "capital": {
     "500": 179.31,
     "1000": 239.19,
-    "2000": 329.26
+    "2000": 331.63
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 124,
+  "n": 125,
   "top": [
    {
     "inicio": 1797007622576,
@@ -207,16 +207,6 @@
     "neta": 56.17,
     "costo": 500.28,
     "ret": 12.3
-   },
-   {
-    "inicio": 1796728241711,
-    "titulo": "Swiss National Bank decision in December?",
-    "lado": "si",
-    "dur": 0.32,
-    "gan": 47.65,
-    "neta": 46.23,
-    "costo": 334.35,
-    "ret": 14.3
    },
    {
     "inicio": 1797198948874,
@@ -287,47 +277,57 @@
     "neta": 15.94,
     "costo": 116.82,
     "ret": 13.9
+   },
+   {
+    "inicio": 1796819714999,
+    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+    "lado": "no",
+    "dur": 1.205,
+    "gan": 15.65,
+    "neta": 14.45,
+    "costo": 86.69,
+    "ret": 18.1
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10915,
-  "n": 2630,
-  "gan": 7963.31,
-  "nNeta": 929,
-  "neta": 2259.1
+  "conDato": 11075,
+  "n": 2661,
+  "gan": 8009.6,
+  "nNeta": 924,
+  "neta": 2247.75
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3351
+   "n": 3391
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4409
+   "n": 4487
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2184
+   "n": 2221
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 751
+   "n": 764
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 195
+   "n": 192
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 137
+   "n": 133
   }
  ],
  "porEvento": [
@@ -689,128 +689,128 @@
   },
   {
    "h": 1797775200000,
-   "n": 12
+   "n": 234
   }
  ],
  "recientes": [
   {
-   "inicio": 1797775816982,
-   "titulo": "Rayo Vallecano de Madrid vs. Málaga CF",
-   "dur": 0.211,
-   "gan": 0.56,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775566409,
-   "titulo": "Nottingham Forest FC vs. Everton FC",
-   "dur": 23.618,
-   "gan": 1.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797775508250,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 5.308,
-   "gan": 0.54,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797775464101,
-   "titulo": "Colchester United FC vs. Fleetwood Town FC",
-   "dur": 4.533,
-   "gan": 1.04,
+   "inicio": 1797778746384,
+   "titulo": "SC Cambuur-Leeuwarden vs. FC Groningen",
+   "dur": 0.043,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797775457952,
-   "titulo": "Colchester United FC vs. Fleetwood Town FC",
-   "dur": 0.706,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797775415318,
-   "titulo": "Sunderland AFC vs. Crystal Palace FC",
-   "dur": 0.606,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775407533,
-   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
-   "dur": 0.414,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775371931,
-   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
-   "dur": 1.542,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775370363,
-   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
-   "dur": 1.537,
-   "gan": 1.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775361089,
-   "titulo": "Standard Liege vs. RSC Anderlecht",
-   "dur": 0.193,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797775347847,
-   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
-   "dur": 2.108,
-   "gan": 1.03,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775243380,
+   "inicio": 1797778726791,
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.338,
-   "gan": 2,
+   "dur": 1.011,
+   "gan": 1.78,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797775068884,
-   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
-   "dur": 1.781,
-   "gan": 0.79,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797774941426,
-   "titulo": "SV Darmstadt 98 vs. SpVgg Greuther Fürth",
-   "dur": 1.53,
-   "gan": 0.84,
-   "neta": 0.06,
    "lado": "no"
   },
   {
-   "inicio": 1797774657008,
-   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
-   "dur": 18.658,
-   "gan": 1.16,
+   "inicio": 1797778726445,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.245,
+   "gan": 1.78,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797778676765,
+   "titulo": "SC Cambuur-Leeuwarden vs. FC Groningen",
+   "dur": 0.263,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778645505,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.627,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778611899,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.989,
+   "gan": 11.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797778611780,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.037,
+   "gan": 2.09,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797778611703,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.066,
+   "gan": 4.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797778611285,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.306,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797778521663,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 0.538,
+   "gan": 0.58,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778519595,
+   "titulo": "Paris FC vs. FC Sochaux-Montbéliard",
+   "dur": 0.121,
+   "gan": 1.26,
+   "neta": 1.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778484621,
+   "titulo": "Olympique Lyonnais vs. AS Nancy-Lorraine",
+   "dur": 0.127,
+   "gan": 1.29,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778481194,
+   "titulo": "Olympique Lyonnais vs. AS Nancy-Lorraine",
+   "dur": 0.471,
+   "gan": 1.43,
+   "neta": 1.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778473391,
+   "titulo": "FC Vaduz vs. FC Lugano",
+   "dur": 0.618,
+   "gan": 1.71,
+   "neta": 1.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797778471527,
+   "titulo": "FC Vaduz vs. FC Lugano",
+   "dur": 0.485,
+   "gan": 5.03,
+   "neta": 3.7,
    "lado": "si"
   }
  ]
