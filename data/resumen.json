@@ -1,84 +1,84 @@
 {
- "actualizado": 1797794011093,
- "inicio": 1796751211967,
+ "actualizado": 1797797031478,
+ "inicio": 1796754153551,
  "ejecucion": {
-  "inicio": 1797791010699,
-  "fin": 1797794011093,
-  "mensajes": 10624245,
+  "inicio": 1797794031088,
+  "fin": 1797797031478,
+  "mensajes": 10210691,
   "reconexiones": 0,
-  "eventos": 515,
+  "eventos": 508,
   "errores": [],
-  "nuevos": 47,
-  "nuevosRentables": 3,
-  "nuevosNeta": 11.05
+  "nuevos": 72,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.86
  },
- "total": 11518,
- "falsos": 4901,
+ "total": 11533,
+ "falsos": 4919,
  "largos": {
-  "episodios": 19016,
+  "episodios": 18984,
   "eventos": 145,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 238,
+  "episodios": 239,
   "eventos": 30
  },
- "mediana": 0.311,
+ "mediana": 0.313,
  "captura": [
   {
    "s": 0.5,
-   "n": 4874,
-   "gan": 14314.04,
-   "nNeta": 1809,
-   "neta": 4050
+   "n": 4894,
+   "gan": 14367.88,
+   "nNeta": 1816,
+   "neta": 4053.02
   },
   {
    "s": 2,
-   "n": 2125,
-   "gan": 7156.03,
-   "nNeta": 676,
-   "neta": 2091
+   "n": 2133,
+   "gan": 7176.74,
+   "nNeta": 678,
+   "neta": 2092.14
   },
   {
    "s": 5,
-   "n": 1128,
-   "gan": 2842.51,
+   "n": 1129,
+   "gan": 2845.36,
    "nNeta": 300,
    "neta": 437.07
   },
   {
    "s": 30,
-   "n": 340,
-   "gan": 953.7,
+   "n": 339,
+   "gan": 952.66,
    "nNeta": 67,
    "neta": 133.23
   }
  ],
- "rentables": 4597,
+ "rentables": 4610,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 127,
-   "descartadas": 722,
-   "neta": 285.19,
-   "dias": 12.03,
-   "semana": 165.91
+   "ops": 126,
+   "descartadas": 725,
+   "neta": 284.86,
+   "dias": 12.04,
+   "semana": 165.64
   },
   {
    "capital": 1000,
-   "ops": 153,
-   "descartadas": 722,
-   "neta": 711.91,
-   "dias": 12.03,
-   "semana": 414.15
+   "ops": 152,
+   "descartadas": 725,
+   "neta": 711.58,
+   "dias": 12.04,
+   "semana": 413.75
   },
   {
    "capital": 2000,
-   "ops": 176,
-   "descartadas": 722,
-   "neta": 994.16,
-   "dias": 12.03,
-   "semana": 578.35
+   "ops": 175,
+   "descartadas": 725,
+   "neta": 993.83,
+   "dias": 12.04,
+   "semana": 577.87
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 155,
-   "episodios": 6026,
+   "horas": 155.8,
+   "episodios": 6098,
    "sospechosas": 42,
-   "realistaNeta": 1130.03,
+   "realistaNeta": 1131.89,
    "capital": {
-    "500": 192.93,
-    "1000": 261.28,
-    "2000": 354.15
+    "500": 193.19,
+    "1000": 261.54,
+    "2000": 354.41
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11390,
-  "n": 2731,
-  "gan": 8218.94,
-  "nNeta": 934,
-  "neta": 2290.32
+  "conDato": 11405,
+  "n": 2739,
+  "gan": 8239.86,
+  "nNeta": 937,
+  "neta": 2291.72
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3475
+   "n": 3481
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4632
+   "n": 4627
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2271
+   "n": 2284
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 788
+   "n": 790
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 203
+   "n": 202
   },
   {
    "et": "> 5 min",
@@ -374,13 +374,6 @@
    "mediana": 0.147
   },
   {
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "n": 128,
-   "gan": 108.31,
-   "neta": 0.32,
-   "mediana": 0.159
-  },
-  {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
    "n": 128,
    "gan": 173.02,
@@ -400,13 +393,16 @@
    "gan": 363.07,
    "neta": 27.39,
    "mediana": 0.207
+  },
+  {
+   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
+   "n": 110,
+   "gan": 204.08,
+   "neta": 59.66,
+   "mediana": 0.245
   }
  ],
  "porHora": [
-  {
-   "h": 1797526800000,
-   "n": 8
-  },
   {
    "h": 1797530400000,
    "n": 16
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797793200000,
-   "n": 10
+   "n": 81
+  },
+  {
+   "h": 1797796800000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1797793649288,
-   "titulo": "Getafe CF vs. Levante UD",
-   "dur": 1.248,
-   "gan": 28.7,
+   "inicio": 1797796803946,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 0.74,
+   "gan": 8.19,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797793561085,
-   "titulo": "Aris Thessaloniki vs. AEK Athens",
-   "dur": 0.775,
-   "gan": 2.23,
+   "inicio": 1797796773976,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 18.962,
+   "gan": 1.48,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797793561046,
-   "titulo": "Aris Thessaloniki vs. AEK Athens",
-   "dur": 0.012,
-   "gan": 2.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797793451318,
-   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
-   "dur": 3.692,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793451007,
-   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
-   "dur": 0.296,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793415997,
-   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
-   "dur": 0.161,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793374642,
-   "titulo": "PSV vs. PEC Zwolle",
-   "dur": 1.115,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793373302,
-   "titulo": "PSV vs. PEC Zwolle",
-   "dur": 0.771,
-   "gan": 0.97,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793373044,
-   "titulo": "PSV vs. PEC Zwolle",
-   "dur": 0.122,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797793265496,
-   "titulo": "Getafe CF vs. Levante UD",
-   "dur": 2.793,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797793199658,
-   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
-   "dur": 17.79,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797793199632,
-   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
-   "dur": 0.025,
+   "inicio": 1797796770173,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 2.679,
    "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797793164932,
+   "inicio": 1797796622452,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 1.273,
+   "gan": 1.78,
+   "neta": 0.94,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797796487726,
    "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
-   "dur": 0.046,
-   "gan": 0.89,
+   "dur": 0.029,
+   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797793163688,
-   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
-   "dur": 0.001,
-   "gan": 0.99,
+   "inicio": 1797796336706,
+   "titulo": "SCU Torreense vs. CD Feirense",
+   "dur": 1.094,
+   "gan": 1.13,
+   "neta": 0.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797796336013,
+   "titulo": "SCU Torreense vs. CD Feirense",
+   "dur": 0.053,
+   "gan": 0.72,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797796070347,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 1.111,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797796037316,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 0.537,
+   "gan": 0.56,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797793163637,
-   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
-   "dur": 0.031,
-   "gan": 0.99,
+   "inicio": 1797796036967,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 0.248,
+   "gan": 0.56,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1797796034236,
+   "titulo": "CF Estrela da Amadora vs. CS Marítimo",
+   "dur": 0.082,
+   "gan": 0.8,
+   "neta": 0.31,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797795957863,
+   "titulo": "Fortuna Dusseldorf vs. Rot-Weiss Essen",
+   "dur": 0.887,
+   "gan": 0.83,
+   "neta": 0.49,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797795804421,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 0.305,
+   "gan": 2.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797795803073,
+   "titulo": "KVC Westerlo vs. KAA Gent",
+   "dur": 1.268,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797795528741,
+   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
+   "dur": 0.208,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
