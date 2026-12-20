@@ -1,34 +1,34 @@
 {
- "actualizado": 1797745681577,
+ "actualizado": 1797748699946,
  "inicio": 1796648598352,
  "ejecucion": {
-  "inicio": 1797742681173,
-  "fin": 1797745681577,
-  "mensajes": 8051172,
+  "inicio": 1797745699623,
+  "fin": 1797748699946,
+  "mensajes": 8172693,
   "reconexiones": 0,
-  "eventos": 543,
+  "eventos": 549,
   "errores": [],
-  "nuevos": 18,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.02
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11414,
- "falsos": 4859,
+ "total": 11417,
+ "falsos": 4862,
  "largos": {
-  "episodios": 19155,
+  "episodios": 19153,
   "eventos": 150,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 186,
+  "episodios": 185,
   "eventos": 35
  },
  "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 4766,
-   "gan": 13787.55,
+   "n": 4767,
+   "gan": 13788.59,
    "nNeta": 1836,
    "neta": 4146.07
   },
@@ -54,31 +54,31 @@
    "neta": 123.64
   }
  ],
- "rentables": 4746,
+ "rentables": 4748,
  "porCapital": [
   {
    "capital": 500,
    "ops": 148,
    "descartadas": 738,
    "neta": 297.23,
-   "dias": 12.67,
-   "semana": 164.2
+   "dias": 12.71,
+   "semana": 163.75
   },
   {
    "capital": 1000,
    "ops": 178,
    "descartadas": 738,
    "neta": 727.63,
-   "dias": 12.67,
-   "semana": 401.97
+   "dias": 12.71,
+   "semana": 400.87
   },
   {
    "capital": 2000,
    "ops": 189,
    "descartadas": 738,
    "neta": 1000.98,
-   "dias": 12.67,
-   "semana": 552.99
+   "dias": 12.71,
+   "semana": 551.47
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 141.7,
-   "episodios": 4780,
+   "horas": 142.5,
+   "episodios": 4783,
    "sospechosas": 30,
    "realistaNeta": 1032.89,
    "capital": {
@@ -292,7 +292,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11287,
+  "conDato": 11290,
   "n": 2659,
   "gan": 8021.59,
   "nNeta": 961,
@@ -302,17 +302,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3473
+   "n": 3474
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4608
+   "n": 4609
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2253
+   "n": 2254
   },
   {
    "et": "5–30 s",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797476400000,
-   "n": 4
-  },
   {
    "h": 1797480000000,
    "n": 3
@@ -690,9 +686,37 @@
   {
    "h": 1797742800000,
    "n": 18
+  },
+  {
+   "h": 1797746400000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797748483628,
+   "titulo": "US Pays de Saint-Omer vs. Racing Besançon",
+   "dur": 1.045,
+   "gan": 1.61,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797747225711,
+   "titulo": "CE Europa vs. Gimnastic de Tarragona",
+   "dur": 0.384,
+   "gan": 5.43,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797746431177,
+   "titulo": "Highest temperature in Beijing on December 20?",
+   "dur": 0.009,
+   "gan": 2.45,
+   "neta": 2.38,
+   "lado": "si"
+  },
   {
    "inicio": 1797745198362,
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -787,30 +811,6 @@
    "dur": 0.418,
    "gan": 1.42,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797743483978,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
-   "dur": 0.006,
-   "gan": 5.53,
-   "neta": 5.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797743385875,
-   "titulo": "Highest temperature in Busan on December 20?",
-   "dur": 0.009,
-   "gan": 0.56,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797743370164,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
-   "dur": 0.007,
-   "gan": 1.07,
-   "neta": 0.76,
    "lado": "no"
   }
  ]
