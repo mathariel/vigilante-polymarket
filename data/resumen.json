@@ -1,84 +1,84 @@
 {
- "actualizado": 1797778911844,
- "inicio": 1796696802475,
+ "actualizado": 1797781933452,
+ "inicio": 1796731341575,
  "ejecucion": {
-  "inicio": 1797775911536,
-  "fin": 1797778911844,
-  "mensajes": 15471130,
-  "reconexiones": 2,
-  "eventos": 601,
+  "inicio": 1797778933038,
+  "fin": 1797781933452,
+  "mensajes": 15032955,
+  "reconexiones": 0,
+  "eventos": 592,
   "errores": [],
-  "nuevos": 222,
-  "nuevosRentables": 13,
-  "nuevosNeta": 7.01
+  "nuevos": 155,
+  "nuevosRentables": 11,
+  "nuevosNeta": 14.79
  },
- "total": 11200,
- "falsos": 4804,
+ "total": 11293,
+ "falsos": 4848,
  "largos": {
-  "episodios": 19479,
-  "eventos": 146,
+  "episodios": 19346,
+  "eventos": 144,
   "dias": 7
  },
  "enEspera": {
   "episodios": 175,
   "eventos": 29
  },
- "mediana": 0.311,
+ "mediana": 0.31,
  "captura": [
   {
    "s": 0.5,
-   "n": 4737,
-   "gan": 13674.23,
-   "nNeta": 1766,
-   "neta": 3986.18
+   "n": 4775,
+   "gan": 13797.23,
+   "nNeta": 1785,
+   "neta": 4025.21
   },
   {
    "s": 2,
-   "n": 2063,
-   "gan": 6967.16,
-   "nNeta": 665,
-   "neta": 2055.38
+   "n": 2072,
+   "gan": 7015.42,
+   "nNeta": 666,
+   "neta": 2067.28
   },
   {
    "s": 5,
-   "n": 1089,
-   "gan": 2746.81,
+   "n": 1086,
+   "gan": 2740.47,
    "nNeta": 297,
-   "neta": 425.17
+   "neta": 425.74
   },
   {
    "s": 30,
-   "n": 325,
-   "gan": 940.64,
-   "nNeta": 67,
-   "neta": 133.28
+   "n": 319,
+   "gan": 922.42,
+   "nNeta": 66,
+   "neta": 133.23
   }
  ],
- "rentables": 4512,
+ "rentables": 4535,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 716,
-   "neta": 274.76,
-   "dias": 12.08,
-   "semana": 159.18
+   "ops": 131,
+   "descartadas": 714,
+   "neta": 280.1,
+   "dias": 11.95,
+   "semana": 164.1
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 716,
-   "neta": 693,
-   "dias": 12.08,
-   "semana": 401.48
+   "ops": 154,
+   "descartadas": 714,
+   "neta": 705.58,
+   "dias": 11.95,
+   "semana": 413.38
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 716,
-   "neta": 974.83,
-   "dias": 12.08,
-   "semana": 564.75
+   "ops": 177,
+   "descartadas": 714,
+   "neta": 987.41,
+   "dias": 11.95,
+   "semana": 578.5
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 150.8,
-   "episodios": 5532,
-   "sospechosas": 36,
-   "realistaNeta": 1078.59,
+   "horas": 151.7,
+   "episodios": 5687,
+   "sospechosas": 39,
+   "realistaNeta": 1093.38,
    "capital": {
-    "500": 179.31,
-    "1000": 239.19,
-    "2000": 331.63
+    "500": 185.65,
+    "1000": 252.77,
+    "2000": 345.21
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 125,
+  "n": 127,
   "top": [
    {
     "inicio": 1797007622576,
@@ -227,16 +227,6 @@
     "neta": 34,
     "costo": 152.53,
     "ret": 23.3
-   },
-   {
-    "inicio": 1796747802917,
-    "titulo": "Highest temperature in Hong Kong on December 9?",
-    "lado": "si",
-    "dur": 0.397,
-    "gan": 33.02,
-    "neta": 32.59,
-    "costo": 167.31,
-    "ret": 19.7
    },
    {
     "inicio": 1797618134989,
@@ -287,47 +277,57 @@
     "neta": 14.45,
     "costo": 86.69,
     "ret": 18.1
+   },
+   {
+    "inicio": 1796928915023,
+    "titulo": "Sindarov vs. Gukesh: Game 13",
+    "lado": "no",
+    "dur": 1.163,
+    "gan": 15.31,
+    "neta": 14.13,
+    "costo": 140.95,
+    "ret": 10.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11075,
-  "n": 2661,
-  "gan": 8009.6,
+  "conDato": 11166,
+  "n": 2671,
+  "gan": 8056.68,
   "nNeta": 924,
-  "neta": 2247.75
+  "neta": 2258.88
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3391
+   "n": 3415
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4487
+   "n": 4537
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2221
+   "n": 2243
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 764
+   "n": 767
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 192
+   "n": 187
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 133
+   "n": 132
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797508800000,
-   "n": 4
-  },
   {
    "h": 1797512400000,
    "n": 7
@@ -690,128 +686,132 @@
   {
    "h": 1797775200000,
    "n": 234
+  },
+  {
+   "h": 1797778800000,
+   "n": 155
   }
  ],
  "recientes": [
   {
-   "inicio": 1797778746384,
-   "titulo": "SC Cambuur-Leeuwarden vs. FC Groningen",
-   "dur": 0.043,
-   "gan": 0.53,
+   "inicio": 1797781932479,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.561,
+   "gan": 2.94,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797781927122,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 1.7,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797778726791,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 1.011,
-   "gan": 1.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797778726445,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.245,
-   "gan": 1.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797778676765,
-   "titulo": "SC Cambuur-Leeuwarden vs. FC Groningen",
-   "dur": 0.263,
-   "gan": 0.5,
+   "inicio": 1797781898320,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 1.293,
+   "gan": 0.91,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797778645505,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.627,
-   "gan": 0.52,
+   "inicio": 1797781892776,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 1.06,
+   "gan": 0.65,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797778611899,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.989,
-   "gan": 11.62,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797781892003,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.679,
+   "gan": 0.9,
+   "neta": 0.26,
+   "lado": "si"
   },
   {
-   "inicio": 1797778611780,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.037,
-   "gan": 2.09,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797781889748,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 2.147,
+   "gan": 7.32,
+   "neta": 0.01,
+   "lado": "si"
   },
   {
-   "inicio": 1797778611703,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.066,
-   "gan": 4.59,
+   "inicio": 1797781889690,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.008,
+   "gan": 2.96,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797778611285,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.306,
-   "gan": 1.14,
+   "inicio": 1797781889527,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.024,
+   "gan": 0.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797778521663,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 0.538,
+   "inicio": 1797781889344,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.05,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797781886709,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 2.606,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797781886252,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.228,
+   "gan": 0.9,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797781884569,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 1.681,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797781881879,
+   "titulo": "SC Freiburg vs. VfB Stuttgart",
+   "dur": 0.565,
    "gan": 0.58,
-   "neta": 0.37,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797778519595,
-   "titulo": "Paris FC vs. FC Sochaux-Montbéliard",
-   "dur": 0.121,
-   "gan": 1.26,
-   "neta": 1.04,
-   "lado": "si"
+   "inicio": 1797781874698,
+   "titulo": "Torino FC vs. Cagliari Calcio",
+   "dur": 0.037,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797778484621,
-   "titulo": "Olympique Lyonnais vs. AS Nancy-Lorraine",
-   "dur": 0.127,
-   "gan": 1.29,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797778481194,
-   "titulo": "Olympique Lyonnais vs. AS Nancy-Lorraine",
-   "dur": 0.471,
-   "gan": 1.43,
-   "neta": 1.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797778473391,
-   "titulo": "FC Vaduz vs. FC Lugano",
-   "dur": 0.618,
-   "gan": 1.71,
-   "neta": 1.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797778471527,
-   "titulo": "FC Vaduz vs. FC Lugano",
-   "dur": 0.485,
-   "gan": 5.03,
-   "neta": 3.7,
-   "lado": "si"
+   "inicio": 1797781873969,
+   "titulo": "Torino FC vs. Cagliari Calcio",
+   "dur": 0.201,
+   "gan": 2.42,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
