@@ -1,21 +1,21 @@
 {
- "actualizado": 1797784953018,
- "inicio": 1796748106596,
+ "actualizado": 1797787972135,
+ "inicio": 1796751211967,
  "ejecucion": {
-  "inicio": 1797781952606,
-  "fin": 1797784953019,
-  "mensajes": 10905873,
+  "inicio": 1797784971704,
+  "fin": 1797787972135,
+  "mensajes": 11414550,
   "reconexiones": 0,
-  "eventos": 557,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 102,
-  "nuevosRentables": 11,
-  "nuevosNeta": 22.74
+  "nuevos": 80,
+  "nuevosRentables": 4,
+  "nuevosNeta": 2.58
  },
- "total": 11344,
- "falsos": 4868,
+ "total": 11374,
+ "falsos": 4872,
  "largos": {
-  "episodios": 19279,
+  "episodios": 19249,
   "eventos": 144,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4792,
-   "gan": 13872.03,
-   "nNeta": 1802,
-   "neta": 4038.14
+   "n": 4806,
+   "gan": 13875.74,
+   "nNeta": 1798,
+   "neta": 4027.2
   },
   {
    "s": 2,
-   "n": 2081,
-   "gan": 7073.92,
-   "nNeta": 676,
-   "neta": 2089.15
+   "n": 2095,
+   "gan": 7100.93,
+   "nNeta": 674,
+   "neta": 2088.22
   },
   {
    "s": 5,
-   "n": 1089,
-   "gan": 2777.45,
-   "nNeta": 301,
-   "neta": 438.07
+   "n": 1101,
+   "gan": 2801.3,
+   "nNeta": 300,
+   "neta": 438.06
   },
   {
    "s": 30,
-   "n": 320,
-   "gan": 923.02,
-   "nNeta": 67,
-   "neta": 133.74
+   "n": 326,
+   "gan": 934.99,
+   "nNeta": 68,
+   "neta": 134.5
   }
  ],
- "rentables": 4573,
+ "rentables": 4566,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 722,
-   "neta": 280.1,
-   "dias": 11.96,
-   "semana": 164
+   "ops": 126,
+   "descartadas": 720,
+   "neta": 277.91,
+   "dias": 11.98,
+   "semana": 162.43
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 722,
-   "neta": 706.81,
-   "dias": 11.96,
-   "semana": 413.83
+   "ops": 152,
+   "descartadas": 720,
+   "neta": 704.63,
+   "dias": 11.98,
+   "semana": 411.84
   },
   {
    "capital": 2000,
-   "ops": 180,
-   "descartadas": 722,
-   "neta": 989.07,
-   "dias": 11.96,
-   "semana": 579.09
+   "ops": 175,
+   "descartadas": 720,
+   "neta": 986.88,
+   "dias": 11.98,
+   "semana": 576.81
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 152.5,
-   "episodios": 5789,
-   "sospechosas": 40,
-   "realistaNeta": 1116.12,
+   "horas": 153.3,
+   "episodios": 5869,
+   "sospechosas": 41,
+   "realistaNeta": 1118.7,
    "capital": {
     "500": 185.65,
     "1000": 254,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11217,
-  "n": 2681,
-  "gan": 8116.15,
-  "nNeta": 935,
-  "neta": 2281.62
+  "conDato": 11247,
+  "n": 2696,
+  "gan": 8148.67,
+  "nNeta": 931,
+  "neta": 2280.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3432
+   "n": 3442
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4560
+   "n": 4569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2251
+   "n": 2250
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 769
+   "n": 775
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 187
+   "n": 192
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 133
+   "n": 134
   }
  ],
  "porEvento": [
@@ -367,18 +367,18 @@
    "mediana": 1.999
   },
   {
-   "titulo": "Villarreal CF vs. Sabah FK",
-   "n": 162,
-   "gan": 175.1,
-   "neta": 20.7,
-   "mediana": 0.163
-  },
-  {
    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
    "n": 158,
    "gan": 194.43,
    "neta": 56.25,
    "mediana": 0.147
+  },
+  {
+   "titulo": "Villarreal CF vs. Sabah FK",
+   "n": 140,
+   "gan": 127.24,
+   "neta": 1.82,
+   "mediana": 0.18
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -395,18 +395,14 @@
    "mediana": 0.147
   },
   {
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "n": 110,
-   "gan": 204.08,
-   "neta": 59.66,
-   "mediana": 0.245
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "n": 114,
+   "gan": 363.07,
+   "neta": 27.39,
+   "mediana": 0.207
   }
  ],
  "porHora": [
-  {
-   "h": 1797516000000,
-   "n": 13
-  },
   {
    "h": 1797519600000,
    "n": 27
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797782400000,
-   "n": 72
+   "n": 109
+  },
+  {
+   "h": 1797786000000,
+   "n": 43
   }
  ],
  "recientes": [
   {
-   "inicio": 1797782222172,
-   "titulo": "Sunderland AFC vs. Crystal Palace FC",
-   "dur": 2730.437,
-   "gan": 0.6,
-   "neta": 0.51,
+   "inicio": 1797787753894,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 217.813,
+   "gan": 1,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797784893276,
-   "titulo": "CD Tenerife vs. Real Oviedo",
-   "dur": 0.324,
-   "gan": 0.5,
-   "neta": 0,
+   "inicio": 1797785841778,
+   "titulo": "FC UTA Arad vs. FC Universitatea Cluj",
+   "dur": 2129.929,
+   "gan": 0.84,
+   "neta": 0.76,
    "lado": "si"
   },
   {
-   "inicio": 1797784893050,
-   "titulo": "CD Tenerife vs. Real Oviedo",
-   "dur": 0.218,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784891825,
-   "titulo": "CD Tenerife vs. Real Oviedo",
-   "dur": 1.166,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784888054,
-   "titulo": "CD Tenerife vs. Real Oviedo",
-   "dur": 1.235,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784602562,
+   "inicio": 1797787930558,
    "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.887,
-   "gan": 1.99,
+   "dur": 20.632,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787838895,
+   "titulo": "Arsenal FC vs. Manchester United FC",
+   "dur": 14.229,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787824215,
+   "titulo": "Arsenal FC vs. Manchester United FC",
+   "dur": 8.433,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787742370,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.059,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787741585,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.721,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787739673,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 1.879,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787739614,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.033,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787739554,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.029,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787739493,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.028,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787739381,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.031,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787737852,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 1.502,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797787173543,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.264,
+   "gan": 0.7,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797784511059,
-   "titulo": "1. FC Union Berlin vs. TSG 1899 Hoffenheim",
-   "dur": 3.474,
-   "gan": 2,
+   "inicio": 1797787172958,
+   "titulo": "Go Ahead Eagles vs. AFC Ajax",
+   "dur": 0.546,
+   "gan": 1.34,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784429974,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.695,
-   "gan": 0.86,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784429666,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.233,
-   "gan": 1.14,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784429152,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.125,
-   "gan": 0.5,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784428500,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.121,
-   "gan": 0.62,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784425482,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.59,
-   "gan": 7.11,
-   "neta": 2.45,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784417624,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 7.285,
-   "gan": 1.5,
-   "neta": 0.6,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784416479,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.739,
-   "gan": 3.92,
-   "neta": 1.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797784401374,
-   "titulo": "Palermo FC vs. Virtus Entella",
-   "dur": 0.743,
-   "gan": 1.66,
-   "neta": 0.54,
    "lado": "si"
   }
  ]
