@@ -1,21 +1,21 @@
 {
- "actualizado": 1797754737866,
- "inicio": 1796651629047,
+ "actualizado": 1797757756074,
+ "inicio": 1796657656196,
  "ejecucion": {
-  "inicio": 1797751737437,
-  "fin": 1797754737866,
-  "mensajes": 8341911,
-  "reconexiones": 0,
-  "eventos": 561,
+  "inicio": 1797754755735,
+  "fin": 1797757756074,
+  "mensajes": 9205249,
+  "reconexiones": 6,
+  "eventos": 562,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.33
+  "nuevos": 35,
+  "nuevosRentables": 9,
+  "nuevosNeta": 1.36
  },
- "total": 11163,
- "falsos": 4767,
+ "total": 11195,
+ "falsos": 4774,
  "largos": {
-  "episodios": 19516,
+  "episodios": 19483,
   "eventos": 150,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 182,
   "eventos": 34
  },
- "mediana": 0.312,
+ "mediana": 0.314,
  "captura": [
   {
    "s": 0.5,
-   "n": 4722,
-   "gan": 13679.62,
-   "nNeta": 1789,
-   "neta": 4088.33
+   "n": 4745,
+   "gan": 13753.47,
+   "nNeta": 1797,
+   "neta": 4089.47
   },
   {
    "s": 2,
-   "n": 2042,
-   "gan": 6899.04,
-   "nNeta": 662,
-   "neta": 2081.07
+   "n": 2062,
+   "gan": 6948.57,
+   "nNeta": 671,
+   "neta": 2082.43
   },
   {
    "s": 5,
-   "n": 1076,
-   "gan": 2656.24,
-   "nNeta": 293,
-   "neta": 423.55
+   "n": 1085,
+   "gan": 2682.31,
+   "nNeta": 296,
+   "neta": 424.04
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 123.64
   }
  ],
- "rentables": 4527,
+ "rentables": 4533,
  "porCapital": [
   {
    "capital": 500,
    "ops": 141,
-   "descartadas": 722,
+   "descartadas": 731,
    "neta": 290.87,
-   "dias": 12.69,
-   "semana": 160.43
+   "dias": 12.71,
+   "semana": 160.15
   },
   {
    "capital": 1000,
    "ops": 166,
-   "descartadas": 722,
+   "descartadas": 731,
    "neta": 718.27,
-   "dias": 12.69,
-   "semana": 396.17
+   "dias": 12.71,
+   "semana": 395.49
   },
   {
    "capital": 2000,
    "ops": 177,
-   "descartadas": 722,
+   "descartadas": 731,
    "neta": 982.72,
-   "dias": 12.69,
-   "semana": 542.02
+   "dias": 12.71,
+   "semana": 541.09
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 144.2,
-   "episodios": 4819,
+   "horas": 145,
+   "episodios": 4854,
    "sospechosas": 30,
-   "realistaNeta": 1033.22,
+   "realistaNeta": 1034.58,
    "capital": {
     "500": 179.31,
     "1000": 237.67,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11036,
-  "n": 2640,
-  "gan": 7944.18,
-  "nNeta": 932,
-  "neta": 2297.13
+  "conDato": 11068,
+  "n": 2660,
+  "gan": 7993.71,
+  "nNeta": 941,
+  "neta": 2298.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3356
+   "n": 3358
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4498
+   "n": 4506
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2221
+   "n": 2234
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 752
+   "n": 761
   },
   {
    "et": "30 s–5 min",
@@ -381,18 +381,18 @@
    "mediana": 0.337
   },
   {
+   "titulo": "Test Match: South Africa vs England",
+   "n": 143,
+   "gan": 150.65,
+   "neta": 4.9,
+   "mediana": 1.999
+  },
+  {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
    "n": 128,
    "gan": 173.02,
    "neta": 0.49,
    "mediana": 0.383
-  },
-  {
-   "titulo": "Test Match: South Africa vs England",
-   "n": 120,
-   "gan": 123.7,
-   "neta": 3.96,
-   "mediana": 1.998
   },
   {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797487200000,
-   "n": 2
-  },
   {
    "h": 1797490800000,
    "n": 1
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797753600000,
-   "n": 15
+   "n": 47
+  },
+  {
+   "h": 1797757200000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1797754647829,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 13.78,
-   "gan": 8.03,
+   "inicio": 1797757282401,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 6.841,
+   "gan": 15.41,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797754627831,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 12.668,
-   "gan": 2.97,
+   "inicio": 1797757269979,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.583,
+   "gan": 3.78,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797754413526,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 20.497,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797754220181,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 101.815,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797754024363,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 27.203,
-   "gan": 0.83,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797754012971,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 2.377,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753991606,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.505,
-   "gan": 1.23,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753989036,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.904,
-   "gan": 2.43,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753969953,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 14.168,
-   "gan": 3.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753969849,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.011,
-   "gan": 1.97,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753967417,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.15,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753966707,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.473,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753965996,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.474,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797753847720,
-   "titulo": "Adelaide United FC vs. Newcastle United Jets FC",
-   "dur": 1.118,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1797757200387,
+   "titulo": "Highest temperature in Lucknow on December 20?",
+   "dur": 0.005,
+   "gan": 0.65,
+   "neta": 0.58,
    "lado": "si"
   },
   {
-   "inicio": 1797753846918,
-   "titulo": "Adelaide United FC vs. Newcastle United Jets FC",
-   "dur": 0.785,
-   "gan": 1.99,
+   "inicio": 1797757078270,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 8.473,
+   "gan": 0.63,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797757041908,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.081,
+   "gan": 0.59,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797757037080,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.813,
+   "gan": 0.71,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797757027152,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 6.831,
+   "gan": 2.21,
+   "neta": 0.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797757005681,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 12.39,
+   "gan": 0.66,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797757001679,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.003,
+   "gan": 0.66,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756997677,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.001,
+   "gan": 0.66,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756987756,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.002,
+   "gan": 1.02,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756949596,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.81,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756913739,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.837,
+   "gan": 2.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756913183,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.283,
+   "gan": 2.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797756898086,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 12.336,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
