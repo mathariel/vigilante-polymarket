@@ -1,21 +1,21 @@
 {
- "actualizado": 1797806086117,
- "inicio": 1796757235037,
+ "actualizado": 1797809104999,
+ "inicio": 1796760244181,
  "ejecucion": {
-  "inicio": 1797803085806,
-  "fin": 1797806086117,
-  "mensajes": 6958859,
+  "inicio": 1797806104594,
+  "fin": 1797809104999,
+  "mensajes": 6853067,
   "reconexiones": 0,
-  "eventos": 466,
+  "eventos": 456,
   "errores": [],
-  "nuevos": 62,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.42
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11517,
- "falsos": 4941,
+ "total": 11418,
+ "falsos": 4895,
  "largos": {
-  "episodios": 18984,
+  "episodios": 19129,
   "eventos": 144,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 235,
   "eventos": 28
  },
- "mediana": 0.317,
+ "mediana": 0.312,
  "captura": [
   {
    "s": 0.5,
-   "n": 4890,
-   "gan": 14878.56,
-   "nNeta": 1834,
-   "neta": 4173.73
+   "n": 4834,
+   "gan": 14248.59,
+   "nNeta": 1825,
+   "neta": 3879.93
   },
   {
    "s": 2,
-   "n": 2130,
-   "gan": 7456.57,
-   "nNeta": 686,
-   "neta": 2152.6
+   "n": 2104,
+   "gan": 7309.1,
+   "nNeta": 684,
+   "neta": 2082.2
   },
   {
    "s": 5,
-   "n": 1119,
-   "gan": 3005.44,
-   "nNeta": 302,
-   "neta": 495.26
+   "n": 1107,
+   "gan": 2881.76,
+   "nNeta": 300,
+   "neta": 424.86
   },
   {
    "s": 30,
-   "n": 342,
-   "gan": 961.56,
+   "n": 340,
+   "gan": 953.2,
    "nNeta": 68,
    "neta": 138.24
   }
  ],
- "rentables": 4644,
+ "rentables": 4628,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 728,
-   "neta": 288.13,
+   "ops": 132,
+   "descartadas": 727,
+   "neta": 287.55,
    "dias": 12.09,
-   "semana": 166.85
+   "semana": 166.44
   },
   {
    "capital": 1000,
-   "ops": 157,
-   "descartadas": 728,
-   "neta": 719.54,
+   "ops": 160,
+   "descartadas": 727,
+   "neta": 716.31,
    "dias": 12.09,
-   "semana": 416.67
+   "semana": 414.62
   },
   {
    "capital": 2000,
-   "ops": 180,
-   "descartadas": 728,
-   "neta": 1007.03,
+   "ops": 183,
+   "descartadas": 727,
+   "neta": 993.05,
    "dias": 12.09,
-   "semana": 583.16
+   "semana": 574.81
   }
  ],
  "maxBloqueoH": 24,
@@ -171,7 +171,7 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 158.3,
+   "horas": 159.2,
    "episodios": 6282,
    "sospechosas": 44,
    "realistaNeta": 1193.14,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 130,
+  "n": 129,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11387,
-  "n": 2740,
-  "gan": 8567.44,
-  "nNeta": 946,
-  "neta": 2352.34
+  "conDato": 11289,
+  "n": 2708,
+  "gan": 8390.18,
+  "nNeta": 943,
+  "neta": 2281.71
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3464
+   "n": 3451
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4622
+   "n": 4577
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2300
+   "n": 2271
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 777
+   "n": 767
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 204
+   "n": 202
   },
   {
    "et": "> 5 min",
@@ -374,13 +374,6 @@
    "mediana": 0.147
   },
   {
-   "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "n": 120,
-   "gan": 164.42,
-   "neta": 0.49,
-   "mediana": 0.337
-  },
-  {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
    "n": 119,
    "gan": 114.8,
@@ -400,6 +393,13 @@
    "gan": 204.08,
    "neta": 59.66,
    "mediana": 0.245
+  },
+  {
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "n": 102,
+   "gan": 79.08,
+   "neta": 7.56,
+   "mediana": 0.163
   }
  ],
  "porHora": [
