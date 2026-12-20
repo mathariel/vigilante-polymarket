@@ -1,84 +1,84 @@
 {
- "actualizado": 1797766817077,
- "inicio": 1796672750453,
+ "actualizado": 1797769833677,
+ "inicio": 1796675723779,
  "ejecucion": {
-  "inicio": 1797763816744,
-  "fin": 1797766817077,
-  "mensajes": 9211219,
+  "inicio": 1797766833384,
+  "fin": 1797769833677,
+  "mensajes": 10323869,
   "reconexiones": 0,
-  "eventos": 587,
+  "eventos": 600,
   "errores": [],
-  "nuevos": 58,
-  "nuevosRentables": 4,
-  "nuevosNeta": 11.52
+  "nuevos": 42,
+  "nuevosRentables": 7,
+  "nuevosNeta": 1.95
  },
- "total": 11001,
- "falsos": 4757,
+ "total": 11003,
+ "falsos": 4763,
  "largos": {
-  "episodios": 19706,
+  "episodios": 19704,
   "eventos": 150,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 178,
-  "eventos": 32
+  "episodios": 176,
+  "eventos": 30
  },
- "mediana": 0.31,
+ "mediana": 0.309,
  "captura": [
   {
    "s": 0.5,
-   "n": 4643,
-   "gan": 13484.99,
-   "nNeta": 1743,
-   "neta": 3974.06
+   "n": 4641,
+   "gan": 13457.9,
+   "nNeta": 1737,
+   "neta": 3959.31
   },
   {
    "s": 2,
-   "n": 2021,
-   "gan": 6910.01,
-   "nNeta": 655,
-   "neta": 2061.46
+   "n": 2025,
+   "gan": 6899.63,
+   "nNeta": 654,
+   "neta": 2047.12
   },
   {
    "s": 5,
-   "n": 1079,
-   "gan": 2732.15,
-   "nNeta": 295,
-   "neta": 430.52
+   "n": 1080,
+   "gan": 2720.03,
+   "nNeta": 294,
+   "neta": 419.63
   },
   {
    "s": 30,
-   "n": 327,
-   "gan": 950.33,
-   "nNeta": 72,
-   "neta": 137.15
+   "n": 329,
+   "gan": 957.34,
+   "nNeta": 73,
+   "neta": 134.97
   }
  ],
- "rentables": 4440,
+ "rentables": 4432,
  "porCapital": [
   {
    "capital": 500,
    "ops": 135,
-   "descartadas": 719,
+   "descartadas": 716,
    "neta": 278.89,
-   "dias": 12.61,
-   "semana": 154.76
+   "dias": 12.54,
+   "semana": 155.64
   },
   {
    "capital": 1000,
    "ops": 157,
-   "descartadas": 719,
+   "descartadas": 716,
    "neta": 696.82,
-   "dias": 12.61,
-   "semana": 386.67
+   "dias": 12.54,
+   "semana": 388.87
   },
   {
    "capital": 2000,
    "ops": 168,
-   "descartadas": 719,
+   "descartadas": 716,
    "neta": 964.55,
-   "dias": 12.61,
-   "semana": 535.23
+   "dias": 12.54,
+   "semana": 538.28
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 147.5,
-   "episodios": 5049,
+   "horas": 148.3,
+   "episodios": 5091,
    "sospechosas": 30,
-   "realistaNeta": 1055.65,
+   "realistaNeta": 1057.6,
    "capital": {
     "500": 179.31,
     "1000": 238.87,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 123,
+  "n": 121,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10878,
-  "n": 2609,
-  "gan": 7934.9,
-  "nNeta": 920,
-  "neta": 2267.24
+  "conDato": 10882,
+  "n": 2611,
+  "gan": 7913.25,
+  "nNeta": 917,
+  "neta": 2248.74
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3310
+   "n": 3312
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4437
+   "n": 4441
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2163
+   "n": 2158
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 752
+   "n": 751
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 190
+   "n": 192
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 181,
-   "gan": 245.39,
-   "neta": 18.99,
-   "mediana": 1.998
+   "n": 198,
+   "gan": 264.69,
+   "neta": 20.9,
+   "mediana": 1.999
   },
   {
    "titulo": "Villarreal CF vs. Sabah FK",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797498000000,
-   "n": 5
-  },
   {
    "h": 1797501600000,
    "n": 17
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797764400000,
-   "n": 56
+   "n": 64
+  },
+  {
+   "h": 1797768000000,
+   "n": 34
   }
  ],
  "recientes": [
   {
-   "inicio": 1797766742922,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 10.194,
-   "gan": 0.98,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766735333,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 7.574,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766735351,
-   "titulo": "Gençlerbirliği SK vs. Çorum FK",
-   "dur": 5.173,
-   "gan": 0.91,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766734463,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.856,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766733113,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.696,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766725776,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 1.963,
-   "gan": 1.02,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766709344,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 16.508,
-   "gan": 0.97,
+   "inicio": 1797769645125,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați - Halftime Result",
+   "dur": 188.261,
+   "gan": 0.81,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797766681163,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 8.942,
+   "inicio": 1797769832155,
+   "titulo": "Aberdeen FC vs. Celtic FC",
+   "dur": 0.015,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797769716495,
+   "titulo": "NEC vs. ADO Den Haag",
+   "dur": 0.327,
    "gan": 0.54,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797769694765,
+   "titulo": "Aberdeen FC vs. Celtic FC",
+   "dur": 0.709,
+   "gan": 0.7,
+   "neta": 0.1,
    "lado": "no"
   },
   {
-   "inicio": 1797766687998,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.04,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766687568,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.419,
-   "gan": 0.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766682408,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 3.729,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797766681100,
+   "inicio": 1797769526688,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 0.028,
-   "gan": 2.26,
-   "neta": 0.72,
+   "dur": 56.111,
+   "gan": 6,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797766243866,
+   "inicio": 1797769093492,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 437.207,
-   "gan": 55.93,
-   "neta": 8.01,
+   "dur": 168.847,
+   "gan": 0.54,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1797766675822,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.143,
-   "gan": 0.92,
+   "inicio": 1797769091879,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.218,
+   "gan": 0.61,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797769091399,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.305,
+   "gan": 0.61,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797769083561,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.807,
+   "gan": 1.52,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797769074028,
+   "titulo": "Gençlerbirliği SK vs. Çorum FK",
+   "dur": 0.469,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797769073501,
+   "titulo": "Gençlerbirliği SK vs. Çorum FK",
+   "dur": 0,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797768943638,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.64,
+   "gan": 1.31,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797766675566,
-   "titulo": "Chonburi FC vs. Ayutthaya United FC",
-   "dur": 0.102,
-   "gan": 0.92,
+   "inicio": 1797768904572,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.528,
+   "gan": 0.71,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797768879248,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 24.747,
+   "gan": 0.65,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797768870158,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 5.281,
+   "gan": 0.58,
+   "neta": 0.02,
    "lado": "no"
   }
  ]
