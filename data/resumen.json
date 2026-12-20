@@ -1,84 +1,84 @@
 {
- "actualizado": 1797803068305,
+ "actualizado": 1797806086117,
  "inicio": 1796757235037,
  "ejecucion": {
-  "inicio": 1797800067983,
-  "fin": 1797803068305,
-  "mensajes": 8003967,
+  "inicio": 1797803085806,
+  "fin": 1797806086117,
+  "mensajes": 6958859,
   "reconexiones": 0,
-  "eventos": 480,
+  "eventos": 466,
   "errores": [],
-  "nuevos": 63,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.56
+  "nuevos": 62,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.42
  },
- "total": 11526,
- "falsos": 4949,
+ "total": 11517,
+ "falsos": 4941,
  "largos": {
-  "episodios": 18963,
-  "eventos": 145,
+  "episodios": 18984,
+  "eventos": 144,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 239,
-  "eventos": 30
+  "episodios": 235,
+  "eventos": 28
  },
- "mediana": 0.319,
+ "mediana": 0.317,
  "captura": [
   {
    "s": 0.5,
-   "n": 4906,
-   "gan": 14927.08,
+   "n": 4890,
+   "gan": 14878.56,
    "nNeta": 1834,
-   "neta": 4163.74
+   "neta": 4173.73
   },
   {
    "s": 2,
-   "n": 2144,
-   "gan": 7539.98,
+   "n": 2130,
+   "gan": 7456.57,
    "nNeta": 686,
-   "neta": 2152.79
+   "neta": 2152.6
   },
   {
    "s": 5,
-   "n": 1127,
-   "gan": 3044.84,
-   "nNeta": 303,
-   "neta": 495.71
+   "n": 1119,
+   "gan": 3005.44,
+   "nNeta": 302,
+   "neta": 495.26
   },
   {
    "s": 30,
-   "n": 340,
-   "gan": 958.62,
+   "n": 342,
+   "gan": 961.56,
    "nNeta": 68,
    "neta": 138.24
   }
  ],
- "rentables": 4633,
+ "rentables": 4644,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 727,
+   "descartadas": 728,
    "neta": 288.13,
-   "dias": 12.08,
-   "semana": 166.9
+   "dias": 12.09,
+   "semana": 166.85
   },
   {
    "capital": 1000,
    "ops": 157,
-   "descartadas": 727,
+   "descartadas": 728,
    "neta": 719.54,
-   "dias": 12.08,
-   "semana": 416.8
+   "dias": 12.09,
+   "semana": 416.67
   },
   {
    "capital": 2000,
    "ops": 180,
-   "descartadas": 727,
+   "descartadas": 728,
    "neta": 1007.03,
-   "dias": 12.08,
-   "semana": 583.33
+   "dias": 12.09,
+   "semana": 583.16
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 157.5,
-   "episodios": 6220,
-   "sospechosas": 42,
-   "realistaNeta": 1192.72,
+   "horas": 158.3,
+   "episodios": 6282,
+   "sospechosas": 44,
+   "realistaNeta": 1193.14,
    "capital": {
     "500": 196.46,
     "1000": 269.5,
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 128,
+  "n": 130,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11398,
-  "n": 2752,
-  "gan": 8647.61,
-  "nNeta": 945,
-  "neta": 2352.37
+  "conDato": 11387,
+  "n": 2740,
+  "gan": 8567.44,
+  "nNeta": 946,
+  "neta": 2352.34
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3465
+   "n": 3464
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4621
+   "n": 4622
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2301
+   "n": 2300
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 787
+   "n": 777
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 202
+   "n": 204
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
-   "n": 128,
-   "gan": 173.02,
+   "n": 120,
+   "gan": 164.42,
    "neta": 0.49,
-   "mediana": 0.383
+   "mediana": 0.337
   },
   {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797534000000,
-   "n": 113
-  },
   {
    "h": 1797537600000,
    "n": 112
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797800400000,
-   "n": 63
+   "n": 83
+  },
+  {
+   "h": 1797804000000,
+   "n": 42
   }
  ],
  "recientes": [
   {
-   "inicio": 1797802759813,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 4.839,
-   "gan": 0.72,
-   "neta": 0.19,
+   "inicio": 1797805362632,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 114.788,
+   "gan": 2,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797802740984,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 13.738,
-   "gan": 0.75,
-   "neta": 0.49,
+   "inicio": 1797805452891,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 1.137,
+   "gan": 26.29,
+   "neta": 15.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797805389023,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 1.706,
+   "gan": 1.88,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797802737820,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.834,
-   "gan": 4.45,
-   "neta": 1.55,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802708116,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 1.22,
-   "gan": 0.5,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802704630,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.032,
-   "gan": 0.83,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802691944,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.306,
+   "inicio": 1797805384760,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 1.332,
    "gan": 0.64,
-   "neta": 0.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802675214,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.305,
-   "gan": 1.01,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802668739,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.184,
-   "gan": 1.01,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802668617,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.065,
-   "gan": 1.01,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797802606382,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 2.614,
-   "gan": 1.44,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797802541755,
-   "titulo": "RC Deportivo A Coruña vs. Real Madrid CF",
-   "dur": 1.022,
-   "gan": 0.78,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797802534049,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.305,
-   "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797802294771,
-   "titulo": "Villarreal CF B vs. UE Sant Andreu",
-   "dur": 1.094,
-   "gan": 0.6,
-   "neta": 0.53,
-   "lado": "si"
+   "inicio": 1797805381806,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 2.923,
+   "gan": 1.8,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797801915182,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.306,
-   "gan": 2.02,
+   "inicio": 1797805355919,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 1.487,
+   "gan": 0.84,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797801872155,
-   "titulo": "RC Deportivo A Coruña vs. Real Madrid CF",
-   "dur": 2.66,
-   "gan": 0.99,
+   "inicio": 1797805338383,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.152,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805336442,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.555,
+   "gan": 1.68,
+   "neta": 0.37,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805334947,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.979,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805332178,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.277,
+   "gan": 0.72,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805331795,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.379,
+   "gan": 2.24,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805331123,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0,
+   "gan": 58.86,
+   "neta": 23.57,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805247262,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 43.407,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805243756,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 3.477,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797805241441,
+   "titulo": "CD Santa Clara vs. Vitória SC",
+   "dur": 0.463,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   }
