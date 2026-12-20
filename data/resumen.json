@@ -1,84 +1,84 @@
 {
- "actualizado": 1797751719342,
- "inicio": 1796648598352,
+ "actualizado": 1797754737866,
+ "inicio": 1796651629047,
  "ejecucion": {
-  "inicio": 1797748718909,
-  "fin": 1797751719342,
-  "mensajes": 7794472,
+  "inicio": 1797751737437,
+  "fin": 1797754737866,
+  "mensajes": 8341911,
   "reconexiones": 0,
-  "eventos": 555,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 16,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 20,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.33
  },
- "total": 11426,
- "falsos": 4871,
+ "total": 11163,
+ "falsos": 4767,
  "largos": {
-  "episodios": 19140,
+  "episodios": 19516,
   "eventos": 150,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 186,
-  "eventos": 35
+  "episodios": 182,
+  "eventos": 34
  },
- "mediana": 0.303,
+ "mediana": 0.312,
  "captura": [
   {
    "s": 0.5,
-   "n": 4771,
-   "gan": 13795.54,
-   "nNeta": 1832,
-   "neta": 4144.32
+   "n": 4722,
+   "gan": 13679.62,
+   "nNeta": 1789,
+   "neta": 4088.33
   },
   {
    "s": 2,
-   "n": 2054,
-   "gan": 6958.71,
-   "nNeta": 678,
-   "neta": 2121.95
+   "n": 2042,
+   "gan": 6899.04,
+   "nNeta": 662,
+   "neta": 2081.07
   },
   {
    "s": 5,
-   "n": 1071,
-   "gan": 2640.63,
-   "nNeta": 292,
-   "neta": 423.57
+   "n": 1076,
+   "gan": 2656.24,
+   "nNeta": 293,
+   "neta": 423.55
   },
   {
    "s": 30,
-   "n": 323,
-   "gan": 884.01,
+   "n": 324,
+   "gan": 884.78,
    "nNeta": 70,
    "neta": 123.64
   }
  ],
- "rentables": 4745,
+ "rentables": 4527,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 148,
-   "descartadas": 736,
-   "neta": 297.23,
-   "dias": 12.72,
-   "semana": 163.63
+   "ops": 141,
+   "descartadas": 722,
+   "neta": 290.87,
+   "dias": 12.69,
+   "semana": 160.43
   },
   {
    "capital": 1000,
-   "ops": 178,
-   "descartadas": 736,
-   "neta": 727.63,
-   "dias": 12.72,
-   "semana": 400.57
+   "ops": 166,
+   "descartadas": 722,
+   "neta": 718.27,
+   "dias": 12.69,
+   "semana": 396.17
   },
   {
    "capital": 2000,
-   "ops": 189,
-   "descartadas": 736,
-   "neta": 1000.98,
-   "dias": 12.72,
-   "semana": 551.06
+   "ops": 177,
+   "descartadas": 722,
+   "neta": 982.72,
+   "dias": 12.69,
+   "semana": 542.02
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 143.3,
-   "episodios": 4799,
+   "horas": 144.2,
+   "episodios": 4819,
    "sospechosas": 30,
-   "realistaNeta": 1032.89,
+   "realistaNeta": 1033.22,
    "capital": {
     "500": 179.31,
     "1000": 237.67,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11299,
-  "n": 2664,
-  "gan": 8029.4,
-  "nNeta": 959,
-  "neta": 2347.83
+  "conDato": 11036,
+  "n": 2640,
+  "gan": 7944.18,
+  "nNeta": 932,
+  "neta": 2297.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3475
+   "n": 3356
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4613
+   "n": 4498
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2255
+   "n": 2221
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 748
+   "n": 752
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 187
+   "n": 188
   },
   {
    "et": "> 5 min",
@@ -360,13 +360,6 @@
    "mediana": 0.222
   },
   {
-   "titulo": "Mardin 1969 Spor vs. Sariyer SK",
-   "n": 190,
-   "gan": 497.96,
-   "neta": 173.37,
-   "mediana": 0.167
-  },
-  {
    "titulo": "Villarreal CF vs. Sabah FK",
    "n": 162,
    "gan": 175.1,
@@ -395,6 +388,13 @@
    "mediana": 0.383
   },
   {
+   "titulo": "Test Match: South Africa vs England",
+   "n": 120,
+   "gan": 123.7,
+   "neta": 3.96,
+   "mediana": 1.998
+  },
+  {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
    "n": 119,
    "gan": 114.8,
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797483600000,
-   "n": 19
-  },
   {
    "h": 1797487200000,
    "n": 2
@@ -689,128 +685,132 @@
   },
   {
    "h": 1797750000000,
-   "n": 7
+   "n": 12
+  },
+  {
+   "h": 1797753600000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1797750735999,
+   "inicio": 1797754647829,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 175.538,
+   "dur": 13.78,
+   "gan": 8.03,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797754627831,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 12.668,
+   "gan": 2.97,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797754413526,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 20.497,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797754220181,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 101.815,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797754024363,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 27.203,
    "gan": 0.83,
-   "neta": 0,
+   "neta": 0.1,
    "lado": "no"
   },
   {
-   "inicio": 1797750725808,
+   "inicio": 1797754012971,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 8.693,
-   "gan": 0.55,
+   "dur": 2.377,
+   "gan": 1.23,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797750717299,
+   "inicio": 1797753991606,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 7.705,
-   "gan": 0.96,
+   "dur": 0.505,
+   "gan": 1.23,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797750634835,
-   "titulo": "Lowest temperature in London on December 22?",
-   "dur": 0.032,
-   "gan": 1.26,
-   "neta": 1.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797750424901,
+   "inicio": 1797753989036,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 1.997,
-   "gan": 0.7,
+   "dur": 0.904,
+   "gan": 2.43,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797750330012,
+   "inicio": 1797753969953,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 2.888,
-   "gan": 0.74,
+   "dur": 14.168,
+   "gan": 3.83,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797750194253,
-   "titulo": "Samsunspor vs. Gaziantep FK",
-   "dur": 2.681,
-   "gan": 13.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797749836200,
+   "inicio": 1797753969849,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 0.456,
-   "gan": 1.39,
+   "dur": 0.011,
+   "gan": 1.97,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797749835510,
+   "inicio": 1797753967417,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 0.46,
-   "gan": 1.39,
+   "dur": 0.15,
+   "gan": 0.77,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797749834812,
+   "inicio": 1797753966707,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 0.461,
-   "gan": 1.39,
+   "dur": 0.473,
+   "gan": 0.77,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797749834096,
+   "inicio": 1797753965996,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 0.458,
-   "gan": 1.39,
+   "dur": 0.474,
+   "gan": 0.77,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797749690523,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.769,
-   "gan": 1.54,
+   "inicio": 1797753847720,
+   "titulo": "Adelaide United FC vs. Newcastle United Jets FC",
+   "dur": 1.118,
+   "gan": 1,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797749686651,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.867,
-   "gan": 1.48,
+   "inicio": 1797753846918,
+   "titulo": "Adelaide United FC vs. Newcastle United Jets FC",
+   "dur": 0.785,
+   "gan": 1.99,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797749521704,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.305,
-   "gan": 1.39,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797749401887,
-   "titulo": "Highest temperature in Shenzhen on December 20?",
-   "dur": 0.142,
-   "gan": 0.88,
-   "neta": 0.79,
    "lado": "si"
   }
  ]
