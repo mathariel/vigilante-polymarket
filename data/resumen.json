@@ -1,84 +1,84 @@
 {
- "actualizado": 1797742660389,
- "inicio": 1796645540698,
+ "actualizado": 1797745681577,
+ "inicio": 1796648598352,
  "ejecucion": {
-  "inicio": 1797739660102,
-  "fin": 1797742660389,
-  "mensajes": 7810437,
+  "inicio": 1797742681173,
+  "fin": 1797745681577,
+  "mensajes": 8051172,
   "reconexiones": 0,
-  "eventos": 536,
+  "eventos": 543,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 18,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.02
  },
- "total": 11399,
- "falsos": 5015,
+ "total": 11414,
+ "falsos": 4859,
  "largos": {
-  "episodios": 19007,
-  "eventos": 149,
+  "episodios": 19155,
+  "eventos": 150,
   "dias": 7
  },
  "enEspera": {
   "episodios": 186,
   "eventos": 35
  },
- "mediana": 0.301,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 4757,
-   "gan": 13747.96,
-   "nNeta": 1829,
-   "neta": 4141.94
+   "n": 4766,
+   "gan": 13787.55,
+   "nNeta": 1836,
+   "neta": 4146.07
   },
   {
    "s": 2,
-   "n": 2044,
-   "gan": 6935.01,
-   "nNeta": 675,
-   "neta": 2121.11
+   "n": 2050,
+   "gan": 6951.72,
+   "nNeta": 680,
+   "neta": 2122.13
   },
   {
    "s": 5,
-   "n": 1063,
-   "gan": 2629.44,
-   "nNeta": 288,
-   "neta": 422.61
+   "n": 1068,
+   "gan": 2638.02,
+   "nNeta": 292,
+   "neta": 423.57
   },
   {
    "s": 30,
-   "n": 319,
-   "gan": 877.2,
-   "nNeta": 68,
-   "neta": 123.04
+   "n": 322,
+   "gan": 883.05,
+   "nNeta": 70,
+   "neta": 123.64
   }
  ],
- "rentables": 4737,
+ "rentables": 4746,
  "porCapital": [
   {
    "capital": 500,
    "ops": 148,
-   "descartadas": 733,
+   "descartadas": 738,
    "neta": 297.23,
-   "dias": 12.66,
-   "semana": 164.4
+   "dias": 12.67,
+   "semana": 164.2
   },
   {
    "capital": 1000,
    "ops": 178,
-   "descartadas": 733,
+   "descartadas": 738,
    "neta": 727.63,
-   "dias": 12.66,
-   "semana": 402.46
+   "dias": 12.67,
+   "semana": 401.97
   },
   {
    "capital": 2000,
    "ops": 189,
-   "descartadas": 733,
+   "descartadas": 738,
    "neta": 1000.98,
-   "dias": 12.66,
-   "semana": 553.66
+   "dias": 12.67,
+   "semana": 552.99
   }
  ],
  "maxBloqueoH": 24,
@@ -170,11 +170,11 @@
   },
   {
    "lunes": "2026-12-14",
-   "dias": 6,
-   "horas": 140.8,
-   "episodios": 4762,
+   "dias": 7,
+   "horas": 141.7,
+   "episodios": 4780,
    "sospechosas": 30,
-   "realistaNeta": 1031.87,
+   "realistaNeta": 1032.89,
    "capital": {
     "500": 179.31,
     "1000": 237.67,
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11272,
-  "n": 2652,
-  "gan": 8002.85,
-  "nNeta": 956,
-  "neta": 2346.99
+  "conDato": 11287,
+  "n": 2659,
+  "gan": 8021.59,
+  "nNeta": 961,
+  "neta": 2348.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3471
+   "n": 3473
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4602
+   "n": 4608
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2251
+   "n": 2253
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 744
+   "n": 746
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 183
+   "n": 186
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797472800000,
-   "n": 1
-  },
   {
    "h": 1797476400000,
    "n": 4
@@ -690,127 +686,131 @@
   {
    "h": 1797739200000,
    "n": 4
+  },
+  {
+   "h": 1797742800000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1797741743804,
-   "titulo": "Feyenoord Rotterdam vs. FC Twente",
-   "dur": 62.696,
-   "gan": 15.71,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797745198362,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.811,
+   "gan": 2.08,
+   "neta": 0.01,
+   "lado": "si"
   },
   {
-   "inicio": 1797741232865,
-   "titulo": "How many Codex resets week of December 14?",
-   "dur": 0.004,
-   "gan": 3.7,
-   "neta": 3.43,
-   "lado": "no"
+   "inicio": 1797745186882,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 9.802,
+   "gan": 2.13,
+   "neta": 0.01,
+   "lado": "si"
   },
   {
-   "inicio": 1797740464900,
+   "inicio": 1797745185796,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.118,
+   "gan": 2.58,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797745183989,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.965,
-   "gan": 2.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797740464374,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.048,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797736716914,
-   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "dur": 22.584,
-   "gan": 22.86,
-   "neta": 19.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797735062581,
-   "titulo": "Lowest temperature in Munich on December 20?",
-   "dur": 0.014,
-   "gan": 3.2,
-   "neta": 3.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797729984298,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați - Halftime Result",
-   "dur": 233.139,
-   "gan": 0.81,
+   "dur": 1.362,
+   "gan": 2,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797727556044,
+   "inicio": 1797745184033,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.88,
+   "gan": 2.07,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797745182915,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.647,
+   "gan": 4.07,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797745182522,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.37,
+   "gan": 6.13,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797745179055,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 2.606,
+   "gan": 2.08,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797744987020,
    "titulo": "Women's A Team Test: India A Women vs England A Women",
-   "dur": 1199.197,
-   "gan": 5.44,
-   "neta": 1.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797728742267,
-   "titulo": "Lowest temperature in Munich on December 20?",
-   "dur": 0.014,
+   "dur": 48.631,
    "gan": 0.55,
-   "neta": 0.5,
+   "neta": 0.3,
    "lado": "si"
   },
   {
-   "inicio": 1797726983008,
+   "inicio": 1797744969826,
    "titulo": "Women's A Team Test: India A Women vs England A Women",
-   "dur": 558.027,
-   "gan": 0.6,
-   "neta": 0.31,
+   "dur": 15.933,
+   "gan": 0.55,
+   "neta": 0.3,
    "lado": "si"
   },
   {
-   "inicio": 1797719898914,
-   "titulo": "Deportivo Madryn vs. Colon de Santa Fe",
-   "dur": 0.997,
-   "gan": 1.67,
-   "neta": 1.09,
+   "inicio": 1797744917839,
+   "titulo": "Women's A Team Test: India A Women vs England A Women",
+   "dur": 50.406,
+   "gan": 0.55,
+   "neta": 0.3,
    "lado": "si"
   },
   {
-   "inicio": 1797718948371,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 0.11,
-   "gan": 1.3,
+   "inicio": 1797743620674,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.418,
+   "gan": 1.42,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797718948318,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 0.026,
-   "gan": 1.45,
-   "neta": 0,
+   "inicio": 1797743483978,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+   "dur": 0.006,
+   "gan": 5.53,
+   "neta": 5.04,
    "lado": "no"
   },
   {
-   "inicio": 1797718948207,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 0.075,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797743385875,
+   "titulo": "Highest temperature in Busan on December 20?",
+   "dur": 0.009,
+   "gan": 0.56,
+   "neta": 0.49,
+   "lado": "si"
   },
   {
-   "inicio": 1797716212659,
-   "titulo": "Royal Charleroi SC vs. KRC Genk",
-   "dur": 2275.558,
-   "gan": 0.62,
-   "neta": 0,
+   "inicio": 1797743370164,
+   "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+   "dur": 0.007,
+   "gan": 1.07,
+   "neta": 0.76,
    "lado": "no"
   }
  ]
