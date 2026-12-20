@@ -1,22 +1,22 @@
 {
- "actualizado": 1797772851020,
- "inicio": 1796684796571,
+ "actualizado": 1797775891532,
+ "inicio": 1796687799585,
  "ejecucion": {
-  "inicio": 1797769850692,
-  "fin": 1797772851020,
-  "mensajes": 12135515,
-  "reconexiones": 0,
-  "eventos": 609,
+  "inicio": 1797772891250,
+  "fin": 1797775891532,
+  "mensajes": 13205653,
+  "reconexiones": 1,
+  "eventos": 612,
   "errores": [],
-  "nuevos": 130,
+  "nuevos": 88,
   "nuevosRentables": 9,
-  "nuevosNeta": 9.4
+  "nuevosNeta": 4.58
  },
- "total": 11004,
- "falsos": 4788,
+ "total": 11039,
+ "falsos": 4804,
  "largos": {
-  "episodios": 19682,
-  "eventos": 150,
+  "episodios": 19636,
+  "eventos": 149,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4657,
-   "gan": 13538.54,
-   "nNeta": 1758,
-   "neta": 3990.94
+   "n": 4670,
+   "gan": 13559.12,
+   "nNeta": 1761,
+   "neta": 3990.9
   },
   {
    "s": 2,
-   "n": 2028,
-   "gan": 6912.71,
-   "nNeta": 661,
-   "neta": 2054.33
+   "n": 2038,
+   "gan": 6934.46,
+   "nNeta": 666,
+   "neta": 2057.85
   },
   {
    "s": 5,
-   "n": 1079,
-   "gan": 2725.16,
-   "nNeta": 298,
-   "neta": 421.53
+   "n": 1083,
+   "gan": 2734.37,
+   "nNeta": 300,
+   "neta": 424.02
   },
   {
    "s": 30,
-   "n": 333,
-   "gan": 960.41,
-   "nNeta": 73,
-   "neta": 134.97
+   "n": 332,
+   "gan": 959.77,
+   "nNeta": 72,
+   "neta": 134.49
   }
  ],
- "rentables": 4475,
+ "rentables": 4487,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
-   "descartadas": 718,
-   "neta": 278.89,
-   "dias": 12.54,
-   "semana": 155.66
+   "ops": 134,
+   "descartadas": 720,
+   "neta": 277.1,
+   "dias": 12.46,
+   "semana": 155.62
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 718,
-   "neta": 697.14,
-   "dias": 12.54,
-   "semana": 389.1
+   "ops": 157,
+   "descartadas": 720,
+   "neta": 695.35,
+   "dias": 12.46,
+   "semana": 390.5
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 718,
-   "neta": 973.25,
-   "dias": 12.54,
-   "semana": 543.2
+   "ops": 176,
+   "descartadas": 720,
+   "neta": 974.81,
+   "dias": 12.46,
+   "semana": 547.44
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 149.2,
-   "episodios": 5222,
+   "horas": 150,
+   "episodios": 5310,
    "sospechosas": 33,
-   "realistaNeta": 1067,
+   "realistaNeta": 1071.58,
    "capital": {
     "500": 179.31,
     "1000": 239.19,
-    "2000": 325.91
+    "2000": 329.26
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10880,
-  "n": 2617,
-  "gan": 7938.86,
-  "nNeta": 925,
-  "neta": 2258.11
+  "conDato": 10915,
+  "n": 2630,
+  "gan": 7963.31,
+  "nNeta": 929,
+  "neta": 2259.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3333
+   "n": 3351
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4408
+   "n": 4409
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2172
+   "n": 2184
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 746
+   "n": 751
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 196
+   "n": 195
   },
   {
    "et": "> 5 min",
@@ -361,9 +361,9 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 211,
-   "gan": 274.84,
-   "neta": 21.13,
+   "n": 212,
+   "gan": 275.38,
+   "neta": 21.37,
    "mediana": 1.999
   },
   {
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797505200000,
-   "n": 6
-  },
   {
    "h": 1797508800000,
    "n": 4
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797771600000,
-   "n": 73
+   "n": 149
+  },
+  {
+   "h": 1797775200000,
+   "n": 12
   }
  ],
  "recientes": [
   {
-   "inicio": 1797772841857,
-   "titulo": "FC Vaduz vs. FC Lugano",
-   "dur": 0.182,
+   "inicio": 1797775816982,
+   "titulo": "Rayo Vallecano de Madrid vs. Málaga CF",
+   "dur": 0.211,
+   "gan": 0.56,
+   "neta": 0.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775566409,
+   "titulo": "Nottingham Forest FC vs. Everton FC",
+   "dur": 23.618,
+   "gan": 1.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797775508250,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 5.308,
+   "gan": 0.54,
+   "neta": 0.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797775464101,
+   "titulo": "Colchester United FC vs. Fleetwood Town FC",
+   "dur": 4.533,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775457952,
+   "titulo": "Colchester United FC vs. Fleetwood Town FC",
+   "dur": 0.706,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797775415318,
+   "titulo": "Sunderland AFC vs. Crystal Palace FC",
+   "dur": 0.606,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775407533,
+   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
+   "dur": 0.414,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775371931,
+   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
+   "dur": 1.542,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775370363,
+   "titulo": "Brighton & Hove Albion FC vs. Ipswich Town FC",
+   "dur": 1.537,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775361089,
+   "titulo": "Standard Liege vs. RSC Anderlecht",
+   "dur": 0.193,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797775347847,
+   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
+   "dur": 2.108,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797775243380,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.338,
    "gan": 2,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797772840847,
-   "titulo": "FC Vaduz vs. FC Lugano",
-   "dur": 1,
-   "gan": 4.6,
+   "inicio": 1797775068884,
+   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
+   "dur": 1.781,
+   "gan": 0.79,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797772710256,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.206,
-   "gan": 2.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772708852,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.546,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772708048,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.153,
-   "gan": 2.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772648160,
-   "titulo": "ACF Fiorentina vs. Bologna FC 1909",
-   "dur": 0.266,
-   "gan": 0.53,
-   "neta": 0,
+   "inicio": 1797774941426,
+   "titulo": "SV Darmstadt 98 vs. SpVgg Greuther Fürth",
+   "dur": 1.53,
+   "gan": 0.84,
+   "neta": 0.06,
    "lado": "no"
   },
   {
-   "inicio": 1797772592817,
-   "titulo": "Calcio Desenzano vs. AS Cittadella",
-   "dur": 0.209,
-   "gan": 0.8,
+   "inicio": 1797774657008,
+   "titulo": "Hannover 96 vs. 1. FC Kaiserslautern",
+   "dur": 18.658,
+   "gan": 1.16,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797772585235,
-   "titulo": "FC Halifax Town vs. Solihull Moors FC",
-   "dur": 0.103,
-   "gan": 2.8,
-   "neta": 2.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772582997,
-   "titulo": "Calcio Desenzano vs. AS Cittadella",
-   "dur": 1.986,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772470367,
-   "titulo": "ACF Fiorentina vs. Bologna FC 1909",
-   "dur": 0.265,
-   "gan": 0.67,
-   "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797772344811,
-   "titulo": "Lowest temperature in Hong Kong on December 21?",
-   "dur": 0.005,
-   "gan": 0.76,
-   "neta": 0.71,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772335161,
-   "titulo": "FC Vizela vs. FC Penafiel",
-   "dur": 0,
-   "gan": 0.52,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772335096,
-   "titulo": "FC Vizela vs. FC Penafiel",
-   "dur": 0.063,
-   "gan": 1.65,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772258695,
-   "titulo": "FC Vizela vs. FC Penafiel",
-   "dur": 0.119,
-   "gan": 1.32,
-   "neta": 0.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797772229771,
-   "titulo": "ACF Fiorentina vs. Bologna FC 1909",
-   "dur": 1.324,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
