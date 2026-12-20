@@ -1,84 +1,84 @@
 {
- "actualizado": 1797748699946,
+ "actualizado": 1797751719342,
  "inicio": 1796648598352,
  "ejecucion": {
-  "inicio": 1797745699623,
-  "fin": 1797748699946,
-  "mensajes": 8172693,
+  "inicio": 1797748718909,
+  "fin": 1797751719342,
+  "mensajes": 7794472,
   "reconexiones": 0,
-  "eventos": 549,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 16,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11417,
- "falsos": 4862,
+ "total": 11426,
+ "falsos": 4871,
  "largos": {
-  "episodios": 19153,
+  "episodios": 19140,
   "eventos": 150,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 185,
+  "episodios": 186,
   "eventos": 35
  },
- "mediana": 0.302,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 4767,
-   "gan": 13788.59,
-   "nNeta": 1836,
-   "neta": 4146.07
+   "n": 4771,
+   "gan": 13795.54,
+   "nNeta": 1832,
+   "neta": 4144.32
   },
   {
    "s": 2,
-   "n": 2050,
-   "gan": 6951.72,
-   "nNeta": 680,
-   "neta": 2122.13
+   "n": 2054,
+   "gan": 6958.71,
+   "nNeta": 678,
+   "neta": 2121.95
   },
   {
    "s": 5,
-   "n": 1068,
-   "gan": 2638.02,
+   "n": 1071,
+   "gan": 2640.63,
    "nNeta": 292,
    "neta": 423.57
   },
   {
    "s": 30,
-   "n": 322,
-   "gan": 883.05,
+   "n": 323,
+   "gan": 884.01,
    "nNeta": 70,
    "neta": 123.64
   }
  ],
- "rentables": 4748,
+ "rentables": 4745,
  "porCapital": [
   {
    "capital": 500,
    "ops": 148,
-   "descartadas": 738,
+   "descartadas": 736,
    "neta": 297.23,
-   "dias": 12.71,
-   "semana": 163.75
+   "dias": 12.72,
+   "semana": 163.63
   },
   {
    "capital": 1000,
    "ops": 178,
-   "descartadas": 738,
+   "descartadas": 736,
    "neta": 727.63,
-   "dias": 12.71,
-   "semana": 400.87
+   "dias": 12.72,
+   "semana": 400.57
   },
   {
    "capital": 2000,
    "ops": 189,
-   "descartadas": 738,
+   "descartadas": 736,
    "neta": 1000.98,
-   "dias": 12.71,
-   "semana": 551.47
+   "dias": 12.72,
+   "semana": 551.06
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 142.5,
-   "episodios": 4783,
+   "horas": 143.3,
+   "episodios": 4799,
    "sospechosas": 30,
    "realistaNeta": 1032.89,
    "capital": {
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11290,
-  "n": 2659,
-  "gan": 8021.59,
-  "nNeta": 961,
-  "neta": 2348.01
+  "conDato": 11299,
+  "n": 2664,
+  "gan": 8029.4,
+  "nNeta": 959,
+  "neta": 2347.83
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3474
+   "n": 3475
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4609
+   "n": 4613
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2254
+   "n": 2255
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 746
+   "n": 748
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 186
+   "n": 187
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797480000000,
-   "n": 3
-  },
   {
    "h": 1797483600000,
    "n": 19
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797746400000,
-   "n": 3
+   "n": 12
+  },
+  {
+   "h": 1797750000000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1797748483628,
-   "titulo": "US Pays de Saint-Omer vs. Racing Besançon",
-   "dur": 1.045,
-   "gan": 1.61,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797747225711,
-   "titulo": "CE Europa vs. Gimnastic de Tarragona",
-   "dur": 0.384,
-   "gan": 5.43,
+   "inicio": 1797750735999,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 175.538,
+   "gan": 0.83,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797746431177,
-   "titulo": "Highest temperature in Beijing on December 20?",
-   "dur": 0.009,
-   "gan": 2.45,
-   "neta": 2.38,
-   "lado": "si"
+   "inicio": 1797750725808,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 8.693,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797745198362,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.811,
-   "gan": 2.08,
-   "neta": 0.01,
-   "lado": "si"
+   "inicio": 1797750717299,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 7.705,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797745186882,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 9.802,
-   "gan": 2.13,
-   "neta": 0.01,
-   "lado": "si"
+   "inicio": 1797750634835,
+   "titulo": "Lowest temperature in London on December 22?",
+   "dur": 0.032,
+   "gan": 1.26,
+   "neta": 1.15,
+   "lado": "no"
   },
   {
-   "inicio": 1797745185796,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.118,
-   "gan": 2.58,
-   "neta": 0.01,
-   "lado": "si"
+   "inicio": 1797750424901,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.997,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1797745183989,
+   "inicio": 1797750330012,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.888,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797750194253,
+   "titulo": "Samsunspor vs. Gaziantep FK",
+   "dur": 2.681,
+   "gan": 13.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749836200,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.456,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749835510,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.46,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749834812,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.461,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749834096,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.458,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749690523,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.362,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797745184033,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.88,
-   "gan": 2.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797745182915,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.647,
-   "gan": 4.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797745182522,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.37,
-   "gan": 6.13,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797745179055,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 2.606,
-   "gan": 2.08,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797744987020,
-   "titulo": "Women's A Team Test: India A Women vs England A Women",
-   "dur": 48.631,
-   "gan": 0.55,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797744969826,
-   "titulo": "Women's A Team Test: India A Women vs England A Women",
-   "dur": 15.933,
-   "gan": 0.55,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797744917839,
-   "titulo": "Women's A Team Test: India A Women vs England A Women",
-   "dur": 50.406,
-   "gan": 0.55,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797743620674,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.418,
-   "gan": 1.42,
+   "dur": 0.769,
+   "gan": 1.54,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1797749686651,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.867,
+   "gan": 1.48,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749521704,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.305,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797749401887,
+   "titulo": "Highest temperature in Shenzhen on December 20?",
+   "dur": 0.142,
+   "gan": 0.88,
+   "neta": 0.79,
+   "lado": "si"
   }
  ]
 }
