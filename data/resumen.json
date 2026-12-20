@@ -1,21 +1,21 @@
 {
- "actualizado": 1797781933452,
- "inicio": 1796731341575,
+ "actualizado": 1797784953018,
+ "inicio": 1796748106596,
  "ejecucion": {
-  "inicio": 1797778933038,
-  "fin": 1797781933452,
-  "mensajes": 15032955,
+  "inicio": 1797781952606,
+  "fin": 1797784953019,
+  "mensajes": 10905873,
   "reconexiones": 0,
-  "eventos": 592,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 155,
+  "nuevos": 102,
   "nuevosRentables": 11,
-  "nuevosNeta": 14.79
+  "nuevosNeta": 22.74
  },
- "total": 11293,
- "falsos": 4848,
+ "total": 11344,
+ "falsos": 4868,
  "largos": {
-  "episodios": 19346,
+  "episodios": 19279,
   "eventos": 144,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 175,
   "eventos": 29
  },
- "mediana": 0.31,
+ "mediana": 0.309,
  "captura": [
   {
    "s": 0.5,
-   "n": 4775,
-   "gan": 13797.23,
-   "nNeta": 1785,
-   "neta": 4025.21
+   "n": 4792,
+   "gan": 13872.03,
+   "nNeta": 1802,
+   "neta": 4038.14
   },
   {
    "s": 2,
-   "n": 2072,
-   "gan": 7015.42,
-   "nNeta": 666,
-   "neta": 2067.28
+   "n": 2081,
+   "gan": 7073.92,
+   "nNeta": 676,
+   "neta": 2089.15
   },
   {
    "s": 5,
-   "n": 1086,
-   "gan": 2740.47,
-   "nNeta": 297,
-   "neta": 425.74
+   "n": 1089,
+   "gan": 2777.45,
+   "nNeta": 301,
+   "neta": 438.07
   },
   {
    "s": 30,
-   "n": 319,
-   "gan": 922.42,
-   "nNeta": 66,
-   "neta": 133.23
+   "n": 320,
+   "gan": 923.02,
+   "nNeta": 67,
+   "neta": 133.74
   }
  ],
- "rentables": 4535,
+ "rentables": 4573,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 714,
+   "descartadas": 722,
    "neta": 280.1,
-   "dias": 11.95,
-   "semana": 164.1
+   "dias": 11.96,
+   "semana": 164
   },
   {
    "capital": 1000,
-   "ops": 154,
-   "descartadas": 714,
-   "neta": 705.58,
-   "dias": 11.95,
-   "semana": 413.38
+   "ops": 157,
+   "descartadas": 722,
+   "neta": 706.81,
+   "dias": 11.96,
+   "semana": 413.83
   },
   {
    "capital": 2000,
-   "ops": 177,
-   "descartadas": 714,
-   "neta": 987.41,
-   "dias": 11.95,
-   "semana": 578.5
+   "ops": 180,
+   "descartadas": 722,
+   "neta": 989.07,
+   "dias": 11.96,
+   "semana": 579.09
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 151.7,
-   "episodios": 5687,
-   "sospechosas": 39,
-   "realistaNeta": 1093.38,
+   "horas": 152.5,
+   "episodios": 5789,
+   "sospechosas": 40,
+   "realistaNeta": 1116.12,
    "capital": {
     "500": 185.65,
-    "1000": 252.77,
-    "2000": 345.21
+    "1000": 254,
+    "2000": 346.87
    },
    "cumple": true
   }
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11166,
-  "n": 2671,
-  "gan": 8056.68,
-  "nNeta": 924,
-  "neta": 2258.88
+  "conDato": 11217,
+  "n": 2681,
+  "gan": 8116.15,
+  "nNeta": 935,
+  "neta": 2281.62
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3415
+   "n": 3432
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4537
+   "n": 4560
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2243
+   "n": 2251
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 767
+   "n": 769
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 132
+   "n": 133
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797512400000,
-   "n": 7
-  },
   {
    "h": 1797516000000,
    "n": 13
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797778800000,
-   "n": 155
+   "n": 185
+  },
+  {
+   "h": 1797782400000,
+   "n": 72
   }
  ],
  "recientes": [
   {
-   "inicio": 1797781932479,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.561,
-   "gan": 2.94,
-   "neta": 0,
+   "inicio": 1797782222172,
+   "titulo": "Sunderland AFC vs. Crystal Palace FC",
+   "dur": 2730.437,
+   "gan": 0.6,
+   "neta": 0.51,
    "lado": "no"
   },
   {
-   "inicio": 1797781927122,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 1.7,
+   "inicio": 1797784893276,
+   "titulo": "CD Tenerife vs. Real Oviedo",
+   "dur": 0.324,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797784893050,
+   "titulo": "CD Tenerife vs. Real Oviedo",
+   "dur": 0.218,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797784891825,
+   "titulo": "CD Tenerife vs. Real Oviedo",
+   "dur": 1.166,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797784888054,
+   "titulo": "CD Tenerife vs. Real Oviedo",
+   "dur": 1.235,
    "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797781898320,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 1.293,
-   "gan": 0.91,
+   "inicio": 1797784602562,
+   "titulo": "Arsenal FC vs. Manchester United FC",
+   "dur": 0.887,
+   "gan": 1.99,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797781892776,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 1.06,
-   "gan": 0.65,
+   "inicio": 1797784511059,
+   "titulo": "1. FC Union Berlin vs. TSG 1899 Hoffenheim",
+   "dur": 3.474,
+   "gan": 2,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797781892003,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.679,
-   "gan": 0.9,
-   "neta": 0.26,
+   "inicio": 1797784429974,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.695,
+   "gan": 0.86,
+   "neta": 0.07,
    "lado": "si"
   },
   {
-   "inicio": 1797781889748,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 2.147,
-   "gan": 7.32,
-   "neta": 0.01,
+   "inicio": 1797784429666,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.233,
+   "gan": 1.14,
+   "neta": 0.18,
    "lado": "si"
   },
   {
-   "inicio": 1797781889690,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.008,
-   "gan": 2.96,
-   "neta": 0,
+   "inicio": 1797784429152,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.125,
+   "gan": 0.5,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1797781889527,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.024,
-   "gan": 0.7,
-   "neta": 0,
+   "inicio": 1797784428500,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.121,
+   "gan": 0.62,
+   "neta": 0.1,
    "lado": "si"
   },
   {
-   "inicio": 1797781889344,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.05,
-   "gan": 0.7,
-   "neta": 0,
+   "inicio": 1797784425482,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.59,
+   "gan": 7.11,
+   "neta": 2.45,
    "lado": "si"
   },
   {
-   "inicio": 1797781886709,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 2.606,
-   "gan": 0.61,
-   "neta": 0,
+   "inicio": 1797784417624,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 7.285,
+   "gan": 1.5,
+   "neta": 0.6,
    "lado": "si"
   },
   {
-   "inicio": 1797781886252,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.228,
-   "gan": 0.9,
-   "neta": 0.09,
+   "inicio": 1797784416479,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.739,
+   "gan": 3.92,
+   "neta": 1.53,
    "lado": "si"
   },
   {
-   "inicio": 1797781884569,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 1.681,
-   "gan": 0.9,
-   "neta": 0,
+   "inicio": 1797784401374,
+   "titulo": "Palermo FC vs. Virtus Entella",
+   "dur": 0.743,
+   "gan": 1.66,
+   "neta": 0.54,
    "lado": "si"
-  },
-  {
-   "inicio": 1797781881879,
-   "titulo": "SC Freiburg vs. VfB Stuttgart",
-   "dur": 0.565,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797781874698,
-   "titulo": "Torino FC vs. Cagliari Calcio",
-   "dur": 0.037,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797781873969,
-   "titulo": "Torino FC vs. Cagliari Calcio",
-   "dur": 0.201,
-   "gan": 2.42,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
