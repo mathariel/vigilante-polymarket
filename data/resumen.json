@@ -1,21 +1,21 @@
 {
- "actualizado": 1797724524176,
+ "actualizado": 1797727541374,
  "inicio": 1796644880683,
  "ejecucion": {
-  "inicio": 1797721523848,
-  "fin": 1797724524176,
-  "mensajes": 6175287,
+  "inicio": 1797724541032,
+  "fin": 1797727541374,
+  "mensajes": 6157379,
   "reconexiones": 0,
-  "eventos": 518,
+  "eventos": 517,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.34
  },
- "total": 11393,
- "falsos": 5546,
+ "total": 11394,
+ "falsos": 5553,
  "largos": {
-  "episodios": 18454,
+  "episodios": 18453,
   "eventos": 148,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4751,
-   "gan": 13707.19,
-   "nNeta": 1826,
-   "neta": 4129.51
+   "n": 4752,
+   "gan": 13710.88,
+   "nNeta": 1827,
+   "neta": 4129.85
   },
   {
    "s": 2,
-   "n": 2038,
-   "gan": 6894.24,
-   "nNeta": 672,
-   "neta": 2108.68
+   "n": 2039,
+   "gan": 6897.93,
+   "nNeta": 673,
+   "neta": 2109.02
   },
   {
    "s": 5,
-   "n": 1058,
-   "gan": 2590.72,
-   "nNeta": 285,
-   "neta": 410.18
+   "n": 1059,
+   "gan": 2594.41,
+   "nNeta": 286,
+   "neta": 410.52
   },
   {
    "s": 30,
-   "n": 315,
-   "gan": 851.62,
-   "nNeta": 66,
-   "neta": 120.82
+   "n": 316,
+   "gan": 855.31,
+   "nNeta": 67,
+   "neta": 121.16
   }
  ],
- "rentables": 4735,
+ "rentables": 4736,
  "porCapital": [
   {
    "capital": 500,
    "ops": 147,
-   "descartadas": 731,
+   "descartadas": 732,
    "neta": 292.02,
-   "dias": 12.46,
-   "semana": 164
+   "dias": 12.5,
+   "semana": 163.54
   },
   {
    "capital": 1000,
    "ops": 177,
-   "descartadas": 731,
+   "descartadas": 732,
    "neta": 717.42,
-   "dias": 12.46,
-   "semana": 402.89
+   "dias": 12.5,
+   "semana": 401.77
   },
   {
    "capital": 2000,
    "ops": 188,
-   "descartadas": 731,
+   "descartadas": 732,
    "neta": 990.77,
-   "dias": 12.46,
-   "semana": 556.41
+   "dias": 12.5,
+   "semana": 554.85
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 135.8,
-   "episodios": 4752,
+   "horas": 136.7,
+   "episodios": 4753,
    "sospechosas": 30,
-   "realistaNeta": 1019.44,
+   "realistaNeta": 1019.78,
    "capital": {
     "500": 174.1,
     "1000": 227.46,
@@ -292,11 +292,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11265,
-  "n": 2646,
-  "gan": 7962.08,
-  "nNeta": 953,
-  "neta": 2334.56
+  "conDato": 11266,
+  "n": 2647,
+  "gan": 7965.77,
+  "nNeta": 954,
+  "neta": 2334.9
  },
  "duraciones": [
   {
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 134
+   "n": 135
   }
  ],
  "porEvento": [
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797447600000,
-   "n": 10
-  },
   {
    "h": 1797451200000,
    "n": 37
@@ -690,9 +686,21 @@
   {
    "h": 1797717600000,
    "n": 4
+  },
+  {
+   "h": 1797724800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797726983008,
+   "titulo": "Women's A Team Test: India A Women vs England A Women",
+   "dur": 558.027,
+   "gan": 0.6,
+   "neta": 0.31,
+   "lado": "si"
+  },
   {
    "inicio": 1797719898914,
    "titulo": "Deportivo Madryn vs. Colon de Santa Fe",
@@ -802,14 +810,6 @@
    "titulo": "FC Arouca vs. Casa Pia AC",
    "dur": 2.201,
    "gan": 0.99,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797717119099,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 5.636,
-   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   }
