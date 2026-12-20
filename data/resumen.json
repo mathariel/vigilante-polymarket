@@ -1,84 +1,84 @@
 {
- "actualizado": 1797790991138,
+ "actualizado": 1797794011093,
  "inicio": 1796751211967,
  "ejecucion": {
-  "inicio": 1797787990706,
-  "fin": 1797790991138,
-  "mensajes": 12024002,
+  "inicio": 1797791010699,
+  "fin": 1797794011093,
+  "mensajes": 10624245,
   "reconexiones": 0,
-  "eventos": 533,
+  "eventos": 515,
   "errores": [],
-  "nuevos": 109,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.28
+  "nuevos": 47,
+  "nuevosRentables": 3,
+  "nuevosNeta": 11.05
  },
- "total": 11484,
- "falsos": 4899,
+ "total": 11518,
+ "falsos": 4901,
  "largos": {
-  "episodios": 19113,
+  "episodios": 19016,
   "eventos": 145,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 175,
-  "eventos": 29
+  "episodios": 238,
+  "eventos": 30
  },
- "mediana": 0.312,
+ "mediana": 0.311,
  "captura": [
   {
    "s": 0.5,
-   "n": 4866,
-   "gan": 14263.59,
-   "nNeta": 1802,
-   "neta": 4036.01
+   "n": 4874,
+   "gan": 14314.04,
+   "nNeta": 1809,
+   "neta": 4050
   },
   {
    "s": 2,
    "n": 2125,
-   "gan": 7155.59,
-   "nNeta": 675,
-   "neta": 2088.5
+   "gan": 7156.03,
+   "nNeta": 676,
+   "neta": 2091
   },
   {
    "s": 5,
    "n": 1128,
-   "gan": 2851.76,
-   "nNeta": 301,
-   "neta": 438.34
+   "gan": 2842.51,
+   "nNeta": 300,
+   "neta": 437.07
   },
   {
    "s": 30,
-   "n": 341,
-   "gan": 963.6,
-   "nNeta": 68,
-   "neta": 134.5
+   "n": 340,
+   "gan": 953.7,
+   "nNeta": 67,
+   "neta": 133.23
   }
  ],
- "rentables": 4582,
+ "rentables": 4597,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 126,
-   "descartadas": 721,
-   "neta": 277.91,
-   "dias": 12.01,
-   "semana": 161.96
+   "ops": 127,
+   "descartadas": 722,
+   "neta": 285.19,
+   "dias": 12.03,
+   "semana": 165.91
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 721,
-   "neta": 704.63,
-   "dias": 12.01,
-   "semana": 410.64
+   "ops": 153,
+   "descartadas": 722,
+   "neta": 711.91,
+   "dias": 12.03,
+   "semana": 414.15
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 721,
-   "neta": 986.88,
-   "dias": 12.01,
-   "semana": 575.13
+   "ops": 176,
+   "descartadas": 722,
+   "neta": 994.16,
+   "dias": 12.03,
+   "semana": 578.35
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 154.2,
-   "episodios": 5979,
+   "horas": 155,
+   "episodios": 6026,
    "sospechosas": 42,
-   "realistaNeta": 1118.98,
+   "realistaNeta": 1130.03,
    "capital": {
-    "500": 185.65,
-    "1000": 254,
-    "2000": 346.87
+    "500": 192.93,
+    "1000": 261.28,
+    "2000": 354.15
    },
    "cumple": true
   }
@@ -292,37 +292,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11356,
-  "n": 2730,
-  "gan": 8208.07,
-  "nNeta": 932,
-  "neta": 2280.54
+  "conDato": 11390,
+  "n": 2731,
+  "gan": 8218.94,
+  "nNeta": 934,
+  "neta": 2290.32
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3458
+   "n": 3475
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4618
+   "n": 4632
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2268
+   "n": 2271
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 787
+   "n": 788
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 204
+   "n": 203
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "Villarreal CF vs. Sabah FK",
-   "n": 140,
-   "gan": 127.24,
-   "neta": 1.82,
-   "mediana": 0.18
+   "n": 128,
+   "gan": 108.31,
+   "neta": 0.32,
+   "mediana": 0.159
   },
   {
    "titulo": "FC Bayern München vs. SK Slavia Praha",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797523200000,
-   "n": 21
-  },
   {
    "h": 1797526800000,
    "n": 8
@@ -689,129 +685,133 @@
   },
   {
    "h": 1797789600000,
-   "n": 41
+   "n": 78
+  },
+  {
+   "h": 1797793200000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1797790906423,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.881,
-   "gan": 0.9,
-   "neta": 0.12,
+   "inicio": 1797793649288,
+   "titulo": "Getafe CF vs. Levante UD",
+   "dur": 1.248,
+   "gan": 28.7,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797790830940,
-   "titulo": "Dinamo 1948 vs. FC Rapid 1923",
-   "dur": 0.141,
-   "gan": 1.88,
+   "inicio": 1797793561085,
+   "titulo": "Aris Thessaloniki vs. AEK Athens",
+   "dur": 0.775,
+   "gan": 2.23,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797793561046,
+   "titulo": "Aris Thessaloniki vs. AEK Athens",
+   "dur": 0.012,
+   "gan": 2.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797793451318,
+   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
+   "dur": 3.692,
+   "gan": 0.76,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797790829338,
-   "titulo": "Dinamo 1948 vs. FC Rapid 1923",
-   "dur": 1.281,
-   "gan": 0.64,
+   "inicio": 1797793451007,
+   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
+   "dur": 0.296,
+   "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797790726194,
-   "titulo": "Genoa CFC vs. Udinese Calcio",
-   "dur": 0.306,
+   "inicio": 1797793415997,
+   "titulo": "Hapoel Be`er Sheva FC vs. Hapoel Ramat Gan Givatayim FC",
+   "dur": 0.161,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797793374642,
+   "titulo": "PSV vs. PEC Zwolle",
+   "dur": 1.115,
+   "gan": 1.12,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797793373302,
+   "titulo": "PSV vs. PEC Zwolle",
+   "dur": 0.771,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797793373044,
+   "titulo": "PSV vs. PEC Zwolle",
+   "dur": 0.122,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797793265496,
+   "titulo": "Getafe CF vs. Levante UD",
+   "dur": 2.793,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797793199658,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 17.79,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797793199632,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 0.025,
    "gan": 1.01,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797790659556,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.925,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797790624631,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.065,
-   "gan": 0.56,
+   "inicio": 1797793164932,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 0.046,
+   "gan": 0.89,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797790601688,
-   "titulo": "FC Fleury 91 vs. US Concarneau",
-   "dur": 0.369,
-   "gan": 0.5,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797790588730,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.017,
-   "gan": 0.74,
+   "inicio": 1797793163688,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 0.001,
+   "gan": 0.99,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797790540760,
-   "titulo": "Genoa CFC vs. Udinese Calcio",
-   "dur": 0.302,
-   "gan": 1.2,
-   "neta": 0.59,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797790344719,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 6.363,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797790333373,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.971,
-   "gan": 0.62,
+   "inicio": 1797793163637,
+   "titulo": "FC Schalke 04 vs. Borussia Mönchengladbach",
+   "dur": 0.031,
+   "gan": 0.99,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797790297656,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 1.464,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797790090436,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 137.75,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797790210056,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.499,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797790198552,
-   "titulo": "Arsenal FC vs. Manchester United FC",
-   "dur": 0.239,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
