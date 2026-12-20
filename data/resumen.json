@@ -1,84 +1,84 @@
 {
- "actualizado": 1797763799142,
- "inicio": 1796669744765,
+ "actualizado": 1797766817077,
+ "inicio": 1796672750453,
  "ejecucion": {
-  "inicio": 1797760798733,
-  "fin": 1797763799142,
-  "mensajes": 8955093,
+  "inicio": 1797763816744,
+  "fin": 1797766817077,
+  "mensajes": 9211219,
   "reconexiones": 0,
-  "eventos": 581,
+  "eventos": 587,
   "errores": [],
-  "nuevos": 69,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.65
+  "nuevos": 58,
+  "nuevosRentables": 4,
+  "nuevosNeta": 11.52
  },
- "total": 10994,
- "falsos": 4765,
+ "total": 11001,
+ "falsos": 4757,
  "largos": {
-  "episodios": 19701,
+  "episodios": 19706,
   "eventos": 150,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 179,
+  "episodios": 178,
   "eventos": 32
  },
  "mediana": 0.31,
  "captura": [
   {
    "s": 0.5,
-   "n": 4640,
-   "gan": 13425.28,
-   "nNeta": 1747,
-   "neta": 3963.93
+   "n": 4643,
+   "gan": 13484.99,
+   "nNeta": 1743,
+   "neta": 3974.06
   },
   {
    "s": 2,
-   "n": 2014,
-   "gan": 6850.82,
-   "nNeta": 653,
-   "neta": 2051.22
+   "n": 2021,
+   "gan": 6910.01,
+   "nNeta": 655,
+   "neta": 2061.46
   },
   {
    "s": 5,
-   "n": 1067,
-   "gan": 2661.73,
-   "nNeta": 292,
-   "neta": 419.15
+   "n": 1079,
+   "gan": 2732.15,
+   "nNeta": 295,
+   "neta": 430.52
   },
   {
    "s": 30,
-   "n": 324,
-   "gan": 890.68,
-   "nNeta": 71,
-   "neta": 128.03
+   "n": 327,
+   "gan": 950.33,
+   "nNeta": 72,
+   "neta": 137.15
   }
  ],
- "rentables": 4444,
+ "rentables": 4440,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 137,
-   "descartadas": 716,
-   "neta": 280.17,
+   "ops": 135,
+   "descartadas": 719,
+   "neta": 278.89,
    "dias": 12.61,
-   "semana": 155.53
+   "semana": 154.76
   },
   {
    "capital": 1000,
-   "ops": 159,
-   "descartadas": 716,
-   "neta": 698.1,
+   "ops": 157,
+   "descartadas": 719,
+   "neta": 696.82,
    "dias": 12.61,
-   "semana": 387.53
+   "semana": 386.67
   },
   {
    "capital": 2000,
-   "ops": 170,
-   "descartadas": 716,
-   "neta": 965.83,
+   "ops": 168,
+   "descartadas": 719,
+   "neta": 964.55,
    "dias": 12.61,
-   "semana": 536.16
+   "semana": 535.23
   }
  ],
  "maxBloqueoH": 24,
@@ -171,10 +171,10 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 146.7,
-   "episodios": 4991,
+   "horas": 147.5,
+   "episodios": 5049,
    "sospechosas": 30,
-   "realistaNeta": 1044.13,
+   "realistaNeta": 1055.65,
    "capital": {
     "500": 179.31,
     "1000": 238.87,
@@ -292,42 +292,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10871,
-  "n": 2604,
-  "gan": 7877.84,
-  "nNeta": 919,
-  "neta": 2257.04
+  "conDato": 10878,
+  "n": 2609,
+  "gan": 7934.9,
+  "nNeta": 920,
+  "neta": 2267.24
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3313
+   "n": 3310
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4428
+   "n": 4437
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2174
+   "n": 2163
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 743
+   "n": 752
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 188
+   "n": 190
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 136
+   "n": 137
   }
  ],
  "porEvento": [
@@ -360,18 +360,18 @@
    "mediana": 0.222
   },
   {
+   "titulo": "Test Match: South Africa vs England",
+   "n": 181,
+   "gan": 245.39,
+   "neta": 18.99,
+   "mediana": 1.998
+  },
+  {
    "titulo": "Villarreal CF vs. Sabah FK",
    "n": 162,
    "gan": 175.1,
    "neta": 20.7,
    "mediana": 0.163
-  },
-  {
-   "titulo": "Test Match: South Africa vs England",
-   "n": 162,
-   "gan": 175.8,
-   "neta": 10.24,
-   "mediana": 1.999
   },
   {
    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797494400000,
-   "n": 1
-  },
   {
    "h": 1797498000000,
    "n": 5
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797760800000,
-   "n": 69
+   "n": 71
+  },
+  {
+   "h": 1797764400000,
+   "n": 56
   }
  ],
  "recientes": [
   {
-   "inicio": 1797763401294,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.207,
-   "gan": 2.17,
+   "inicio": 1797766742922,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 10.194,
+   "gan": 0.98,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797762369108,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.616,
-   "gan": 0.56,
+   "inicio": 1797766735333,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 7.574,
+   "gan": 1.16,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797762368370,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.277,
-   "gan": 0.56,
+   "inicio": 1797766735351,
+   "titulo": "Gençlerbirliği SK vs. Çorum FK",
+   "dur": 5.173,
+   "gan": 0.91,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797762367888,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.25,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797762365140,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.709,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797761722872,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.126,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797761629907,
-   "titulo": "Arema FC vs. Persib Bandung",
-   "dur": 0.097,
-   "gan": 2.86,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797761281177,
-   "titulo": "FC Fleury 91 vs. US Concarneau",
-   "dur": 0.656,
-   "gan": 1.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797761095912,
-   "titulo": "FC Fleury 91 vs. US Concarneau",
-   "dur": 99.123,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797761125935,
-   "titulo": "Real Sporting de Gijón vs. CD Leganés",
-   "dur": 22.833,
+   "inicio": 1797766734463,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.856,
    "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797761108584,
-   "titulo": "Aris Thessaloniki vs. AEK Athens",
-   "dur": 0.266,
-   "gan": 30.58,
+   "inicio": 1797766733113,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.696,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797760885886,
-   "titulo": "FC Fleury 91 vs. US Concarneau",
-   "dur": 117.642,
-   "gan": 0.7,
+   "inicio": 1797766725776,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 1.963,
+   "gan": 1.02,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797760997139,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.038,
-   "gan": 2.1,
+   "inicio": 1797766709344,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 16.508,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797766681163,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 8.942,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797760996801,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.157,
-   "gan": 2.1,
+   "inicio": 1797766687998,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.04,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797760995130,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.057,
-   "gan": 2.72,
+   "inicio": 1797766687568,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.419,
+   "gan": 0.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797766682408,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 3.729,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797766681100,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.028,
+   "gan": 2.26,
+   "neta": 0.72,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797766243866,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 437.207,
+   "gan": 55.93,
+   "neta": 8.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797766675822,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.143,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797766675566,
+   "titulo": "Chonburi FC vs. Ayutthaya United FC",
+   "dur": 0.102,
+   "gan": 0.92,
    "neta": 0,
    "lado": "no"
   }
