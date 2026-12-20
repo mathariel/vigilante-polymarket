@@ -1,21 +1,21 @@
 {
- "actualizado": 1797800049356,
- "inicio": 1796754153551,
+ "actualizado": 1797803068305,
+ "inicio": 1796757235037,
  "ejecucion": {
-  "inicio": 1797797049016,
-  "fin": 1797800049356,
-  "mensajes": 8757746,
+  "inicio": 1797800067983,
+  "fin": 1797803068305,
+  "mensajes": 8003967,
   "reconexiones": 0,
-  "eventos": 484,
+  "eventos": 480,
   "errores": [],
-  "nuevos": 59,
-  "nuevosRentables": 8,
-  "nuevosNeta": 59.27
+  "nuevos": 63,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.56
  },
- "total": 11525,
- "falsos": 4938,
+ "total": 11526,
+ "falsos": 4949,
  "largos": {
-  "episodios": 18975,
+  "episodios": 18963,
   "eventos": 145,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 239,
   "eventos": 30
  },
- "mediana": 0.318,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
    "n": 4906,
-   "gan": 14817.05,
-   "nNeta": 1829,
-   "neta": 4112.87
+   "gan": 14927.08,
+   "nNeta": 1834,
+   "neta": 4163.74
   },
   {
    "s": 2,
-   "n": 2141,
-   "gan": 7492.67,
+   "n": 2144,
+   "gan": 7539.98,
    "nNeta": 686,
-   "neta": 2151.41
+   "neta": 2152.79
   },
   {
    "s": 5,
-   "n": 1131,
-   "gan": 3047.49,
-   "nNeta": 304,
-   "neta": 494.67
+   "n": 1127,
+   "gan": 3044.84,
+   "nNeta": 303,
+   "neta": 495.71
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 138.24
   }
  ],
- "rentables": 4628,
+ "rentables": 4633,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 728,
-   "neta": 287.68,
-   "dias": 12.06,
-   "semana": 166.92
+   "ops": 129,
+   "descartadas": 727,
+   "neta": 288.13,
+   "dias": 12.08,
+   "semana": 166.9
   },
   {
    "capital": 1000,
-   "ops": 156,
-   "descartadas": 728,
-   "neta": 719.09,
-   "dias": 12.06,
-   "semana": 417.24
+   "ops": 157,
+   "descartadas": 727,
+   "neta": 719.54,
+   "dias": 12.08,
+   "semana": 416.8
   },
   {
    "capital": 2000,
-   "ops": 179,
-   "descartadas": 728,
-   "neta": 1006.59,
-   "dias": 12.06,
-   "semana": 584.06
+   "ops": 180,
+   "descartadas": 727,
+   "neta": 1007.03,
+   "dias": 12.08,
+   "semana": 583.33
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 156.7,
-   "episodios": 6157,
+   "horas": 157.5,
+   "episodios": 6220,
    "sospechosas": 42,
-   "realistaNeta": 1191.16,
+   "realistaNeta": 1192.72,
    "capital": {
-    "500": 196.01,
-    "1000": 269.05,
-    "2000": 367.16
+    "500": 196.46,
+    "1000": 269.5,
+    "2000": 367.6
    },
    "cumple": true
   }
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11397,
-  "n": 2747,
-  "gan": 8611.7,
+  "conDato": 11398,
+  "n": 2752,
+  "gan": 8647.61,
   "nNeta": 945,
-  "neta": 2350.99
+  "neta": 2352.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3468
+   "n": 3465
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4618
+   "n": 4621
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2296
+   "n": 2301
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 791
+   "n": 787
   },
   {
    "et": "30 s–5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797530400000,
-   "n": 16
-  },
   {
    "h": 1797534000000,
    "n": 113
@@ -690,128 +686,132 @@
   {
    "h": 1797796800000,
    "n": 60
+  },
+  {
+   "h": 1797800400000,
+   "n": 63
   }
  ],
  "recientes": [
   {
-   "inicio": 1797797361604,
-   "titulo": "KVC Westerlo vs. KAA Gent",
-   "dur": 2687.415,
-   "gan": 5.34,
-   "neta": 4.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797799994578,
-   "titulo": "PSV vs. PEC Zwolle",
-   "dur": 1,
-   "gan": 0.58,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797799806018,
-   "titulo": "PSV vs. PEC Zwolle",
-   "dur": 0.748,
-   "gan": 0.58,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797799544766,
-   "titulo": "CD Castellón vs. Granada CF",
-   "dur": 0.029,
-   "gan": 1.52,
-   "neta": 0,
+   "inicio": 1797802759813,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 4.839,
+   "gan": 0.72,
+   "neta": 0.19,
    "lado": "no"
   },
   {
-   "inicio": 1797798812525,
+   "inicio": 1797802740984,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.49,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
+   "dur": 13.738,
+   "gan": 0.75,
+   "neta": 0.49,
+   "lado": "no"
   },
   {
-   "inicio": 1797798788956,
+   "inicio": 1797802737820,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.464,
+   "dur": 0.834,
+   "gan": 4.45,
+   "neta": 1.55,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797802708116,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 1.22,
+   "gan": 0.5,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797802704630,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 0.032,
+   "gan": 0.83,
+   "neta": 0.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797802691944,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 0.306,
    "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
+   "neta": 0.4,
+   "lado": "no"
   },
   {
-   "inicio": 1797798787423,
+   "inicio": 1797802675214,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 1.501,
-   "gan": 5.37,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.305,
+   "gan": 1.01,
+   "neta": 0.21,
+   "lado": "no"
   },
   {
-   "inicio": 1797798785187,
+   "inicio": 1797802668739,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 1.398,
-   "gan": 4.02,
+   "dur": 0.184,
+   "gan": 1.01,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797802668617,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 0.065,
+   "gan": 1.01,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797802606382,
+   "titulo": "Atalanta BC vs. SSC Napoli",
+   "dur": 2.614,
+   "gan": 1.44,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797798749601,
+   "inicio": 1797802541755,
    "titulo": "RC Deportivo A Coruña vs. Real Madrid CF",
-   "dur": 0.005,
-   "gan": 0.55,
-   "neta": 0,
+   "dur": 1.022,
+   "gan": 0.78,
+   "neta": 0.39,
    "lado": "si"
   },
   {
-   "inicio": 1797798674774,
+   "inicio": 1797802534049,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.147,
-   "gan": 1.31,
+   "dur": 0.305,
+   "gan": 1.01,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797798674012,
+   "inicio": 1797802294771,
+   "titulo": "Villarreal CF B vs. UE Sant Andreu",
+   "dur": 1.094,
+   "gan": 0.6,
+   "neta": 0.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797801915182,
    "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.703,
-   "gan": 1.53,
+   "dur": 0.306,
+   "gan": 2.02,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797801872155,
+   "titulo": "RC Deportivo A Coruña vs. Real Madrid CF",
+   "dur": 2.66,
+   "gan": 0.99,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797798660584,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 5.256,
-   "gan": 3.31,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797798660520,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.007,
-   "gan": 3.16,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797798660129,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.071,
-   "gan": 3.26,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797798660034,
-   "titulo": "Atalanta BC vs. SSC Napoli",
-   "dur": 0.005,
-   "gan": 3.18,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
