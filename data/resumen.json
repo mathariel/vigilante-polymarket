@@ -1,22 +1,22 @@
 {
- "actualizado": 1797739629798,
+ "actualizado": 1797742660389,
  "inicio": 1796645540698,
  "ejecucion": {
-  "inicio": 1797736629397,
-  "fin": 1797739629798,
-  "mensajes": 7440283,
+  "inicio": 1797739660102,
+  "fin": 1797742660389,
+  "mensajes": 7810437,
   "reconexiones": 0,
-  "eventos": 525,
+  "eventos": 536,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 10.21
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11396,
- "falsos": 5555,
+ "total": 11399,
+ "falsos": 5015,
  "largos": {
-  "episodios": 18465,
-  "eventos": 148,
+  "episodios": 19007,
+  "eventos": 149,
   "dias": 7
  },
  "enEspera": {
@@ -27,29 +27,29 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4755,
-   "gan": 13730.27,
+   "n": 4757,
+   "gan": 13747.96,
    "nNeta": 1829,
    "neta": 4141.94
   },
   {
    "s": 2,
-   "n": 2042,
-   "gan": 6917.32,
+   "n": 2044,
+   "gan": 6935.01,
    "nNeta": 675,
    "neta": 2121.11
   },
   {
    "s": 5,
-   "n": 1062,
-   "gan": 2613.8,
+   "n": 1063,
+   "gan": 2629.44,
    "nNeta": 288,
    "neta": 422.61
   },
   {
    "s": 30,
-   "n": 318,
-   "gan": 861.56,
+   "n": 319,
+   "gan": 877.2,
    "nNeta": 68,
    "neta": 123.04
   }
@@ -61,24 +61,24 @@
    "ops": 148,
    "descartadas": 733,
    "neta": 297.23,
-   "dias": 12.63,
-   "semana": 164.78
+   "dias": 12.66,
+   "semana": 164.4
   },
   {
    "capital": 1000,
    "ops": 178,
    "descartadas": 733,
    "neta": 727.63,
-   "dias": 12.63,
-   "semana": 403.39
+   "dias": 12.66,
+   "semana": 402.46
   },
   {
    "capital": 2000,
    "ops": 189,
    "descartadas": 733,
    "neta": 1000.98,
-   "dias": 12.63,
-   "semana": 554.94
+   "dias": 12.66,
+   "semana": 553.66
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 6,
-   "horas": 140,
-   "episodios": 4758,
+   "horas": 140.8,
+   "episodios": 4762,
    "sospechosas": 30,
    "realistaNeta": 1031.87,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11269,
-  "n": 2650,
-  "gan": 7985.16,
+  "conDato": 11272,
+  "n": 2652,
+  "gan": 8002.85,
   "nNeta": 956,
   "neta": 2346.99
  },
@@ -302,7 +302,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3470
+   "n": 3471
   },
   {
    "et": "0.1–1 s",
@@ -312,7 +312,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2250
+   "n": 2251
   },
   {
    "et": "5–30 s",
@@ -322,7 +322,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 182
+   "n": 183
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797469200000,
-   "n": 1
-  },
   {
    "h": 1797472800000,
    "n": 1
@@ -690,9 +686,45 @@
   {
    "h": 1797735600000,
    "n": 1
+  },
+  {
+   "h": 1797739200000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797741743804,
+   "titulo": "Feyenoord Rotterdam vs. FC Twente",
+   "dur": 62.696,
+   "gan": 15.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797741232865,
+   "titulo": "How many Codex resets week of December 14?",
+   "dur": 0.004,
+   "gan": 3.7,
+   "neta": 3.43,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797740464900,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.965,
+   "gan": 2.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797740464374,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.048,
+   "gan": 2.1,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797736716914,
    "titulo": "\"Avengers: Doomsday\" Opening Weekend Box Office",
@@ -778,38 +810,6 @@
    "titulo": "Royal Charleroi SC vs. KRC Genk",
    "dur": 2275.558,
    "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797717249161,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 1.561,
-   "gan": 4.15,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797717164886,
-   "titulo": "FC Utrecht vs. SC Heerenveen",
-   "dur": 0.843,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797717153025,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 1.003,
-   "gan": 350.07,
-   "neta": 100.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797717144463,
-   "titulo": "FC Arouca vs. Casa Pia AC",
-   "dur": 0.027,
-   "gan": 0.55,
    "neta": 0,
    "lado": "no"
   }
