@@ -1,48 +1,48 @@
 {
- "actualizado": 1797884662398,
- "inicio": 1796814541825,
+ "actualizado": 1797887682271,
+ "inicio": 1796817583385,
  "ejecucion": {
-  "inicio": 1797881662019,
-  "fin": 1797884662398,
-  "mensajes": 9776707,
+  "inicio": 1797884681863,
+  "fin": 1797887682271,
+  "mensajes": 9250353,
   "reconexiones": 0,
-  "eventos": 483,
+  "eventos": 482,
   "errores": [],
-  "nuevos": 41,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.87
+  "nuevos": 70,
+  "nuevosRentables": 2,
+  "nuevosNeta": 2.32
  },
- "total": 11569,
- "falsos": 4922,
+ "total": 11619,
+ "falsos": 4932,
  "largos": {
-  "episodios": 19019,
-  "eventos": 146,
+  "episodios": 18962,
+  "eventos": 147,
   "dias": 7
  },
  "enEspera": {
   "episodios": 234,
   "eventos": 27
  },
- "mediana": 0.323,
+ "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 4931,
-   "gan": 14644.9,
-   "nNeta": 1828,
-   "neta": 3935.95
+   "n": 4942,
+   "gan": 14743.77,
+   "nNeta": 1831,
+   "neta": 3947.21
   },
   {
    "s": 2,
-   "n": 2162,
-   "gan": 7542.64,
+   "n": 2165,
+   "gan": 7596.81,
    "nNeta": 686,
-   "neta": 2074.67
+   "neta": 2076.62
   },
   {
    "s": 5,
    "n": 1144,
-   "gan": 2990.66,
+   "gan": 2997.8,
    "nNeta": 295,
    "neta": 401.83
   },
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4602,
+ "rentables": 4607,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 135,
-   "descartadas": 726,
-   "neta": 299.08,
-   "dias": 12.34,
-   "semana": 169.62
+   "ops": 136,
+   "descartadas": 725,
+   "neta": 300.04,
+   "dias": 12.37,
+   "semana": 169.85
   },
   {
    "capital": 1000,
-   "ops": 158,
-   "descartadas": 726,
-   "neta": 706.98,
-   "dias": 12.34,
-   "semana": 400.95
+   "ops": 159,
+   "descartadas": 725,
+   "neta": 709.27,
+   "dias": 12.37,
+   "semana": 401.52
   },
   {
    "capital": 2000,
-   "ops": 181,
-   "descartadas": 726,
-   "neta": 978.4,
-   "dias": 12.34,
-   "semana": 554.87
+   "ops": 182,
+   "descartadas": 725,
+   "neta": 980.69,
+   "dias": 12.37,
+   "semana": 555.17
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 15,
-   "episodios": 490,
+   "horas": 15.8,
+   "episodios": 560,
    "sospechosas": 5,
-   "realistaNeta": 99.6,
+   "realistaNeta": 101.92,
    "capital": {
-    "500": 3.48,
-    "1000": 3.48,
-    "2000": 3.48
+    "500": 4.44,
+    "1000": 5.77,
+    "2000": 5.77
    },
    "cumple": false
   }
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11444,
-  "n": 2763,
-  "gan": 8718.32,
+  "conDato": 11494,
+  "n": 2765,
+  "gan": 8771.61,
   "nNeta": 940,
-  "neta": 2324.68
+  "neta": 2326.63
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3437
+   "n": 3455
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4667
+   "n": 4693
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2310
+   "n": 2316
   },
   {
    "et": "5–30 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797620400000,
-   "n": 50
-  },
   {
    "h": 1797624000000,
    "n": 76
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797883200000,
-   "n": 33
+   "n": 79
+  },
+  {
+   "h": 1797886800000,
+   "n": 24
   }
  ],
  "recientes": [
   {
-   "inicio": 1797884115368,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 8.133,
-   "gan": 14.05,
+   "inicio": 1797887652739,
+   "titulo": "FC Famalicão vs. FC Porto",
+   "dur": 0.421,
+   "gan": 0.87,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797887652670,
+   "titulo": "FC Famalicão vs. FC Porto",
+   "dur": 0.043,
+   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797884093871,
+   "inicio": 1797887602798,
    "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 5.185,
-   "gan": 1.11,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883900250,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 0.603,
-   "gan": 1.28,
+   "dur": 0.405,
+   "gan": 0.88,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797883900075,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 0.174,
-   "gan": 3.41,
+   "inicio": 1797887598681,
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "dur": 0.088,
+   "gan": 1.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797887598271,
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "dur": 0.234,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797887598095,
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "dur": 0.169,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797887594219,
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "dur": 1.312,
+   "gan": 9.61,
+   "neta": 1.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797887593731,
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "dur": 0.211,
+   "gan": 1.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797883803396,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 4.351,
-   "gan": 2.62,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883788769,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 14.623,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883787668,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 1,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883786268,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 0.996,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883785294,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 0.872,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883778368,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 6.919,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797883766139,
+   "inicio": 1797887593670,
    "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.167,
-   "gan": 0.75,
+   "dur": 0.03,
+   "gan": 1.56,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797883765869,
+   "inicio": 1797887593610,
    "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.229,
-   "gan": 0.75,
+   "dur": 0.033,
+   "gan": 1.58,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797883748893,
+   "inicio": 1797887592636,
    "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 16.88,
-   "gan": 6.51,
+   "dur": 0.941,
+   "gan": 2.37,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797883762418,
-   "titulo": "Celta Fortuna vs. CD Eldense",
-   "dur": 2.001,
-   "gan": 0.73,
+   "inicio": 1797887562992,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.937,
+   "gan": 3,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797883740338,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.242,
-   "gan": 1.6,
+   "inicio": 1797887550820,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.307,
+   "gan": 4.01,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1797887549745,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.08,
+   "gan": 3.25,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797887549630,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.038,
+   "gan": 3.38,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
