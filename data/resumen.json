@@ -1,21 +1,21 @@
 {
- "actualizado": 1797815140598,
+ "actualizado": 1797818157946,
  "inicio": 1796763271854,
  "ejecucion": {
-  "inicio": 1797812140230,
-  "fin": 1797815140598,
-  "mensajes": 6647963,
-  "reconexiones": 0,
-  "eventos": 454,
+  "inicio": 1797815157581,
+  "fin": 1797818157946,
+  "mensajes": 6830506,
+  "reconexiones": 1,
+  "eventos": 460,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 9,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11416,
- "falsos": 4892,
+ "total": 11405,
+ "falsos": 4885,
  "largos": {
-  "episodios": 19136,
+  "episodios": 19155,
   "eventos": 144,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4832,
-   "gan": 14239.58,
-   "nNeta": 1824,
-   "neta": 3879.27
+   "n": 4829,
+   "gan": 14168.54,
+   "nNeta": 1823,
+   "neta": 3878.64
   },
   {
    "s": 2,
-   "n": 2103,
-   "gan": 7301,
+   "n": 2104,
+   "gan": 7303.33,
    "nNeta": 684,
    "neta": 2082.2
   },
   {
    "s": 5,
-   "n": 1106,
-   "gan": 2873.66,
+   "n": 1108,
+   "gan": 2877.26,
    "nNeta": 300,
    "neta": 424.86
   },
   {
    "s": 30,
-   "n": 340,
-   "gan": 953.2,
+   "n": 341,
+   "gan": 955.19,
    "nNeta": 68,
    "neta": 138.24
   }
  ],
- "rentables": 4627,
+ "rentables": 4620,
  "porCapital": [
   {
    "capital": 500,
    "ops": 132,
    "descartadas": 727,
    "neta": 287.55,
-   "dias": 12.16,
-   "semana": 165.5
+   "dias": 12.19,
+   "semana": 165.11
   },
   {
    "capital": 1000,
    "ops": 160,
    "descartadas": 727,
    "neta": 716.31,
-   "dias": 12.16,
-   "semana": 412.29
+   "dias": 12.19,
+   "semana": 411.3
   },
   {
    "capital": 2000,
    "ops": 183,
    "descartadas": 727,
    "neta": 993.05,
-   "dias": 12.16,
-   "semana": 571.57
+   "dias": 12.19,
+   "semana": 570.2
   }
  ],
  "maxBloqueoH": 24,
@@ -171,8 +171,8 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 160,
-   "episodios": 6283,
+   "horas": 160.8,
+   "episodios": 6292,
    "sospechosas": 44,
    "realistaNeta": 1193.14,
    "capital": {
@@ -292,9 +292,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11287,
-  "n": 2707,
-  "gan": 8382.08,
+  "conDato": 11276,
+  "n": 2708,
+  "gan": 8384.41,
   "nNeta": 943,
   "neta": 2281.71
  },
@@ -302,27 +302,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3451
+   "n": 3449
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4576
+   "n": 4569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2271
+   "n": 2268
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 766
+   "n": 767
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 202
+   "n": 203
   },
   {
    "et": "> 5 min",
@@ -403,10 +403,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797541200000,
-   "n": 125
-  },
   {
    "h": 1797544800000,
    "n": 17
@@ -690,9 +686,85 @@
   {
    "h": 1797811200000,
    "n": 1
+  },
+  {
+   "h": 1797814800000,
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797817853868,
+   "titulo": "CSD Municipal vs. CSD Xelajú MC",
+   "dur": 0.027,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797817801886,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.047,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797817793727,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 6.038,
+   "gan": 2.07,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797817791803,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.082,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797817785688,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.114,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797817758715,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 14.001,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797816059969,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 37.115,
+   "gan": 1.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797816058499,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.26,
+   "gan": 1.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797815279067,
+   "titulo": "CSD Municipal vs. CSD Xelajú MC",
+   "dur": 0.647,
+   "gan": 0.94,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797813639649,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -738,78 +810,6 @@
    "titulo": "CD Santa Clara vs. Vitória SC",
    "dur": 2.923,
    "gan": 1.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805355919,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 1.487,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797805338383,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0.152,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805336442,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0.555,
-   "gan": 1.68,
-   "neta": 0.37,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805334947,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0.979,
-   "gan": 1.16,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805332178,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0.277,
-   "gan": 0.72,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805331795,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0.379,
-   "gan": 2.24,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805331123,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 0,
-   "gan": 58.86,
-   "neta": 23.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805247262,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 43.407,
-   "gan": 0.98,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797805243756,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 3.477,
-   "gan": 1.35,
    "neta": 0,
    "lado": "no"
   }
