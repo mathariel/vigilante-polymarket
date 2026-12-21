@@ -1,21 +1,21 @@
 {
- "actualizado": 1797866544978,
- "inicio": 1796799461604,
+ "actualizado": 1797869562995,
+ "inicio": 1796802491226,
  "ejecucion": {
-  "inicio": 1797863544599,
-  "fin": 1797866544978,
-  "mensajes": 7897837,
+  "inicio": 1797866562665,
+  "fin": 1797869562995,
+  "mensajes": 7519030,
   "reconexiones": 0,
-  "eventos": 487,
+  "eventos": 495,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.89
+  "nuevos": 41,
+  "nuevosRentables": 2,
+  "nuevosNeta": 9.9
  },
- "total": 11364,
- "falsos": 4868,
+ "total": 11400,
+ "falsos": 4863,
  "largos": {
-  "episodios": 19253,
+  "episodios": 19225,
   "eventos": 145,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 234,
   "eventos": 27
  },
- "mediana": 0.324,
+ "mediana": 0.323,
  "captura": [
   {
    "s": 0.5,
-   "n": 4848,
-   "gan": 14426.26,
-   "nNeta": 1807,
-   "neta": 3895.61
+   "n": 4859,
+   "gan": 14453.85,
+   "nNeta": 1811,
+   "neta": 3907.62
   },
   {
    "s": 2,
-   "n": 2138,
-   "gan": 7464.51,
-   "nNeta": 680,
-   "neta": 2061.14
+   "n": 2141,
+   "gan": 7478.85,
+   "nNeta": 682,
+   "neta": 2071.04
   },
   {
    "s": 5,
    "n": 1139,
-   "gan": 2951.55,
-   "nNeta": 295,
-   "neta": 395.62
+   "gan": 2957.52,
+   "nNeta": 296,
+   "neta": 401.72
   },
   {
    "s": 30,
-   "n": 349,
-   "gan": 999.69,
+   "n": 348,
+   "gan": 999.16,
    "nNeta": 68,
    "neta": 114.6
   }
  ],
- "rentables": 4534,
+ "rentables": 4548,
  "porCapital": [
   {
    "capital": 500,
    "ops": 132,
-   "descartadas": 721,
+   "descartadas": 723,
    "neta": 296.64,
-   "dias": 12.28,
-   "semana": 169.08
+   "dias": 12.27,
+   "semana": 169.25
   },
   {
    "capital": 1000,
    "ops": 155,
-   "descartadas": 721,
+   "descartadas": 723,
    "neta": 704.54,
-   "dias": 12.28,
-   "semana": 401.57
+   "dias": 12.27,
+   "semana": 401.98
   },
   {
    "capital": 2000,
    "ops": 178,
-   "descartadas": 721,
+   "descartadas": 723,
    "neta": 975.96,
-   "dias": 12.28,
-   "semana": 556.27
+   "dias": 12.27,
+   "semana": 556.84
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 10,
-   "episodios": 257,
+   "horas": 10.8,
+   "episodios": 298,
    "sospechosas": 3,
-   "realistaNeta": 84.74,
+   "realistaNeta": 94.64,
    "capital": {
     "500": 0.89,
     "1000": 0.89,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11241,
-  "n": 2732,
-  "gan": 8619,
-  "nNeta": 932,
-  "neta": 2310.87
+  "conDato": 11277,
+  "n": 2735,
+  "gan": 8633.34,
+  "nNeta": 934,
+  "neta": 2320.77
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3382
+   "n": 3394
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4565
+   "n": 4584
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2267
+   "n": 2272
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 790
+   "n": 791
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 212
+   "n": 211
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797602400000,
-   "n": 16
-  },
   {
    "h": 1797606000000,
    "n": 62
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797865200000,
-   "n": 6
+   "n": 45
+  },
+  {
+   "h": 1797868800000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1797866383587,
+   "inicio": 1797869433970,
+   "titulo": "Elon Musk # tweets December 19 - December 21, 2026?",
+   "dur": 2.048,
+   "gan": 4.27,
+   "neta": 3.89,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797869423789,
+   "titulo": "Elon Musk # tweets December 19 - December 21, 2026?",
+   "dur": 9.071,
+   "gan": 6.61,
+   "neta": 6.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797868567805,
    "titulo": "Safa vs. Qarabag FK",
-   "dur": 0.127,
-   "gan": 0.52,
-   "neta": 0,
+   "dur": 0.027,
+   "gan": 1.01,
+   "neta": 0.82,
    "lado": "no"
   },
   {
-   "inicio": 1797866278961,
+   "inicio": 1797868440315,
    "titulo": "Safa vs. Qarabag FK",
-   "dur": 0.2,
-   "gan": 16.21,
-   "neta": 5.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797866123164,
-   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
-   "dur": 4.947,
-   "gan": 2.11,
-   "neta": 0.99,
+   "dur": 0.233,
+   "gan": 0.6,
+   "neta": 0.46,
    "lado": "si"
   },
   {
-   "inicio": 1797866098599,
-   "titulo": "Mardin 1969 Spor vs. Pendikspor",
-   "dur": 0.609,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797866098334,
-   "titulo": "Mardin 1969 Spor vs. Pendikspor",
-   "dur": 0.05,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797866012374,
-   "titulo": "Mardin 1969 Spor vs. Pendikspor",
-   "dur": 0.829,
-   "gan": 1.18,
-   "neta": 0.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797864258543,
-   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.138,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797864258249,
-   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.235,
-   "gan": 1.34,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797863971620,
-   "titulo": "Mardin 1969 Spor vs. Pendikspor",
-   "dur": 0.854,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797863889738,
-   "titulo": "Mumbai City FC vs. Inter Kashi FC",
-   "dur": 0.538,
-   "gan": 0.5,
-   "neta": 0.3,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797863595240,
+   "inicio": 1797868392164,
    "titulo": "Safa vs. Qarabag FK",
-   "dur": 1.784,
-   "gan": 3.23,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797859568061,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 1.031,
-   "gan": 1.5,
-   "neta": 0.07,
+   "dur": 0.404,
+   "gan": 0.54,
+   "neta": 0.35,
    "lado": "no"
   },
   {
-   "inicio": 1797859567617,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.112,
-   "gan": 2.7,
-   "neta": 1.62,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797859396390,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 4.862,
-   "gan": 0.7,
+   "inicio": 1797868390150,
+   "titulo": "Safa vs. Qarabag FK",
+   "dur": 0.987,
+   "gan": 0.71,
    "neta": 0.15,
    "lado": "no"
   },
   {
-   "inicio": 1797858588755,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.97,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1797868387534,
+   "titulo": "Safa vs. Qarabag FK",
+   "dur": 1.036,
+   "gan": 2.02,
+   "neta": 1.79,
    "lado": "no"
+  },
+  {
+   "inicio": 1797867749778,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.507,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867749770,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.003,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867749383,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.011,
+   "gan": 1.28,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867748712,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.669,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867748253,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.45,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867748184,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.003,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867748154,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.003,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797867748127,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
