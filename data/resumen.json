@@ -1,50 +1,50 @@
 {
- "actualizado": 1797887682271,
+ "actualizado": 1797890702745,
  "inicio": 1796817583385,
  "ejecucion": {
-  "inicio": 1797884681863,
-  "fin": 1797887682271,
-  "mensajes": 9250353,
+  "inicio": 1797887702410,
+  "fin": 1797890702745,
+  "mensajes": 9242023,
   "reconexiones": 0,
-  "eventos": 482,
+  "eventos": 475,
   "errores": [],
-  "nuevos": 70,
-  "nuevosRentables": 2,
-  "nuevosNeta": 2.32
+  "nuevos": 156,
+  "nuevosRentables": 6,
+  "nuevosNeta": 0.57
  },
- "total": 11619,
- "falsos": 4932,
+ "total": 11734,
+ "falsos": 4955,
  "largos": {
-  "episodios": 18962,
+  "episodios": 18826,
   "eventos": 147,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 234,
+  "episodios": 235,
   "eventos": 27
  },
  "mediana": 0.322,
  "captura": [
   {
    "s": 0.5,
-   "n": 4942,
-   "gan": 14743.77,
-   "nNeta": 1831,
-   "neta": 3947.21
+   "n": 4987,
+   "gan": 14779.31,
+   "nNeta": 1830,
+   "neta": 3871.6
   },
   {
    "s": 2,
-   "n": 2165,
-   "gan": 7596.81,
-   "nNeta": 686,
-   "neta": 2076.62
+   "n": 2185,
+   "gan": 7636.72,
+   "nNeta": 688,
+   "neta": 2064.6
   },
   {
    "s": 5,
-   "n": 1144,
-   "gan": 2997.8,
-   "nNeta": 295,
-   "neta": 401.83
+   "n": 1151,
+   "gan": 3020.43,
+   "nNeta": 296,
+   "neta": 401.63
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4607,
+ "rentables": 4608,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 136,
-   "descartadas": 725,
-   "neta": 300.04,
+   "ops": 132,
+   "descartadas": 731,
+   "neta": 287.52,
    "dias": 12.37,
-   "semana": 169.85
+   "semana": 162.75
   },
   {
    "capital": 1000,
-   "ops": 159,
-   "descartadas": 725,
-   "neta": 709.27,
+   "ops": 154,
+   "descartadas": 731,
+   "neta": 695.37,
    "dias": 12.37,
-   "semana": 401.52
+   "semana": 393.6
   },
   {
    "capital": 2000,
-   "ops": 182,
-   "descartadas": 725,
-   "neta": 980.69,
+   "ops": 177,
+   "descartadas": 731,
+   "neta": 966.18,
    "dias": 12.37,
-   "semana": 555.17
+   "semana": 546.9
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 15.8,
-   "episodios": 560,
-   "sospechosas": 5,
-   "realistaNeta": 101.92,
+   "horas": 16.7,
+   "episodios": 716,
+   "sospechosas": 6,
+   "realistaNeta": 102.49,
    "capital": {
     "500": 4.44,
     "1000": 5.77,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 125,
+  "n": 124,
   "top": [
    {
     "inicio": 1797007622576,
@@ -293,45 +293,45 @@
     "ret": 13.9
    },
    {
-    "inicio": 1796819714999,
-    "titulo": "FK Kolos Kovalivka vs. FK Polissia",
+    "inicio": 1796928915023,
+    "titulo": "Sindarov vs. Gukesh: Game 13",
     "lado": "no",
-    "dur": 1.205,
-    "gan": 15.65,
-    "neta": 14.45,
-    "costo": 86.69,
-    "ret": 18.1
+    "dur": 1.163,
+    "gan": 15.31,
+    "neta": 14.13,
+    "costo": 140.95,
+    "ret": 10.9
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11494,
-  "n": 2765,
-  "gan": 8771.61,
-  "nNeta": 940,
-  "neta": 2326.63
+  "conDato": 11610,
+  "n": 2788,
+  "gan": 8823.78,
+  "nNeta": 941,
+  "neta": 2312.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3455
+   "n": 3498
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4693
+   "n": 4732
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2316
+   "n": 2342
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 796
+   "n": 803
   },
   {
    "et": "30 s–5 min",
@@ -395,6 +395,13 @@
    "mediana": 0.255
   },
   {
+   "titulo": "Chelsea FC vs. Aston Villa FC",
+   "n": 163,
+   "gan": 309.19,
+   "neta": 19.72,
+   "mediana": 0.366
+  },
+  {
    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
    "n": 158,
    "gan": 194.43,
@@ -407,20 +414,9 @@
    "gan": 114.8,
    "neta": 1.43,
    "mediana": 0.147
-  },
-  {
-   "titulo": "Abha Saudi Club vs. Al Riyadh Saudi Club",
-   "n": 110,
-   "gan": 204.08,
-   "neta": 59.66,
-   "mediana": 0.245
   }
  ],
  "porHora": [
-  {
-   "h": 1797624000000,
-   "n": 76
-  },
   {
    "h": 1797627600000,
    "n": 39
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797886800000,
-   "n": 24
+   "n": 176
+  },
+  {
+   "h": 1797890400000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1797887652739,
+   "inicio": 1797890448781,
    "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.421,
-   "gan": 0.87,
-   "neta": 0.23,
-   "lado": "no"
+   "dur": 1.077,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1797887652670,
+   "inicio": 1797890447406,
    "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.043,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797887602798,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.405,
-   "gan": 0.88,
+   "dur": 0.124,
+   "gan": 0.69,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797887598681,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.088,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797887598271,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.234,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797887598095,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.169,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797887594219,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 1.312,
-   "gan": 9.61,
-   "neta": 1.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797887593731,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.211,
-   "gan": 1.53,
+   "inicio": 1797890447071,
+   "titulo": "FC Famalicão vs. FC Porto",
+   "dur": 0.011,
+   "gan": 0.69,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797887593670,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.03,
-   "gan": 1.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797887593610,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.033,
-   "gan": 1.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797887592636,
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "dur": 0.941,
-   "gan": 2.37,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797887562992,
+   "inicio": 1797890429775,
    "titulo": "Athletic Club vs. Real Betis Balompié",
-   "dur": 0.937,
-   "gan": 3,
+   "dur": 1.27,
+   "gan": 1.32,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797887550820,
+   "inicio": 1797890391405,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 2.138,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890386560,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.305,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890355908,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 1.444,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797890332198,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 1.132,
+   "gan": 2.49,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890319215,
    "titulo": "Athletic Club vs. Real Betis Balompié",
    "dur": 0.307,
-   "gan": 4.01,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890314884,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 2.248,
+   "gan": 1.39,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890312279,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.004,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890306224,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 1.008,
+   "gan": 0.79,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890305377,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 0.307,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797890258978,
+   "titulo": "Athletic Club vs. Real Betis Balompié",
+   "dur": 3.296,
+   "gan": 1.24,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797887549745,
+   "inicio": 1797890203085,
    "titulo": "Athletic Club vs. Real Betis Balompié",
-   "dur": 0.08,
-   "gan": 3.25,
+   "dur": 0.002,
+   "gan": 0.61,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797887549630,
-   "titulo": "Athletic Club vs. Real Betis Balompié",
-   "dur": 0.038,
-   "gan": 3.38,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
