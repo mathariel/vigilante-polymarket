@@ -1,21 +1,21 @@
 {
- "actualizado": 1797875601233,
- "inicio": 1796808503117,
+ "actualizado": 1797878621468,
+ "inicio": 1796811559088,
  "ejecucion": {
-  "inicio": 1797872600785,
-  "fin": 1797875601233,
-  "mensajes": 8399460,
+  "inicio": 1797875621008,
+  "fin": 1797878621468,
+  "mensajes": 8298827,
   "reconexiones": 0,
-  "eventos": 479,
+  "eventos": 489,
   "errores": [],
-  "nuevos": 42,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 15,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.58
  },
- "total": 11439,
- "falsos": 4868,
+ "total": 11454,
+ "falsos": 4880,
  "largos": {
-  "episodios": 19188,
+  "episodios": 19166,
   "eventos": 146,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4876,
-   "gan": 14496.02,
-   "nNeta": 1810,
-   "neta": 3907.21
+   "n": 4883,
+   "gan": 14504.48,
+   "nNeta": 1816,
+   "neta": 3909.26
   },
   {
    "s": 2,
-   "n": 2145,
-   "gan": 7491.67,
-   "nNeta": 682,
-   "neta": 2071.04
+   "n": 2149,
+   "gan": 7498.06,
+   "nNeta": 685,
+   "neta": 2072.62
   },
   {
    "s": 5,
-   "n": 1141,
-   "gan": 2965.29,
-   "nNeta": 296,
-   "neta": 401.72
+   "n": 1143,
+   "gan": 2969.51,
+   "nNeta": 298,
+   "neta": 402.83
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4548,
+ "rentables": 4555,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 723,
-   "neta": 296.64,
-   "dias": 12.28,
-   "semana": 169.14
+   "ops": 134,
+   "descartadas": 724,
+   "neta": 298.21,
+   "dias": 12.31,
+   "semana": 169.55
   },
   {
    "capital": 1000,
-   "ops": 155,
-   "descartadas": 723,
-   "neta": 704.54,
-   "dias": 12.28,
-   "semana": 401.71
+   "ops": 157,
+   "descartadas": 724,
+   "neta": 706.11,
+   "dias": 12.31,
+   "semana": 401.47
   },
   {
    "capital": 2000,
-   "ops": 178,
-   "descartadas": 723,
-   "neta": 975.96,
-   "dias": 12.28,
-   "semana": 556.47
+   "ops": 180,
+   "descartadas": 724,
+   "neta": 977.53,
+   "dias": 12.31,
+   "semana": 555.79
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 12.5,
-   "episodios": 341,
+   "horas": 13.3,
+   "episodios": 356,
    "sospechosas": 3,
-   "realistaNeta": 94.64,
+   "realistaNeta": 96.22,
    "capital": {
-    "500": 0.89,
-    "1000": 0.89,
-    "2000": 0.89
+    "500": 2.46,
+    "1000": 2.46,
+    "2000": 2.46
    },
    "cumple": false
   }
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11316,
-  "n": 2741,
-  "gan": 8659.23,
-  "nNeta": 934,
-  "neta": 2320.77
+  "conDato": 11331,
+  "n": 2745,
+  "gan": 8665.62,
+  "nNeta": 937,
+  "neta": 2322.35
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3402
+   "n": 3408
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4607
+   "n": 4610
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2278
+   "n": 2282
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 793
+   "n": 795
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797609600000,
-   "n": 68
-  },
   {
    "h": 1797613200000,
    "n": 37
@@ -704,128 +700,132 @@
   {
    "h": 1797872400000,
    "n": 42
+  },
+  {
+   "h": 1797876000000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1797875149514,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.646,
-   "gan": 0.61,
+   "inicio": 1797878567630,
+   "titulo": "Maccabi Haifa FC vs. Maccabi Tel Aviv FC",
+   "dur": 0.791,
+   "gan": 0.6,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875148511,
+   "inicio": 1797877789736,
    "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.901,
-   "gan": 0.66,
+   "dur": 0.367,
+   "gan": 2.79,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875147816,
+   "inicio": 1797877788958,
    "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.594,
-   "gan": 0.66,
+   "dur": 0.096,
+   "gan": 2.9,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875147263,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.448,
-   "gan": 0.66,
+   "inicio": 1797877088543,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 3.042,
+   "gan": 0.67,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875147062,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.098,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797877060391,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 1.338,
+   "gan": 0.58,
+   "neta": 0.21,
+   "lado": "si"
   },
   {
-   "inicio": 1797875145910,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.1,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797877028870,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 1.028,
+   "gan": 0.54,
+   "neta": 0.21,
+   "lado": "si"
   },
   {
-   "inicio": 1797875143536,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.036,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797876960561,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 9.676,
+   "gan": 2.13,
+   "neta": 0.02,
+   "lado": "si"
   },
   {
-   "inicio": 1797875142935,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.028,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797876925210,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.003,
+   "gan": 0.51,
+   "neta": 0.1,
+   "lado": "si"
   },
   {
-   "inicio": 1797875142429,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.033,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797876925080,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.001,
+   "gan": 0.51,
+   "neta": 0.08,
+   "lado": "si"
   },
   {
-   "inicio": 1797875141725,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.038,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797876925007,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.006,
+   "gan": 0.5,
+   "neta": 0.04,
+   "lado": "si"
   },
   {
-   "inicio": 1797875141277,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.032,
-   "gan": 0.63,
+   "inicio": 1797876923902,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.465,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875133711,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 2.303,
-   "gan": 0.62,
+   "inicio": 1797876914175,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 9.724,
+   "gan": 0.93,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875133211,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.48,
-   "gan": 0.62,
+   "inicio": 1797876905318,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 2.894,
+   "gan": 0.8,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797875132661,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.494,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1797876904223,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.05,
+   "gan": 0.78,
+   "neta": 0.03,
+   "lado": "si"
   },
   {
-   "inicio": 1797875117292,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 15.298,
-   "gan": 1.1,
+   "inicio": 1797876819207,
+   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
+   "dur": 0.005,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
