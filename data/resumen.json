@@ -1,19 +1,19 @@
 {
- "actualizado": 1797854458801,
- "inicio": 1796784361699,
+ "actualizado": 1797857484407,
+ "inicio": 1796790692852,
  "ejecucion": {
-  "inicio": 1797851458378,
-  "fin": 1797854458801,
-  "mensajes": 6998520,
+  "inicio": 1797854483976,
+  "fin": 1797857484407,
+  "mensajes": 7343955,
   "reconexiones": 0,
   "eventos": 494,
   "errores": [],
-  "nuevos": 40,
+  "nuevos": 8,
   "nuevosRentables": 1,
-  "nuevosNeta": 3.19
+  "nuevosNeta": 2.58
  },
- "total": 11349,
- "falsos": 4881,
+ "total": 11356,
+ "falsos": 4877,
  "largos": {
   "episodios": 19246,
   "eventos": 145,
@@ -23,21 +23,21 @@
   "episodios": 234,
   "eventos": 27
  },
- "mediana": 0.323,
+ "mediana": 0.324,
  "captura": [
   {
    "s": 0.5,
-   "n": 4839,
-   "gan": 14410.47,
-   "nNeta": 1802,
-   "neta": 3894.59
+   "n": 4843,
+   "gan": 14418.4,
+   "nNeta": 1804,
+   "neta": 3897.75
   },
   {
    "s": 2,
-   "n": 2135,
-   "gan": 7460.78,
-   "nNeta": 678,
-   "neta": 2061.56
+   "n": 2137,
+   "gan": 7466.76,
+   "nNeta": 679,
+   "neta": 2064.14
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4530,
+ "rentables": 4534,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
-   "descartadas": 720,
+   "descartadas": 721,
    "neta": 284.87,
-   "dias": 12.2,
-   "semana": 163.43
+   "dias": 12.24,
+   "semana": 162.96
   },
   {
    "capital": 1000,
    "ops": 155,
-   "descartadas": 720,
+   "descartadas": 721,
    "neta": 704.72,
-   "dias": 12.2,
-   "semana": 404.3
+   "dias": 12.24,
+   "semana": 403.15
   },
   {
    "capital": 2000,
    "ops": 178,
-   "descartadas": 720,
+   "descartadas": 721,
    "neta": 979.12,
-   "dias": 12.2,
-   "semana": 561.73
+   "dias": 12.24,
+   "semana": 560.12
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 6.7,
-   "episodios": 231,
+   "horas": 7.5,
+   "episodios": 239,
    "sospechosas": 3,
-   "realistaNeta": 81.11,
+   "realistaNeta": 83.69,
    "capital": {
     "500": 0,
     "1000": 0,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 124,
+  "n": 123,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11225,
-  "n": 2731,
-  "gan": 8614.25,
-  "nNeta": 931,
-  "neta": 2311.86
+  "conDato": 11233,
+  "n": 2733,
+  "gan": 8620.23,
+  "nNeta": 932,
+  "neta": 2314.44
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3384
+   "n": 3383
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4551
+   "n": 4557
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2263
+   "n": 2265
   },
   {
    "et": "5–30 s",
@@ -389,10 +389,10 @@
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "n": 174,
-   "gan": 472.31,
-   "neta": 33.65,
-   "mediana": 0.254
+   "n": 182,
+   "gan": 485.38,
+   "neta": 37.64,
+   "mediana": 0.255
   },
   {
    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797588000000,
-   "n": 28
-  },
   {
    "h": 1797591600000,
    "n": 12
@@ -704,9 +700,77 @@
   {
    "h": 1797850800000,
    "n": 40
+  },
+  {
+   "h": 1797854400000,
+   "n": 8
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797855414466,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 4.889,
+   "gan": 4.28,
+   "neta": 2.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797855324368,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 4.815,
+   "gan": 1.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797855163664,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.115,
+   "gan": 0.5,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797855038160,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.15,
+   "gan": 2.06,
+   "neta": 0.61,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797854905425,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.585,
+   "gan": 0.57,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797854904980,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.346,
+   "gan": 1.15,
+   "neta": 0.58,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797854741826,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.833,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797854646023,
+   "titulo": "A Team Test: South Africa A vs England Lions",
+   "dur": 0.345,
+   "gan": 2.01,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797853522989,
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -760,70 +824,6 @@
    "titulo": "A Team Test: South Africa A vs England Lions",
    "dur": 0.168,
    "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853313525,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 5.322,
-   "gan": 2.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853298199,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.206,
-   "gan": 2.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853297000,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.499,
-   "gan": 2.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853295366,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 1.344,
-   "gan": 1.89,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853294250,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.158,
-   "gan": 2.27,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853293449,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.255,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797853288290,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.499,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797852252519,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 1.013,
-   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   }
