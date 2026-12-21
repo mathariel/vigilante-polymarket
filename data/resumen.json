@@ -1,22 +1,22 @@
 {
- "actualizado": 1797818157946,
+ "actualizado": 1797821183763,
  "inicio": 1796763271854,
  "ejecucion": {
-  "inicio": 1797815157581,
-  "fin": 1797818157946,
-  "mensajes": 6830506,
-  "reconexiones": 1,
-  "eventos": 460,
+  "inicio": 1797818183489,
+  "fin": 1797821183763,
+  "mensajes": 6976019,
+  "reconexiones": 0,
+  "eventos": 462,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 24,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.61
  },
- "total": 11405,
- "falsos": 4885,
+ "total": 11313,
+ "falsos": 4873,
  "largos": {
-  "episodios": 19155,
-  "eventos": 144,
+  "episodios": 19261,
+  "eventos": 143,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4829,
-   "gan": 14168.54,
-   "nNeta": 1823,
-   "neta": 3878.64
+   "n": 4802,
+   "gan": 14117.94,
+   "nNeta": 1813,
+   "neta": 3865.13
   },
   {
    "s": 2,
-   "n": 2104,
-   "gan": 7303.33,
-   "nNeta": 684,
-   "neta": 2082.2
+   "n": 2095,
+   "gan": 7287.63,
+   "nNeta": 682,
+   "neta": 2081.5
   },
   {
    "s": 5,
-   "n": 1108,
-   "gan": 2877.26,
+   "n": 1110,
+   "gan": 2874.83,
    "nNeta": 300,
-   "neta": 424.86
+   "neta": 424.54
   },
   {
    "s": 30,
-   "n": 341,
-   "gan": 955.19,
-   "nNeta": 68,
-   "neta": 138.24
+   "n": 342,
+   "gan": 955.95,
+   "nNeta": 69,
+   "neta": 138.85
   }
  ],
- "rentables": 4620,
+ "rentables": 4592,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 727,
-   "neta": 287.55,
-   "dias": 12.19,
-   "semana": 165.11
+   "ops": 131,
+   "descartadas": 724,
+   "neta": 286.84,
+   "dias": 12.22,
+   "semana": 164.37
   },
   {
    "capital": 1000,
-   "ops": 160,
-   "descartadas": 727,
-   "neta": 716.31,
-   "dias": 12.19,
-   "semana": 411.3
+   "ops": 159,
+   "descartadas": 724,
+   "neta": 715.6,
+   "dias": 12.22,
+   "semana": 410.08
   },
   {
    "capital": 2000,
-   "ops": 183,
-   "descartadas": 727,
-   "neta": 993.05,
-   "dias": 12.19,
-   "semana": 570.2
+   "ops": 182,
+   "descartadas": 724,
+   "neta": 992.02,
+   "dias": 12.22,
+   "semana": 568.48
   }
  ],
  "maxBloqueoH": 24,
@@ -171,14 +171,14 @@
   {
    "lunes": "2026-12-14",
    "dias": 7,
-   "horas": 160.8,
-   "episodios": 6292,
+   "horas": 161.7,
+   "episodios": 6316,
    "sospechosas": 44,
-   "realistaNeta": 1193.14,
+   "realistaNeta": 1193.75,
    "capital": {
-    "500": 196.46,
-    "1000": 269.5,
-    "2000": 367.6
+    "500": 197.07,
+    "1000": 270.11,
+    "2000": 368.21
    },
    "cumple": true
   }
@@ -186,7 +186,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 129,
+  "n": 128,
   "top": [
    {
     "inicio": 1797007622576,
@@ -292,32 +292,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11276,
-  "n": 2708,
-  "gan": 8384.41,
-  "nNeta": 943,
-  "neta": 2281.71
+  "conDato": 11185,
+  "n": 2696,
+  "gan": 8364.17,
+  "nNeta": 939,
+  "neta": 2279.46
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3449
+   "n": 3423
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4569
+   "n": 4516
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2268
+   "n": 2253
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 767
+   "n": 768
   },
   {
    "et": "30 s–5 min",
@@ -327,7 +327,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 138
+   "n": 139
   }
  ],
  "porEvento": [
@@ -381,6 +381,13 @@
    "mediana": 0.147
   },
   {
+   "titulo": "Test Match: Australia vs New Zealand",
+   "n": 117,
+   "gan": 178.15,
+   "neta": 0.09,
+   "mediana": 3.867
+  },
+  {
    "titulo": "A Team Test: South Africa A vs England Lions",
    "n": 114,
    "gan": 363.07,
@@ -393,20 +400,9 @@
    "gan": 204.08,
    "neta": 59.66,
    "mediana": 0.245
-  },
-  {
-   "titulo": "SV Excelsior'31 vs. NEC",
-   "n": 102,
-   "gan": 79.08,
-   "neta": 7.56,
-   "mediana": 0.163
   }
  ],
  "porHora": [
-  {
-   "h": 1797544800000,
-   "n": 17
-  },
   {
    "h": 1797548400000,
    "n": 4
@@ -689,127 +685,131 @@
   },
   {
    "h": 1797814800000,
-   "n": 9
+   "n": 11
+  },
+  {
+   "h": 1797818400000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1797817853868,
+   "inicio": 1797818868249,
    "titulo": "CSD Municipal vs. CSD Xelajú MC",
-   "dur": 0.027,
-   "gan": 0.59,
-   "neta": 0,
+   "dur": 2315.242,
+   "gan": 0.7,
+   "neta": 0.55,
    "lado": "si"
   },
   {
-   "inicio": 1797817801886,
+   "inicio": 1797820358682,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.047,
-   "gan": 2,
+   "dur": 9.495,
+   "gan": 1.69,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797817793727,
+   "inicio": 1797819603259,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 6.038,
-   "gan": 2.07,
+   "dur": 8.264,
+   "gan": 0.77,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797817791803,
+   "inicio": 1797819588402,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 12.416,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797819571498,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 14.862,
+   "gan": 4.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797819562419,
    "titulo": "Test Match: Australia vs New Zealand",
    "dur": 1.082,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797817785688,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.114,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797817758715,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 14.001,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797816059969,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 37.115,
-   "gan": 1.99,
+   "gan": 0.81,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797816058499,
+   "inicio": 1797819454072,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.26,
-   "gan": 1.99,
+   "dur": 1.107,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797815279067,
-   "titulo": "CSD Municipal vs. CSD Xelajú MC",
-   "dur": 0.647,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797813639649,
+   "inicio": 1797819444618,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 8.525,
-   "gan": 0.93,
+   "dur": 9.448,
+   "gan": 1.41,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797805362632,
+   "inicio": 1797819438841,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 114.788,
-   "gan": 2,
+   "dur": 1.421,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797805452891,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 1.137,
-   "gan": 26.29,
-   "neta": 15.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797805389023,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 1.706,
-   "gan": 1.88,
+   "inicio": 1797819436843,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.227,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797805384760,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 1.332,
-   "gan": 0.64,
+   "inicio": 1797819434438,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 2.176,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797805381806,
-   "titulo": "CD Santa Clara vs. Vitória SC",
-   "dur": 2.923,
-   "gan": 1.8,
+   "inicio": 1797819433981,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.228,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797819433528,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.225,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797819433098,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.216,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797819432644,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.227,
+   "gan": 0.82,
    "neta": 0,
    "lado": "no"
   }
