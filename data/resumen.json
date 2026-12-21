@@ -1,21 +1,21 @@
 {
- "actualizado": 1797878621468,
- "inicio": 1796811559088,
+ "actualizado": 1797881642079,
+ "inicio": 1796811561702,
  "ejecucion": {
-  "inicio": 1797875621008,
-  "fin": 1797878621468,
-  "mensajes": 8298827,
+  "inicio": 1797878641669,
+  "fin": 1797881642079,
+  "mensajes": 8844864,
   "reconexiones": 0,
-  "eventos": 489,
+  "eventos": 484,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.58
+  "nuevos": 93,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.51
  },
- "total": 11454,
- "falsos": 4880,
+ "total": 11534,
+ "falsos": 4917,
  "largos": {
-  "episodios": 19166,
+  "episodios": 19054,
   "eventos": 146,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 234,
   "eventos": 27
  },
- "mediana": 0.324,
+ "mediana": 0.323,
  "captura": [
   {
    "s": 0.5,
-   "n": 4883,
-   "gan": 14504.48,
-   "nNeta": 1816,
-   "neta": 3909.26
+   "n": 4909,
+   "gan": 14591.16,
+   "nNeta": 1824,
+   "neta": 3932.21
   },
   {
    "s": 2,
-   "n": 2149,
-   "gan": 7498.06,
+   "n": 2150,
+   "gan": 7503.32,
    "nNeta": 685,
-   "neta": 2072.62
+   "neta": 2073.6
   },
   {
    "s": 5,
-   "n": 1143,
-   "gan": 2969.51,
-   "nNeta": 298,
-   "neta": 402.83
+   "n": 1140,
+   "gan": 2966.9,
+   "nNeta": 296,
+   "neta": 402.51
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4555,
+ "rentables": 4594,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 134,
+   "ops": 135,
    "descartadas": 724,
-   "neta": 298.21,
+   "neta": 299.08,
    "dias": 12.31,
-   "semana": 169.55
+   "semana": 170.02
   },
   {
    "capital": 1000,
-   "ops": 157,
+   "ops": 158,
    "descartadas": 724,
-   "neta": 706.11,
+   "neta": 706.98,
    "dias": 12.31,
-   "semana": 401.47
+   "semana": 401.9
   },
   {
    "capital": 2000,
-   "ops": 180,
+   "ops": 181,
    "descartadas": 724,
-   "neta": 977.53,
+   "neta": 978.4,
    "dias": 12.31,
-   "semana": 555.79
+   "semana": 556.2
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 13.3,
-   "episodios": 356,
-   "sospechosas": 3,
-   "realistaNeta": 96.22,
+   "horas": 14.2,
+   "episodios": 449,
+   "sospechosas": 5,
+   "realistaNeta": 97.73,
    "capital": {
-    "500": 2.46,
-    "1000": 2.46,
-    "2000": 2.46
+    "500": 3.48,
+    "1000": 3.48,
+    "2000": 3.48
    },
    "cumple": false
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 123,
+  "n": 125,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11331,
-  "n": 2745,
-  "gan": 8665.62,
-  "nNeta": 937,
-  "neta": 2322.35
+  "conDato": 11409,
+  "n": 2749,
+  "gan": 8676.63,
+  "nNeta": 938,
+  "neta": 2323.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3408
+   "n": 3434
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4610
+   "n": 4652
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2282
+   "n": 2297
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 795
+   "n": 792
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797613200000,
-   "n": 37
-  },
   {
    "h": 1797616800000,
    "n": 82
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797876000000,
-   "n": 15
+   "n": 79
+  },
+  {
+   "h": 1797879600000,
+   "n": 29
   }
  ],
  "recientes": [
   {
-   "inicio": 1797878567630,
-   "titulo": "Maccabi Haifa FC vs. Maccabi Tel Aviv FC",
-   "dur": 0.791,
-   "gan": 0.6,
+   "inicio": 1797880777343,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.262,
+   "gan": 1.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797880599205,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.281,
+   "gan": 86.44,
+   "neta": 65.59,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797880598602,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.512,
+   "gan": 35.09,
+   "neta": 17.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797880011938,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.276,
+   "gan": 2.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797880010303,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.624,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797880002287,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.733,
+   "gan": 3.3,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797879997057,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.03,
+   "gan": 0.56,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797877789736,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.367,
-   "gan": 2.79,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797877788958,
-   "titulo": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club",
-   "dur": 0.096,
-   "gan": 2.9,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797877088543,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 3.042,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797877060391,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 1.338,
+   "inicio": 1797879996998,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.013,
    "gan": 0.58,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797877028870,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 1.028,
-   "gan": 0.54,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797876960561,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 9.676,
-   "gan": 2.13,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797876925210,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.003,
-   "gan": 0.51,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797876925080,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.001,
-   "gan": 0.51,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797876925007,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.006,
-   "gan": 0.5,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797876923902,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.465,
-   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797876914175,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 9.724,
-   "gan": 0.93,
+   "inicio": 1797879993172,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.404,
+   "gan": 0.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797876905318,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 2.894,
-   "gan": 0.8,
+   "inicio": 1797879986949,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 4.597,
+   "gan": 2.17,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797876904223,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.05,
-   "gan": 0.78,
-   "neta": 0.03,
+   "inicio": 1797879967081,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.51,
+   "gan": 2.1,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797876819207,
-   "titulo": "Universitatea Craiova CS vs. ASC Oțelul Galați",
-   "dur": 0.005,
+   "inicio": 1797879911555,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.173,
+   "gan": 3.08,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797879911415,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.002,
+   "gan": 1.81,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797879910876,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.259,
+   "gan": 1.19,
+   "neta": 0.79,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797879910820,
+   "titulo": "Rio Ave FC vs. Sport Lisboa e Benfica",
+   "dur": 0.011,
    "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
