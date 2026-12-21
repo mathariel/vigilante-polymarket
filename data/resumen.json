@@ -1,21 +1,21 @@
 {
- "actualizado": 1797863525106,
+ "actualizado": 1797866544978,
  "inicio": 1796799461604,
  "ejecucion": {
-  "inicio": 1797860524691,
-  "fin": 1797863525106,
-  "mensajes": 8753963,
+  "inicio": 1797863544599,
+  "fin": 1797866544978,
+  "mensajes": 7897837,
   "reconexiones": 0,
-  "eventos": 503,
+  "eventos": 487,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 11,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.89
  },
- "total": 11360,
- "falsos": 4878,
+ "total": 11364,
+ "falsos": 4868,
  "largos": {
-  "episodios": 19244,
+  "episodios": 19253,
   "eventos": 145,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4845,
-   "gan": 14420.49,
-   "nNeta": 1805,
-   "neta": 3897.41
+   "n": 4848,
+   "gan": 14426.26,
+   "nNeta": 1807,
+   "neta": 3895.61
   },
   {
    "s": 2,
    "n": 2138,
-   "gan": 7467.5,
+   "gan": 7464.51,
    "nNeta": 680,
-   "neta": 2064.3
+   "neta": 2061.14
   },
   {
    "s": 5,
-   "n": 1140,
-   "gan": 2956.43,
-   "nNeta": 296,
-   "neta": 399.67
+   "n": 1139,
+   "gan": 2951.55,
+   "nNeta": 295,
+   "neta": 395.62
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 114.6
   }
  ],
- "rentables": 4535,
+ "rentables": 4534,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
+   "ops": 132,
    "descartadas": 721,
-   "neta": 284.87,
+   "neta": 296.64,
    "dias": 12.28,
-   "semana": 162.37
+   "semana": 169.08
   },
   {
    "capital": 1000,
    "ops": 155,
    "descartadas": 721,
-   "neta": 704.72,
+   "neta": 704.54,
    "dias": 12.28,
-   "semana": 401.69
+   "semana": 401.57
   },
   {
    "capital": 2000,
    "ops": 178,
    "descartadas": 721,
-   "neta": 979.12,
+   "neta": 975.96,
    "dias": 12.28,
-   "semana": 558.1
+   "semana": 556.27
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 9.2,
-   "episodios": 246,
+   "horas": 10,
+   "episodios": 257,
    "sospechosas": 3,
-   "realistaNeta": 83.85,
+   "realistaNeta": 84.74,
    "capital": {
-    "500": 0,
-    "1000": 0,
-    "2000": 0
+    "500": 0.89,
+    "1000": 0.89,
+    "2000": 0.89
    },
    "cumple": false
   }
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11237,
-  "n": 2733,
-  "gan": 8620.32,
+  "conDato": 11241,
+  "n": 2732,
+  "gan": 8619,
   "nNeta": 932,
-  "neta": 2314.03
+  "neta": 2310.87
  },
  "duraciones": [
   {
@@ -321,7 +321,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4560
+   "n": 4565
   },
   {
    "et": "1–5 s",
@@ -331,7 +331,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 791
+   "n": 790
   },
   {
    "et": "30 s–5 min",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797595200000,
-   "n": 9
-  },
-  {
-   "h": 1797598800000,
-   "n": 24
-  },
   {
    "h": 1797602400000,
    "n": 16
@@ -704,9 +696,105 @@
   {
    "h": 1797858000000,
    "n": 6
+  },
+  {
+   "h": 1797861600000,
+   "n": 5
+  },
+  {
+   "h": 1797865200000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797866383587,
+   "titulo": "Safa vs. Qarabag FK",
+   "dur": 0.127,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797866278961,
+   "titulo": "Safa vs. Qarabag FK",
+   "dur": 0.2,
+   "gan": 16.21,
+   "neta": 5.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797866123164,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club - Halftime Result",
+   "dur": 4.947,
+   "gan": 2.11,
+   "neta": 0.99,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797866098599,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.609,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797866098334,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.05,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797866012374,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.829,
+   "gan": 1.18,
+   "neta": 0.36,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797864258543,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.138,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797864258249,
+   "titulo": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.235,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797863971620,
+   "titulo": "Mardin 1969 Spor vs. Pendikspor",
+   "dur": 0.854,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797863889738,
+   "titulo": "Mumbai City FC vs. Inter Kashi FC",
+   "dur": 0.538,
+   "gan": 0.5,
+   "neta": 0.3,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797863595240,
+   "titulo": "Safa vs. Qarabag FK",
+   "dur": 1.784,
+   "gan": 3.23,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797859568061,
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -736,94 +824,6 @@
    "titulo": "A Team Test: South Africa A vs England Lions",
    "dur": 0.97,
    "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797858587191,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.129,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797858586868,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.127,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797857564397,
-   "titulo": "Lowest temperature in Hong Kong on December 22?",
-   "dur": 0.005,
-   "gan": 0.62,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797855414466,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 4.889,
-   "gan": 4.28,
-   "neta": 2.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797855324368,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 4.815,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797855163664,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.115,
-   "gan": 0.5,
-   "neta": 0.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797855038160,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.15,
-   "gan": 2.06,
-   "neta": 0.61,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797854905425,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.585,
-   "gan": 0.57,
-   "neta": 0.03,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797854904980,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.346,
-   "gan": 1.15,
-   "neta": 0.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797854741826,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.833,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797854646023,
-   "titulo": "A Team Test: South Africa A vs England Lions",
-   "dur": 0.345,
-   "gan": 2.01,
    "neta": 0,
    "lado": "no"
   }
