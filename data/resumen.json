@@ -1,84 +1,84 @@
 {
- "actualizado": 1797972303780,
- "inicio": 1796874902756,
+ "actualizado": 1797975323096,
+ "inicio": 1796883941929,
  "ejecucion": {
-  "inicio": 1797969303370,
-  "fin": 1797972303780,
-  "mensajes": 8568445,
-  "reconexiones": 0,
-  "eventos": 482,
+  "inicio": 1797972322760,
+  "fin": 1797975323096,
+  "mensajes": 8865424,
+  "reconexiones": 1,
+  "eventos": 483,
   "errores": [],
-  "nuevos": 126,
-  "nuevosRentables": 4,
-  "nuevosNeta": 0.7
+  "nuevos": 50,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.12
  },
- "total": 11568,
- "falsos": 4905,
+ "total": 11610,
+ "falsos": 4872,
  "largos": {
-  "episodios": 19171,
-  "eventos": 147,
+  "episodios": 19179,
+  "eventos": 145,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 231,
+  "episodios": 221,
   "eventos": 27
  },
  "mediana": 0.312,
  "captura": [
   {
    "s": 0.5,
-   "n": 4872,
-   "gan": 14727.06,
-   "nNeta": 1758,
-   "neta": 3841.58
+   "n": 4894,
+   "gan": 14758.61,
+   "nNeta": 1762,
+   "neta": 3842.02
   },
   {
    "s": 2,
-   "n": 2120,
-   "gan": 7516.92,
+   "n": 2125,
+   "gan": 7526.87,
    "nNeta": 653,
-   "neta": 2001.56
+   "neta": 2000.85
   },
   {
    "s": 5,
    "n": 1124,
-   "gan": 2955.95,
-   "nNeta": 283,
-   "neta": 364.53
+   "gan": 2951.37,
+   "nNeta": 282,
+   "neta": 363.7
   },
   {
    "s": 30,
-   "n": 341,
-   "gan": 974.08,
+   "n": 338,
+   "gan": 967.87,
    "nNeta": 63,
    "neta": 102.25
   }
  ],
- "rentables": 4488,
+ "rentables": 4500,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 666,
-   "neta": 294.59,
-   "dias": 12.55,
-   "semana": 164.29
+   "ops": 130,
+   "descartadas": 667,
+   "neta": 293.76,
+   "dias": 12.49,
+   "semana": 164.61
   },
   {
    "capital": 1000,
-   "ops": 153,
-   "descartadas": 666,
-   "neta": 712.44,
-   "dias": 12.55,
-   "semana": 397.31
+   "ops": 152,
+   "descartadas": 667,
+   "neta": 711.61,
+   "dias": 12.49,
+   "semana": 398.76
   },
   {
    "capital": 2000,
-   "ops": 176,
-   "descartadas": 666,
-   "neta": 985.12,
-   "dias": 12.55,
-   "semana": 549.38
+   "ops": 175,
+   "descartadas": 667,
+   "neta": 984.29,
+   "dias": 12.49,
+   "semana": 551.57
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 39.2,
-   "episodios": 1091,
+   "horas": 40,
+   "episodios": 1141,
    "sospechosas": 17,
-   "realistaNeta": 140.73,
+   "realistaNeta": 140.85,
    "capital": {
     "500": 21.78,
     "1000": 38.54,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11442,
-  "n": 2691,
-  "gan": 8666.47,
+  "conDato": 11484,
+  "n": 2698,
+  "gan": 8681.09,
   "nNeta": 875,
-  "neta": 2234.96
+  "neta": 2234.25
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3498
+   "n": 3513
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4673
+   "n": 4686
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2262
+   "n": 2276
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 783
+   "n": 786
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 206
+   "n": 205
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 135
+   "n": 133
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797685200000,
-   "n": 75
-  },
   {
    "h": 1797688800000,
    "n": 89
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797969600000,
-   "n": 125
+   "n": 126
+  },
+  {
+   "h": 1797973200000,
+   "n": 49
   }
  ],
  "recientes": [
   {
-   "inicio": 1797971914232,
+   "inicio": 1797975180042,
    "titulo": "Inter Milano vs. Lazio Rome",
-   "dur": 1.538,
-   "gan": 2.17,
+   "dur": 0.396,
+   "gan": 1.05,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797971744097,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.248,
-   "gan": 0.64,
+   "inicio": 1797975173935,
+   "titulo": "Inter Milano vs. Lazio Rome",
+   "dur": 5.78,
+   "gan": 1.04,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797971743676,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.305,
+   "inicio": 1797975166015,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 7.945,
    "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971743299,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.009,
-   "gan": 2.09,
+   "inicio": 1797975164327,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.001,
+   "gan": 1.08,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971741359,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.491,
+   "inicio": 1797975161785,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 2.535,
+   "gan": 0.79,
+   "neta": 0.12,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797975083224,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 1.401,
    "gan": 0.51,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797971739628,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.032,
-   "gan": 1.32,
+   "inicio": 1797975057956,
+   "titulo": "Inter Milano vs. Lazio Rome",
+   "dur": 1.703,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797975057729,
+   "titulo": "Inter Milano vs. Lazio Rome",
+   "dur": 0.215,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797975031909,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 1.001,
+   "gan": 1.25,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971739427,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.1,
-   "gan": 1.32,
+   "inicio": 1797975030710,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.683,
+   "gan": 1.25,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971727718,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.643,
-   "gan": 0.93,
+   "inicio": 1797974818843,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 3.086,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797974720912,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 1.054,
+   "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971723944,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 1.177,
-   "gan": 1.03,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797971721976,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.081,
-   "gan": 0.62,
+   "inicio": 1797974720498,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.307,
+   "gan": 1.26,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971718425,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 3.539,
-   "gan": 1.94,
+   "inicio": 1797974678978,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 2.498,
+   "gan": 1.31,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797971712945,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.12,
-   "gan": 1.67,
+   "inicio": 1797974408513,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 1.153,
+   "gan": 1.43,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797971711339,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.775,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797971711220,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.093,
-   "gan": 1.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797971709602,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.157,
-   "gan": 1.01,
-   "neta": 0.01,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
