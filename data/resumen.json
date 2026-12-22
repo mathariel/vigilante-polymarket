@@ -1,84 +1,84 @@
 {
- "actualizado": 1797969283335,
- "inicio": 1796865827193,
+ "actualizado": 1797972303780,
+ "inicio": 1796874902756,
  "ejecucion": {
-  "inicio": 1797966282954,
-  "fin": 1797969283335,
-  "mensajes": 7464100,
+  "inicio": 1797969303370,
+  "fin": 1797972303780,
+  "mensajes": 8568445,
   "reconexiones": 0,
-  "eventos": 481,
+  "eventos": 482,
   "errores": [],
-  "nuevos": 38,
-  "nuevosRentables": 6,
-  "nuevosNeta": 2.64
+  "nuevos": 126,
+  "nuevosRentables": 4,
+  "nuevosNeta": 0.7
  },
- "total": 11530,
- "falsos": 4897,
+ "total": 11568,
+ "falsos": 4905,
  "largos": {
-  "episodios": 19210,
-  "eventos": 146,
+  "episodios": 19171,
+  "eventos": 147,
   "dias": 7
  },
  "enEspera": {
   "episodios": 231,
   "eventos": 27
  },
- "mediana": 0.319,
+ "mediana": 0.312,
  "captura": [
   {
    "s": 0.5,
-   "n": 4884,
-   "gan": 14627.79,
-   "nNeta": 1805,
-   "neta": 3835.35
+   "n": 4872,
+   "gan": 14727.06,
+   "nNeta": 1758,
+   "neta": 3841.58
   },
   {
    "s": 2,
-   "n": 2138,
-   "gan": 7512.39,
-   "nNeta": 684,
-   "neta": 2029.74
+   "n": 2120,
+   "gan": 7516.92,
+   "nNeta": 653,
+   "neta": 2001.56
   },
   {
    "s": 5,
-   "n": 1126,
-   "gan": 2945.06,
-   "nNeta": 292,
-   "neta": 377.46
+   "n": 1124,
+   "gan": 2955.95,
+   "nNeta": 283,
+   "neta": 364.53
   },
   {
    "s": 30,
-   "n": 344,
-   "gan": 978.96,
-   "nNeta": 66,
-   "neta": 106.63
+   "n": 341,
+   "gan": 974.08,
+   "nNeta": 63,
+   "neta": 102.25
   }
  ],
- "rentables": 4551,
+ "rentables": 4488,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 130,
-   "descartadas": 722,
-   "neta": 294.12,
-   "dias": 12.61,
-   "semana": 163.21
+   "ops": 131,
+   "descartadas": 666,
+   "neta": 294.59,
+   "dias": 12.55,
+   "semana": 164.29
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 722,
-   "neta": 711.97,
-   "dias": 12.61,
-   "semana": 395.08
+   "ops": 153,
+   "descartadas": 666,
+   "neta": 712.44,
+   "dias": 12.55,
+   "semana": 397.31
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 722,
-   "neta": 984.65,
-   "dias": 12.61,
-   "semana": 546.39
+   "ops": 176,
+   "descartadas": 666,
+   "neta": 985.12,
+   "dias": 12.55,
+   "semana": 549.38
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 38.3,
-   "episodios": 965,
-   "sospechosas": 14,
-   "realistaNeta": 140.03,
+   "horas": 39.2,
+   "episodios": 1091,
+   "sospechosas": 17,
+   "realistaNeta": 140.73,
    "capital": {
-    "500": 21.31,
-    "1000": 38.07,
-    "2000": 40.46
+    "500": 21.78,
+    "1000": 38.54,
+    "2000": 40.93
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 123,
+  "n": 126,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11407,
-  "n": 2729,
-  "gan": 8670.35,
-  "nNeta": 930,
-  "neta": 2277.46
+  "conDato": 11442,
+  "n": 2691,
+  "gan": 8666.47,
+  "nNeta": 875,
+  "neta": 2234.96
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3469
+   "n": 3498
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4634
+   "n": 4673
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2290
+   "n": 2262
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 782
+   "n": 783
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 209
+   "n": 206
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797681600000,
-   "n": 65
-  },
   {
    "h": 1797685200000,
    "n": 75
@@ -703,129 +699,133 @@
   },
   {
    "h": 1797966000000,
-   "n": 38
+   "n": 39
+  },
+  {
+   "h": 1797969600000,
+   "n": 125
   }
  ],
  "recientes": [
   {
-   "inicio": 1797969250109,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.662,
-   "gan": 0.78,
+   "inicio": 1797971914232,
+   "titulo": "Inter Milano vs. Lazio Rome",
+   "dur": 1.538,
+   "gan": 2.17,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797969246213,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.97,
-   "gan": 1.71,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797969181573,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.669,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797969120021,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.51,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797969119760,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.199,
-   "gan": 1.26,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797969117191,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.118,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797969078747,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.895,
-   "gan": 3.6,
-   "neta": 1.41,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797969078741,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.001,
-   "gan": 0.56,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797969025657,
+   "inicio": 1797971744097,
    "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 0.958,
-   "gan": 1.21,
+   "dur": 0.248,
+   "gan": 0.64,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797968823452,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 1.051,
-   "gan": 1.53,
+   "inicio": 1797971743676,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.305,
+   "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797968820431,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 2.857,
-   "gan": 0.77,
+   "inicio": 1797971743299,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.009,
+   "gan": 2.09,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797968703288,
-   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
-   "dur": 0.472,
-   "gan": 13.16,
+   "inicio": 1797971741359,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.491,
+   "gan": 0.51,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797968702588,
-   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
-   "dur": 0.022,
-   "gan": 12.38,
+   "inicio": 1797971739628,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.032,
+   "gan": 1.32,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797968648018,
-   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
-   "dur": 0.221,
-   "gan": 0.57,
+   "inicio": 1797971739427,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.1,
+   "gan": 1.32,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1797968646523,
-   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
-   "dur": 0.696,
-   "gan": 1.29,
+   "inicio": 1797971727718,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.643,
+   "gan": 0.93,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971723944,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 1.177,
+   "gan": 1.03,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971721976,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.081,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971718425,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 3.539,
+   "gan": 1.94,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971712945,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.12,
+   "gan": 1.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971711339,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.775,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971711220,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.093,
+   "gan": 1.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797971709602,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.157,
+   "gan": 1.01,
+   "neta": 0.01,
+   "lado": "no"
   }
  ]
 }
