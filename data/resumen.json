@@ -1,50 +1,50 @@
 {
- "actualizado": 1797966262218,
- "inicio": 1796862751746,
+ "actualizado": 1797969283335,
+ "inicio": 1796865827193,
  "ejecucion": {
-  "inicio": 1797963261885,
-  "fin": 1797966262218,
-  "mensajes": 7183905,
+  "inicio": 1797966282954,
+  "fin": 1797969283335,
+  "mensajes": 7464100,
   "reconexiones": 0,
-  "eventos": 482,
+  "eventos": 481,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 38,
+  "nuevosRentables": 6,
+  "nuevosNeta": 2.64
  },
- "total": 11498,
- "falsos": 4899,
+ "total": 11530,
+ "falsos": 4897,
  "largos": {
-  "episodios": 19237,
+  "episodios": 19210,
   "eventos": 146,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 229,
-  "eventos": 26
+  "episodios": 231,
+  "eventos": 27
  },
- "mediana": 0.317,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
-   "n": 4862,
-   "gan": 14589.77,
-   "nNeta": 1794,
-   "neta": 3827.94
+   "n": 4884,
+   "gan": 14627.79,
+   "nNeta": 1805,
+   "neta": 3835.35
   },
   {
    "s": 2,
-   "n": 2133,
-   "gan": 7508.75,
-   "nNeta": 680,
-   "neta": 2027.35
+   "n": 2138,
+   "gan": 7512.39,
+   "nNeta": 684,
+   "neta": 2029.74
   },
   {
    "s": 5,
-   "n": 1127,
-   "gan": 2949.99,
-   "nNeta": 293,
-   "neta": 377.47
+   "n": 1126,
+   "gan": 2945.06,
+   "nNeta": 292,
+   "neta": 377.46
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4537,
+ "rentables": 4551,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 718,
-   "neta": 292.4,
-   "dias": 12.72,
-   "semana": 160.9
+   "ops": 130,
+   "descartadas": 722,
+   "neta": 294.12,
+   "dias": 12.61,
+   "semana": 163.21
   },
   {
    "capital": 1000,
-   "ops": 151,
-   "descartadas": 718,
-   "neta": 710.25,
-   "dias": 12.72,
-   "semana": 390.82
+   "ops": 152,
+   "descartadas": 722,
+   "neta": 711.97,
+   "dias": 12.61,
+   "semana": 395.08
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 718,
-   "neta": 982.89,
-   "dias": 12.72,
-   "semana": 540.85
+   "ops": 175,
+   "descartadas": 722,
+   "neta": 984.65,
+   "dias": 12.61,
+   "semana": 546.39
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 37.5,
-   "episodios": 927,
-   "sospechosas": 12,
-   "realistaNeta": 137.39,
+   "horas": 38.3,
+   "episodios": 965,
+   "sospechosas": 14,
+   "realistaNeta": 140.03,
    "capital": {
-    "500": 19.59,
-    "1000": 36.36,
-    "2000": 38.7
+    "500": 21.31,
+    "1000": 38.07,
+    "2000": 40.46
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 121,
+  "n": 123,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11377,
-  "n": 2721,
-  "gan": 8662.89,
-  "nNeta": 925,
-  "neta": 2274.83
+  "conDato": 11407,
+  "n": 2729,
+  "gan": 8670.35,
+  "nNeta": 930,
+  "neta": 2277.46
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3466
+   "n": 3469
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4619
+   "n": 4634
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2275
+   "n": 2290
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 783
+   "n": 782
   },
   {
    "et": "30 s–5 min",
@@ -354,9 +354,9 @@
   },
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 299,
-   "gan": 681.23,
-   "neta": 58.18,
+   "n": 298,
+   "gan": 676.3,
+   "neta": 58.17,
    "mediana": 1.421
   },
   {
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797678000000,
-   "n": 11
-  },
   {
    "h": 1797681600000,
    "n": 65
@@ -704,128 +700,132 @@
   {
    "h": 1797962400000,
    "n": 6
+  },
+  {
+   "h": 1797966000000,
+   "n": 38
   }
  ],
  "recientes": [
   {
-   "inicio": 1797965068353,
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "dur": 18.649,
-   "gan": 4.16,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797964989119,
-   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
-   "dur": 1.316,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797964855354,
-   "titulo": "FC Porto B vs. Sporting CP B",
-   "dur": 0.215,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797963728979,
+   "inicio": 1797969250109,
    "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.141,
-   "gan": 0.6,
-   "neta": 0.11,
+   "dur": 0.662,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797963728082,
+   "inicio": 1797969246213,
    "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 0.057,
-   "gan": 0.8,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797963726786,
-   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
-   "dur": 1.244,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797958576514,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 3.331,
-   "gan": 1.15,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797958575637,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.136,
-   "gan": 1.15,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797958059430,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.011,
-   "gan": 2.01,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797958059334,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.004,
-   "gan": 0.54,
+   "dur": 0.97,
+   "gan": 1.71,
    "neta": 0.18,
    "lado": "no"
   },
   {
-   "inicio": 1797958058821,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.512,
-   "gan": 8.56,
-   "neta": 3.91,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797958058753,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.05,
-   "gan": 1.7,
-   "neta": 1.6,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797958057927,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.82,
-   "gan": 3.65,
+   "inicio": 1797969181573,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.669,
+   "gan": 0.77,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797958057855,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.028,
+   "inicio": 1797969120021,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.51,
+   "gan": 1.13,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797969119760,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.199,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797969117191,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.118,
    "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797958016092,
-   "titulo": "\"Jumanji: Open World\" Opening Weekend Box Office?",
-   "dur": 0,
-   "gan": 0.65,
-   "neta": 0.2,
+   "inicio": 1797969078747,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.895,
+   "gan": 3.6,
+   "neta": 1.41,
    "lado": "no"
+  },
+  {
+   "inicio": 1797969078741,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.001,
+   "gan": 0.56,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797969025657,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 0.958,
+   "gan": 1.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797968823452,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 1.051,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797968820431,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 2.857,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797968703288,
+   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
+   "dur": 0.472,
+   "gan": 13.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797968702588,
+   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
+   "dur": 0.022,
+   "gan": 12.38,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797968648018,
+   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
+   "dur": 0.221,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797968646523,
+   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
+   "dur": 0.696,
+   "gan": 1.29,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
