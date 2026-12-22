@@ -1,22 +1,22 @@
 {
- "actualizado": 1797963241798,
+ "actualizado": 1797966262218,
  "inicio": 1796862751746,
  "ejecucion": {
-  "inicio": 1797960241379,
-  "fin": 1797963241798,
-  "mensajes": 6279909,
-  "reconexiones": 2,
-  "eventos": 484,
+  "inicio": 1797963261885,
+  "fin": 1797966262218,
+  "mensajes": 7183905,
+  "reconexiones": 0,
+  "eventos": 482,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 6,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11494,
- "falsos": 4894,
+ "total": 11498,
+ "falsos": 4899,
  "largos": {
-  "episodios": 19242,
-  "eventos": 147,
+  "episodios": 19237,
+  "eventos": 146,
   "dias": 7
  },
  "enEspera": {
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4860,
-   "gan": 14585.02,
+   "n": 4862,
+   "gan": 14589.77,
    "nNeta": 1794,
    "neta": 3827.94
   },
   {
    "s": 2,
-   "n": 2132,
-   "gan": 7504.59,
+   "n": 2133,
+   "gan": 7508.75,
    "nNeta": 680,
    "neta": 2027.35
   },
   {
    "s": 5,
-   "n": 1126,
-   "gan": 2945.83,
+   "n": 1127,
+   "gan": 2949.99,
    "nNeta": 293,
    "neta": 377.47
   },
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4535,
+ "rentables": 4537,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
    "descartadas": 718,
    "neta": 292.4,
-   "dias": 12.71,
-   "semana": 161.08
+   "dias": 12.72,
+   "semana": 160.9
   },
   {
    "capital": 1000,
    "ops": 151,
    "descartadas": 718,
    "neta": 710.25,
-   "dias": 12.71,
-   "semana": 391.28
+   "dias": 12.72,
+   "semana": 390.82
   },
   {
    "capital": 2000,
    "ops": 174,
    "descartadas": 718,
    "neta": 982.89,
-   "dias": 12.71,
-   "semana": 541.47
+   "dias": 12.72,
+   "semana": 540.85
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 36.7,
-   "episodios": 921,
+   "horas": 37.5,
+   "episodios": 927,
    "sospechosas": 12,
    "realistaNeta": 137.39,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11373,
+  "conDato": 11377,
   "n": 2721,
-  "gan": 8660.06,
+  "gan": 8662.89,
   "nNeta": 925,
   "neta": 2274.83
  },
@@ -316,22 +316,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3465
+   "n": 3466
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4618
+   "n": 4619
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2274
+   "n": 2275
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 782
+   "n": 783
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797674400000,
-   "n": 7
-  },
   {
    "h": 1797678000000,
    "n": 11
@@ -704,9 +700,61 @@
   {
    "h": 1797955200000,
    "n": 31
+  },
+  {
+   "h": 1797962400000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797965068353,
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "dur": 18.649,
+   "gan": 4.16,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797964989119,
+   "titulo": "Ghazl El Mahalla SC vs. El Mokawloon El Arab SC",
+   "dur": 1.316,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797964855354,
+   "titulo": "FC Porto B vs. Sporting CP B",
+   "dur": 0.215,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797963728979,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.141,
+   "gan": 0.6,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797963728082,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 0.057,
+   "gan": 0.8,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797963726786,
+   "titulo": "National Bank of Egypt Club vs. El Qanah SC",
+   "dur": 1.244,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797958576514,
    "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
@@ -778,54 +826,6 @@
    "gan": 0.65,
    "neta": 0.2,
    "lado": "no"
-  },
-  {
-   "inicio": 1797957976576,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.108,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797957954755,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.076,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797957948657,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.108,
-   "gan": 2.73,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797957696911,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 1.029,
-   "gan": 1.2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797957681978,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.499,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797957652386,
-   "titulo": "Asyut Petroleum SC vs. Sharkia ENPPI",
-   "dur": 0.204,
-   "gan": 0.53,
-   "neta": 0.04,
-   "lado": "si"
   }
  ]
 }
