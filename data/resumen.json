@@ -1,21 +1,21 @@
 {
- "actualizado": 1797936039206,
+ "actualizado": 1797939075559,
  "inicio": 1796841714175,
  "ejecucion": {
-  "inicio": 1797933038909,
-  "fin": 1797936039206,
-  "mensajes": 8553053,
-  "reconexiones": 3,
-  "eventos": 499,
+  "inicio": 1797936075277,
+  "fin": 1797939075559,
+  "mensajes": 7899064,
+  "reconexiones": 4,
+  "eventos": 508,
   "errores": [],
-  "nuevos": 9,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11671,
- "falsos": 4963,
+ "total": 11658,
+ "falsos": 4966,
  "largos": {
-  "episodios": 18950,
+  "episodios": 18965,
   "eventos": 146,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4959,
-   "gan": 14680.99,
-   "nNeta": 1818,
-   "neta": 3808.9
+   "n": 4954,
+   "gan": 14680.08,
+   "nNeta": 1817,
+   "neta": 3809.97
   },
   {
    "s": 2,
-   "n": 2168,
-   "gan": 7537.76,
+   "n": 2167,
+   "gan": 7537.14,
    "nNeta": 682,
    "neta": 2012.09
   },
   {
    "s": 5,
-   "n": 1139,
-   "gan": 2977.88,
+   "n": 1138,
+   "gan": 2977.26,
    "nNeta": 291,
    "neta": 377.15
   },
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4589,
+ "rentables": 4584,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
    "descartadas": 723,
    "neta": 282.97,
-   "dias": 12.65,
-   "semana": 156.6
+   "dias": 12.68,
+   "semana": 156.22
   },
   {
    "capital": 1000,
    "ops": 151,
    "descartadas": 723,
    "neta": 686.92,
-   "dias": 12.65,
-   "semana": 380.14
+   "dias": 12.68,
+   "semana": 379.22
   },
   {
    "capital": 2000,
    "ops": 174,
    "descartadas": 723,
    "neta": 957.22,
-   "dias": 12.65,
-   "semana": 529.73
+   "dias": 12.68,
+   "semana": 528.44
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 29.2,
-   "episodios": 848,
+   "horas": 30,
+   "episodios": 849,
    "sospechosas": 11,
    "realistaNeta": 102.54,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11542,
-  "n": 2765,
-  "gan": 8704.07,
+  "conDato": 11529,
+  "n": 2764,
+  "gan": 8703.45,
   "nNeta": 930,
   "neta": 2250.13
  },
@@ -316,12 +316,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3488
+   "n": 3486
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4706
+   "n": 4696
   },
   {
    "et": "1–5 s",
@@ -331,7 +331,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 795
+   "n": 794
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797652800000,
-   "n": 61
-  },
   {
    "h": 1797656400000,
    "n": 7
@@ -704,9 +700,21 @@
   {
    "h": 1797933600000,
    "n": 8
+  },
+  {
+   "h": 1797937200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797937379815,
+   "titulo": "Rayong FC vs. Sisaket United FC",
+   "dur": 0.821,
+   "gan": 1.02,
+   "neta": 0.35,
+   "lado": "si"
+  },
   {
    "inicio": 1797934563737,
    "titulo": "Java United FC vs. PSS Sleman",
@@ -815,14 +823,6 @@
    "inicio": 1797923877375,
    "titulo": "Lowest temperature in Tokyo on December 24?",
    "dur": 0.107,
-   "gan": 0.53,
-   "neta": 0.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797923876726,
-   "titulo": "Lowest temperature in Tokyo on December 24?",
-   "dur": 0.157,
    "gan": 0.53,
    "neta": 0.4,
    "lado": "no"
