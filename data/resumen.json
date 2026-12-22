@@ -1,21 +1,21 @@
 {
- "actualizado": 1797920915353,
+ "actualizado": 1797923936363,
  "inicio": 1796826639849,
  "ejecucion": {
-  "inicio": 1797917914944,
-  "fin": 1797920915353,
-  "mensajes": 8440623,
+  "inicio": 1797920935944,
+  "fin": 1797923936363,
+  "mensajes": 8240285,
   "reconexiones": 0,
   "eventos": 477,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11793,
- "falsos": 4956,
+ "total": 11764,
+ "falsos": 4961,
  "largos": {
-  "episodios": 18811,
+  "episodios": 18839,
   "eventos": 147,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4998,
-   "gan": 14752.23,
-   "nNeta": 1825,
-   "neta": 3834.45
+   "n": 4984,
+   "gan": 14719.64,
+   "nNeta": 1824,
+   "neta": 3820.07
   },
   {
    "s": 2,
-   "n": 2186,
-   "gan": 7578.44,
-   "nNeta": 685,
-   "neta": 2028.35
+   "n": 2182,
+   "gan": 7553.85,
+   "nNeta": 684,
+   "neta": 2014.42
   },
   {
    "s": 5,
-   "n": 1148,
-   "gan": 3008.96,
-   "nNeta": 293,
-   "neta": 393.16
+   "n": 1145,
+   "gan": 2985.08,
+   "nNeta": 292,
+   "neta": 379.23
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4605,
+ "rentables": 4603,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
-   "descartadas": 727,
+   "descartadas": 726,
    "neta": 286.84,
-   "dias": 12.65,
-   "semana": 158.77
+   "dias": 12.68,
+   "semana": 158.37
   },
   {
    "capital": 1000,
    "ops": 153,
-   "descartadas": 727,
+   "descartadas": 726,
    "neta": 694.69,
-   "dias": 12.65,
-   "semana": 384.53
+   "dias": 12.68,
+   "semana": 383.55
   },
   {
    "capital": 2000,
    "ops": 176,
-   "descartadas": 727,
+   "descartadas": 726,
    "neta": 965.5,
-   "dias": 12.65,
-   "semana": 534.44
+   "dias": 12.68,
+   "semana": 533.07
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 25,
-   "episodios": 831,
+   "horas": 25.8,
+   "episodios": 835,
    "sospechosas": 11,
    "realistaNeta": 102.54,
    "capital": {
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11664,
-  "n": 2786,
-  "gan": 8761.97,
-  "nNeta": 936,
-  "neta": 2275.54
+  "conDato": 11635,
+  "n": 2780,
+  "gan": 8735.39,
+  "nNeta": 935,
+  "neta": 2261.16
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3538
+   "n": 3529
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4749
+   "n": 4739
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2347
+   "n": 2340
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 803
+   "n": 800
   },
   {
    "et": "30 s–5 min",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797638400000,
-   "n": 2
-  },
-  {
-   "h": 1797642000000,
-   "n": 1
-  },
   {
    "h": 1797645600000,
    "n": 4
@@ -704,9 +696,49 @@
   {
    "h": 1797904800000,
    "n": 1
+  },
+  {
+   "h": 1797919200000,
+   "n": 1
+  },
+  {
+   "h": 1797922800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797923877375,
+   "titulo": "Lowest temperature in Tokyo on December 24?",
+   "dur": 0.107,
+   "gan": 0.53,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797923876726,
+   "titulo": "Lowest temperature in Tokyo on December 24?",
+   "dur": 0.157,
+   "gan": 0.53,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797923876580,
+   "titulo": "Lowest temperature in Tokyo on December 24?",
+   "dur": 0.12,
+   "gan": 0.53,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797920987354,
+   "titulo": "Highest temperature in Shanghai on December 22?",
+   "dur": 0.043,
+   "gan": 0.66,
+   "neta": 0.65,
+   "lado": "si"
+  },
   {
    "inicio": 1797907550843,
    "titulo": "Highest temperature in Manila on December 22?",
@@ -794,38 +826,6 @@
    "gan": 0.53,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1797892540777,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.481,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797892536620,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 2.681,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797892536572,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.034,
-   "gan": 0.75,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797891874285,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 1.835,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
