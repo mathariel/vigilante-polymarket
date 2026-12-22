@@ -1,84 +1,84 @@
 {
- "actualizado": 1797975323096,
- "inicio": 1796883941929,
+ "actualizado": 1797978341967,
+ "inicio": 1796895967438,
  "ejecucion": {
-  "inicio": 1797972322760,
-  "fin": 1797975323096,
-  "mensajes": 8865424,
+  "inicio": 1797975341546,
+  "fin": 1797978341968,
+  "mensajes": 8537608,
   "reconexiones": 1,
-  "eventos": 483,
+  "eventos": 480,
   "errores": [],
-  "nuevos": 50,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.12
+  "nuevos": 202,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.09
  },
- "total": 11610,
- "falsos": 4872,
+ "total": 11741,
+ "falsos": 4848,
  "largos": {
-  "episodios": 19179,
-  "eventos": 145,
+  "episodios": 19176,
+  "eventos": 144,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 221,
-  "eventos": 27
+  "episodios": 125,
+  "eventos": 26
  },
- "mediana": 0.312,
+ "mediana": 0.309,
  "captura": [
   {
    "s": 0.5,
-   "n": 4894,
-   "gan": 14758.61,
-   "nNeta": 1762,
-   "neta": 3842.02
+   "n": 4938,
+   "gan": 14866.61,
+   "nNeta": 1770,
+   "neta": 3847.96
   },
   {
    "s": 2,
-   "n": 2125,
-   "gan": 7526.87,
-   "nNeta": 653,
-   "neta": 2000.85
+   "n": 2150,
+   "gan": 7597.76,
+   "nNeta": 655,
+   "neta": 2001.63
   },
   {
    "s": 5,
-   "n": 1124,
-   "gan": 2951.37,
+   "n": 1136,
+   "gan": 2994.8,
    "nNeta": 282,
    "neta": 363.7
   },
   {
    "s": 30,
-   "n": 338,
-   "gan": 967.87,
+   "n": 336,
+   "gan": 969.27,
    "nNeta": 63,
    "neta": 102.25
   }
  ],
- "rentables": 4500,
+ "rentables": 4514,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
-   "descartadas": 667,
+   "descartadas": 670,
    "neta": 293.76,
-   "dias": 12.49,
-   "semana": 164.61
+   "dias": 12.38,
+   "semana": 166.1
   },
   {
    "capital": 1000,
    "ops": 152,
-   "descartadas": 667,
+   "descartadas": 670,
    "neta": 711.61,
-   "dias": 12.49,
-   "semana": 398.76
+   "dias": 12.38,
+   "semana": 402.37
   },
   {
    "capital": 2000,
    "ops": 175,
-   "descartadas": 667,
+   "descartadas": 670,
    "neta": 984.29,
-   "dias": 12.49,
-   "semana": 551.57
+   "dias": 12.38,
+   "semana": 556.56
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 40,
-   "episodios": 1141,
-   "sospechosas": 17,
-   "realistaNeta": 140.85,
+   "horas": 40.8,
+   "episodios": 1343,
+   "sospechosas": 19,
+   "realistaNeta": 141.94,
    "capital": {
     "500": 21.78,
     "1000": 38.54,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 126,
+  "n": 128,
   "top": [
    {
     "inicio": 1797007622576,
@@ -293,45 +293,45 @@
     "ret": 10.9
    },
    {
-    "inicio": 1797715827627,
-    "titulo": "Lommel SK vs. RAAL La Louviere",
+    "inicio": 1797975442268,
+    "titulo": "Sporting CP vs. Estoril Praia - Halftime Result",
     "lado": "no",
-    "dur": 0.868,
-    "gan": 13.68,
-    "neta": 12.43,
-    "costo": 100.32,
-    "ret": 13.6
+    "dur": 0.498,
+    "gan": 15,
+    "neta": 13.89,
+    "costo": 85,
+    "ret": 17.6
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11484,
-  "n": 2698,
-  "gan": 8681.09,
-  "nNeta": 875,
-  "neta": 2234.25
+  "conDato": 11613,
+  "n": 2729,
+  "gan": 8766.8,
+  "nNeta": 878,
+  "neta": 2235.34
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3513
+   "n": 3579
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4686
+   "n": 4713
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2276
+   "n": 2302
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 786
+   "n": 800
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 133
+   "n": 131
   }
  ],
  "porEvento": [
@@ -381,6 +381,13 @@
    "mediana": 0.222
   },
   {
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "n": 220,
+   "gan": 333.03,
+   "neta": 15.16,
+   "mediana": 0.197
+  },
+  {
    "titulo": "Test Match: South Africa vs England",
    "n": 212,
    "gan": 275.38,
@@ -407,20 +414,9 @@
    "gan": 194.43,
    "neta": 56.25,
    "mediana": 0.147
-  },
-  {
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "n": 119,
-   "gan": 114.8,
-   "neta": 1.43,
-   "mediana": 0.147
   }
  ],
  "porHora": [
-  {
-   "h": 1797688800000,
-   "n": 89
-  },
   {
    "h": 1797692400000,
    "n": 213
@@ -703,127 +699,131 @@
   },
   {
    "h": 1797973200000,
-   "n": 49
+   "n": 164
+  },
+  {
+   "h": 1797976800000,
+   "n": 87
   }
  ],
  "recientes": [
   {
-   "inicio": 1797975180042,
-   "titulo": "Inter Milano vs. Lazio Rome",
-   "dur": 0.396,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797975173935,
-   "titulo": "Inter Milano vs. Lazio Rome",
-   "dur": 5.78,
-   "gan": 1.04,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797975166015,
+   "inicio": 1797978339991,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 7.945,
-   "gan": 0.59,
+   "dur": 1.563,
+   "gan": 0.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797975164327,
+   "inicio": 1797978322708,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 0.001,
-   "gan": 1.08,
+   "dur": 3.702,
+   "gan": 0.61,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1797975161785,
+   "inicio": 1797978301321,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 2.535,
+   "dur": 18.999,
+   "gan": 1.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797977867552,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.142,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797977820958,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 38.978,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797977820254,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.029,
+   "gan": 1.17,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797977819810,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.378,
    "gan": 0.79,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797975083224,
-   "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 1.401,
-   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797975057956,
-   "titulo": "Inter Milano vs. Lazio Rome",
-   "dur": 1.703,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797975057729,
-   "titulo": "Inter Milano vs. Lazio Rome",
-   "dur": 0.215,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797975031909,
+   "inicio": 1797977763785,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 1.001,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797975030710,
-   "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 0.683,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797974818843,
-   "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 3.086,
+   "dur": 0.103,
    "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1797974720912,
+   "inicio": 1797977749749,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 1.054,
-   "gan": 0.69,
+   "dur": 0.212,
+   "gan": 0.77,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797974720498,
+   "inicio": 1797977736870,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 0.307,
-   "gan": 1.26,
+   "dur": 0.164,
+   "gan": 2.8,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797974678978,
+   "inicio": 1797977736713,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 2.498,
-   "gan": 1.31,
+   "dur": 0.021,
+   "gan": 1.84,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1797974408513,
+   "inicio": 1797977736475,
    "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 1.153,
-   "gan": 1.43,
+   "dur": 0.018,
+   "gan": 1.83,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797977736073,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.003,
+   "gan": 1.89,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797977736020,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.032,
+   "gan": 3.17,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797977729930,
+   "titulo": "Sporting CP vs. Estoril Praia",
+   "dur": 0.005,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
   }
