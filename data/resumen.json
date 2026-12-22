@@ -1,48 +1,48 @@
 {
- "actualizado": 1797939075559,
- "inicio": 1796841714175,
+ "actualizado": 1797942096001,
+ "inicio": 1796841732680,
  "ejecucion": {
-  "inicio": 1797936075277,
-  "fin": 1797939075559,
-  "mensajes": 7899064,
-  "reconexiones": 4,
-  "eventos": 508,
+  "inicio": 1797939095677,
+  "fin": 1797942096001,
+  "mensajes": 8446233,
+  "reconexiones": 0,
+  "eventos": 503,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 6,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11658,
- "falsos": 4966,
+ "total": 11593,
+ "falsos": 4948,
  "largos": {
-  "episodios": 18965,
+  "episodios": 19055,
   "eventos": 146,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 235,
+  "episodios": 233,
   "eventos": 27
  },
- "mediana": 0.322,
+ "mediana": 0.32,
  "captura": [
   {
    "s": 0.5,
-   "n": 4954,
-   "gan": 14680.08,
-   "nNeta": 1817,
-   "neta": 3809.97
+   "n": 4916,
+   "gan": 14602.52,
+   "nNeta": 1809,
+   "neta": 3799.5
   },
   {
    "s": 2,
-   "n": 2167,
-   "gan": 7537.14,
-   "nNeta": 682,
-   "neta": 2012.09
+   "n": 2152,
+   "gan": 7504.27,
+   "nNeta": 678,
+   "neta": 2004.89
   },
   {
    "s": 5,
-   "n": 1138,
-   "gan": 2977.26,
+   "n": 1136,
+   "gan": 2973.94,
    "nNeta": 291,
    "neta": 377.15
   },
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4584,
+ "rentables": 4561,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 723,
-   "neta": 282.97,
-   "dias": 12.68,
-   "semana": 156.22
+   "ops": 128,
+   "descartadas": 721,
+   "neta": 282.51,
+   "dias": 12.67,
+   "semana": 156.09
   },
   {
    "capital": 1000,
-   "ops": 151,
-   "descartadas": 723,
-   "neta": 686.92,
-   "dias": 12.68,
-   "semana": 379.22
+   "ops": 150,
+   "descartadas": 721,
+   "neta": 684.92,
+   "dias": 12.67,
+   "semana": 378.43
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 723,
-   "neta": 957.22,
-   "dias": 12.68,
-   "semana": 528.44
+   "ops": 173,
+   "descartadas": 721,
+   "neta": 955.22,
+   "dias": 12.67,
+   "semana": 527.78
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 30,
-   "episodios": 849,
+   "horas": 30.8,
+   "episodios": 855,
    "sospechosas": 11,
    "realistaNeta": 102.54,
    "capital": {
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 129,
+  "n": 125,
   "top": [
    {
     "inicio": 1797007622576,
@@ -263,16 +263,6 @@
     "ret": 22
    },
    {
-    "inicio": 1796844122311,
-    "titulo": "Rayo Vallecano de Madrid vs. Athletic Club - Halftime Result",
-    "lado": "si",
-    "dur": 0.318,
-    "gan": 24.09,
-    "neta": 22.61,
-    "costo": 38.91,
-    "ret": 61.9
-   },
-   {
     "inicio": 1797182290641,
     "titulo": "FC Lugano vs. FC Thun",
     "lado": "si",
@@ -301,37 +291,47 @@
     "neta": 14.13,
     "costo": 140.95,
     "ret": 10.9
+   },
+   {
+    "inicio": 1797715827627,
+    "titulo": "Lommel SK vs. RAAL La Louviere",
+    "lado": "no",
+    "dur": 0.868,
+    "gan": 13.68,
+    "neta": 12.43,
+    "costo": 100.32,
+    "ret": 13.6
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11529,
-  "n": 2764,
-  "gan": 8703.45,
-  "nNeta": 930,
-  "neta": 2250.13
+  "conDato": 11468,
+  "n": 2745,
+  "gan": 8663.93,
+  "nNeta": 927,
+  "neta": 2247.54
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3486
+   "n": 3478
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4696
+   "n": 4667
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2327
+   "n": 2301
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 794
+   "n": 792
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797656400000,
-   "n": 7
-  },
   {
    "h": 1797660000000,
    "n": 10
@@ -703,10 +699,62 @@
   },
   {
    "h": 1797937200000,
-   "n": 1
+   "n": 3
+  },
+  {
+   "h": 1797940800000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797941982451,
+   "titulo": "Persebaya Surabaya vs. Persik Kediri",
+   "dur": 0.04,
+   "gan": 0.97,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797941824300,
+   "titulo": "Democratic 2028 presidential odds on December 25?",
+   "dur": 0.011,
+   "gan": 0.58,
+   "neta": 0.43,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797941805214,
+   "titulo": "Persebaya Surabaya vs. Persik Kediri",
+   "dur": 0.053,
+   "gan": 0.51,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797941110490,
+   "titulo": "Bengaluru FC vs. Punjab FC",
+   "dur": 0.847,
+   "gan": 1.39,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797939863699,
+   "titulo": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+   "dur": 0.286,
+   "gan": 1.36,
+   "neta": 0.98,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797939540735,
+   "titulo": "Bengaluru FC vs. Punjab FC",
+   "dur": 0.079,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797937379815,
    "titulo": "Rayong FC vs. Sisaket United FC",
@@ -777,54 +825,6 @@
    "dur": 1.844,
    "gan": 0.63,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797933061651,
-   "titulo": "Dewa United vs. Bali United",
-   "dur": 0.913,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797932401861,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.222,
-   "gan": 1.02,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797930235121,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.214,
-   "gan": 2.49,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797930226664,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 7.524,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797930226612,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.046,
-   "gan": 10.15,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797923877375,
-   "titulo": "Lowest temperature in Tokyo on December 24?",
-   "dur": 0.107,
-   "gan": 0.53,
-   "neta": 0.4,
    "lado": "no"
   }
  ]
