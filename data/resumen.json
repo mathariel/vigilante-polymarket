@@ -1,48 +1,48 @@
 {
- "actualizado": 1797899757325,
+ "actualizado": 1797902777694,
  "inicio": 1796823614403,
  "ejecucion": {
-  "inicio": 1797896756994,
-  "fin": 1797899757325,
-  "mensajes": 6832561,
+  "inicio": 1797899777286,
+  "fin": 1797902777694,
+  "mensajes": 6689324,
   "reconexiones": 0,
-  "eventos": 455,
+  "eventos": 468,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 3,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11811,
- "falsos": 4947,
+ "total": 11805,
+ "falsos": 4949,
  "largos": {
-  "episodios": 18773,
-  "eventos": 147,
+  "episodios": 18780,
+  "eventos": 148,
   "dias": 7
  },
  "enEspera": {
   "episodios": 235,
   "eventos": 27
  },
- "mediana": 0.319,
+ "mediana": 0.32,
  "captura": [
   {
    "s": 0.5,
    "n": 5001,
-   "gan": 14755.58,
+   "gan": 14755.25,
    "nNeta": 1825,
    "neta": 3834.45
   },
   {
    "s": 2,
-   "n": 2187,
-   "gan": 7579.92,
+   "n": 2188,
+   "gan": 7580.61,
    "nNeta": 685,
    "neta": 2028.35
   },
   {
    "s": 5,
-   "n": 1148,
-   "gan": 3009.28,
+   "n": 1149,
+   "gan": 3009.97,
    "nNeta": 293,
    "neta": 393.16
   },
@@ -54,31 +54,31 @@
    "neta": 106.63
   }
  ],
- "rentables": 4609,
+ "rentables": 4610,
  "porCapital": [
   {
    "capital": 500,
    "ops": 130,
    "descartadas": 727,
    "neta": 286.84,
-   "dias": 12.42,
-   "semana": 161.64
+   "dias": 12.46,
+   "semana": 161.21
   },
   {
    "capital": 1000,
    "ops": 153,
    "descartadas": 727,
    "neta": 694.69,
-   "dias": 12.42,
-   "semana": 391.49
+   "dias": 12.46,
+   "semana": 390.43
   },
   {
    "capital": 2000,
    "ops": 176,
    "descartadas": 727,
    "neta": 965.5,
-   "dias": 12.42,
-   "semana": 544.1
+   "dias": 12.46,
+   "semana": 542.63
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 1,
-   "horas": 19.2,
-   "episodios": 827,
+   "horas": 20,
+   "episodios": 830,
    "sospechosas": 11,
    "realistaNeta": 102.54,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11682,
+  "conDato": 11676,
   "n": 2788,
-  "gan": 8764.47,
+  "gan": 8764.14,
   "nNeta": 936,
   "neta": 2275.54
  },
@@ -316,22 +316,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3542
+   "n": 3541
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4761
+   "n": 4756
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2349
+   "n": 2348
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 803
+   "n": 804
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797631200000,
-   "n": 9
-  },
   {
    "h": 1797634800000,
    "n": 3
@@ -704,9 +700,37 @@
   {
    "h": 1797894000000,
    "n": 3
+  },
+  {
+   "h": 1797897600000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797901193262,
+   "titulo": "Highest temperature in Wellington on December 22?",
+   "dur": 0.004,
+   "gan": 1,
+   "neta": 0.95,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797901106338,
+   "titulo": "Highest temperature in Wellington on December 22?",
+   "dur": 0.005,
+   "gan": 1.66,
+   "neta": 1.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797900008963,
+   "titulo": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+   "dur": 5.76,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797894082623,
    "titulo": "Donald Trump # Truth Social posts December 15 - December 22, 2026?",
@@ -802,30 +826,6 @@
    "gan": 1.94,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797891753048,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.081,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797891752805,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.051,
-   "gan": 0.67,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797891337081,
-   "titulo": "FC Famalicão vs. FC Porto",
-   "dur": 0.361,
-   "gan": 2.17,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
