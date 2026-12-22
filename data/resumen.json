@@ -1,84 +1,84 @@
 {
- "actualizado": 1797942096001,
- "inicio": 1796841732680,
+ "actualizado": 1797945116175,
+ "inicio": 1796844597888,
  "ejecucion": {
-  "inicio": 1797939095677,
-  "fin": 1797942096001,
-  "mensajes": 8446233,
-  "reconexiones": 0,
-  "eventos": 503,
+  "inicio": 1797942115833,
+  "fin": 1797945116175,
+  "mensajes": 8677564,
+  "reconexiones": 1,
+  "eventos": 508,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 9,
+  "nuevosRentables": 1,
+  "nuevosNeta": 22.03
  },
- "total": 11593,
- "falsos": 4948,
+ "total": 11526,
+ "falsos": 4930,
  "largos": {
-  "episodios": 19055,
-  "eventos": 146,
+  "episodios": 19148,
+  "eventos": 147,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 233,
-  "eventos": 27
+  "episodios": 230,
+  "eventos": 26
  },
- "mediana": 0.32,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
-   "n": 4916,
-   "gan": 14602.52,
-   "nNeta": 1809,
-   "neta": 3799.5
+   "n": 4880,
+   "gan": 14569.25,
+   "nNeta": 1796,
+   "neta": 3806.25
   },
   {
    "s": 2,
-   "n": 2152,
-   "gan": 7504.27,
-   "nNeta": 678,
-   "neta": 2004.89
+   "n": 2142,
+   "gan": 7524.06,
+   "nNeta": 676,
+   "neta": 2024.57
   },
   {
    "s": 5,
-   "n": 1136,
-   "gan": 2973.94,
+   "n": 1133,
+   "gan": 2968.33,
    "nNeta": 291,
    "neta": 377.15
   },
   {
    "s": 30,
-   "n": 344,
-   "gan": 983.28,
+   "n": 345,
+   "gan": 983.78,
    "nNeta": 66,
    "neta": 106.63
   }
  ],
- "rentables": 4561,
+ "rentables": 4538,
  "porCapital": [
   {
    "capital": 500,
    "ops": 128,
-   "descartadas": 721,
-   "neta": 282.51,
-   "dias": 12.67,
-   "semana": 156.09
+   "descartadas": 717,
+   "neta": 291.45,
+   "dias": 12.66,
+   "semana": 161.15
   },
   {
    "capital": 1000,
    "ops": 150,
-   "descartadas": 721,
-   "neta": 684.92,
-   "dias": 12.67,
-   "semana": 378.43
+   "descartadas": 717,
+   "neta": 704.83,
+   "dias": 12.66,
+   "semana": 389.73
   },
   {
    "capital": 2000,
    "ops": 173,
-   "descartadas": 721,
-   "neta": 955.22,
-   "dias": 12.67,
-   "semana": 527.78
+   "descartadas": 717,
+   "neta": 975.22,
+   "dias": 12.66,
+   "semana": 539.24
   }
  ],
  "maxBloqueoH": 24,
@@ -185,22 +185,22 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 30.8,
-   "episodios": 855,
+   "horas": 31.7,
+   "episodios": 864,
    "sospechosas": 11,
-   "realistaNeta": 102.54,
+   "realistaNeta": 124.57,
    "capital": {
-    "500": 4.44,
-    "1000": 5.77,
-    "2000": 5.77
+    "500": 15.41,
+    "1000": 27.71,
+    "2000": 27.8
    },
-   "cumple": false
+   "cumple": true
   }
  ],
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 125,
+  "n": 121,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11468,
-  "n": 2745,
-  "gan": 8663.93,
-  "nNeta": 927,
-  "neta": 2247.54
+  "conDato": 11405,
+  "n": 2734,
+  "gan": 8682.06,
+  "nNeta": 923,
+  "neta": 2266.86
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3478
+   "n": 3467
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4667
+   "n": 4630
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2301
+   "n": 2285
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 792
+   "n": 788
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 208
+   "n": 209
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797660000000,
-   "n": 10
-  },
   {
    "h": 1797663600000,
    "n": 27
@@ -703,10 +699,86 @@
   },
   {
    "h": 1797940800000,
-   "n": 4
+   "n": 12
+  },
+  {
+   "h": 1797944400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797944634272,
+   "titulo": "FC Goa vs. Mohun Bagan Super Giant",
+   "dur": 116.474,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797944157462,
+   "titulo": "FC Goa vs. Mohun Bagan Super Giant",
+   "dur": 0.035,
+   "gan": 1.16,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797943837125,
+   "titulo": "Persebaya Surabaya vs. Persik Kediri",
+   "dur": 0.045,
+   "gan": 3.24,
+   "neta": 0.35,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797943608322,
+   "titulo": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "dur": 0.652,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797942871653,
+   "titulo": "Bengaluru FC vs. Punjab FC",
+   "dur": 2.548,
+   "gan": 1.22,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797942850729,
+   "titulo": "Persebaya Surabaya vs. Persik Kediri",
+   "dur": 3.421,
+   "gan": 46.16,
+   "neta": 28.96,
+   "lado": "no"
+  },
+  {
+   "inicio": 1797942421501,
+   "titulo": "Persijap Jepara vs. Persija Jakarta",
+   "dur": 0.13,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797942240267,
+   "titulo": "Bangkok United FC vs. Chiangrai United",
+   "dur": 1.902,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797942239778,
+   "titulo": "Bangkok United FC vs. Chiangrai United",
+   "dur": 0.153,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1797941982451,
    "titulo": "Persebaya Surabaya vs. Persik Kediri",
@@ -754,78 +826,6 @@
    "gan": 0.66,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1797937379815,
-   "titulo": "Rayong FC vs. Sisaket United FC",
-   "dur": 0.821,
-   "gan": 1.02,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934563737,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.963,
-   "gan": 0.6,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934561448,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.031,
-   "gan": 0.51,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934341968,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.147,
-   "gan": 1.85,
-   "neta": 1.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934341927,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.038,
-   "gan": 1.36,
-   "neta": 0.77,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934341921,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.002,
-   "gan": 0.66,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797934132299,
-   "titulo": "Java United FC vs. PSS Sleman",
-   "dur": 0.757,
-   "gan": 1.43,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797933744879,
-   "titulo": "Psim Yogyakarta vs. Garuda Yaksa",
-   "dur": 1.643,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797933736172,
-   "titulo": "Psim Yogyakarta vs. Garuda Yaksa",
-   "dur": 1.844,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
