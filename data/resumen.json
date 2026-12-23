@@ -1,21 +1,21 @@
 {
- "actualizado": 1797990450118,
+ "actualizado": 1797993468406,
  "inicio": 1796911060834,
  "ejecucion": {
-  "inicio": 1797987449697,
-  "fin": 1797990450118,
-  "mensajes": 7218152,
+  "inicio": 1797990468109,
+  "fin": 1797993468406,
+  "mensajes": 7847128,
   "reconexiones": 0,
-  "eventos": 476,
+  "eventos": 477,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 11715,
- "falsos": 4862,
+ "total": 11696,
+ "falsos": 4868,
  "largos": {
-  "episodios": 19212,
+  "episodios": 19230,
   "eventos": 143,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4921,
-   "gan": 14818.46,
-   "nNeta": 1761,
-   "neta": 3835.78
+   "n": 4912,
+   "gan": 14786.85,
+   "nNeta": 1759,
+   "neta": 3813.04
   },
   {
    "s": 2,
-   "n": 2144,
-   "gan": 7587.2,
+   "n": 2140,
+   "gan": 7583.78,
    "nNeta": 654,
    "neta": 2002.48
   },
   {
    "s": 5,
-   "n": 1132,
-   "gan": 2978.88,
+   "n": 1130,
+   "gan": 2977.24,
    "nNeta": 279,
    "neta": 362.61
   },
   {
    "s": 30,
-   "n": 335,
-   "gan": 966.95,
+   "n": 334,
+   "gan": 965.7,
    "nNeta": 63,
    "neta": 102.25
   }
  ],
- "rentables": 4506,
+ "rentables": 4493,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
    "descartadas": 669,
    "neta": 292.74,
-   "dias": 12.47,
-   "semana": 164.32
+   "dias": 12.48,
+   "semana": 164.15
   },
   {
    "capital": 1000,
    "ops": 151,
    "descartadas": 669,
    "neta": 710.59,
-   "dias": 12.47,
-   "semana": 398.87
+   "dias": 12.48,
+   "semana": 398.45
   },
   {
    "capital": 2000,
    "ops": 174,
    "descartadas": 669,
    "neta": 983.27,
-   "dias": 12.47,
-   "semana": 551.94
+   "dias": 12.48,
+   "semana": 551.35
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 44.2,
-   "episodios": 1371,
+   "horas": 45,
+   "episodios": 1372,
    "sospechosas": 19,
    "realistaNeta": 143.88,
    "capital": {
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 126,
+  "n": 125,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11589,
-  "n": 2721,
-  "gan": 8753.58,
+  "conDato": 11571,
+  "n": 2717,
+  "gan": 8750.16,
   "nNeta": 876,
   "neta": 2235.17
  },
@@ -316,27 +316,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3582
+   "n": 3578
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4697
+   "n": 4690
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2293
+   "n": 2287
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 797
+   "n": 796
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 204
+   "n": 203
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797696000000,
-   "n": 183
-  },
   {
    "h": 1797699600000,
    "n": 114
@@ -704,9 +700,21 @@
   {
    "h": 1797980400000,
    "n": 13
+  },
+  {
+   "h": 1797991200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1797991777419,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 0.28,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1797981551930,
    "titulo": "Highest temperature in Moscow on December 23?",
@@ -817,14 +825,6 @@
    "dur": 0.237,
    "gan": 2.29,
    "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797978633246,
-   "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 3.616,
-   "gan": 1.53,
-   "neta": 0,
    "lado": "si"
   }
  ]
