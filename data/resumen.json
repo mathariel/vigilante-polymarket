@@ -1,21 +1,21 @@
 {
- "actualizado": 1798032753405,
- "inicio": 1796941076122,
+ "actualizado": 1798035771815,
+ "inicio": 1796947311909,
  "ejecucion": {
-  "inicio": 1798029753088,
-  "fin": 1798032753405,
-  "mensajes": 10229750,
-  "reconexiones": 2,
-  "eventos": 538,
+  "inicio": 1798032771418,
+  "fin": 1798035771815,
+  "mensajes": 9651401,
+  "reconexiones": 0,
+  "eventos": 526,
   "errores": [],
   "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.5
  },
- "total": 11218,
- "falsos": 4681,
+ "total": 11195,
+ "falsos": 4669,
  "largos": {
-  "episodios": 19981,
+  "episodios": 20023,
   "eventos": 138,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4659,
-   "gan": 14127.5,
-   "nNeta": 1683,
-   "neta": 3717.16
+   "n": 4648,
+   "gan": 14106.38,
+   "nNeta": 1672,
+   "neta": 3697.16
   },
   {
    "s": 2,
-   "n": 2035,
-   "gan": 7236.17,
-   "nNeta": 644,
-   "neta": 2002.79
+   "n": 2034,
+   "gan": 7235.34,
+   "nNeta": 643,
+   "neta": 2001.81
   },
   {
    "s": 5,
-   "n": 1079,
-   "gan": 2737.93,
-   "nNeta": 281,
-   "neta": 362.75
+   "n": 1080,
+   "gan": 2738.83,
+   "nNeta": 282,
+   "neta": 363.25
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 103.04
   }
  ],
- "rentables": 4356,
+ "rentables": 4332,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 660,
+   "descartadas": 654,
    "neta": 292.27,
-   "dias": 12.55,
-   "semana": 163.04
+   "dias": 12.54,
+   "semana": 163.12
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 660,
+   "descartadas": 654,
    "neta": 707.2,
-   "dias": 12.55,
-   "semana": 394.51
+   "dias": 12.54,
+   "semana": 394.69
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 660,
+   "descartadas": 654,
    "neta": 979.88,
-   "dias": 12.55,
-   "semana": 546.63
+   "dias": 12.54,
+   "semana": 546.88
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 55.8,
-   "episodios": 1505,
+   "horas": 56.7,
+   "episodios": 1510,
    "sospechosas": 19,
-   "realistaNeta": 161.4,
+   "realistaNeta": 161.9,
    "capital": {
     "500": 32.88,
     "1000": 49.64,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 118,
+  "n": 108,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11100,
-  "n": 2591,
-  "gan": 8359.82,
-  "nNeta": 864,
-  "neta": 2225.09
+  "conDato": 11087,
+  "n": 2585,
+  "gan": 8354.04,
+  "nNeta": 858,
+  "neta": 2220.09
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3469
+   "n": 3462
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4506
+   "n": 4498
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2153
+   "n": 2144
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 748
+   "n": 749
   },
   {
    "et": "30 s–5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 278,
-   "gan": 221.34,
-   "neta": 174.07,
-   "mediana": 0.095
+   "n": 251,
+   "gan": 183.17,
+   "neta": 139.72,
+   "mediana": 0.094
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797735600000,
-   "n": 1
-  },
   {
    "h": 1797739200000,
    "n": 4
@@ -703,10 +699,54 @@
   },
   {
    "h": 1798030800000,
-   "n": 3
+   "n": 6
+  },
+  {
+   "h": 1798034400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798035706022,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.319,
+   "gan": 0.55,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798035168088,
+   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
+   "dur": 8.195,
+   "gan": 0.91,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798034064305,
+   "titulo": "Persib Bandung vs. Bhayangkara Presisi Lampung FC",
+   "dur": 0.057,
+   "gan": 0.52,
+   "neta": 0.4,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798033969754,
+   "titulo": "Persib Bandung vs. Bhayangkara Presisi Lampung FC",
+   "dur": 0.151,
+   "gan": 2.16,
+   "neta": 0.87,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798032779672,
+   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
+   "dur": 0.84,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798031671988,
    "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
@@ -784,46 +824,6 @@
    "titulo": "Rasisalai United vs. Prachuap FC",
    "dur": 1.639,
    "gan": 1.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029505669,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.509,
-   "gan": 2.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029505174,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.34,
-   "gan": 2.05,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504780,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.387,
-   "gan": 0.7,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504678,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.098,
-   "gan": 0.62,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504414,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.26,
-   "gan": 2.02,
    "neta": 0,
    "lado": "si"
   }
