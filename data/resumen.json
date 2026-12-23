@@ -1,21 +1,21 @@
 {
- "actualizado": 1798005552190,
+ "actualizado": 1798008577045,
  "inicio": 1796923175031,
  "ejecucion": {
-  "inicio": 1798002551783,
-  "fin": 1798005552190,
-  "mensajes": 8980439,
+  "inicio": 1798005576619,
+  "fin": 1798008577045,
+  "mensajes": 9005180,
   "reconexiones": 0,
-  "eventos": 511,
+  "eventos": 510,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.02
  },
- "total": 11630,
- "falsos": 4844,
+ "total": 11481,
+ "falsos": 4810,
  "largos": {
-  "episodios": 19345,
+  "episodios": 19535,
   "eventos": 141,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 123,
   "eventos": 25
  },
- "mediana": 0.307,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 4879,
-   "gan": 14732.19,
-   "nNeta": 1752,
-   "neta": 3805.77
+   "n": 4793,
+   "gan": 14502.82,
+   "nNeta": 1724,
+   "neta": 3770.95
   },
   {
    "s": 2,
-   "n": 2121,
-   "gan": 7554.18,
-   "nNeta": 652,
-   "neta": 2001.07
+   "n": 2084,
+   "gan": 7451.41,
+   "nNeta": 646,
+   "neta": 1996.18
   },
   {
    "s": 5,
-   "n": 1121,
-   "gan": 2970.22,
-   "nNeta": 281,
-   "neta": 363.76
+   "n": 1101,
+   "gan": 2918.28,
+   "nNeta": 279,
+   "neta": 361.7
   },
   {
    "s": 30,
-   "n": 334,
-   "gan": 965.47,
+   "n": 332,
+   "gan": 963.71,
    "nNeta": 64,
    "neta": 102.39
   }
  ],
- "rentables": 4477,
+ "rentables": 4430,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 132,
-   "descartadas": 670,
-   "neta": 291.89,
-   "dias": 12.52,
-   "semana": 163.23
+   "ops": 129,
+   "descartadas": 666,
+   "neta": 288.01,
+   "dias": 12.48,
+   "semana": 161.56
   },
   {
    "capital": 1000,
-   "ops": 154,
-   "descartadas": 670,
-   "neta": 709.74,
-   "dias": 12.52,
-   "semana": 396.89
+   "ops": 151,
+   "descartadas": 666,
+   "neta": 705.31,
+   "dias": 12.48,
+   "semana": 395.65
   },
   {
    "capital": 2000,
-   "ops": 177,
-   "descartadas": 670,
-   "neta": 982.42,
-   "dias": 12.52,
-   "semana": 549.38
+   "ops": 174,
+   "descartadas": 666,
+   "neta": 977.99,
+   "dias": 12.48,
+   "semana": 548.61
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 48.3,
-   "episodios": 1398,
+   "horas": 49.2,
+   "episodios": 1401,
    "sospechosas": 19,
-   "realistaNeta": 148.38,
+   "realistaNeta": 149.4,
    "capital": {
     "500": 23.24,
     "1000": 40,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 122,
+  "n": 120,
   "top": [
    {
     "inicio": 1797007622576,
@@ -283,16 +283,6 @@
     "ret": 13.9
    },
    {
-    "inicio": 1796928915023,
-    "titulo": "Sindarov vs. Gukesh: Game 13",
-    "lado": "no",
-    "dur": 1.163,
-    "gan": 15.31,
-    "neta": 14.13,
-    "costo": 140.95,
-    "ret": 10.9
-   },
-   {
     "inicio": 1797975442268,
     "titulo": "Sporting CP vs. Estoril Praia - Halftime Result",
     "lado": "no",
@@ -301,37 +291,47 @@
     "neta": 13.89,
     "costo": 85,
     "ret": 17.6
+   },
+   {
+    "inicio": 1797715827627,
+    "titulo": "Lommel SK vs. RAAL La Louviere",
+    "lado": "no",
+    "dur": 0.868,
+    "gan": 13.68,
+    "neta": 12.43,
+    "costo": 100.32,
+    "ret": 13.6
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11508,
-  "n": 2704,
-  "gan": 8722.39,
-  "nNeta": 880,
-  "neta": 2233.51
+  "conDato": 11361,
+  "n": 2661,
+  "gan": 8607.53,
+  "nNeta": 873,
+  "neta": 2226.06
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3570
+   "n": 3541
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4660
+   "n": 4599
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2268
+   "n": 2229
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 787
+   "n": 769
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 131
+   "n": 129
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797706800000,
-   "n": 97
-  },
   {
    "h": 1797710400000,
    "n": 482
@@ -704,9 +700,37 @@
   {
    "h": 1797998400000,
    "n": 1
+  },
+  {
+   "h": 1798005600000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798007700822,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.364,
+   "gan": 0.55,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798007700655,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.068,
+   "gan": 0.53,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798007692935,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 7.591,
+   "gan": 2.43,
+   "neta": 1.43,
+   "lado": "si"
+  },
   {
    "inicio": 1798001341571,
    "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
@@ -801,30 +825,6 @@
    "dur": 1.591,
    "gan": 0.59,
    "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797994764266,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 1.062,
-   "gan": 0.71,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797994519420,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 2.984,
-   "gan": 0.51,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797994509527,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 1.336,
-   "gan": 0.53,
-   "neta": 0.26,
    "lado": "si"
   }
  ]
