@@ -1,84 +1,84 @@
 {
- "actualizado": 1798050873267,
- "inicio": 1796958827261,
+ "actualizado": 1798053909780,
+ "inicio": 1796992552669,
  "ejecucion": {
-  "inicio": 1798047872861,
-  "fin": 1798050873267,
-  "mensajes": 9379831,
+  "inicio": 1798050909506,
+  "fin": 1798053909780,
+  "mensajes": 8941531,
   "reconexiones": 0,
-  "eventos": 502,
+  "eventos": 508,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 26,
+  "nuevosRentables": 2,
+  "nuevosNeta": 24.5
  },
- "total": 10973,
- "falsos": 4555,
+ "total": 10632,
+ "falsos": 4420,
  "largos": {
-  "episodios": 20383,
-  "eventos": 134,
+  "episodios": 20862,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 120,
+  "episodios": 121,
   "eventos": 25
  },
  "mediana": 0.307,
  "captura": [
   {
    "s": 0.5,
-   "n": 4581,
-   "gan": 14091.87,
-   "nNeta": 1628,
-   "neta": 3694.37
+   "n": 4427,
+   "gan": 13378.98,
+   "nNeta": 1561,
+   "neta": 3209.62
   },
   {
    "s": 2,
-   "n": 1987,
-   "gan": 7185.07,
-   "nNeta": 617,
-   "neta": 1993.82
+   "n": 1920,
+   "gan": 6604.25,
+   "nNeta": 587,
+   "neta": 1528.54
   },
   {
    "s": 5,
-   "n": 1049,
-   "gan": 2686.19,
-   "nNeta": 266,
-   "neta": 349.58
+   "n": 1022,
+   "gan": 2616.01,
+   "nNeta": 256,
+   "neta": 338.2
   },
   {
    "s": 30,
-   "n": 320,
-   "gan": 938.48,
-   "nNeta": 60,
-   "neta": 99.75
+   "n": 314,
+   "gan": 914.35,
+   "nNeta": 58,
+   "neta": 96.64
   }
  ],
- "rentables": 4118,
+ "rentables": 3986,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 128,
-   "descartadas": 593,
-   "neta": 294.12,
-   "dias": 12.24,
-   "semana": 168.21
+   "ops": 122,
+   "descartadas": 570,
+   "neta": 280.7,
+   "dias": 11.92,
+   "semana": 164.9
   },
   {
    "capital": 1000,
-   "ops": 149,
-   "descartadas": 593,
-   "neta": 719.37,
-   "dias": 12.24,
-   "semana": 411.42
+   "ops": 142,
+   "descartadas": 570,
+   "neta": 407.16,
+   "dias": 11.92,
+   "semana": 239.19
   },
   {
    "capital": 2000,
-   "ops": 172,
-   "descartadas": 593,
-   "neta": 992.61,
-   "dias": 12.24,
-   "semana": 567.69
+   "ops": 166,
+   "descartadas": 570,
+   "neta": 558.65,
+   "dias": 11.92,
+   "semana": 328.19
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 60.8,
-   "episodios": 1639,
+   "horas": 61.7,
+   "episodios": 1665,
    "sospechosas": 20,
-   "realistaNeta": 177.5,
+   "realistaNeta": 202,
    "capital": {
-    "500": 37.31,
-    "1000": 64.39,
-    "2000": 67.34
+    "500": 44.65,
+    "1000": 76.24,
+    "2000": 91.84
    },
    "cumple": true
   }
@@ -200,18 +200,8 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 98,
+  "n": 88,
   "top": [
-   {
-    "inicio": 1797007622576,
-    "titulo": "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-    "lado": "no",
-    "dur": 0.141,
-    "gan": 92.69,
-    "neta": 88.83,
-    "costo": 383.31,
-    "ret": 24.2
-   },
    {
     "inicio": 1797032269205,
     "titulo": "Club Aurora vs. Club Blooming",
@@ -301,47 +291,57 @@
     "neta": 9.79,
     "costo": 48.57,
     "ret": 23.5
+   },
+   {
+    "inicio": 1797052840083,
+    "titulo": "Auckland FC vs. Sydney FC",
+    "lado": "no",
+    "dur": 2.433,
+    "gan": 10.53,
+    "neta": 9.01,
+    "costo": 80.19,
+    "ret": 13.1
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10875,
-  "n": 2502,
-  "gan": 8280.3,
-  "nNeta": 798,
-  "neta": 2196.1
+  "conDato": 10544,
+  "n": 2424,
+  "gan": 7717.34,
+  "nNeta": 769,
+  "neta": 1753.13
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3325
+   "n": 3229
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4464
+   "n": 4326
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2123
+   "n": 2043
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 729
+   "n": 708
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 192
+   "n": 188
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 128
+   "n": 126
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797753600000,
-   "n": 47
-  },
   {
    "h": 1797757200000,
    "n": 71
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798048800000,
-   "n": 5
+   "n": 13
+  },
+  {
+   "h": 1798052400000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1798050830533,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.638,
-   "gan": 0.97,
-   "neta": 0.2,
-   "lado": "no"
+   "inicio": 1798053755895,
+   "titulo": "Smouha SC vs. Pyramids FC",
+   "dur": 0.308,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798049973172,
-   "titulo": "PAOK vs. AE Lárisas 1964",
-   "dur": 0.499,
-   "gan": 0.95,
+   "inicio": 1798053681416,
+   "titulo": "Smouha SC vs. Pyramids FC",
+   "dur": 0.143,
+   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798049350428,
-   "titulo": "Olympiacos Piraeus vs. AEK Athens",
-   "dur": 1.54,
+   "inicio": 1798053657740,
+   "titulo": "Botafogo-PB vs. Quinho FC",
+   "dur": 0.046,
+   "gan": 1.6,
+   "neta": 0.98,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053646964,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.101,
+   "gan": 1.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053646513,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.1,
+   "gan": 1.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053645841,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.321,
    "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798048944955,
-   "titulo": "Olympiacos Piraeus vs. AEK Athens",
-   "dur": 0.185,
-   "gan": 0.9,
+   "inicio": 1798053645782,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.03,
+   "gan": 0.96,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798048940848,
-   "titulo": "Olympiacos Piraeus vs. AEK Athens",
-   "dur": 0.559,
-   "gan": 0.6,
-   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798047697654,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 0.98,
-   "gan": 5.75,
-   "neta": 2.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047695086,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 1.104,
-   "gan": 1.49,
-   "neta": 0.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047694014,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 1.066,
-   "gan": 0.8,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047693999,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 0.009,
-   "gan": 0.8,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047693970,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 0.024,
-   "gan": 0.8,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047693012,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "inicio": 1798053645724,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
    "dur": 0.054,
-   "gan": 3.68,
-   "neta": 1.98,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047595853,
-   "titulo": "RS Berkane vs. Wydad Sportif Témara",
-   "dur": 1.026,
-   "gan": 7.41,
+   "gan": 1.5,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798047106652,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 4.518,
-   "gan": 2.14,
-   "neta": 1.21,
    "lado": "si"
   },
   {
-   "inicio": 1798047105577,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.878,
-   "gan": 2.51,
-   "neta": 1.2,
+   "inicio": 1798053644988,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.375,
+   "gan": 1.35,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798047051227,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 1.376,
-   "gan": 2.31,
-   "neta": 0.96,
+   "inicio": 1798053601669,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 1.006,
+   "gan": 1.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053601319,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.344,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053586519,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.692,
+   "gan": 2.07,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053585448,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 1.065,
+   "gan": 1.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053585424,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.024,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798053584752,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.359,
+   "gan": 0.74,
+   "neta": 0,
    "lado": "si"
   }
  ]
