@@ -1,22 +1,22 @@
 {
- "actualizado": 1797999511076,
- "inicio": 1796917150764,
+ "actualizado": 1798002531369,
+ "inicio": 1796920168987,
  "ejecucion": {
-  "inicio": 1797996510692,
-  "fin": 1797999511076,
-  "mensajes": 8629068,
+  "inicio": 1797999530940,
+  "fin": 1798002531369,
+  "mensajes": 8774069,
   "reconexiones": 0,
-  "eventos": 477,
+  "eventos": 480,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.7
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11673,
- "falsos": 4869,
+ "total": 11646,
+ "falsos": 4855,
  "largos": {
-  "episodios": 19263,
-  "eventos": 142,
+  "episodios": 19310,
+  "eventos": 141,
   "dias": 7
  },
  "enEspera": {
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4897,
-   "gan": 14758.45,
-   "nNeta": 1759,
-   "neta": 3809.7
+   "n": 4886,
+   "gan": 14745.13,
+   "nNeta": 1752,
+   "neta": 3805.77
   },
   {
    "s": 2,
-   "n": 2132,
-   "gan": 7568.37,
-   "nNeta": 655,
-   "neta": 2001.79
+   "n": 2127,
+   "gan": 7564.62,
+   "nNeta": 652,
+   "neta": 2001.07
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 102.39
   }
  ],
- "rentables": 4493,
+ "rentables": 4481,
  "porCapital": [
   {
    "capital": 500,
    "ops": 132,
-   "descartadas": 674,
+   "descartadas": 670,
    "neta": 291.89,
    "dias": 12.48,
-   "semana": 163.71
+   "semana": 163.69
   },
   {
    "capital": 1000,
    "ops": 154,
-   "descartadas": 674,
+   "descartadas": 670,
    "neta": 709.74,
    "dias": 12.48,
-   "semana": 398.07
+   "semana": 398.01
   },
   {
    "capital": 2000,
    "ops": 177,
-   "descartadas": 674,
+   "descartadas": 670,
    "neta": 982.42,
    "dias": 12.48,
-   "semana": 551.01
+   "semana": 550.92
   }
  ],
  "maxBloqueoH": 24,
@@ -184,9 +184,9 @@
   },
   {
    "lunes": "2026-12-21",
-   "dias": 2,
-   "horas": 46.7,
-   "episodios": 1397,
+   "dias": 3,
+   "horas": 47.5,
+   "episodios": 1398,
    "sospechosas": 19,
    "realistaNeta": 148.38,
    "capital": {
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11551,
-  "n": 2716,
-  "gan": 8738.18,
-  "nNeta": 884,
-  "neta": 2235.02
+  "conDato": 11524,
+  "n": 2710,
+  "gan": 8732.83,
+  "nNeta": 880,
+  "neta": 2233.51
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3578
+   "n": 3572
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4679
+   "n": 4667
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2280
+   "n": 2271
   },
   {
    "et": "5–30 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797703200000,
-   "n": 207
-  },
   {
    "h": 1797706800000,
    "n": 97
@@ -704,9 +700,21 @@
   {
    "h": 1797994800000,
    "n": 10
+  },
+  {
+   "h": 1797998400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798001341571,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.018,
+   "gan": 0.62,
+   "neta": 0.2,
+   "lado": "si"
+  },
   {
    "inicio": 1797997599816,
    "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
@@ -817,14 +825,6 @@
    "dur": 1.336,
    "gan": 0.53,
    "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797994398012,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 0.768,
-   "gan": 0.55,
-   "neta": 0.01,
    "lado": "si"
   }
  ]
