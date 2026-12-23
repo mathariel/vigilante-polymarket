@@ -1,22 +1,22 @@
 {
- "actualizado": 1798038788776,
- "inicio": 1796950304762,
+ "actualizado": 1798041810924,
+ "inicio": 1796953329690,
  "ejecucion": {
-  "inicio": 1798035788457,
-  "fin": 1798038788776,
-  "mensajes": 9650606,
+  "inicio": 1798038810498,
+  "fin": 1798041810924,
+  "mensajes": 8690852,
   "reconexiones": 1,
-  "eventos": 535,
+  "eventos": 522,
   "errores": [],
-  "nuevos": 12,
+  "nuevos": 29,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.13
+  "nuevosNeta": 0.03
  },
- "total": 11157,
- "falsos": 4656,
+ "total": 11152,
+ "falsos": 4658,
  "largos": {
-  "episodios": 20079,
-  "eventos": 138,
+  "episodios": 20087,
+  "eventos": 139,
   "dias": 7
  },
  "enEspera": {
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4635,
-   "gan": 14091.91,
-   "nNeta": 1658,
-   "neta": 3679.43
+   "n": 4636,
+   "gan": 14109.66,
+   "nNeta": 1650,
+   "neta": 3675.79
   },
   {
    "s": 2,
-   "n": 2030,
-   "gan": 7232.37,
-   "nNeta": 638,
-   "neta": 1996.2
+   "n": 2027,
+   "gan": 7228.28,
+   "nNeta": 633,
+   "neta": 1991.47
   },
   {
    "s": 5,
-   "n": 1079,
-   "gan": 2739.12,
-   "nNeta": 281,
-   "neta": 362.33
+   "n": 1078,
+   "gan": 2736.68,
+   "nNeta": 279,
+   "neta": 359.09
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 101.99
   }
  ],
- "rentables": 4289,
+ "rentables": 4270,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 641,
+   "descartadas": 630,
    "neta": 292.27,
-   "dias": 12.55,
-   "semana": 162.98
+   "dias": 12.58,
+   "semana": 162.59
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 641,
+   "descartadas": 630,
    "neta": 707.2,
-   "dias": 12.55,
-   "semana": 394.35
+   "dias": 12.58,
+   "semana": 393.42
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 641,
+   "descartadas": 630,
    "neta": 979.88,
-   "dias": 12.55,
-   "semana": 546.41
+   "dias": 12.58,
+   "semana": 545.11
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 57.5,
-   "episodios": 1522,
+   "horas": 58.3,
+   "episodios": 1551,
    "sospechosas": 19,
-   "realistaNeta": 162.03,
+   "realistaNeta": 162.06,
    "capital": {
     "500": 32.88,
     "1000": 49.64,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 102,
+  "n": 100,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11055,
-  "n": 2573,
-  "gan": 8345.21,
-  "nNeta": 845,
-  "neta": 2210.09
+  "conDato": 11052,
+  "n": 2564,
+  "gan": 8339.26,
+  "nNeta": 834,
+  "neta": 2204.21
  },
  "duraciones": [
   {
@@ -321,17 +321,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4489
+   "n": 4481
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2137
+   "n": 2141
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 750
+   "n": 749
   },
   {
    "et": "30 s–5 min",
@@ -388,18 +388,18 @@
    "mediana": 1.999
   },
   {
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 201,
-   "gan": 136.1,
-   "neta": 102.72,
-   "mediana": 0.093
-  },
-  {
    "titulo": "A Team Test: South Africa A vs England Lions",
    "n": 187,
    "gan": 491.34,
    "neta": 39.48,
    "mediana": 0.255
+  },
+  {
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "n": 167,
+   "gan": 113.65,
+   "neta": 85,
+   "mediana": 0.088
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797739200000,
-   "n": 4
-  },
-  {
-   "h": 1797742800000,
-   "n": 18
-  },
   {
    "h": 1797746400000,
    "n": 12
@@ -704,128 +696,136 @@
   {
    "h": 1798034400000,
    "n": 14
+  },
+  {
+   "h": 1798038000000,
+   "n": 28
+  },
+  {
+   "h": 1798041600000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1798037088893,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.121,
-   "gan": 3.61,
-   "neta": 1.64,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798037087383,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 1.479,
-   "gan": 3.61,
-   "neta": 1.64,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798036997098,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.153,
-   "gan": 0.75,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798036964901,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.188,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798036963863,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.343,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798036935659,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 8.867,
-   "gan": 1.84,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798036935610,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.015,
-   "gan": 0.65,
+   "inicio": 1798041649336,
+   "titulo": "PAOK vs. AE Lárisas 1964",
+   "dur": 0.005,
+   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798036920573,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.397,
-   "gan": 0.58,
-   "neta": 0,
+   "inicio": 1798041309389,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.142,
+   "gan": 7.72,
+   "neta": 6.85,
    "lado": "si"
   },
   {
-   "inicio": 1798036916306,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 4.262,
-   "gan": 2.04,
-   "neta": 0,
+   "inicio": 1798041308190,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.029,
+   "gan": 7.82,
+   "neta": 7.22,
    "lado": "si"
   },
   {
-   "inicio": 1798036878187,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 1.02,
-   "gan": 0.88,
-   "neta": 0.63,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798036809333,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.226,
-   "gan": 0.72,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798036808585,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.734,
-   "gan": 0.72,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798035706022,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.319,
-   "gan": 0.55,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798035168088,
-   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
-   "dur": 8.195,
-   "gan": 0.91,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798034064305,
-   "titulo": "Persib Bandung vs. Bhayangkara Presisi Lampung FC",
-   "dur": 0.057,
+   "inicio": 1798040805689,
+   "titulo": "El Masry SC vs. El Gouna SC",
+   "dur": 2.298,
    "gan": 0.52,
-   "neta": 0.4,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798040797376,
+   "titulo": "El Masry SC vs. El Gouna SC",
+   "dur": 1.1,
+   "gan": 2.37,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040764045,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.251,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798040656813,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 10.089,
+   "gan": 0.62,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040655356,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 1.305,
+   "gan": 0.72,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040654910,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.442,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040654663,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.101,
+   "gan": 0.68,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040654321,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.053,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040651908,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 1.463,
+   "gan": 1.19,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040651620,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.025,
+   "gan": 1.47,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040650107,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 1.366,
+   "gan": 0.7,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798040649284,
+   "titulo": "OFI vs. AGS Astéras Trípolis",
+   "dur": 0.039,
+   "gan": 0.66,
+   "neta": 0.01,
+   "lado": "no"
   }
  ]
 }
