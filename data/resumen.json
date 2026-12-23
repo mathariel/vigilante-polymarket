@@ -1,22 +1,22 @@
 {
- "actualizado": 1797993468406,
- "inicio": 1796911060834,
+ "actualizado": 1797996488690,
+ "inicio": 1796914097033,
  "ejecucion": {
-  "inicio": 1797990468109,
-  "fin": 1797993468406,
-  "mensajes": 7847128,
+  "inicio": 1797993488284,
+  "fin": 1797996488690,
+  "mensajes": 8338067,
   "reconexiones": 0,
-  "eventos": 477,
+  "eventos": 479,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 19,
+  "nuevosRentables": 12,
+  "nuevosNeta": 3.8
  },
- "total": 11696,
+ "total": 11687,
  "falsos": 4868,
  "largos": {
-  "episodios": 19230,
-  "eventos": 143,
+  "episodios": 19245,
+  "eventos": 142,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4912,
-   "gan": 14786.85,
-   "nNeta": 1759,
-   "neta": 3813.04
+   "n": 4908,
+   "gan": 14773.85,
+   "nNeta": 1767,
+   "neta": 3812.16
   },
   {
    "s": 2,
-   "n": 2140,
-   "gan": 7583.78,
-   "nNeta": 654,
-   "neta": 2002.48
+   "n": 2137,
+   "gan": 7576.98,
+   "nNeta": 658,
+   "neta": 2002.32
   },
   {
    "s": 5,
-   "n": 1130,
-   "gan": 2977.24,
-   "nNeta": 279,
-   "neta": 362.61
+   "n": 1128,
+   "gan": 2975.8,
+   "nNeta": 282,
+   "neta": 363.66
   },
   {
    "s": 30,
-   "n": 334,
-   "gan": 965.7,
-   "nNeta": 63,
-   "neta": 102.25
+   "n": 335,
+   "gan": 966.47,
+   "nNeta": 64,
+   "neta": 102.39
   }
  ],
- "rentables": 4493,
+ "rentables": 4502,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 129,
-   "descartadas": 669,
-   "neta": 292.74,
+   "ops": 132,
+   "descartadas": 677,
+   "neta": 291.89,
    "dias": 12.48,
-   "semana": 164.15
+   "semana": 163.74
   },
   {
    "capital": 1000,
-   "ops": 151,
-   "descartadas": 669,
-   "neta": 710.59,
+   "ops": 154,
+   "descartadas": 677,
+   "neta": 709.74,
    "dias": 12.48,
-   "semana": 398.45
+   "semana": 398.14
   },
   {
    "capital": 2000,
-   "ops": 174,
-   "descartadas": 669,
-   "neta": 983.27,
+   "ops": 177,
+   "descartadas": 677,
+   "neta": 982.42,
    "dias": 12.48,
-   "semana": 551.35
+   "semana": 551.1
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 2,
-   "horas": 45,
-   "episodios": 1372,
+   "horas": 45.8,
+   "episodios": 1391,
    "sospechosas": 19,
-   "realistaNeta": 143.88,
+   "realistaNeta": 147.68,
    "capital": {
-    "500": 21.78,
-    "1000": 38.54,
-    "2000": 40.93
+    "500": 23.24,
+    "1000": 40,
+    "2000": 42.39
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 125,
+  "n": 122,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11571,
-  "n": 2717,
-  "gan": 8750.16,
-  "nNeta": 876,
-  "neta": 2235.17
+  "conDato": 11565,
+  "n": 2721,
+  "gan": 8748.1,
+  "nNeta": 887,
+  "neta": 2236.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3578
+   "n": 3577
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4690
+   "n": 4686
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2287
+   "n": 2285
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 796
+   "n": 793
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 203
+   "n": 204
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797699600000,
-   "n": 114
-  },
   {
    "h": 1797703200000,
    "n": 207
@@ -703,128 +699,132 @@
   },
   {
    "h": 1797991200000,
-   "n": 1
+   "n": 16
+  },
+  {
+   "h": 1797994800000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1797991777419,
-   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
-   "dur": 0.28,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1797981551930,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.006,
-   "gan": 0.83,
-   "neta": 0.7,
+   "inicio": 1797994922946,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 5.289,
+   "gan": 1.33,
+   "neta": 0.64,
    "lado": "si"
   },
   {
-   "inicio": 1797981551604,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.326,
-   "gan": 0.5,
-   "neta": 0.39,
+   "inicio": 1797994921926,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 1.011,
+   "gan": 0.89,
+   "neta": 0.15,
    "lado": "si"
   },
   {
-   "inicio": 1797981551572,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.016,
-   "gan": 0.57,
-   "neta": 0.45,
+   "inicio": 1797994921403,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.255,
+   "gan": 1.09,
+   "neta": 0.33,
    "lado": "si"
   },
   {
-   "inicio": 1797981551520,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.037,
+   "inicio": 1797994861554,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 59.728,
+   "gan": 0.52,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797994765329,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 1.591,
+   "gan": 0.59,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797994764266,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 1.062,
+   "gan": 0.71,
+   "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797994519420,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 2.984,
+   "gan": 0.51,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797994509527,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 1.336,
+   "gan": 0.53,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1797994398012,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.768,
    "gan": 0.55,
-   "neta": 0.43,
+   "neta": 0.01,
    "lado": "si"
   },
   {
-   "inicio": 1797981551463,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.041,
-   "gan": 0.52,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797981551382,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.073,
-   "gan": 0.55,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797981551271,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.099,
-   "gan": 0.52,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797981551244,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.006,
-   "gan": 0.52,
+   "inicio": 1797994312275,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.34,
+   "gan": 0.9,
    "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1797981551216,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.006,
-   "gan": 0.52,
-   "neta": 0.42,
+   "inicio": 1797994312268,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.003,
+   "gan": 0.68,
+   "neta": 0.32,
    "lado": "si"
   },
   {
-   "inicio": 1797981551184,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.005,
-   "gan": 0.52,
-   "neta": 0.42,
+   "inicio": 1797994297323,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.027,
+   "gan": 0.92,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1797981551149,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.012,
-   "gan": 0.52,
-   "neta": 0.42,
+   "inicio": 1797994296533,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.669,
+   "gan": 0.62,
+   "neta": 0.19,
    "lado": "si"
   },
   {
-   "inicio": 1797981551113,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.007,
-   "gan": 0.52,
-   "neta": 0.42,
+   "inicio": 1797994296465,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 0.022,
+   "gan": 0.72,
+   "neta": 0.29,
    "lado": "si"
   },
   {
-   "inicio": 1797981551079,
-   "titulo": "Highest temperature in Moscow on December 23?",
-   "dur": 0.006,
-   "gan": 0.52,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1797978732245,
-   "titulo": "Sporting CP vs. Estoril Praia",
-   "dur": 0.237,
-   "gan": 2.29,
-   "neta": 0.04,
+   "inicio": 1797994282866,
+   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "dur": 13.596,
+   "gan": 0.51,
+   "neta": 0.26,
    "lado": "si"
   }
  ]
