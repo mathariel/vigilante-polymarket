@@ -1,22 +1,22 @@
 {
- "actualizado": 1798029733212,
- "inicio": 1796938198365,
+ "actualizado": 1798032753405,
+ "inicio": 1796941076122,
  "ejecucion": {
-  "inicio": 1798026732804,
-  "fin": 1798029733212,
-  "mensajes": 10035694,
-  "reconexiones": 9,
-  "eventos": 529,
+  "inicio": 1798029753088,
+  "fin": 1798032753405,
+  "mensajes": 10229750,
+  "reconexiones": 2,
+  "eventos": 538,
   "errores": [],
-  "nuevos": 53,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.4
+  "nuevos": 5,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11217,
+ "total": 11218,
  "falsos": 4681,
  "largos": {
-  "episodios": 19974,
-  "eventos": 140,
+  "episodios": 19981,
+  "eventos": 138,
   "dias": 7
  },
  "enEspera": {
@@ -28,9 +28,9 @@
   {
    "s": 0.5,
    "n": 4659,
-   "gan": 14145.5,
-   "nNeta": 1684,
-   "neta": 3717.82
+   "gan": 14127.5,
+   "nNeta": 1683,
+   "neta": 3717.16
   },
   {
    "s": 2,
@@ -59,26 +59,26 @@
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 661,
+   "descartadas": 660,
    "neta": 292.27,
-   "dias": 12.53,
-   "semana": 163.24
+   "dias": 12.55,
+   "semana": 163.04
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 661,
+   "descartadas": 660,
    "neta": 707.2,
-   "dias": 12.53,
-   "semana": 394.99
+   "dias": 12.55,
+   "semana": 394.51
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 661,
+   "descartadas": 660,
    "neta": 979.88,
-   "dias": 12.53,
-   "semana": 547.3
+   "dias": 12.55,
+   "semana": 546.63
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 55,
-   "episodios": 1500,
+   "horas": 55.8,
+   "episodios": 1505,
    "sospechosas": 19,
    "realistaNeta": 161.4,
    "capital": {
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11099,
+  "conDato": 11100,
   "n": 2591,
-  "gan": 8359.01,
-  "nNeta": 865,
-  "neta": 2225.75
+  "gan": 8359.82,
+  "nNeta": 864,
+  "neta": 2225.09
  },
  "duraciones": [
   {
@@ -321,7 +321,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4505
+   "n": 4506
   },
   {
    "et": "1–5 s",
@@ -368,9 +368,9 @@
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 280,
-   "gan": 223.09,
-   "neta": 175.61,
+   "n": 278,
+   "gan": 221.34,
+   "neta": 174.07,
    "mediana": 0.095
   },
   {
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797732000000,
-   "n": 1
-  },
   {
    "h": 1797735600000,
    "n": 1
@@ -703,10 +699,54 @@
   },
   {
    "h": 1798027200000,
-   "n": 53
+   "n": 55
+  },
+  {
+   "h": 1798030800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798031671988,
+   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
+   "dur": 0.284,
+   "gan": 0.66,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798031536034,
+   "titulo": "Ittihad Kalba FC vs. Baniyas Club",
+   "dur": 0.298,
+   "gan": 1.59,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798031254452,
+   "titulo": "Sukhothai FC vs. BG Pathum United",
+   "dur": 0.764,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798030777192,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 1.544,
+   "gan": 1.84,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798030776848,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.027,
+   "gan": 1.8,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798029626116,
    "titulo": "Rasisalai United vs. Prachuap FC",
@@ -785,46 +825,6 @@
    "dur": 0.26,
    "gan": 2.02,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504172,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.148,
-   "gan": 0.63,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504124,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.042,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504073,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.047,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029504062,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.007,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029503633,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.401,
-   "gan": 1.15,
-   "neta": 0.24,
    "lado": "si"
   }
  ]
