@@ -1,21 +1,21 @@
 {
- "actualizado": 1798035771815,
- "inicio": 1796947311909,
+ "actualizado": 1798038788776,
+ "inicio": 1796950304762,
  "ejecucion": {
-  "inicio": 1798032771418,
-  "fin": 1798035771815,
-  "mensajes": 9651401,
-  "reconexiones": 0,
-  "eventos": 526,
+  "inicio": 1798035788457,
+  "fin": 1798038788776,
+  "mensajes": 9650606,
+  "reconexiones": 1,
+  "eventos": 535,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 12,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.5
+  "nuevosNeta": 0.13
  },
- "total": 11195,
- "falsos": 4669,
+ "total": 11157,
+ "falsos": 4656,
  "largos": {
-  "episodios": 20023,
+  "episodios": 20079,
   "eventos": 138,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4648,
-   "gan": 14106.38,
-   "nNeta": 1672,
-   "neta": 3697.16
+   "n": 4635,
+   "gan": 14091.91,
+   "nNeta": 1658,
+   "neta": 3679.43
   },
   {
    "s": 2,
-   "n": 2034,
-   "gan": 7235.34,
-   "nNeta": 643,
-   "neta": 2001.81
+   "n": 2030,
+   "gan": 7232.37,
+   "nNeta": 638,
+   "neta": 1996.2
   },
   {
    "s": 5,
-   "n": 1080,
-   "gan": 2738.83,
-   "nNeta": 282,
-   "neta": 363.25
+   "n": 1079,
+   "gan": 2739.12,
+   "nNeta": 281,
+   "neta": 362.33
   },
   {
    "s": 30,
-   "n": 331,
-   "gan": 952.38,
-   "nNeta": 66,
-   "neta": 103.04
+   "n": 329,
+   "gan": 950.78,
+   "nNeta": 64,
+   "neta": 101.99
   }
  ],
- "rentables": 4332,
+ "rentables": 4289,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 654,
+   "descartadas": 641,
    "neta": 292.27,
-   "dias": 12.54,
-   "semana": 163.12
+   "dias": 12.55,
+   "semana": 162.98
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 654,
+   "descartadas": 641,
    "neta": 707.2,
-   "dias": 12.54,
-   "semana": 394.69
+   "dias": 12.55,
+   "semana": 394.35
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 654,
+   "descartadas": 641,
    "neta": 979.88,
-   "dias": 12.54,
-   "semana": 546.88
+   "dias": 12.55,
+   "semana": 546.41
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 56.7,
-   "episodios": 1510,
+   "horas": 57.5,
+   "episodios": 1522,
    "sospechosas": 19,
-   "realistaNeta": 161.9,
+   "realistaNeta": 162.03,
    "capital": {
     "500": 32.88,
     "1000": 49.64,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 108,
+  "n": 102,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11087,
-  "n": 2585,
-  "gan": 8354.04,
-  "nNeta": 858,
-  "neta": 2220.09
+  "conDato": 11055,
+  "n": 2573,
+  "gan": 8345.21,
+  "nNeta": 845,
+  "neta": 2210.09
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3462
+   "n": 3441
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4498
+   "n": 4489
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2144
+   "n": 2137
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 749
+   "n": 750
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 202
+   "n": 200
   },
   {
    "et": "> 5 min",
@@ -367,13 +367,6 @@
    "mediana": 0.333
   },
   {
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 251,
-   "gan": 183.17,
-   "neta": 139.72,
-   "mediana": 0.094
-  },
-  {
    "titulo": "Sporting CP vs. Estoril Praia",
    "n": 235,
    "gan": 359,
@@ -393,6 +386,13 @@
    "gan": 275.38,
    "neta": 21.37,
    "mediana": 1.999
+  },
+  {
+   "titulo": "Highest temperature in Madrid on December 12?",
+   "n": 201,
+   "gan": 136.1,
+   "neta": 102.72,
+   "mediana": 0.093
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -703,10 +703,106 @@
   },
   {
    "h": 1798034400000,
-   "n": 2
+   "n": 14
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798037088893,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.121,
+   "gan": 3.61,
+   "neta": 1.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798037087383,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 1.479,
+   "gan": 3.61,
+   "neta": 1.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798036997098,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.153,
+   "gan": 0.75,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798036964901,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.188,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798036963863,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.343,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798036935659,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 8.867,
+   "gan": 1.84,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798036935610,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.015,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798036920573,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.397,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798036916306,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 4.262,
+   "gan": 2.04,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798036878187,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 1.02,
+   "gan": 0.88,
+   "neta": 0.63,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798036809333,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.226,
+   "gan": 0.72,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798036808585,
+   "titulo": "Hatta SC vs. Dubai United FC",
+   "dur": 0.734,
+   "gan": 0.72,
+   "neta": 0.21,
+   "lado": "no"
+  },
   {
    "inicio": 1798035706022,
    "titulo": "Hatta SC vs. Dubai United FC",
@@ -729,102 +825,6 @@
    "dur": 0.057,
    "gan": 0.52,
    "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798033969754,
-   "titulo": "Persib Bandung vs. Bhayangkara Presisi Lampung FC",
-   "dur": 0.151,
-   "gan": 2.16,
-   "neta": 0.87,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798032779672,
-   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
-   "dur": 0.84,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798031671988,
-   "titulo": "AS Áris Thessaloníkis vs. GS Níki Vólou",
-   "dur": 0.284,
-   "gan": 0.66,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798031536034,
-   "titulo": "Ittihad Kalba FC vs. Baniyas Club",
-   "dur": 0.298,
-   "gan": 1.59,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798031254452,
-   "titulo": "Sukhothai FC vs. BG Pathum United",
-   "dur": 0.764,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798030777192,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 1.544,
-   "gan": 1.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798030776848,
-   "titulo": "Hatta SC vs. Dubai United FC",
-   "dur": 0.027,
-   "gan": 1.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029626116,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.914,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029570800,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.108,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029511420,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.749,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029510573,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 0.777,
-   "gan": 1.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798029506185,
-   "titulo": "Rasisalai United vs. Prachuap FC",
-   "dur": 1.639,
-   "gan": 1.4,
-   "neta": 0,
    "lado": "si"
   }
  ]
