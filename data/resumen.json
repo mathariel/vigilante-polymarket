@@ -1,84 +1,84 @@
 {
- "actualizado": 1798047851997,
- "inicio": 1796953329690,
+ "actualizado": 1798050873267,
+ "inicio": 1796958827261,
  "ejecucion": {
-  "inicio": 1798044851583,
-  "fin": 1798047851997,
-  "mensajes": 8845181,
-  "reconexiones": 1,
-  "eventos": 510,
+  "inicio": 1798047872861,
+  "fin": 1798050873267,
+  "mensajes": 9379831,
+  "reconexiones": 0,
+  "eventos": 502,
   "errores": [],
-  "nuevos": 64,
-  "nuevosRentables": 2,
-  "nuevosNeta": 10.44
+  "nuevos": 5,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11146,
- "falsos": 4642,
+ "total": 10973,
+ "falsos": 4555,
  "largos": {
-  "episodios": 20119,
-  "eventos": 139,
+  "episodios": 20383,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
   "episodios": 120,
   "eventos": 25
  },
- "mediana": 0.305,
+ "mediana": 0.307,
  "captura": [
   {
    "s": 0.5,
-   "n": 4624,
-   "gan": 14165.31,
-   "nNeta": 1645,
-   "neta": 3702.36
+   "n": 4581,
+   "gan": 14091.87,
+   "nNeta": 1628,
+   "neta": 3694.37
   },
   {
    "s": 2,
-   "n": 2011,
-   "gan": 7228.49,
-   "nNeta": 625,
-   "neta": 1996.65
+   "n": 1987,
+   "gan": 7185.07,
+   "nNeta": 617,
+   "neta": 1993.82
   },
   {
    "s": 5,
-   "n": 1065,
-   "gan": 2710.07,
-   "nNeta": 271,
-   "neta": 351.7
+   "n": 1049,
+   "gan": 2686.19,
+   "nNeta": 266,
+   "neta": 349.58
   },
   {
    "s": 30,
-   "n": 324,
-   "gan": 947.57,
-   "nNeta": 61,
-   "neta": 100.38
+   "n": 320,
+   "gan": 938.48,
+   "nNeta": 60,
+   "neta": 99.75
   }
  ],
- "rentables": 4251,
+ "rentables": 4118,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 131,
-   "descartadas": 604,
-   "neta": 296.7,
-   "dias": 12.58,
-   "semana": 165.09
+   "ops": 128,
+   "descartadas": 593,
+   "neta": 294.12,
+   "dias": 12.24,
+   "semana": 168.21
   },
   {
    "capital": 1000,
-   "ops": 152,
-   "descartadas": 604,
-   "neta": 721.95,
-   "dias": 12.58,
-   "semana": 401.72
+   "ops": 149,
+   "descartadas": 593,
+   "neta": 719.37,
+   "dias": 12.24,
+   "semana": 411.42
   },
   {
    "capital": 2000,
-   "ops": 175,
-   "descartadas": 604,
-   "neta": 995.19,
-   "dias": 12.58,
-   "semana": 553.76
+   "ops": 172,
+   "descartadas": 593,
+   "neta": 992.61,
+   "dias": 12.24,
+   "semana": 567.69
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 60,
-   "episodios": 1634,
+   "horas": 60.8,
+   "episodios": 1639,
    "sospechosas": 20,
    "realistaNeta": 177.5,
    "capital": {
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 100,
+  "n": 98,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11046,
-  "n": 2533,
-  "gan": 8330.43,
-  "nNeta": 812,
-  "neta": 2203.1
+  "conDato": 10875,
+  "n": 2502,
+  "gan": 8280.3,
+  "nNeta": 798,
+  "neta": 2196.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3432
+   "n": 3325
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4494
+   "n": 4464
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2143
+   "n": 2123
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 741
+   "n": 729
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 195
+   "n": 192
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 129
+   "n": 128
   }
  ],
  "porEvento": [
@@ -354,10 +354,10 @@
   },
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 296,
-   "gan": 674.86,
+   "n": 293,
+   "gan": 671.68,
    "neta": 58.17,
-   "mediana": 1.421
+   "mediana": 1.362
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797750000000,
-   "n": 12
-  },
   {
    "h": 1797753600000,
    "n": 47
@@ -704,9 +700,53 @@
   {
    "h": 1798045200000,
    "n": 51
+  },
+  {
+   "h": 1798048800000,
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798050830533,
+   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
+   "dur": 0.638,
+   "gan": 0.97,
+   "neta": 0.2,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798049973172,
+   "titulo": "PAOK vs. AE Lárisas 1964",
+   "dur": 0.499,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798049350428,
+   "titulo": "Olympiacos Piraeus vs. AEK Athens",
+   "dur": 1.54,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798048944955,
+   "titulo": "Olympiacos Piraeus vs. AEK Athens",
+   "dur": 0.185,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798048940848,
+   "titulo": "Olympiacos Piraeus vs. AEK Athens",
+   "dur": 0.559,
+   "gan": 0.6,
+   "neta": 0.02,
+   "lado": "si"
+  },
   {
    "inicio": 1798047697654,
    "titulo": "RS Berkane vs. Wydad Sportif Témara",
@@ -785,46 +825,6 @@
    "dur": 1.376,
    "gan": 2.31,
    "neta": 0.96,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047050084,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.124,
-   "gan": 1,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047049183,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.127,
-   "gan": 0.94,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047045695,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.021,
-   "gan": 0.53,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047045688,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.004,
-   "gan": 0.53,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798047022855,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.019,
-   "gan": 0.5,
-   "neta": 0.03,
    "lado": "si"
   }
  ]
