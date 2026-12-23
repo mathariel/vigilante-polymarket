@@ -1,84 +1,84 @@
 {
- "actualizado": 1798053909780,
- "inicio": 1796992552669,
+ "actualizado": 1798056932437,
+ "inicio": 1797022705246,
  "ejecucion": {
-  "inicio": 1798050909506,
-  "fin": 1798053909780,
-  "mensajes": 8941531,
+  "inicio": 1798053931944,
+  "fin": 1798056932437,
+  "mensajes": 8996363,
   "reconexiones": 0,
-  "eventos": 508,
+  "eventos": 507,
   "errores": [],
-  "nuevos": 26,
-  "nuevosRentables": 2,
-  "nuevosNeta": 24.5
+  "nuevos": 103,
+  "nuevosRentables": 15,
+  "nuevosNeta": 22.89
  },
- "total": 10632,
- "falsos": 4420,
+ "total": 10505,
+ "falsos": 4333,
  "largos": {
-  "episodios": 20862,
-  "eventos": 132,
+  "episodios": 21091,
+  "eventos": 131,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 121,
-  "eventos": 25
+  "episodios": 112,
+  "eventos": 22
  },
- "mediana": 0.307,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 4427,
-   "gan": 13378.98,
-   "nNeta": 1561,
-   "neta": 3209.62
+   "n": 4362,
+   "gan": 13119.82,
+   "nNeta": 1551,
+   "neta": 3161.93
   },
   {
    "s": 2,
-   "n": 1920,
-   "gan": 6604.25,
-   "nNeta": 587,
-   "neta": 1528.54
+   "n": 1885,
+   "gan": 6481.17,
+   "nNeta": 589,
+   "neta": 1531.14
   },
   {
    "s": 5,
-   "n": 1022,
-   "gan": 2616.01,
-   "nNeta": 256,
-   "neta": 338.2
+   "n": 988,
+   "gan": 2554.06,
+   "nNeta": 254,
+   "neta": 334.59
   },
   {
    "s": 30,
-   "n": 314,
-   "gan": 914.35,
-   "nNeta": 58,
-   "neta": 96.64
+   "n": 293,
+   "gan": 868.08,
+   "nNeta": 57,
+   "neta": 94.18
   }
  ],
- "rentables": 3986,
+ "rentables": 3953,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 122,
-   "descartadas": 570,
-   "neta": 280.7,
-   "dias": 11.92,
-   "semana": 164.9
+   "ops": 123,
+   "descartadas": 565,
+   "neta": 281,
+   "dias": 11.38,
+   "semana": 172.89
   },
   {
    "capital": 1000,
-   "ops": 142,
-   "descartadas": 570,
-   "neta": 407.16,
-   "dias": 11.92,
-   "semana": 239.19
+   "ops": 143,
+   "descartadas": 565,
+   "neta": 407.46,
+   "dias": 11.38,
+   "semana": 250.7
   },
   {
    "capital": 2000,
-   "ops": 166,
-   "descartadas": 570,
-   "neta": 558.65,
-   "dias": 11.92,
-   "semana": 328.19
+   "ops": 170,
+   "descartadas": 565,
+   "neta": 570.33,
+   "dias": 11.38,
+   "semana": 350.91
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 61.7,
-   "episodios": 1665,
-   "sospechosas": 20,
-   "realistaNeta": 202,
+   "horas": 62.5,
+   "episodios": 1768,
+   "sospechosas": 22,
+   "realistaNeta": 224.89,
    "capital": {
-    "500": 44.65,
-    "1000": 76.24,
-    "2000": 91.84
+    "500": 45.75,
+    "1000": 77.34,
+    "2000": 104.32
    },
    "cumple": true
   }
@@ -200,18 +200,8 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 88,
+  "n": 85,
   "top": [
-   {
-    "inicio": 1797032269205,
-    "titulo": "Club Aurora vs. Club Blooming",
-    "lado": "si",
-    "dur": 0.927,
-    "gan": 61.3,
-    "neta": 56.17,
-    "costo": 500.28,
-    "ret": 12.3
-   },
    {
     "inicio": 1797198948874,
     "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
@@ -293,55 +283,65 @@
     "ret": 23.5
    },
    {
-    "inicio": 1797052840083,
-    "titulo": "Auckland FC vs. Sydney FC",
-    "lado": "no",
-    "dur": 2.433,
-    "gan": 10.53,
-    "neta": 9.01,
-    "costo": 80.19,
-    "ret": 13.1
+    "inicio": 1797517040942,
+    "titulo": "Persib Bandung vs. Johor Darul Ta'zim",
+    "lado": "si",
+    "dur": 0.95,
+    "gan": 10.49,
+    "neta": 8.88,
+    "costo": 49.51,
+    "ret": 21.2
+   },
+   {
+    "inicio": 1797771997066,
+    "titulo": "FC Vizela vs. FC Penafiel",
+    "lado": "si",
+    "dur": 0.688,
+    "gan": 9.13,
+    "neta": 7.22,
+    "costo": 71.87,
+    "ret": 12.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10544,
-  "n": 2424,
-  "gan": 7717.34,
-  "nNeta": 769,
-  "neta": 1753.13
+  "conDato": 10420,
+  "n": 2382,
+  "gan": 7587.63,
+  "nNeta": 771,
+  "neta": 1765.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3229
+   "n": 3180
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4326
+   "n": 4297
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2043
+   "n": 2028
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 708
+   "n": 695
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 188
+   "n": 182
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 126
+   "n": 111
   }
  ],
  "porEvento": [
@@ -354,10 +354,10 @@
   },
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 293,
-   "gan": 671.68,
-   "neta": 58.17,
-   "mediana": 1.362
+   "n": 292,
+   "gan": 671.18,
+   "neta": 58.09,
+   "mediana": 1.396
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797757200000,
-   "n": 71
-  },
   {
    "h": 1797760800000,
    "n": 71
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798052400000,
-   "n": 18
+   "n": 84
+  },
+  {
+   "h": 1798056000000,
+   "n": 37
   }
  ],
  "recientes": [
   {
-   "inicio": 1798053755895,
-   "titulo": "Smouha SC vs. Pyramids FC",
-   "dur": 0.308,
+   "inicio": 1798056723567,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.808,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798056684720,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 3.002,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056683402,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.868,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056682323,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.756,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056682025,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.168,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056681837,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.076,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056680623,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 1.187,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056669794,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 5.798,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056660607,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 1.271,
+   "gan": 1.38,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056648694,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 1.788,
+   "gan": 0.56,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798056647835,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.401,
    "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798053681416,
-   "titulo": "Smouha SC vs. Pyramids FC",
-   "dur": 0.143,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798053657740,
-   "titulo": "Botafogo-PB vs. Quinho FC",
-   "dur": 0.046,
-   "gan": 1.6,
-   "neta": 0.98,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053646964,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.101,
-   "gan": 1.79,
+   "inicio": 1798056646677,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 1.14,
+   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798053646513,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.1,
-   "gan": 1.79,
+   "inicio": 1798056643679,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 2.956,
+   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798053645841,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.321,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053645782,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.03,
+   "inicio": 1798056640909,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.203,
    "gan": 0.96,
-   "neta": 0,
+   "neta": 0.5,
    "lado": "si"
   },
   {
-   "inicio": 1798053645724,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.054,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053644988,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.375,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053601669,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 1.006,
-   "gan": 1.67,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053601319,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.344,
-   "gan": 1.41,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053586519,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.692,
-   "gan": 2.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053585448,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 1.065,
-   "gan": 1.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053585424,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.024,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798053584752,
-   "titulo": "Zamalek SC vs. Tala'ea El Gaish SC",
-   "dur": 0.359,
-   "gan": 0.74,
-   "neta": 0,
+   "inicio": 1798056632223,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 6.189,
+   "gan": 1.96,
+   "neta": 0.84,
    "lado": "si"
   }
  ]
