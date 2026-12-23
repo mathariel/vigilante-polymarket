@@ -1,50 +1,50 @@
 {
- "actualizado": 1798023693135,
- "inicio": 1796932194982,
+ "actualizado": 1798026713267,
+ "inicio": 1796935114948,
  "ejecucion": {
-  "inicio": 1798020692772,
-  "fin": 1798023693135,
-  "mensajes": 8949769,
+  "inicio": 1798023712869,
+  "fin": 1798026713267,
+  "mensajes": 9043261,
   "reconexiones": 0,
-  "eventos": 522,
+  "eventos": 517,
   "errores": [],
-  "nuevos": 11,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.38
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 11363,
- "falsos": 4685,
+ "total": 11235,
+ "falsos": 4681,
  "largos": {
-  "episodios": 19814,
+  "episodios": 19952,
   "eventos": 140,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 121,
+  "episodios": 120,
   "eventos": 25
  },
- "mediana": 0.303,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 4713,
-   "gan": 14249.09,
-   "nNeta": 1695,
-   "neta": 3760.87
+   "n": 4667,
+   "gan": 14136.96,
+   "nNeta": 1689,
+   "neta": 3720.67
   },
   {
    "s": 2,
-   "n": 2059,
-   "gan": 7274.58,
-   "nNeta": 647,
-   "neta": 2003.37
+   "n": 2044,
+   "gan": 7242.38,
+   "nNeta": 646,
+   "neta": 2003.13
   },
   {
    "s": 5,
-   "n": 1087,
-   "gan": 2763.01,
-   "nNeta": 281,
-   "neta": 362.43
+   "n": 1080,
+   "gan": 2738.46,
+   "nNeta": 280,
+   "neta": 362.19
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 103.04
   }
  ],
- "rentables": 4392,
+ "rentables": 4369,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 664,
+   "descartadas": 663,
    "neta": 292.68,
-   "dias": 12.57,
-   "semana": 162.94
+   "dias": 12.59,
+   "semana": 162.72
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 664,
+   "descartadas": 663,
    "neta": 707.61,
-   "dias": 12.57,
-   "semana": 393.95
+   "dias": 12.59,
+   "semana": 393.42
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 664,
+   "descartadas": 663,
    "neta": 980.29,
-   "dias": 12.57,
-   "semana": 545.76
+   "dias": 12.59,
+   "semana": 545.02
   }
  ],
  "maxBloqueoH": 24,
@@ -185,7 +185,7 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 53.3,
+   "horas": 54.2,
    "episodios": 1447,
    "sospechosas": 19,
    "realistaNeta": 160,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 120,
+  "n": 119,
   "top": [
    {
     "inicio": 1797007622576,
@@ -231,16 +231,6 @@
     "neta": 36.31,
     "costo": 353.94,
     "ret": 13
-   },
-   {
-    "inicio": 1796937435333,
-    "titulo": "KF Egnatia Rrogozhinë vs. FK Kauno Žalgiris",
-    "lado": "no",
-    "dur": 1.037,
-    "gan": 35.47,
-    "neta": 34,
-    "costo": 152.53,
-    "ret": 23.3
    },
    {
     "inicio": 1797831063544,
@@ -301,37 +291,47 @@
     "neta": 12.43,
     "costo": 100.32,
     "ret": 13.6
+   },
+   {
+    "inicio": 1797777175984,
+    "titulo": "Neftchi Baku PFC vs. Gabala FK",
+    "lado": "si",
+    "dur": 0.319,
+    "gan": 11.43,
+    "neta": 9.79,
+    "costo": 48.57,
+    "ret": 23.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11243,
-  "n": 2621,
-  "gan": 8409.71,
-  "nNeta": 868,
-  "neta": 2227.13
+  "conDato": 11116,
+  "n": 2600,
+  "gan": 8369.48,
+  "nNeta": 867,
+  "neta": 2226.89
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3529
+   "n": 3477
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4549
+   "n": 4503
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2187
+   "n": 2164
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 755
+   "n": 748
   },
   {
    "et": "30 s–5 min",
