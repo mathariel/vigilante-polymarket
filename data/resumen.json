@@ -1,21 +1,21 @@
 {
- "actualizado": 1798026713267,
- "inicio": 1796935114948,
+ "actualizado": 1798029733212,
+ "inicio": 1796938198365,
  "ejecucion": {
-  "inicio": 1798023712869,
-  "fin": 1798026713267,
-  "mensajes": 9043261,
-  "reconexiones": 0,
-  "eventos": 517,
+  "inicio": 1798026732804,
+  "fin": 1798029733212,
+  "mensajes": 10035694,
+  "reconexiones": 9,
+  "eventos": 529,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 53,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.4
  },
- "total": 11235,
+ "total": 11217,
  "falsos": 4681,
  "largos": {
-  "episodios": 19952,
+  "episodios": 19974,
   "eventos": 140,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4667,
-   "gan": 14136.96,
-   "nNeta": 1689,
-   "neta": 3720.67
+   "n": 4659,
+   "gan": 14145.5,
+   "nNeta": 1684,
+   "neta": 3717.82
   },
   {
    "s": 2,
-   "n": 2044,
-   "gan": 7242.38,
-   "nNeta": 646,
-   "neta": 2003.13
+   "n": 2035,
+   "gan": 7236.17,
+   "nNeta": 644,
+   "neta": 2002.79
   },
   {
    "s": 5,
-   "n": 1080,
-   "gan": 2738.46,
-   "nNeta": 280,
-   "neta": 362.19
+   "n": 1079,
+   "gan": 2737.93,
+   "nNeta": 281,
+   "neta": 362.75
   },
   {
    "s": 30,
-   "n": 332,
-   "gan": 954.38,
+   "n": 331,
+   "gan": 952.38,
    "nNeta": 66,
    "neta": 103.04
   }
  ],
- "rentables": 4369,
+ "rentables": 4356,
  "porCapital": [
   {
    "capital": 500,
    "ops": 129,
-   "descartadas": 663,
-   "neta": 292.68,
-   "dias": 12.59,
-   "semana": 162.72
+   "descartadas": 661,
+   "neta": 292.27,
+   "dias": 12.53,
+   "semana": 163.24
   },
   {
    "capital": 1000,
    "ops": 148,
-   "descartadas": 663,
-   "neta": 707.61,
-   "dias": 12.59,
-   "semana": 393.42
+   "descartadas": 661,
+   "neta": 707.2,
+   "dias": 12.53,
+   "semana": 394.99
   },
   {
    "capital": 2000,
    "ops": 171,
-   "descartadas": 663,
-   "neta": 980.29,
-   "dias": 12.59,
-   "semana": 545.02
+   "descartadas": 661,
+   "neta": 979.88,
+   "dias": 12.53,
+   "semana": 547.3
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 54.2,
-   "episodios": 1447,
+   "horas": 55,
+   "episodios": 1500,
    "sospechosas": 19,
-   "realistaNeta": 160,
+   "realistaNeta": 161.4,
    "capital": {
-    "500": 32.44,
-    "1000": 49.2,
-    "2000": 51.59
+    "500": 32.88,
+    "1000": 49.64,
+    "2000": 52.03
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 119,
+  "n": 118,
   "top": [
    {
     "inicio": 1797007622576,
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11116,
-  "n": 2600,
-  "gan": 8369.48,
-  "nNeta": 867,
-  "neta": 2226.89
+  "conDato": 11099,
+  "n": 2591,
+  "gan": 8359.01,
+  "nNeta": 865,
+  "neta": 2225.75
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3477
+   "n": 3469
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4503
+   "n": 4505
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2164
+   "n": 2153
   },
   {
    "et": "5–30 s",
@@ -336,7 +336,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 203
+   "n": 202
   },
   {
    "et": "> 5 min",
@@ -368,9 +368,9 @@
   },
   {
    "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 281,
-   "gan": 224.33,
-   "neta": 176.75,
+   "n": 280,
+   "gan": 223.09,
+   "neta": 175.61,
    "mediana": 0.095
   },
   {
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797728400000,
-   "n": 2
-  },
   {
    "h": 1797732000000,
    "n": 1
@@ -704,127 +700,131 @@
   {
    "h": 1798020000000,
    "n": 12
+  },
+  {
+   "h": 1798027200000,
+   "n": 53
   }
  ],
  "recientes": [
   {
-   "inicio": 1798022192881,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 13.863,
-   "gan": 0.82,
-   "neta": 0.25,
+   "inicio": 1798029626116,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.914,
+   "gan": 1.06,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798022160629,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 32.22,
-   "gan": 0.75,
-   "neta": 0.18,
+   "inicio": 1798029570800,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.108,
+   "gan": 0.56,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798022062386,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 98.212,
-   "gan": 1.09,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798022051559,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 10.79,
+   "inicio": 1798029511420,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.749,
    "gan": 0.9,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798022010554,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 0.031,
-   "gan": 0.68,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798021414380,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.976,
-   "gan": 2.15,
-   "neta": 0.53,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798021408205,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 3.243,
-   "gan": 2.27,
-   "neta": 0.36,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798021407296,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.163,
-   "gan": 3.97,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798021359760,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 3.56,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798021359254,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.14,
-   "gan": 1.3,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798021342580,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.138,
-   "gan": 4.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798020615997,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.758,
-   "gan": 3.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798019156381,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.739,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798016434233,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.446,
-   "gan": 1.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798016410501,
-   "titulo": "Madura United vs. Persita Tangerang",
-   "dur": 0.021,
-   "gan": 0.54,
+   "inicio": 1798029510573,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.777,
+   "gan": 1.93,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029506185,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 1.639,
+   "gan": 1.4,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029505669,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.509,
+   "gan": 2.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029505174,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.34,
+   "gan": 2.05,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504780,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.387,
+   "gan": 0.7,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504678,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.098,
+   "gan": 0.62,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504414,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.26,
+   "gan": 2.02,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504172,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.148,
+   "gan": 0.63,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504124,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.042,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504073,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.047,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029504062,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.007,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798029503633,
+   "titulo": "Rasisalai United vs. Prachuap FC",
+   "dur": 0.401,
+   "gan": 1.15,
+   "neta": 0.24,
    "lado": "si"
   }
  ]
