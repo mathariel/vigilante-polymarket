@@ -1,21 +1,21 @@
 {
- "actualizado": 1798044830768,
+ "actualizado": 1798047851997,
  "inicio": 1796953329690,
  "ejecucion": {
-  "inicio": 1798041830365,
-  "fin": 1798044830768,
-  "mensajes": 9392363,
-  "reconexiones": 4,
-  "eventos": 516,
+  "inicio": 1798044851583,
+  "fin": 1798047851997,
+  "mensajes": 8845181,
+  "reconexiones": 1,
+  "eventos": 510,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 3,
-  "nuevosNeta": 5
+  "nuevos": 64,
+  "nuevosRentables": 2,
+  "nuevosNeta": 10.44
  },
- "total": 11129,
- "falsos": 4647,
+ "total": 11146,
+ "falsos": 4642,
  "largos": {
-  "episodios": 20126,
+  "episodios": 20119,
   "eventos": 139,
   "dias": 7
  },
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 4624,
-   "gan": 14114.07,
-   "nNeta": 1639,
-   "neta": 3679.12
+   "gan": 14165.31,
+   "nNeta": 1645,
+   "neta": 3702.36
   },
   {
    "s": 2,
-   "n": 2025,
-   "gan": 7226.63,
-   "nNeta": 629,
-   "neta": 1989.48
+   "n": 2011,
+   "gan": 7228.49,
+   "nNeta": 625,
+   "neta": 1996.65
   },
   {
    "s": 5,
-   "n": 1073,
-   "gan": 2728.58,
-   "nNeta": 274,
-   "neta": 353.75
+   "n": 1065,
+   "gan": 2710.07,
+   "nNeta": 271,
+   "neta": 351.7
   },
   {
    "s": 30,
-   "n": 326,
-   "gan": 948.57,
+   "n": 324,
+   "gan": 947.57,
    "nNeta": 61,
    "neta": 100.38
   }
  ],
- "rentables": 4243,
+ "rentables": 4251,
  "porCapital": [
   {
    "capital": 500,
    "ops": 131,
-   "descartadas": 614,
+   "descartadas": 604,
    "neta": 296.7,
-   "dias": 12.6,
-   "semana": 164.81
+   "dias": 12.58,
+   "semana": 165.09
   },
   {
    "capital": 1000,
-   "ops": 150,
-   "descartadas": 614,
-   "neta": 712.07,
-   "dias": 12.6,
-   "semana": 395.55
+   "ops": 152,
+   "descartadas": 604,
+   "neta": 721.95,
+   "dias": 12.58,
+   "semana": 401.72
   },
   {
    "capital": 2000,
-   "ops": 173,
-   "descartadas": 614,
-   "neta": 984.75,
-   "dias": 12.6,
-   "semana": 547.03
+   "ops": 175,
+   "descartadas": 604,
+   "neta": 995.19,
+   "dias": 12.58,
+   "semana": 553.76
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 59.2,
-   "episodios": 1570,
-   "sospechosas": 19,
-   "realistaNeta": 167.06,
+   "horas": 60,
+   "episodios": 1634,
+   "sospechosas": 20,
+   "realistaNeta": 177.5,
    "capital": {
     "500": 37.31,
-    "1000": 54.51,
-    "2000": 56.9
+    "1000": 64.39,
+    "2000": 67.34
    },
    "cumple": true
   }
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 11029,
-  "n": 2551,
-  "gan": 8330.9,
-  "nNeta": 820,
-  "neta": 2197.74
+  "conDato": 11046,
+  "n": 2533,
+  "gan": 8330.43,
+  "nNeta": 812,
+  "neta": 2203.1
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3429
+   "n": 3432
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4473
+   "n": 4494
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2142
+   "n": 2143
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 747
+   "n": 741
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 197
+   "n": 195
   },
   {
    "et": "> 5 min",
@@ -354,8 +354,8 @@
   },
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 298,
-   "gan": 676.3,
+   "n": 296,
+   "gan": 674.86,
    "neta": 58.17,
    "mediana": 1.421
   },
@@ -409,18 +409,14 @@
    "mediana": 0.147
   },
   {
-   "titulo": "Highest temperature in Madrid on December 12?",
-   "n": 132,
-   "gan": 94.64,
-   "neta": 70.36,
-   "mediana": 0.087
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "n": 119,
+   "gan": 114.8,
+   "neta": 1.43,
+   "mediana": 0.147
   }
  ],
  "porHora": [
-  {
-   "h": 1797746400000,
-   "n": 12
-  },
   {
    "h": 1797750000000,
    "n": 12
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798041600000,
-   "n": 20
+   "n": 33
+  },
+  {
+   "h": 1798045200000,
+   "n": 51
   }
  ],
  "recientes": [
   {
-   "inicio": 1798044811086,
-   "titulo": "AE Kifisiás vs. PS Kalamáta",
-   "dur": 0.835,
-   "gan": 1.93,
-   "neta": 0.72,
+   "inicio": 1798047697654,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 0.98,
+   "gan": 5.75,
+   "neta": 2.3,
    "lado": "si"
   },
   {
-   "inicio": 1798044804060,
-   "titulo": "AE Kifisiás vs. PS Kalamáta",
-   "dur": 0.103,
-   "gan": 0.78,
-   "neta": 0.22,
+   "inicio": 1798047695086,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 1.104,
+   "gan": 1.49,
+   "neta": 0.62,
    "lado": "si"
   },
   {
-   "inicio": 1798044797048,
-   "titulo": "AE Kifisiás vs. PS Kalamáta",
-   "dur": 4.875,
-   "gan": 0.73,
-   "neta": 0.23,
+   "inicio": 1798047694014,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 1.066,
+   "gan": 0.8,
+   "neta": 0.21,
    "lado": "si"
   },
   {
-   "inicio": 1798044257675,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.426,
-   "gan": 0.68,
+   "inicio": 1798047693999,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 0.009,
+   "gan": 0.8,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047693970,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 0.024,
+   "gan": 0.8,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047693012,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 0.054,
+   "gan": 3.68,
+   "neta": 1.98,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047595853,
+   "titulo": "RS Berkane vs. Wydad Sportif Témara",
+   "dur": 1.026,
+   "gan": 7.41,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798044257582,
+   "inicio": 1798047106652,
    "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": -0.001,
-   "gan": 0.7,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798044257318,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.203,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798044213439,
-   "titulo": "Ajman Club vs. Al Wasl FC",
-   "dur": 0.174,
-   "gan": 0.7,
-   "neta": 0.08,
+   "dur": 4.518,
+   "gan": 2.14,
+   "neta": 1.21,
    "lado": "si"
   },
   {
-   "inicio": 1798043900854,
-   "titulo": "El Masry SC vs. El Gouna SC",
-   "dur": 0.962,
+   "inicio": 1798047105577,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.878,
+   "gan": 2.51,
+   "neta": 1.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047051227,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 1.376,
+   "gan": 2.31,
+   "neta": 0.96,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047050084,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.124,
+   "gan": 1,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047049183,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.127,
+   "gan": 0.94,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047045695,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.021,
+   "gan": 0.53,
+   "neta": 0.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047045688,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.004,
+   "gan": 0.53,
+   "neta": 0.36,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798047022855,
+   "titulo": "Ajman Club vs. Al Wasl FC",
+   "dur": 0.019,
    "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798043693533,
-   "titulo": "OFI vs. AGS Astéras Trípolis",
-   "dur": 0.141,
-   "gan": 1.29,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798043482825,
-   "titulo": "El Masry SC vs. El Gouna SC",
-   "dur": 2.233,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798043359509,
-   "titulo": "El Masry SC vs. El Gouna SC",
-   "dur": 2.59,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798043359134,
-   "titulo": "El Masry SC vs. El Gouna SC",
-   "dur": 0.037,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798043333568,
-   "titulo": "El Masry SC vs. El Gouna SC",
-   "dur": 0.122,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798043255837,
-   "titulo": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "dur": 0.005,
-   "gan": 0.74,
-   "neta": 0.57,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798042407566,
-   "titulo": "OFI vs. AGS Astéras Trípolis",
-   "dur": 1.94,
-   "gan": 2.33,
-   "neta": 0.68,
+   "neta": 0.03,
    "lado": "si"
   }
  ]
