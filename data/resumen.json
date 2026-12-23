@@ -1,21 +1,21 @@
 {
- "actualizado": 1798059953024,
- "inicio": 1797073969132,
+ "actualizado": 1798062980044,
+ "inicio": 1797076998637,
  "ejecucion": {
-  "inicio": 1798056952551,
-  "fin": 1798059953024,
-  "mensajes": 7579684,
+  "inicio": 1798059979642,
+  "fin": 1798062980044,
+  "mensajes": 7437231,
   "reconexiones": 0,
-  "eventos": 500,
+  "eventos": 505,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.22
+  "nuevos": 6,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.47
  },
- "total": 10494,
- "falsos": 4318,
+ "total": 10447,
+ "falsos": 4311,
  "largos": {
-  "episodios": 21123,
+  "episodios": 21181,
   "eventos": 131,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 112,
   "eventos": 22
  },
- "mediana": 0.306,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 4351,
-   "gan": 13095.43,
-   "nNeta": 1549,
-   "neta": 3150.32
+   "n": 4330,
+   "gan": 13008.22,
+   "nNeta": 1541,
+   "neta": 3145.93
   },
   {
    "s": 2,
-   "n": 1876,
-   "gan": 6459.77,
-   "nNeta": 586,
-   "neta": 1519.49
+   "n": 1862,
+   "gan": 6426.42,
+   "nNeta": 581,
+   "neta": 1516.86
   },
   {
    "s": 5,
-   "n": 983,
-   "gan": 2539.5,
-   "nNeta": 253,
-   "neta": 326.38
+   "n": 972,
+   "gan": 2529.92,
+   "nNeta": 248,
+   "neta": 324.09
   },
   {
    "s": 30,
-   "n": 290,
-   "gan": 865.11,
-   "nNeta": 57,
-   "neta": 94.18
+   "n": 285,
+   "gan": 860.83,
+   "nNeta": 55,
+   "neta": 93.52
   }
  ],
- "rentables": 3957,
+ "rentables": 3928,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 122,
-   "descartadas": 562,
-   "neta": 280.7,
+   "ops": 119,
+   "descartadas": 559,
+   "neta": 280.12,
    "dias": 11.38,
-   "semana": 172.72
+   "semana": 172.35
   },
   {
    "capital": 1000,
-   "ops": 142,
-   "descartadas": 562,
-   "neta": 406.89,
+   "ops": 139,
+   "descartadas": 559,
+   "neta": 405.14,
    "dias": 11.38,
-   "semana": 250.37
+   "semana": 249.28
   },
   {
    "capital": 2000,
-   "ops": 169,
-   "descartadas": 562,
-   "neta": 569.76,
+   "ops": 166,
+   "descartadas": 559,
+   "neta": 568.01,
    "dias": 11.38,
-   "semana": 350.58
+   "semana": 349.49
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 63.3,
-   "episodios": 1789,
+   "horas": 64.2,
+   "episodios": 1795,
    "sospechosas": 22,
-   "realistaNeta": 225.11,
+   "realistaNeta": 225.58,
    "capital": {
     "500": 45.75,
     "1000": 77.34,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10409,
-  "n": 2372,
-  "gan": 7562.79,
-  "nNeta": 767,
-  "neta": 1753.59
+  "conDato": 10362,
+  "n": 2356,
+  "gan": 7491.02,
+  "nNeta": 761,
+  "neta": 1750.39
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3186
+   "n": 3178
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4289
+   "n": 4268
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2024
+   "n": 2017
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 693
+   "n": 687
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 182
+   "n": 179
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 108
+   "n": 106
   }
  ],
  "porEvento": [
@@ -375,8 +375,8 @@
   },
   {
    "titulo": "Levante UD vs. Deportivo Alavés",
-   "n": 226,
-   "gan": 331.95,
+   "n": 225,
+   "gan": 331.45,
    "neta": 47.75,
    "mediana": 0.222
   },
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797760800000,
-   "n": 71
-  },
   {
    "h": 1797764400000,
    "n": 64
@@ -704,9 +700,61 @@
   {
    "h": 1798056000000,
    "n": 58
+  },
+  {
+   "h": 1798059600000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798061655120,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 1.772,
+   "gan": 1.85,
+   "neta": 0.41,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798060864129,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.872,
+   "gan": 1.11,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798060845169,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.879,
+   "gan": 2.16,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798060841651,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 2.645,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798060676484,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.757,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798060676218,
+   "titulo": "AS FAR vs. US Amal Tiznit",
+   "dur": 0.262,
+   "gan": 7.4,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798057701075,
    "titulo": "AS FAR vs. US Amal Tiznit",
@@ -777,54 +825,6 @@
    "dur": 0.089,
    "gan": 1.43,
    "neta": 1.3,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057580105,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.387,
-   "gan": 8.05,
-   "neta": 5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057578645,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.02,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057567665,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.124,
-   "gan": 0.54,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057567516,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.006,
-   "gan": 0.54,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057566122,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 1.346,
-   "gan": 1.08,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057565768,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.051,
-   "gan": 0.72,
-   "neta": 0.32,
    "lado": "no"
   }
  ]
