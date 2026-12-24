@@ -1,21 +1,21 @@
 {
- "actualizado": 1798147618998,
- "inicio": 1797197280250,
+ "actualizado": 1798150638778,
+ "inicio": 1797206310195,
  "ejecucion": {
-  "inicio": 1798144618612,
-  "fin": 1798147618998,
-  "mensajes": 7214551,
+  "inicio": 1798147638408,
+  "fin": 1798150638778,
+  "mensajes": 7276626,
   "reconexiones": 0,
-  "eventos": 527,
+  "eventos": 530,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.3
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8277,
- "falsos": 3818,
+ "total": 8271,
+ "falsos": 3814,
  "largos": {
-  "episodios": 23944,
+  "episodios": 23959,
   "eventos": 130,
   "dias": 7
  },
@@ -23,14 +23,14 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.304,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3425,
-   "gan": 10765.15,
-   "nNeta": 1207,
-   "neta": 2493.35
+   "n": 3422,
+   "gan": 10749.24,
+   "nNeta": 1205,
+   "neta": 2482.07
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 90.61
   }
  ],
- "rentables": 3175,
+ "rentables": 3170,
  "porCapital": [
   {
    "capital": 500,
    "ops": 91,
    "descartadas": 462,
    "neta": 245.23,
-   "dias": 10.87,
-   "semana": 157.97
+   "dias": 10.78,
+   "semana": 159.22
   },
   {
    "capital": 1000,
    "ops": 105,
    "descartadas": 462,
    "neta": 349.88,
-   "dias": 10.87,
-   "semana": 225.38
+   "dias": 10.78,
+   "semana": 227.17
   },
   {
    "capital": 2000,
    "ops": 124,
    "descartadas": 462,
    "neta": 474.95,
-   "dias": 10.87,
-   "semana": 305.95
+   "dias": 10.78,
+   "semana": 308.38
   }
  ],
  "maxBloqueoH": 24,
@@ -185,7 +185,7 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 87.5,
+   "horas": 88.3,
    "episodios": 1904,
    "sospechosas": 22,
    "realistaNeta": 231.58,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 69,
+  "n": 66,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,7 +306,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8208,
+  "conDato": 8205,
   "n": 1900,
   "gan": 6311.6,
   "nNeta": 619,
@@ -321,12 +321,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3287
+   "n": 3282
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1573
+   "n": 1572
   },
   {
    "et": "5–30 s",
