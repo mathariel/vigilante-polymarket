@@ -1,84 +1,84 @@
 {
- "actualizado": 1798096229711,
- "inicio": 1797086059212,
+ "actualizado": 1798099265473,
+ "inicio": 1797103810312,
  "ejecucion": {
-  "inicio": 1798093229332,
-  "fin": 1798096229711,
-  "mensajes": 8269435,
-  "reconexiones": 0,
-  "eventos": 517,
+  "inicio": 1798096265191,
+  "fin": 1798099265473,
+  "mensajes": 8154159,
+  "reconexiones": 1,
+  "eventos": 520,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.16
  },
- "total": 9979,
- "falsos": 4219,
+ "total": 9816,
+ "falsos": 4184,
  "largos": {
-  "episodios": 21770,
+  "episodios": 21972,
   "eventos": 130,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 111,
-  "eventos": 21
+  "episodios": 110,
+  "eventos": 20
  },
  "mediana": 0.307,
  "captura": [
   {
    "s": 0.5,
-   "n": 4154,
-   "gan": 12583.31,
-   "nNeta": 1484,
-   "neta": 3045.84
+   "n": 4084,
+   "gan": 12475.42,
+   "nNeta": 1464,
+   "neta": 3024.7
   },
   {
    "s": 2,
-   "n": 1795,
-   "gan": 6285.97,
-   "nNeta": 565,
-   "neta": 1501.01
+   "n": 1772,
+   "gan": 6260.79,
+   "nNeta": 560,
+   "neta": 1498.82
   },
   {
    "s": 5,
-   "n": 941,
-   "gan": 2455.04,
-   "nNeta": 244,
-   "neta": 323.2
+   "n": 927,
+   "gan": 2439.14,
+   "nNeta": 240,
+   "neta": 322.25
   },
   {
    "s": 30,
-   "n": 281,
-   "gan": 857.03,
+   "n": 280,
+   "gan": 854.54,
    "nNeta": 55,
    "neta": 93.52
   }
  ],
- "rentables": 3772,
+ "rentables": 3716,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 112,
-   "descartadas": 543,
-   "neta": 271.7,
-   "dias": 11.45,
-   "semana": 166.15
+   "ops": 109,
+   "descartadas": 539,
+   "neta": 269.91,
+   "dias": 11.39,
+   "semana": 165.87
   },
   {
    "capital": 1000,
-   "ops": 132,
-   "descartadas": 543,
-   "neta": 396.45,
-   "dias": 11.45,
-   "semana": 242.44
+   "ops": 129,
+   "descartadas": 539,
+   "neta": 394.66,
+   "dias": 11.39,
+   "semana": 242.54
   },
   {
    "capital": 2000,
-   "ops": 159,
-   "descartadas": 543,
-   "neta": 559.32,
-   "dias": 11.45,
-   "semana": 342.04
+   "ops": 156,
+   "descartadas": 539,
+   "neta": 557.53,
+   "dias": 11.39,
+   "semana": 342.64
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 73.3,
-   "episodios": 1800,
+   "horas": 74.2,
+   "episodios": 1802,
    "sospechosas": 22,
-   "realistaNeta": 225.58,
+   "realistaNeta": 225.74,
    "capital": {
     "500": 45.75,
     "1000": 77.34,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 80,
+  "n": 79,
   "top": [
    {
     "inicio": 1797198948874,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9899,
-  "n": 2270,
-  "gan": 7301.34,
-  "nNeta": 738,
-  "neta": 1726.48
+  "conDato": 9737,
+  "n": 2237,
+  "gan": 7263.45,
+  "nNeta": 731,
+  "neta": 1723.71
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3054
+   "n": 3003
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4029
+   "n": 3964
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1944
+   "n": 1912
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 660
+   "n": 647
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 179
+   "n": 178
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797778800000,
-   "n": 185
-  },
   {
    "h": 1797782400000,
    "n": 109
@@ -704,9 +700,29 @@
   {
    "h": 1798084800000,
    "n": 1
+  },
+  {
+   "h": 1798095600000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798096708388,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 4.191,
+   "gan": 0.79,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798096708322,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 0.023,
+   "gan": 0.52,
+   "neta": 0.19,
+   "lado": "si"
+  },
   {
    "inicio": 1798085367155,
    "titulo": "Highest temperature in Wuhan on December 24?",
@@ -809,22 +825,6 @@
    "dur": 3.678,
    "gan": 1.41,
    "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057684714,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.152,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057677721,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 0.836,
-   "gan": 2.94,
-   "neta": 0.96,
    "lado": "no"
   }
  ]
