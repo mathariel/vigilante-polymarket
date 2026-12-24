@@ -1,21 +1,21 @@
 {
- "actualizado": 1798135538353,
+ "actualizado": 1798138556165,
  "inicio": 1797179119986,
  "ejecucion": {
-  "inicio": 1798132537942,
-  "fin": 1798135538354,
-  "mensajes": 8180596,
+  "inicio": 1798135555837,
+  "fin": 1798138556165,
+  "mensajes": 8980461,
   "reconexiones": 0,
-  "eventos": 533,
+  "eventos": 521,
   "errores": [],
-  "nuevos": 5,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 13,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.53
  },
- "total": 8967,
- "falsos": 3899,
+ "total": 8797,
+ "falsos": 3894,
  "largos": {
-  "episodios": 23156,
+  "episodios": 23334,
   "eventos": 129,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 108,
   "eventos": 19
  },
- "mediana": 0.305,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3703,
-   "gan": 11316.76,
-   "nNeta": 1331,
-   "neta": 2654.02
+   "n": 3635,
+   "gan": 11217.72,
+   "nNeta": 1308,
+   "neta": 2635.03
   },
   {
    "s": 2,
-   "n": 1631,
-   "gan": 5664.76,
-   "nNeta": 527,
-   "neta": 1278.26
+   "n": 1608,
+   "gan": 5633.8,
+   "nNeta": 520,
+   "neta": 1273.61
   },
   {
    "s": 5,
-   "n": 863,
-   "gan": 2252.34,
-   "nNeta": 228,
-   "neta": 315.46
+   "n": 854,
+   "gan": 2243.43,
+   "nNeta": 226,
+   "neta": 314.75
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 92.26
   }
  ],
- "rentables": 3435,
+ "rentables": 3398,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 99,
-   "descartadas": 499,
-   "neta": 252.44,
-   "dias": 11.04,
-   "semana": 160.09
+   "ops": 95,
+   "descartadas": 493,
+   "neta": 249.34,
+   "dias": 11,
+   "semana": 158.73
   },
   {
    "capital": 1000,
-   "ops": 113,
-   "descartadas": 499,
-   "neta": 361.01,
-   "dias": 11.04,
-   "semana": 228.94
+   "ops": 109,
+   "descartadas": 493,
+   "neta": 357.91,
+   "dias": 11,
+   "semana": 227.85
   },
   {
    "capital": 2000,
-   "ops": 138,
-   "descartadas": 499,
-   "neta": 498.8,
-   "dias": 11.04,
-   "semana": 316.31
+   "ops": 135,
+   "descartadas": 493,
+   "neta": 495.94,
+   "dias": 11,
+   "semana": 315.72
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 84.2,
-   "episodios": 1862,
+   "horas": 85,
+   "episodios": 1875,
    "sospechosas": 22,
-   "realistaNeta": 229.69,
+   "realistaNeta": 231.22,
    "capital": {
-    "500": 46.65,
-    "1000": 78.24,
-    "2000": 105.22
+    "500": 48.18,
+    "1000": 79.77,
+    "2000": 106.75
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 77,
+  "n": 73,
   "top": [
    {
     "inicio": 1797198948874,
@@ -231,16 +231,6 @@
     "neta": 25.59,
     "costo": 135.46,
     "ret": 22
-   },
-   {
-    "inicio": 1797182290641,
-    "titulo": "FC Lugano vs. FC Thun",
-    "lado": "si",
-    "dur": 0.12,
-    "gan": 18.35,
-    "neta": 16.99,
-    "costo": 57.65,
-    "ret": 31.8
    },
    {
     "inicio": 1797573625462,
@@ -301,37 +291,47 @@
     "neta": 7.22,
     "costo": 71.87,
     "ret": 12.7
+   },
+   {
+    "inicio": 1797663370703,
+    "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+    "lado": "si",
+    "dur": 0.721,
+    "gan": 8.76,
+    "neta": 6.7,
+    "costo": 69.24,
+    "ret": 12.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8890,
-  "n": 2035,
-  "gan": 6560.74,
-  "nNeta": 673,
-  "neta": 1469.51
+  "conDato": 8724,
+  "n": 2001,
+  "gan": 6522.47,
+  "nNeta": 664,
+  "neta": 1465.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2787
+   "n": 2749
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3584
+   "n": 3499
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1723
+   "n": 1685
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 608
+   "n": 599
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797811200000,
-   "n": 1
-  },
   {
    "h": 1797814800000,
    "n": 11
@@ -704,9 +700,117 @@
   {
    "h": 1798131600000,
    "n": 7
+  },
+  {
+   "h": 1798135200000,
+   "n": 13
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798137847244,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.022,
+   "gan": 1.2,
+   "neta": 0.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137846552,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.016,
+   "gan": 1.2,
+   "neta": 0.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137844550,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.016,
+   "gan": 1.2,
+   "neta": 0.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137844342,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.129,
+   "gan": 1.1,
+   "neta": 0.75,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137842630,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 1.627,
+   "gan": 2.1,
+   "neta": 1.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137839110,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.059,
+   "gan": 1,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798137175028,
+   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
+   "dur": 0.654,
+   "gan": 1.49,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798137062528,
+   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
+   "dur": 0.591,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798136430416,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.022,
+   "gan": 0.5,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798136428790,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.054,
+   "gan": 1.33,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798136428561,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.226,
+   "gan": 1.33,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798136428312,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.248,
+   "gan": 1.1,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798136056201,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.241,
+   "gan": 1.8,
+   "neta": 1.21,
+   "lado": "si"
+  },
   {
    "inicio": 1798132793080,
    "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
@@ -721,110 +825,6 @@
    "dur": 1.063,
    "gan": 0.6,
    "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798132593312,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 0.141,
-   "gan": 0.6,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798132593046,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 0.244,
-   "gan": 0.52,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798132592984,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 0.014,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798131819073,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 0.463,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798131715304,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 0.511,
-   "gan": 3.28,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798131333110,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 2.043,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798131032575,
-   "titulo": "Sharjah FC vs. Al Ain FC",
-   "dur": 0.465,
-   "gan": 1.48,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130921699,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 1,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130918547,
-   "titulo": "El Ittihad SC El Iskandary vs. ZED FC",
-   "dur": 1.983,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130848744,
-   "titulo": "Democratic 2028 presidential odds on December 25?",
-   "dur": 1.897,
-   "gan": 0.76,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130785295,
-   "titulo": "Democratic 2028 presidential odds on December 25?",
-   "dur": 3.271,
-   "gan": 0.76,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130691870,
-   "titulo": "Democratic 2028 presidential odds on December 25?",
-   "dur": 2.845,
-   "gan": 0.76,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798130597408,
-   "titulo": "Democratic 2028 presidential odds on December 25?",
-   "dur": 3.726,
-   "gan": 0.76,
-   "neta": 0.18,
    "lado": "si"
   }
  ]
