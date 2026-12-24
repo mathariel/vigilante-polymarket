@@ -1,22 +1,22 @@
 {
- "actualizado": 1798072061064,
+ "actualizado": 1798075081427,
  "inicio": 1797082856228,
  "ejecucion": {
-  "inicio": 1798069060785,
-  "fin": 1798072061064,
-  "mensajes": 6494626,
+  "inicio": 1798072080927,
+  "fin": 1798075081427,
+  "mensajes": 6875067,
   "reconexiones": 0,
-  "eventos": 501,
+  "eventos": 497,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10392,
- "falsos": 4315,
+ "total": 10325,
+ "falsos": 4303,
  "largos": {
-  "episodios": 21241,
-  "eventos": 131,
+  "episodios": 21323,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4304,
-   "gan": 12986.34,
-   "nNeta": 1533,
-   "neta": 3159.19
+   "n": 4278,
+   "gan": 12912.44,
+   "nNeta": 1526,
+   "neta": 3153.52
   },
   {
    "s": 2,
-   "n": 1850,
-   "gan": 6410.06,
-   "nNeta": 577,
-   "neta": 1515.58
+   "n": 1842,
+   "gan": 6366.33,
+   "nNeta": 576,
+   "neta": 1514.05
   },
   {
    "s": 5,
-   "n": 967,
-   "gan": 2525.82,
+   "n": 964,
+   "gan": 2490.68,
    "nNeta": 247,
    "neta": 323.95
   },
@@ -54,31 +54,31 @@
    "neta": 93.52
   }
  ],
- "rentables": 3916,
+ "rentables": 3895,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 118,
-   "descartadas": 556,
-   "neta": 279.27,
-   "dias": 11.45,
-   "semana": 170.78
+   "ops": 117,
+   "descartadas": 555,
+   "neta": 277.22,
+   "dias": 11.48,
+   "semana": 169.01
   },
   {
    "capital": 1000,
-   "ops": 138,
-   "descartadas": 556,
-   "neta": 404.02,
-   "dias": 11.45,
-   "semana": 247.07
+   "ops": 137,
+   "descartadas": 555,
+   "neta": 401.97,
+   "dias": 11.48,
+   "semana": 245.07
   },
   {
    "capital": 2000,
-   "ops": 165,
-   "descartadas": 556,
-   "neta": 566.89,
-   "dias": 11.45,
-   "semana": 346.67
+   "ops": 164,
+   "descartadas": 555,
+   "neta": 564.84,
+   "dias": 11.48,
+   "semana": 344.37
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 66.7,
-   "episodios": 1796,
+   "horas": 67.5,
+   "episodios": 1797,
    "sospechosas": 22,
    "realistaNeta": 225.58,
    "capital": {
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10309,
-  "n": 2342,
-  "gan": 7473.36,
-  "nNeta": 757,
-  "neta": 1749.11
+  "conDato": 10242,
+  "n": 2333,
+  "gan": 7426.94,
+  "nNeta": 755,
+  "neta": 1745.53
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3173
+   "n": 3154
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4234
+   "n": 4197
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 2006
+   "n": 1998
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 684
+   "n": 681
   },
   {
    "et": "30 s–5 min",
@@ -374,13 +374,6 @@
    "mediana": 0.209
   },
   {
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "n": 216,
-   "gan": 317.57,
-   "neta": 47.53,
-   "mediana": 0.21
-  },
-  {
    "titulo": "Test Match: South Africa vs England",
    "n": 212,
    "gan": 275.38,
@@ -393,6 +386,13 @@
    "gan": 491.34,
    "neta": 39.48,
    "mediana": 0.255
+  },
+  {
+   "titulo": "Levante UD vs. Deportivo Alavés",
+   "n": 168,
+   "gan": 234.03,
+   "neta": 46.28,
+   "mediana": 0.221
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797768000000,
-   "n": 92
-  },
   {
    "h": 1797771600000,
    "n": 149
@@ -704,9 +700,21 @@
   {
    "h": 1798063200000,
    "n": 1
+  },
+  {
+   "h": 1798074000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798074997997,
+   "titulo": "Venados vs. Club America",
+   "dur": 0.35,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798063984124,
    "titulo": "CD Tondela vs. SL Benfica B",
@@ -817,14 +825,6 @@
    "dur": 0.032,
    "gan": 0.68,
    "neta": 0.56,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057586381,
-   "titulo": "Lowest temperature in London on December 25?",
-   "dur": 0.006,
-   "gan": 0.61,
-   "neta": 0.48,
    "lado": "no"
   }
  ]
