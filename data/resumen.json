@@ -1,21 +1,21 @@
 {
- "actualizado": 1798075081427,
+ "actualizado": 1798078098965,
  "inicio": 1797082856228,
  "ejecucion": {
-  "inicio": 1798072080927,
-  "fin": 1798075081427,
-  "mensajes": 6875067,
-  "reconexiones": 0,
-  "eventos": 497,
+  "inicio": 1798075098601,
+  "fin": 1798078098965,
+  "mensajes": 7071011,
+  "reconexiones": 2,
+  "eventos": 499,
   "errores": [],
   "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10325,
- "falsos": 4303,
+ "total": 10239,
+ "falsos": 4294,
  "largos": {
-  "episodios": 21323,
+  "episodios": 21421,
   "eventos": 132,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4278,
-   "gan": 12912.44,
-   "nNeta": 1526,
-   "neta": 3153.52
+   "n": 4241,
+   "gan": 12848.08,
+   "nNeta": 1521,
+   "neta": 3150.49
   },
   {
    "s": 2,
-   "n": 1842,
-   "gan": 6366.33,
-   "nNeta": 576,
-   "neta": 1514.05
+   "n": 1827,
+   "gan": 6348.07,
+   "nNeta": 574,
+   "neta": 1513.11
   },
   {
    "s": 5,
-   "n": 964,
-   "gan": 2490.68,
+   "n": 956,
+   "gan": 2478.35,
    "nNeta": 247,
    "neta": 323.95
   },
   {
    "s": 30,
-   "n": 283,
-   "gan": 858.83,
+   "n": 282,
+   "gan": 857.93,
    "nNeta": 55,
    "neta": 93.52
   }
  ],
- "rentables": 3895,
+ "rentables": 3888,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 117,
-   "descartadas": 555,
-   "neta": 277.22,
+   "ops": 116,
+   "descartadas": 554,
+   "neta": 277.01,
    "dias": 11.48,
-   "semana": 169.01
+   "semana": 168.88
   },
   {
    "capital": 1000,
-   "ops": 137,
-   "descartadas": 555,
-   "neta": 401.97,
+   "ops": 136,
+   "descartadas": 554,
+   "neta": 401.76,
    "dias": 11.48,
-   "semana": 245.07
+   "semana": 244.94
   },
   {
    "capital": 2000,
-   "ops": 164,
-   "descartadas": 555,
-   "neta": 564.84,
+   "ops": 163,
+   "descartadas": 554,
+   "neta": 564.63,
    "dias": 11.48,
-   "semana": 344.37
+   "semana": 344.23
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 67.5,
-   "episodios": 1797,
+   "horas": 68.3,
+   "episodios": 1798,
    "sospechosas": 22,
    "realistaNeta": 225.58,
    "capital": {
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10242,
-  "n": 2333,
-  "gan": 7426.94,
-  "nNeta": 755,
-  "neta": 1745.53
+  "conDato": 10156,
+  "n": 2315,
+  "gan": 7388.29,
+  "nNeta": 753,
+  "neta": 1744.59
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3154
+   "n": 3136
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4197
+   "n": 4151
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1998
+   "n": 1985
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 681
+   "n": 674
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 104
+   "n": 103
   }
  ],
  "porEvento": [
@@ -388,13 +388,6 @@
    "mediana": 0.255
   },
   {
-   "titulo": "Levante UD vs. Deportivo Alavés",
-   "n": 168,
-   "gan": 234.03,
-   "neta": 46.28,
-   "mediana": 0.221
-  },
-  {
    "titulo": "Chelsea FC vs. Aston Villa FC",
    "n": 163,
    "gan": 309.19,
@@ -414,6 +407,13 @@
    "gan": 114.8,
    "neta": 1.43,
    "mediana": 0.147
+  },
+  {
+   "titulo": "FC Famalicão vs. FC Porto",
+   "n": 115,
+   "gan": 133.45,
+   "neta": 3.39,
+   "mediana": 0.149
   }
  ],
  "porHora": [
@@ -703,10 +703,18 @@
   },
   {
    "h": 1798074000000,
-   "n": 1
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798075185148,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 0.239,
+   "gan": 0.61,
+   "neta": 0.18,
+   "lado": "si"
+  },
   {
    "inicio": 1798074997997,
    "titulo": "Venados vs. Club America",
@@ -817,14 +825,6 @@
    "dur": 0.013,
    "gan": 0.6,
    "neta": 0.48,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057586395,
-   "titulo": "Lowest temperature in London on December 25?",
-   "dur": 0.032,
-   "gan": 0.68,
-   "neta": 0.56,
    "lado": "no"
   }
  ]
