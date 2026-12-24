@@ -1,21 +1,21 @@
 {
- "actualizado": 1798084138435,
+ "actualizado": 1798087157259,
  "inicio": 1797086059212,
  "ejecucion": {
-  "inicio": 1798081138010,
-  "fin": 1798084138435,
-  "mensajes": 7909633,
-  "reconexiones": 1,
-  "eventos": 499,
+  "inicio": 1798084156876,
+  "fin": 1798087157259,
+  "mensajes": 7829364,
+  "reconexiones": 0,
+  "eventos": 500,
   "errores": [],
   "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10210,
- "falsos": 4290,
+ "total": 10153,
+ "falsos": 4287,
  "largos": {
-  "episodios": 21459,
+  "episodios": 21521,
   "eventos": 132,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 112,
   "eventos": 22
  },
- "mediana": 0.305,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 4225,
-   "gan": 12814.21,
-   "nNeta": 1517,
-   "neta": 3137.24
+   "n": 4211,
+   "gan": 12766.86,
+   "nNeta": 1508,
+   "neta": 3112.21
   },
   {
    "s": 2,
-   "n": 1820,
-   "gan": 6339.37,
-   "nNeta": 574,
-   "neta": 1513.11
+   "n": 1816,
+   "gan": 6334.62,
+   "nNeta": 572,
+   "neta": 1511.48
   },
   {
    "s": 5,
-   "n": 954,
-   "gan": 2476.59,
+   "n": 952,
+   "gan": 2474.28,
    "nNeta": 247,
    "neta": 323.95
   },
@@ -54,31 +54,31 @@
    "neta": 93.52
   }
  ],
- "rentables": 3884,
+ "rentables": 3859,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 115,
-   "descartadas": 554,
-   "neta": 276.75,
-   "dias": 11.55,
-   "semana": 167.7
+   "ops": 113,
+   "descartadas": 551,
+   "neta": 273.7,
+   "dias": 11.59,
+   "semana": 165.35
   },
   {
    "capital": 1000,
-   "ops": 135,
-   "descartadas": 554,
-   "neta": 401.5,
-   "dias": 11.55,
-   "semana": 243.3
+   "ops": 133,
+   "descartadas": 551,
+   "neta": 398.45,
+   "dias": 11.59,
+   "semana": 240.72
   },
   {
    "capital": 2000,
-   "ops": 162,
-   "descartadas": 554,
-   "neta": 564.37,
-   "dias": 11.55,
-   "semana": 341.99
+   "ops": 160,
+   "descartadas": 551,
+   "neta": 561.32,
+   "dias": 11.59,
+   "semana": 339.12
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 70,
-   "episodios": 1799,
+   "horas": 70.8,
+   "episodios": 1800,
    "sospechosas": 22,
    "realistaNeta": 225.58,
    "capital": {
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10127,
-  "n": 2306,
-  "gan": 7377.51,
-  "nNeta": 752,
-  "neta": 1744.33
+  "conDato": 10070,
+  "n": 2298,
+  "gan": 7363.74,
+  "nNeta": 747,
+  "neta": 1739.12
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3132
+   "n": 3108
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4136
+   "n": 4112
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1977
+   "n": 1970
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 672
+   "n": 670
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797775200000,
-   "n": 234
-  },
   {
    "h": 1797778800000,
    "n": 185
@@ -704,9 +700,21 @@
   {
    "h": 1798081200000,
    "n": 1
+  },
+  {
+   "h": 1798084800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798085367155,
+   "titulo": "Highest temperature in Wuhan on December 24?",
+   "dur": 0.128,
+   "gan": 1.06,
+   "neta": 1.03,
+   "lado": "si"
+  },
   {
    "inicio": 1798082675039,
    "titulo": "Highest temperature in Amsterdam on December 24?",
@@ -817,14 +825,6 @@
    "dur": 0.836,
    "gan": 2.94,
    "neta": 0.96,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057586516,
-   "titulo": "Lowest temperature in London on December 25?",
-   "dur": 0.13,
-   "gan": 0.77,
-   "neta": 0.64,
    "lado": "no"
   }
  ]
