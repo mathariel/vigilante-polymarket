@@ -1,84 +1,84 @@
 {
- "actualizado": 1798141573505,
- "inicio": 1797188237657,
+ "actualizado": 1798144599411,
+ "inicio": 1797197147198,
  "ejecucion": {
-  "inicio": 1798138573123,
-  "fin": 1798141573505,
-  "mensajes": 8568793,
+  "inicio": 1798141599032,
+  "fin": 1798144599411,
+  "mensajes": 8031043,
   "reconexiones": 0,
-  "eventos": 524,
+  "eventos": 533,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 13,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.06
  },
- "total": 8529,
- "falsos": 3839,
+ "total": 8369,
+ "falsos": 3829,
  "largos": {
-  "episodios": 23662,
-  "eventos": 129,
+  "episodios": 23837,
+  "eventos": 130,
   "dias": 7
  },
  "enEspera": {
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.3,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3514,
-   "gan": 10933.77,
-   "nNeta": 1249,
-   "neta": 2532.07
+   "n": 3457,
+   "gan": 10821.39,
+   "nNeta": 1225,
+   "neta": 2509.01
   },
   {
    "s": 2,
-   "n": 1565,
-   "gan": 5557.68,
-   "nNeta": 499,
-   "neta": 1257.27
+   "n": 1551,
+   "gan": 5513.65,
+   "nNeta": 491,
+   "neta": 1248.98
   },
   {
    "s": 5,
-   "n": 838,
-   "gan": 2205.25,
-   "nNeta": 222,
-   "neta": 305.52
+   "n": 827,
+   "gan": 2171.04,
+   "nNeta": 218,
+   "neta": 299.53
   },
   {
    "s": 30,
-   "n": 254,
-   "gan": 756.27,
-   "nNeta": 53,
-   "neta": 92.26
+   "n": 252,
+   "gan": 749.46,
+   "nNeta": 52,
+   "neta": 91.78
   }
  ],
- "rentables": 3277,
+ "rentables": 3217,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 93,
-   "descartadas": 473,
-   "neta": 251.95,
-   "dias": 10.92,
-   "semana": 161.55
+   "ops": 95,
+   "descartadas": 466,
+   "neta": 248.86,
+   "dias": 10.95,
+   "semana": 159.15
   },
   {
    "capital": 1000,
    "ops": 109,
-   "descartadas": 473,
-   "neta": 362.27,
-   "dias": 10.92,
-   "semana": 232.28
+   "descartadas": 466,
+   "neta": 353.51,
+   "dias": 10.95,
+   "semana": 226.08
   },
   {
    "capital": 2000,
-   "ops": 131,
-   "descartadas": 473,
-   "neta": 490.93,
-   "dias": 10.92,
-   "semana": 314.78
+   "ops": 128,
+   "descartadas": 466,
+   "neta": 478.58,
+   "dias": 10.95,
+   "semana": 306.06
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 85.8,
-   "episodios": 1890,
+   "horas": 86.7,
+   "episodios": 1903,
    "sospechosas": 22,
-   "realistaNeta": 231.22,
+   "realistaNeta": 231.28,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -200,18 +200,8 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 71,
+  "n": 70,
   "top": [
-   {
-    "inicio": 1797198948874,
-    "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
-    "lado": "si",
-    "dur": 0.38,
-    "gan": 46.06,
-    "neta": 36.31,
-    "costo": 353.94,
-    "ret": 13
-   },
    {
     "inicio": 1797831063544,
     "titulo": "Highest temperature in Warsaw on December 21?",
@@ -301,42 +291,52 @@
     "neta": 6.7,
     "costo": 69.24,
     "ret": 12.7
+   },
+   {
+    "inicio": 1797970279669,
+    "titulo": "SC Braga vs. Académico de Viseu FC",
+    "lado": "no",
+    "dur": 0.757,
+    "gan": 7.81,
+    "neta": 6.94,
+    "costo": 72.19,
+    "ret": 10.8
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8458,
-  "n": 1942,
-  "gan": 6408.05,
-  "nNeta": 637,
-  "neta": 1446.28
+  "conDato": 8299,
+  "n": 1917,
+  "gan": 6338.13,
+  "nNeta": 627,
+  "neta": 1430.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2670
+   "n": 2613
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3389
+   "n": 3325
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1622
+   "n": 1594
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 584
+   "n": 575
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 170
+   "n": 168
   },
   {
    "et": "> 5 min",
@@ -409,11 +409,11 @@
    "mediana": 0.149
   },
   {
-   "titulo": "CD San Antonio Bulo Bulo vs. Club Bolívar",
-   "n": 103,
-   "gan": 147.31,
-   "neta": 54.68,
-   "mediana": 0.185
+   "titulo": "SV Excelsior'31 vs. NEC",
+   "n": 102,
+   "gan": 79.08,
+   "neta": 7.56,
+   "mediana": 0.163
   }
  ],
  "porHora": [
@@ -703,10 +703,114 @@
   },
   {
    "h": 1798138800000,
-   "n": 15
+   "n": 28
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798142366879,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.537,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798142358802,
+   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
+   "dur": 0.45,
+   "gan": 2.25,
+   "neta": 1.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798142357297,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.158,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798142356547,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.045,
+   "gan": 0.62,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798142339440,
+   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
+   "dur": 0.475,
+   "gan": 2.2,
+   "neta": 1.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798142337586,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.152,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142337458,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.104,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142337407,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.045,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142337386,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.014,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142337264,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 0.101,
+   "gan": 1.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142326287,
+   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
+   "dur": 2.163,
+   "gan": 6.75,
+   "neta": 3.85,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798142015539,
+   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
+   "dur": 1.651,
+   "gan": 1.44,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798141617170,
+   "titulo": "Montakhab Suez Petrojet vs. Modern SC",
+   "dur": 0.376,
+   "gan": 2.74,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798141211576,
    "titulo": "Montakhab Suez Petrojet vs. Modern SC",
@@ -722,110 +826,6 @@
    "gan": 2.94,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1798140757410,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.252,
-   "gan": 2.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140757403,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.003,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140753535,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.164,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140753044,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.488,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140752842,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.199,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140734855,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 1.493,
-   "gan": 1.86,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140727948,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.118,
-   "gan": 1.35,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140726929,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.214,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798140682348,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.674,
-   "gan": 0.76,
-   "neta": 0.29,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798140682279,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.063,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798140256617,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.11,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798140170515,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.253,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798139982968,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.385,
-   "gan": 0.96,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
