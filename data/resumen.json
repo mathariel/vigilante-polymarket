@@ -1,21 +1,21 @@
 {
- "actualizado": 1798144599411,
- "inicio": 1797197147198,
+ "actualizado": 1798147618998,
+ "inicio": 1797197280250,
  "ejecucion": {
-  "inicio": 1798141599032,
-  "fin": 1798144599411,
-  "mensajes": 8031043,
+  "inicio": 1798144618612,
+  "fin": 1798147618998,
+  "mensajes": 7214551,
   "reconexiones": 0,
-  "eventos": 533,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 13,
+  "nuevos": 1,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.06
+  "nuevosNeta": 0.3
  },
- "total": 8369,
- "falsos": 3829,
+ "total": 8277,
+ "falsos": 3818,
  "largos": {
-  "episodios": 23837,
+  "episodios": 23944,
   "eventos": 130,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.303,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3457,
-   "gan": 10821.39,
-   "nNeta": 1225,
-   "neta": 2509.01
+   "n": 3425,
+   "gan": 10765.15,
+   "nNeta": 1207,
+   "neta": 2493.35
   },
   {
    "s": 2,
-   "n": 1551,
-   "gan": 5513.65,
-   "nNeta": 491,
-   "neta": 1248.98
+   "n": 1538,
+   "gan": 5493.45,
+   "nNeta": 485,
+   "neta": 1245.57
   },
   {
    "s": 5,
-   "n": 827,
-   "gan": 2171.04,
-   "nNeta": 218,
-   "neta": 299.53
+   "n": 823,
+   "gan": 2163.29,
+   "nNeta": 216,
+   "neta": 297.53
   },
   {
    "s": 30,
-   "n": 252,
-   "gan": 749.46,
-   "nNeta": 52,
-   "neta": 91.78
+   "n": 251,
+   "gan": 748.19,
+   "nNeta": 51,
+   "neta": 90.61
   }
  ],
- "rentables": 3217,
+ "rentables": 3175,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 95,
-   "descartadas": 466,
-   "neta": 248.86,
-   "dias": 10.95,
-   "semana": 159.15
+   "ops": 91,
+   "descartadas": 462,
+   "neta": 245.23,
+   "dias": 10.87,
+   "semana": 157.97
   },
   {
    "capital": 1000,
-   "ops": 109,
-   "descartadas": 466,
-   "neta": 353.51,
-   "dias": 10.95,
-   "semana": 226.08
+   "ops": 105,
+   "descartadas": 462,
+   "neta": 349.88,
+   "dias": 10.87,
+   "semana": 225.38
   },
   {
    "capital": 2000,
-   "ops": 128,
-   "descartadas": 466,
-   "neta": 478.58,
-   "dias": 10.95,
-   "semana": 306.06
+   "ops": 124,
+   "descartadas": 462,
+   "neta": 474.95,
+   "dias": 10.87,
+   "semana": 305.95
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 86.7,
-   "episodios": 1903,
+   "horas": 87.5,
+   "episodios": 1904,
    "sospechosas": 22,
-   "realistaNeta": 231.28,
+   "realistaNeta": 231.58,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 70,
+  "n": 69,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8299,
-  "n": 1917,
-  "gan": 6338.13,
-  "nNeta": 627,
-  "neta": 1430.26
+  "conDato": 8208,
+  "n": 1900,
+  "gan": 6311.6,
+  "nNeta": 619,
+  "neta": 1425.71
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2613
+   "n": 2584
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3325
+   "n": 3287
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1594
+   "n": 1573
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 575
+   "n": 572
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 84
+   "n": 83
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797818400000,
-   "n": 22
-  },
   {
    "h": 1797822000000,
    "n": 14
@@ -704,9 +700,21 @@
   {
    "h": 1798138800000,
    "n": 28
+  },
+  {
+   "h": 1798146000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798147587323,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 10.632,
+   "gan": 0.68,
+   "neta": 0.3,
+   "lado": "si"
+  },
   {
    "inicio": 1798142366879,
    "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
@@ -818,14 +826,6 @@
    "gan": 0.81,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798140757664,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.003,
-   "gan": 2.94,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
