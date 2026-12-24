@@ -1,21 +1,21 @@
 {
- "actualizado": 1798081118173,
+ "actualizado": 1798084138435,
  "inicio": 1797086059212,
  "ejecucion": {
-  "inicio": 1798078117763,
-  "fin": 1798081118173,
-  "mensajes": 7226608,
-  "reconexiones": 0,
-  "eventos": 495,
+  "inicio": 1798081138010,
+  "fin": 1798084138435,
+  "mensajes": 7909633,
+  "reconexiones": 1,
+  "eventos": 499,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 10235,
- "falsos": 4295,
+ "total": 10210,
+ "falsos": 4290,
  "largos": {
-  "episodios": 21426,
+  "episodios": 21459,
   "eventos": 132,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4237,
-   "gan": 12844.41,
-   "nNeta": 1521,
-   "neta": 3150.49
+   "n": 4225,
+   "gan": 12814.21,
+   "nNeta": 1517,
+   "neta": 3137.24
   },
   {
    "s": 2,
-   "n": 1825,
-   "gan": 6346.59,
+   "n": 1820,
+   "gan": 6339.37,
    "nNeta": 574,
    "neta": 1513.11
   },
   {
    "s": 5,
-   "n": 956,
-   "gan": 2478.35,
+   "n": 954,
+   "gan": 2476.59,
    "nNeta": 247,
    "neta": 323.95
   },
@@ -54,31 +54,31 @@
    "neta": 93.52
   }
  ],
- "rentables": 3888,
+ "rentables": 3884,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 116,
+   "ops": 115,
    "descartadas": 554,
-   "neta": 277.01,
-   "dias": 11.52,
-   "semana": 168.37
+   "neta": 276.75,
+   "dias": 11.55,
+   "semana": 167.7
   },
   {
    "capital": 1000,
-   "ops": 136,
+   "ops": 135,
    "descartadas": 554,
-   "neta": 401.76,
-   "dias": 11.52,
-   "semana": 244.19
+   "neta": 401.5,
+   "dias": 11.55,
+   "semana": 243.3
   },
   {
    "capital": 2000,
-   "ops": 163,
+   "ops": 162,
    "descartadas": 554,
-   "neta": 564.63,
-   "dias": 11.52,
-   "semana": 343.19
+   "neta": 564.37,
+   "dias": 11.55,
+   "semana": 341.99
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 3,
-   "horas": 69.2,
-   "episodios": 1798,
+   "horas": 70,
+   "episodios": 1799,
    "sospechosas": 22,
    "realistaNeta": 225.58,
    "capital": {
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 10152,
-  "n": 2313,
-  "gan": 7386.81,
-  "nNeta": 753,
-  "neta": 1744.59
+  "conDato": 10127,
+  "n": 2306,
+  "gan": 7377.51,
+  "nNeta": 752,
+  "neta": 1744.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3136
+   "n": 3132
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 4149
+   "n": 4136
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1983
+   "n": 1977
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 674
+   "n": 672
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797771600000,
-   "n": 149
-  },
   {
    "h": 1797775200000,
    "n": 234
@@ -704,9 +700,21 @@
   {
    "h": 1798074000000,
    "n": 2
+  },
+  {
+   "h": 1798081200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798082675039,
+   "titulo": "Highest temperature in Amsterdam on December 24?",
+   "dur": 0.448,
+   "gan": 0.57,
+   "neta": 0.49,
+   "lado": "si"
+  },
   {
    "inicio": 1798075185148,
    "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
@@ -817,14 +825,6 @@
    "dur": 0.13,
    "gan": 0.77,
    "neta": 0.64,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057586447,
-   "titulo": "Lowest temperature in London on December 25?",
-   "dur": 0.013,
-   "gan": 0.6,
-   "neta": 0.48,
    "lado": "no"
   }
  ]
