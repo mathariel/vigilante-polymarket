@@ -1,22 +1,22 @@
 {
- "actualizado": 1798102290527,
- "inicio": 1797112842737,
+ "actualizado": 1798105307456,
+ "inicio": 1797145909544,
  "ejecucion": {
-  "inicio": 1798099290121,
-  "fin": 1798102290527,
-  "mensajes": 8390666,
-  "reconexiones": 2,
-  "eventos": 527,
+  "inicio": 1798102307149,
+  "fin": 1798105307456,
+  "mensajes": 8189323,
+  "reconexiones": 8,
+  "eventos": 531,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9696,
- "falsos": 4141,
+ "total": 9569,
+ "falsos": 4094,
  "largos": {
-  "episodios": 22141,
-  "eventos": 129,
+  "episodios": 22318,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 4028,
-   "gan": 12396.77,
-   "nNeta": 1451,
-   "neta": 3015.6
+   "n": 3981,
+   "gan": 12203.61,
+   "nNeta": 1427,
+   "neta": 2931.91
   },
   {
    "s": 2,
-   "n": 1756,
-   "gan": 6243.23,
-   "nNeta": 559,
-   "neta": 1498.35
+   "n": 1734,
+   "gan": 6189.81,
+   "nNeta": 551,
+   "neta": 1493.06
   },
   {
    "s": 5,
-   "n": 913,
-   "gan": 2422.63,
-   "nNeta": 239,
-   "neta": 321.78
+   "n": 899,
+   "gan": 2389.22,
+   "nNeta": 236,
+   "neta": 321.7
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 839.25,
+   "n": 261,
+   "gan": 833.23,
    "nNeta": 54,
    "neta": 93.05
   }
  ],
- "rentables": 3690,
+ "rentables": 3633,
  "porCapital": [
   {
    "capital": 500,
    "ops": 108,
-   "descartadas": 536,
-   "neta": 269.44,
-   "dias": 11.06,
-   "semana": 170.58
+   "descartadas": 529,
+   "neta": 266.25,
+   "dias": 10.96,
+   "semana": 170.08
   },
   {
    "capital": 1000,
-   "ops": 128,
-   "descartadas": 536,
-   "neta": 394.19,
-   "dias": 11.06,
-   "semana": 249.57
+   "ops": 127,
+   "descartadas": 529,
+   "neta": 388.43,
+   "dias": 10.96,
+   "semana": 248.13
   },
   {
    "capital": 2000,
-   "ops": 155,
-   "descartadas": 536,
-   "neta": 557.06,
-   "dias": 11.06,
-   "semana": 352.68
+   "ops": 152,
+   "descartadas": 529,
+   "neta": 559.08,
+   "dias": 10.96,
+   "semana": 357.15
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 75,
-   "episodios": 1802,
+   "horas": 75.8,
+   "episodios": 1804,
    "sospechosas": 22,
    "realistaNeta": 225.74,
    "capital": {
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 78,
+  "n": 77,
   "top": [
    {
     "inicio": 1797198948874,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9618,
-  "n": 2205,
-  "gan": 7234.81,
-  "nNeta": 727,
-  "neta": 1720.66
+  "conDato": 9492,
+  "n": 2179,
+  "gan": 7169.2,
+  "nNeta": 717,
+  "neta": 1710.2
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2970
+   "n": 2926
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3915
+   "n": 3867
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1888
+   "n": 1867
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 646
+   "n": 638
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 175
+   "n": 174
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 92
+   "n": 87
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797782400000,
-   "n": 109
-  },
   {
    "h": 1797786000000,
    "n": 112
@@ -704,9 +700,29 @@
   {
    "h": 1798095600000,
    "n": 2
+  },
+  {
+   "h": 1798102800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798103881985,
+   "titulo": "Borneo Samarinda vs. Arema FC",
+   "dur": 0.528,
+   "gan": 0.6,
+   "neta": 0.07,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798103881466,
+   "titulo": "Borneo Samarinda vs. Arema FC",
+   "dur": 0.41,
+   "gan": 0.6,
+   "neta": 0.07,
+   "lado": "si"
+  },
   {
    "inicio": 1798096708388,
    "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
@@ -809,22 +825,6 @@
    "dur": 0.262,
    "gan": 7.4,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057701075,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 1.47,
-   "gan": 2.45,
-   "neta": 0.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798057696239,
-   "titulo": "AS FAR vs. US Amal Tiznit",
-   "dur": 3.678,
-   "gan": 1.41,
-   "neta": 0.22,
    "lado": "no"
   }
  ]
