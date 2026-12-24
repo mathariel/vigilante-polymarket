@@ -1,84 +1,84 @@
 {
- "actualizado": 1798099265473,
- "inicio": 1797103810312,
+ "actualizado": 1798102290527,
+ "inicio": 1797112842737,
  "ejecucion": {
-  "inicio": 1798096265191,
-  "fin": 1798099265473,
-  "mensajes": 8154159,
-  "reconexiones": 1,
-  "eventos": 520,
+  "inicio": 1798099290121,
+  "fin": 1798102290527,
+  "mensajes": 8390666,
+  "reconexiones": 2,
+  "eventos": 527,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.16
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 9816,
- "falsos": 4184,
+ "total": 9696,
+ "falsos": 4141,
  "largos": {
-  "episodios": 21972,
-  "eventos": 130,
+  "episodios": 22141,
+  "eventos": 129,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 110,
-  "eventos": 20
+  "episodios": 108,
+  "eventos": 19
  },
  "mediana": 0.307,
  "captura": [
   {
    "s": 0.5,
-   "n": 4084,
-   "gan": 12475.42,
-   "nNeta": 1464,
-   "neta": 3024.7
+   "n": 4028,
+   "gan": 12396.77,
+   "nNeta": 1451,
+   "neta": 3015.6
   },
   {
    "s": 2,
-   "n": 1772,
-   "gan": 6260.79,
-   "nNeta": 560,
-   "neta": 1498.82
+   "n": 1756,
+   "gan": 6243.23,
+   "nNeta": 559,
+   "neta": 1498.35
   },
   {
    "s": 5,
-   "n": 927,
-   "gan": 2439.14,
-   "nNeta": 240,
-   "neta": 322.25
+   "n": 913,
+   "gan": 2422.63,
+   "nNeta": 239,
+   "neta": 321.78
   },
   {
    "s": 30,
-   "n": 280,
-   "gan": 854.54,
-   "nNeta": 55,
-   "neta": 93.52
+   "n": 267,
+   "gan": 839.25,
+   "nNeta": 54,
+   "neta": 93.05
   }
  ],
- "rentables": 3716,
+ "rentables": 3690,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 109,
-   "descartadas": 539,
-   "neta": 269.91,
-   "dias": 11.39,
-   "semana": 165.87
+   "ops": 108,
+   "descartadas": 536,
+   "neta": 269.44,
+   "dias": 11.06,
+   "semana": 170.58
   },
   {
    "capital": 1000,
-   "ops": 129,
-   "descartadas": 539,
-   "neta": 394.66,
-   "dias": 11.39,
-   "semana": 242.54
+   "ops": 128,
+   "descartadas": 536,
+   "neta": 394.19,
+   "dias": 11.06,
+   "semana": 249.57
   },
   {
    "capital": 2000,
-   "ops": 156,
-   "descartadas": 539,
-   "neta": 557.53,
-   "dias": 11.39,
-   "semana": 342.64
+   "ops": 155,
+   "descartadas": 536,
+   "neta": 557.06,
+   "dias": 11.06,
+   "semana": 352.68
   }
  ],
  "maxBloqueoH": 24,
@@ -185,7 +185,7 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 74.2,
+   "horas": 75,
    "episodios": 1802,
    "sospechosas": 22,
    "realistaNeta": 225.74,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 79,
+  "n": 78,
   "top": [
    {
     "inicio": 1797198948874,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9737,
-  "n": 2237,
-  "gan": 7263.45,
-  "nNeta": 731,
-  "neta": 1723.71
+  "conDato": 9618,
+  "n": 2205,
+  "gan": 7234.81,
+  "nNeta": 727,
+  "neta": 1720.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 3003
+   "n": 2970
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3964
+   "n": 3915
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1912
+   "n": 1888
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 647
+   "n": 646
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 178
+   "n": 175
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 102
+   "n": 92
   }
  ],
  "porEvento": [
@@ -353,18 +353,18 @@
    "mediana": 0.072
   },
   {
-   "titulo": "Test Match: Australia vs New Zealand",
-   "n": 292,
-   "gan": 671.18,
-   "neta": 58.09,
-   "mediana": 1.396
-  },
-  {
    "titulo": "FC Basel 1893 vs. FC Zurich",
    "n": 288,
    "gan": 719,
    "neta": 258.63,
    "mediana": 0.333
+  },
+  {
+   "titulo": "Test Match: Australia vs New Zealand",
+   "n": 278,
+   "gan": 664,
+   "neta": 58.09,
+   "mediana": 1.193
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
