@@ -1,21 +1,21 @@
 {
- "actualizado": 1798120407370,
- "inicio": 1797167126433,
+ "actualizado": 1798123426529,
+ "inicio": 1797169793447,
  "ejecucion": {
-  "inicio": 1798117407004,
-  "fin": 1798120407370,
-  "mensajes": 8794603,
+  "inicio": 1798120426158,
+  "fin": 1798123426529,
+  "mensajes": 8804688,
   "reconexiones": 0,
-  "eventos": 537,
+  "eventos": 539,
   "errores": [],
-  "nuevos": 7,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 4,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.9
  },
- "total": 9315,
- "falsos": 4012,
+ "total": 9271,
+ "falsos": 3988,
  "largos": {
-  "episodios": 22677,
+  "episodios": 22749,
   "eventos": 128,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3849,
-   "gan": 11977.41,
+   "n": 3833,
+   "gan": 11923.31,
    "nNeta": 1375,
-   "neta": 2893.53
+   "neta": 2897.73
   },
   {
    "s": 2,
-   "n": 1686,
-   "gan": 6092.93,
+   "n": 1679,
+   "gan": 6063.83,
    "nNeta": 535,
-   "neta": 1484.86
+   "neta": 1485.55
   },
   {
    "s": 5,
-   "n": 882,
-   "gan": 2369.96,
+   "n": 878,
+   "gan": 2342.89,
    "nNeta": 229,
    "neta": 320.12
   },
   {
    "s": 30,
-   "n": 259,
-   "gan": 831.63,
+   "n": 258,
+   "gan": 809.33,
    "nNeta": 54,
    "neta": 93.05
   }
  ],
- "rentables": 3536,
+ "rentables": 3531,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 97,
-   "descartadas": 506,
-   "neta": 255.35,
-   "dias": 10.98,
-   "semana": 162.86
+   "ops": 98,
+   "descartadas": 505,
+   "neta": 256.25,
+   "dias": 11,
+   "semana": 163.13
   },
   {
    "capital": 1000,
-   "ops": 111,
-   "descartadas": 506,
-   "neta": 384.11,
-   "dias": 10.98,
-   "semana": 244.98
+   "ops": 112,
+   "descartadas": 505,
+   "neta": 385.01,
+   "dias": 11,
+   "semana": 245.1
   },
   {
    "capital": 2000,
-   "ops": 136,
-   "descartadas": 506,
-   "neta": 562.29,
-   "dias": 10.98,
-   "semana": 358.62
+   "ops": 137,
+   "descartadas": 505,
+   "neta": 563.19,
+   "dias": 11,
+   "semana": 358.53
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 4,
-   "horas": 80,
-   "episodios": 1823,
+   "horas": 80.8,
+   "episodios": 1827,
    "sospechosas": 22,
-   "realistaNeta": 225.74,
+   "realistaNeta": 226.64,
    "capital": {
-    "500": 45.75,
-    "1000": 77.34,
-    "2000": 104.32
+    "500": 46.65,
+    "1000": 78.24,
+    "2000": 105.22
    },
    "cumple": true
   }
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9238,
-  "n": 2108,
-  "gan": 7039.86,
+  "conDato": 9194,
+  "n": 2097,
+  "gan": 7007.02,
   "nNeta": 687,
-  "neta": 1688.84
+  "neta": 1689.53
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2874
+   "n": 2859
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3746
+   "n": 3730
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1802
+   "n": 1793
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 623
+   "n": 620
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 174
+   "n": 173
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797793200000,
-   "n": 81
-  },
   {
    "h": 1797796800000,
    "n": 60
@@ -703,10 +699,46 @@
   },
   {
    "h": 1798117200000,
-   "n": 8
+   "n": 9
+  },
+  {
+   "h": 1798120800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798123200334,
+   "titulo": "Highest temperature in Karachi on December 24?",
+   "dur": 3.895,
+   "gan": 1.43,
+   "neta": 1.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798122094460,
+   "titulo": "Al-Nasr Dubai CSC vs. Khor Fakkan Club",
+   "dur": 0.809,
+   "gan": 1.03,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798121963187,
+   "titulo": "Al-Nasr Dubai CSC vs. Khor Fakkan Club",
+   "dur": 0.856,
+   "gan": 0.68,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798120593207,
+   "titulo": "Lamphun Warriors FC vs. Ratchaburi FC",
+   "dur": 0.62,
+   "gan": 2.26,
+   "neta": 1.8,
+   "lado": "si"
+  },
   {
    "inicio": 1798119840698,
    "titulo": "Lamphun Warriors FC vs. Ratchaburi FC",
@@ -792,38 +824,6 @@
    "titulo": "Pattani FC vs. Chonburi FC",
    "dur": 0.506,
    "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798115275065,
-   "titulo": "Pattani FC vs. Chonburi FC",
-   "dur": 0.095,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798115248210,
-   "titulo": "Pattani FC vs. Chonburi FC",
-   "dur": 0.207,
-   "gan": 0.67,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798115231568,
-   "titulo": "Pattani FC vs. Chonburi FC",
-   "dur": 1.172,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798114352359,
-   "titulo": "Lamphun Warriors FC vs. Ratchaburi FC",
-   "dur": 0.253,
-   "gan": 1,
    "neta": 0,
    "lado": "no"
   }
