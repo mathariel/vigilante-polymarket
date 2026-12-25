@@ -1,19 +1,19 @@
 {
- "actualizado": 1798174804959,
+ "actualizado": 1798177826142,
  "inicio": 1797239356377,
  "ejecucion": {
-  "inicio": 1798171804526,
-  "fin": 1798174804959,
-  "mensajes": 7778991,
+  "inicio": 1798174825759,
+  "fin": 1798177826142,
+  "mensajes": 7995427,
   "reconexiones": 0,
-  "eventos": 535,
+  "eventos": 538,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8250,
- "falsos": 3795,
+ "total": 8251,
+ "falsos": 3796,
  "largos": {
   "episodios": 24024,
   "eventos": 130,
@@ -23,14 +23,14 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.302,
+ "mediana": 0.301,
  "captura": [
   {
    "s": 0.5,
-   "n": 3405,
-   "gan": 10715.06,
-   "nNeta": 1194,
-   "neta": 2458.21
+   "n": 3404,
+   "gan": 10712.87,
+   "nNeta": 1193,
+   "neta": 2457.05
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 71.65
   }
  ],
- "rentables": 3155,
+ "rentables": 3156,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
    "descartadas": 454,
    "neta": 222.24,
-   "dias": 10.8,
-   "semana": 144.05
+   "dias": 10.81,
+   "semana": 143.86
   },
   {
    "capital": 1000,
    "ops": 102,
    "descartadas": 454,
    "neta": 326.89,
-   "dias": 10.8,
-   "semana": 211.89
+   "dias": 10.81,
+   "semana": 211.61
   },
   {
    "capital": 2000,
    "ops": 121,
    "descartadas": 454,
    "neta": 451.96,
-   "dias": 10.8,
-   "semana": 292.97
+   "dias": 10.81,
+   "semana": 292.58
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 95,
-   "episodios": 1904,
+   "horas": 95.8,
+   "episodios": 1906,
    "sospechosas": 22,
    "realistaNeta": 231.58,
    "capital": {
@@ -306,7 +306,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8184,
+  "conDato": 8185,
   "n": 1883,
   "gan": 6277.42,
   "nNeta": 608,
@@ -316,7 +316,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2584
+   "n": 2585
   },
   {
    "et": "0.1–1 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797822000000,
-   "n": 14
-  },
   {
    "h": 1797825600000,
    "n": 35
@@ -704,9 +700,29 @@
   {
    "h": 1798146000000,
    "n": 1
+  },
+  {
+   "h": 1798174800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798174895901,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 0.263,
+   "gan": 0.59,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798174895893,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 0.004,
+   "gan": 0.67,
+   "neta": 0.07,
+   "lado": "si"
+  },
   {
    "inicio": 1798147587323,
    "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
@@ -809,22 +825,6 @@
    "dur": 1.651,
    "gan": 1.44,
    "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798141617170,
-   "titulo": "Montakhab Suez Petrojet vs. Modern SC",
-   "dur": 0.376,
-   "gan": 2.74,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798141211576,
-   "titulo": "Montakhab Suez Petrojet vs. Modern SC",
-   "dur": 0.273,
-   "gan": 0.81,
-   "neta": 0,
    "lado": "no"
   }
  ]
