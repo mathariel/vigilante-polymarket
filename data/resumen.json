@@ -1,19 +1,19 @@
 {
- "actualizado": 1798183887992,
- "inicio": 1797248548336,
+ "actualizado": 1798186906336,
+ "inicio": 1797251527925,
  "ejecucion": {
-  "inicio": 1798180887577,
-  "fin": 1798183887992,
-  "mensajes": 8713201,
+  "inicio": 1798183906051,
+  "fin": 1798186906336,
+  "mensajes": 9232097,
   "reconexiones": 0,
-  "eventos": 533,
+  "eventos": 536,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8203,
- "falsos": 3781,
+ "total": 8204,
+ "falsos": 3784,
  "largos": {
   "episodios": 24093,
   "eventos": 131,
@@ -54,31 +54,31 @@
    "neta": 71.38
   }
  ],
- "rentables": 3136,
+ "rentables": 3137,
  "porCapital": [
   {
    "capital": 500,
    "ops": 87,
    "descartadas": 452,
    "neta": 221.48,
-   "dias": 10.77,
-   "semana": 144.01
+   "dias": 10.8,
+   "semana": 143.55
   },
   {
    "capital": 1000,
    "ops": 101,
    "descartadas": 452,
    "neta": 326.13,
-   "dias": 10.77,
-   "semana": 212.07
+   "dias": 10.8,
+   "semana": 211.38
   },
   {
    "capital": 2000,
    "ops": 120,
    "descartadas": 452,
    "neta": 451.2,
-   "dias": 10.77,
-   "semana": 293.39
+   "dias": 10.8,
+   "semana": 292.44
   }
  ],
  "maxBloqueoH": 24,
@@ -185,9 +185,9 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 97.5,
-   "episodios": 1908,
-   "sospechosas": 22,
+   "horas": 98.3,
+   "episodios": 1909,
+   "sospechosas": 23,
    "realistaNeta": 231.58,
    "capital": {
     "500": 48.18,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 66,
+  "n": 67,
   "top": [
    {
     "inicio": 1797831063544,
@@ -316,7 +316,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2571
+   "n": 2572
   },
   {
    "et": "0.1–1 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797829200000,
-   "n": 36
-  },
   {
    "h": 1797832800000,
    "n": 66
@@ -704,9 +700,21 @@
   {
    "h": 1798178400000,
    "n": 2
+  },
+  {
+   "h": 1798185600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798185643220,
+   "titulo": "Highest temperature in Manila on December 25?",
+   "dur": 0.005,
+   "gan": 2.52,
+   "neta": 2.5,
+   "lado": "si"
+  },
   {
    "inicio": 1798178610631,
    "titulo": "Highest temperature in Busan on December 25?",
@@ -816,14 +824,6 @@
    "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
    "dur": 0.014,
    "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798142337264,
-   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
-   "dur": 0.101,
-   "gan": 1.52,
    "neta": 0,
    "lado": "no"
   }
