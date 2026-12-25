@@ -1,21 +1,21 @@
 {
- "actualizado": 1798232226363,
- "inicio": 1797278752338,
+ "actualizado": 1798235246792,
+ "inicio": 1797278764945,
  "ejecucion": {
-  "inicio": 1798229225976,
-  "fin": 1798232226363,
-  "mensajes": 7386683,
+  "inicio": 1798232246391,
+  "fin": 1798235246792,
+  "mensajes": 7685993,
   "reconexiones": 0,
-  "eventos": 560,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.4
  },
- "total": 7934,
- "falsos": 3731,
+ "total": 7868,
+ "falsos": 3654,
  "largos": {
-  "episodios": 24441,
+  "episodios": 24584,
   "eventos": 126,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.304,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3285,
-   "gan": 10533.92,
+   "n": 3253,
+   "gan": 10490.7,
    "nNeta": 1145,
-   "neta": 2416.76
+   "neta": 2416.41
   },
   {
    "s": 2,
-   "n": 1471,
-   "gan": 5391.69,
+   "n": 1462,
+   "gan": 5374.93,
    "nNeta": 464,
-   "neta": 1220.41
+   "neta": 1220.06
   },
   {
    "s": 5,
-   "n": 781,
-   "gan": 2095.33,
-   "nNeta": 204,
-   "neta": 278.41
+   "n": 779,
+   "gan": 2085.76,
+   "nNeta": 205,
+   "neta": 278.81
   },
   {
    "s": 30,
@@ -62,7 +62,7 @@
    "descartadas": 440,
    "neta": 218.18,
    "dias": 11,
-   "semana": 138.86
+   "semana": 138.81
   },
   {
    "capital": 1000,
@@ -70,7 +70,7 @@
    "descartadas": 440,
    "neta": 322.38,
    "dias": 11,
-   "semana": 205.19
+   "semana": 205.11
   },
   {
    "capital": 2000,
@@ -78,7 +78,7 @@
    "descartadas": 440,
    "neta": 447.45,
    "dias": 11,
-   "semana": 284.8
+   "semana": 284.69
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 110.8,
-   "episodios": 1933,
+   "horas": 111.7,
+   "episodios": 1934,
    "sospechosas": 24,
-   "realistaNeta": 232.89,
+   "realistaNeta": 233.29,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7868,
-  "n": 1816,
-  "gan": 6182.36,
+  "conDato": 7802,
+  "n": 1800,
+  "gan": 6158.56,
   "nNeta": 590,
-  "neta": 1393.7
+  "neta": 1393.35
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2490
+   "n": 2468
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3134
+   "n": 3112
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1520
+   "n": 1501
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 554
+   "n": 552
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797850800000,
-   "n": 40
-  },
   {
    "h": 1797854400000,
    "n": 9
@@ -704,9 +700,21 @@
   {
    "h": 1798218000000,
    "n": 5
+  },
+  {
+   "h": 1798232400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798234106208,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 26.801,
+   "gan": 0.55,
+   "neta": 0.4,
+   "lado": "si"
+  },
   {
    "inicio": 1798219322850,
    "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
@@ -818,14 +826,6 @@
    "gan": 2.53,
    "neta": 2.23,
    "lado": "si"
-  },
-  {
-   "inicio": 1798214796799,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.031,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
