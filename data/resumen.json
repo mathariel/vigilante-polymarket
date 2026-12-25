@@ -1,21 +1,21 @@
 {
- "actualizado": 1798211075556,
- "inicio": 1797254230796,
+ "actualizado": 1798214097000,
+ "inicio": 1797263611639,
  "ejecucion": {
-  "inicio": 1798208075280,
-  "fin": 1798211075556,
-  "mensajes": 8402307,
+  "inicio": 1798211096617,
+  "fin": 1798214097000,
+  "mensajes": 8196479,
   "reconexiones": 0,
-  "eventos": 571,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.29
  },
- "total": 8176,
- "falsos": 3767,
+ "total": 8111,
+ "falsos": 3740,
  "largos": {
-  "episodios": 24157,
+  "episodios": 24251,
   "eventos": 127,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.302,
+ "mediana": 0.3,
  "captura": [
   {
    "s": 0.5,
-   "n": 3373,
-   "gan": 10668.2,
-   "nNeta": 1181,
-   "neta": 2452.96
+   "n": 3346,
+   "gan": 10625.68,
+   "nNeta": 1172,
+   "neta": 2439.09
   },
   {
    "s": 2,
-   "n": 1504,
-   "gan": 5436.79,
-   "nNeta": 472,
-   "neta": 1224.91
+   "n": 1495,
+   "gan": 5422.36,
+   "nNeta": 471,
+   "neta": 1222.51
   },
   {
    "s": 5,
-   "n": 796,
-   "gan": 2112.16,
+   "n": 794,
+   "gan": 2110.64,
    "nNeta": 207,
-   "neta": 278.75
+   "neta": 279
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 71.13
   }
  ],
- "rentables": 3123,
+ "rentables": 3105,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 87,
-   "descartadas": 450,
-   "neta": 221.13,
-   "dias": 10.93,
-   "semana": 141.59
+   "ops": 85,
+   "descartadas": 449,
+   "neta": 218.18,
+   "dias": 10.89,
+   "semana": 140.23
   },
   {
    "capital": 1000,
-   "ops": 100,
-   "descartadas": 450,
-   "neta": 325.33,
-   "dias": 10.93,
-   "semana": 208.32
+   "ops": 98,
+   "descartadas": 449,
+   "neta": 322.38,
+   "dias": 10.89,
+   "semana": 207.21
   },
   {
    "capital": 2000,
-   "ops": 119,
-   "descartadas": 450,
-   "neta": 450.4,
-   "dias": 10.93,
-   "semana": 288.4
+   "ops": 117,
+   "descartadas": 449,
+   "neta": 447.45,
+   "dias": 10.89,
+   "semana": 287.6
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 105,
-   "episodios": 1916,
+   "horas": 105.8,
+   "episodios": 1918,
    "sospechosas": 23,
-   "realistaNeta": 232.6,
+   "realistaNeta": 232.89,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 67,
+  "n": 66,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8109,
-  "n": 1860,
-  "gan": 6243.38,
-  "nNeta": 602,
-  "neta": 1400.08
+  "conDato": 8045,
+  "n": 1846,
+  "gan": 6222.15,
+  "nNeta": 599,
+  "neta": 1397.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2562
+   "n": 2549
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3250
+   "n": 3216
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1559
+   "n": 1543
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 563
+   "n": 561
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797840000000,
-   "n": 12
-  },
   {
    "h": 1797843600000,
    "n": 11
@@ -704,9 +700,29 @@
   {
    "h": 1798207200000,
    "n": 1
+  },
+  {
+   "h": 1798210800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798212258866,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 19.073,
+   "gan": 1.09,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798211448348,
+   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "dur": 0.005,
+   "gan": 1.12,
+   "neta": 0.78,
+   "lado": "si"
+  },
   {
    "inicio": 1798209249075,
    "titulo": "Lowest temperature in Hong Kong on December 25?",
@@ -809,22 +825,6 @@
    "dur": 10.632,
    "gan": 0.68,
    "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798142366879,
-   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
-   "dur": 0.537,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798142358802,
-   "titulo": "Ceramica Cleopatra Club vs. El Ahly SC",
-   "dur": 0.45,
-   "gan": 2.25,
-   "neta": 1.56,
    "lado": "si"
   }
  ]
