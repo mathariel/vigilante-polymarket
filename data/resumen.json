@@ -1,21 +1,21 @@
 {
- "actualizado": 1798238265053,
- "inicio": 1797281756708,
+ "actualizado": 1798241284439,
+ "inicio": 1797284702366,
  "ejecucion": {
-  "inicio": 1798235264723,
-  "fin": 1798238265053,
-  "mensajes": 8198384,
-  "reconexiones": 0,
-  "eventos": 549,
+  "inicio": 1798238284035,
+  "fin": 1798241284439,
+  "mensajes": 7821749,
+  "reconexiones": 1,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 3,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.66
+  "nuevosNeta": 0.13
  },
- "total": 7866,
- "falsos": 3640,
+ "total": 7793,
+ "falsos": 3585,
  "largos": {
-  "episodios": 24600,
+  "episodios": 24729,
   "eventos": 126,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.303,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 3253,
-   "gan": 10490.14,
-   "nNeta": 1145,
-   "neta": 2416.63
+   "n": 3237,
+   "gan": 9798.44,
+   "nNeta": 1138,
+   "neta": 1945.19
   },
   {
    "s": 2,
-   "n": 1462,
-   "gan": 5374.93,
-   "nNeta": 464,
-   "neta": 1220.06
+   "n": 1456,
+   "gan": 4741.71,
+   "nNeta": 461,
+   "neta": 768.32
   },
   {
    "s": 5,
-   "n": 779,
-   "gan": 2085.76,
-   "nNeta": 205,
-   "neta": 278.81
+   "n": 777,
+   "gan": 2067.97,
+   "nNeta": 204,
+   "neta": 267.97
   },
   {
    "s": 30,
-   "n": 227,
-   "gan": 692.44,
+   "n": 228,
+   "gan": 693.06,
    "nNeta": 43,
    "neta": 71.13
   }
  ],
- "rentables": 3055,
+ "rentables": 3035,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 85,
-   "descartadas": 441,
-   "neta": 218.18,
-   "dias": 11.03,
-   "semana": 138.44
+   "ops": 83,
+   "descartadas": 442,
+   "neta": 194.77,
+   "dias": 11.06,
+   "semana": 123.24
   },
   {
    "capital": 1000,
-   "ops": 98,
-   "descartadas": 441,
-   "neta": 322.38,
-   "dias": 11.03,
-   "semana": 204.56
+   "ops": 96,
+   "descartadas": 442,
+   "neta": 275.47,
+   "dias": 11.06,
+   "semana": 174.31
   },
   {
    "capital": 2000,
-   "ops": 117,
-   "descartadas": 441,
-   "neta": 447.45,
-   "dias": 11.03,
-   "semana": 283.92
+   "ops": 115,
+   "descartadas": 442,
+   "neta": 353.55,
+   "dias": 11.06,
+   "semana": 223.71
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 112.5,
-   "episodios": 1936,
+   "horas": 113.3,
+   "episodios": 1939,
    "sospechosas": 24,
-   "realistaNeta": 233.95,
+   "realistaNeta": 234.08,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7800,
-  "n": 1801,
-  "gan": 6159.22,
-  "nNeta": 591,
-  "neta": 1394.01
+  "conDato": 7727,
+  "n": 1794,
+  "gan": 5524.56,
+  "nNeta": 588,
+  "neta": 941.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2466
+   "n": 2426
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3112
+   "n": 3090
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1501
+   "n": 1492
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 552
+   "n": 549
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 83
+   "n": 84
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797858000000,
-   "n": 6
-  },
   {
    "h": 1797861600000,
    "n": 5
@@ -703,10 +699,38 @@
   },
   {
    "h": 1798236000000,
+   "n": 3
+  },
+  {
+   "h": 1798239600000,
    "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798241015191,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 3.134,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798240368086,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 557.089,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798239013397,
+   "titulo": "How many Codex resets week of December 21?",
+   "dur": 1.488,
+   "gan": 1.03,
+   "neta": 0.13,
+   "lado": "si"
+  },
   {
    "inicio": 1798237281488,
    "titulo": "How many different countries will the US conduct military action against in 2026?",
@@ -802,30 +826,6 @@
    "gan": 0.77,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798217023359,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.044,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798216212679,
-   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
-   "dur": 0.034,
-   "gan": 1.28,
-   "neta": 0.85,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798216212263,
-   "titulo": "Elon Musk # tweets December 18 - December 25, 2026?",
-   "dur": 0.005,
-   "gan": 1.26,
-   "neta": 0.75,
-   "lado": "si"
   }
  ]
 }
