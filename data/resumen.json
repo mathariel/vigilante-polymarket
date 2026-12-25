@@ -1,21 +1,21 @@
 {
- "actualizado": 1798235246792,
- "inicio": 1797278764945,
+ "actualizado": 1798238265053,
+ "inicio": 1797281756708,
  "ejecucion": {
-  "inicio": 1798232246391,
-  "fin": 1798235246792,
-  "mensajes": 7685993,
+  "inicio": 1798235264723,
+  "fin": 1798238265053,
+  "mensajes": 8198384,
   "reconexiones": 0,
-  "eventos": 551,
+  "eventos": 549,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 2,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.4
+  "nuevosNeta": 0.66
  },
- "total": 7868,
- "falsos": 3654,
+ "total": 7866,
+ "falsos": 3640,
  "largos": {
-  "episodios": 24584,
+  "episodios": 24600,
   "eventos": 126,
   "dias": 7
  },
@@ -28,9 +28,9 @@
   {
    "s": 0.5,
    "n": 3253,
-   "gan": 10490.7,
+   "gan": 10490.14,
    "nNeta": 1145,
-   "neta": 2416.41
+   "neta": 2416.63
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 71.13
   }
  ],
- "rentables": 3054,
+ "rentables": 3055,
  "porCapital": [
   {
    "capital": 500,
    "ops": 85,
-   "descartadas": 440,
+   "descartadas": 441,
    "neta": 218.18,
-   "dias": 11,
-   "semana": 138.81
+   "dias": 11.03,
+   "semana": 138.44
   },
   {
    "capital": 1000,
    "ops": 98,
-   "descartadas": 440,
+   "descartadas": 441,
    "neta": 322.38,
-   "dias": 11,
-   "semana": 205.11
+   "dias": 11.03,
+   "semana": 204.56
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 440,
+   "descartadas": 441,
    "neta": 447.45,
-   "dias": 11,
-   "semana": 284.69
+   "dias": 11.03,
+   "semana": 283.92
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 111.7,
-   "episodios": 1934,
+   "horas": 112.5,
+   "episodios": 1936,
    "sospechosas": 24,
-   "realistaNeta": 233.29,
+   "realistaNeta": 233.95,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,17 +306,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7802,
-  "n": 1800,
-  "gan": 6158.56,
-  "nNeta": 590,
-  "neta": 1393.35
+  "conDato": 7800,
+  "n": 1801,
+  "gan": 6159.22,
+  "nNeta": 591,
+  "neta": 1394.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2468
+   "n": 2466
   },
   {
    "et": "0.1–1 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797854400000,
-   "n": 9
-  },
   {
    "h": 1797858000000,
    "n": 6
@@ -704,9 +700,29 @@
   {
    "h": 1798232400000,
    "n": 1
+  },
+  {
+   "h": 1798236000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798237281488,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.016,
+   "gan": 1.82,
+   "neta": 1.82,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798237280029,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.576,
+   "gan": 0.72,
+   "neta": 0.72,
+   "lado": "si"
+  },
   {
    "inicio": 1798234106208,
    "titulo": "USD x Iranian rials End of December?",
@@ -809,22 +825,6 @@
    "dur": 0.005,
    "gan": 1.26,
    "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798214796858,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.706,
-   "gan": 2.2,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798214796637,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE) - Halftime Result",
-   "dur": 0.871,
-   "gan": 2.53,
-   "neta": 2.23,
    "lado": "si"
   }
  ]
