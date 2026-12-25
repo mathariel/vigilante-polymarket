@@ -1,84 +1,84 @@
 {
- "actualizado": 1798208036877,
- "inicio": 1797251527925,
+ "actualizado": 1798211075556,
+ "inicio": 1797254230796,
  "ejecucion": {
-  "inicio": 1798205036550,
-  "fin": 1798208036877,
-  "mensajes": 8845647,
+  "inicio": 1798208075280,
+  "fin": 1798211075556,
+  "mensajes": 8402307,
   "reconexiones": 0,
-  "eventos": 554,
+  "eventos": 571,
   "errores": [],
   "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8208,
- "falsos": 3786,
+ "total": 8176,
+ "falsos": 3767,
  "largos": {
-  "episodios": 24103,
-  "eventos": 131,
+  "episodios": 24157,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
   "episodios": 107,
   "eventos": 18
  },
- "mediana": 0.3,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 3386,
-   "gan": 10679.04,
-   "nNeta": 1188,
-   "neta": 2455.38
+   "n": 3373,
+   "gan": 10668.2,
+   "nNeta": 1181,
+   "neta": 2452.96
   },
   {
    "s": 2,
-   "n": 1510,
-   "gan": 5442.38,
-   "nNeta": 475,
-   "neta": 1226.1
+   "n": 1504,
+   "gan": 5436.79,
+   "nNeta": 472,
+   "neta": 1224.91
   },
   {
    "s": 5,
-   "n": 799,
-   "gan": 2115.02,
-   "nNeta": 208,
-   "neta": 279
+   "n": 796,
+   "gan": 2112.16,
+   "nNeta": 207,
+   "neta": 278.75
   },
   {
    "s": 30,
-   "n": 236,
-   "gan": 700.68,
-   "nNeta": 44,
-   "neta": 71.38
+   "n": 233,
+   "gan": 697.82,
+   "nNeta": 43,
+   "neta": 71.13
   }
  ],
- "rentables": 3139,
+ "rentables": 3123,
  "porCapital": [
   {
    "capital": 500,
    "ops": 87,
-   "descartadas": 453,
-   "neta": 221.48,
-   "dias": 11.01,
-   "semana": 140.86
+   "descartadas": 450,
+   "neta": 221.13,
+   "dias": 10.93,
+   "semana": 141.59
   },
   {
    "capital": 1000,
-   "ops": 101,
-   "descartadas": 453,
-   "neta": 326.13,
-   "dias": 11.01,
-   "semana": 207.42
+   "ops": 100,
+   "descartadas": 450,
+   "neta": 325.33,
+   "dias": 10.93,
+   "semana": 208.32
   },
   {
    "capital": 2000,
-   "ops": 120,
-   "descartadas": 453,
-   "neta": 451.2,
-   "dias": 11.01,
-   "semana": 286.97
+   "ops": 119,
+   "descartadas": 450,
+   "neta": 450.4,
+   "dias": 10.93,
+   "semana": 288.4
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 104.2,
-   "episodios": 1915,
+   "horas": 105,
+   "episodios": 1916,
    "sospechosas": 23,
    "realistaNeta": 232.6,
    "capital": {
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8141,
-  "n": 1868,
-  "gan": 6250.66,
-  "nNeta": 606,
-  "neta": 1401.52
+  "conDato": 8109,
+  "n": 1860,
+  "gan": 6243.38,
+  "nNeta": 602,
+  "neta": 1400.08
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2574
+   "n": 2562
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3262
+   "n": 3250
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1564
+   "n": 1559
   },
   {
    "et": "5–30 s",
@@ -336,7 +336,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 153
+   "n": 150
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797836400000,
-   "n": 52
-  },
   {
    "h": 1797840000000,
    "n": 12
@@ -704,9 +700,21 @@
   {
    "h": 1798203600000,
    "n": 6
+  },
+  {
+   "h": 1798207200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798209249075,
+   "titulo": "Lowest temperature in Hong Kong on December 25?",
+   "dur": 0.006,
+   "gan": 0.52,
+   "neta": 0.5,
+   "lado": "si"
+  },
   {
    "inicio": 1798205535996,
    "titulo": "Al Jazira (UAE) vs. Al Dhafra SSC",
@@ -817,14 +825,6 @@
    "dur": 0.45,
    "gan": 2.25,
    "neta": 1.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798142357297,
-   "titulo": "Raja Club Athletic vs. Wydad Athletic Club",
-   "dur": 0.158,
-   "gan": 0.54,
-   "neta": 0,
    "lado": "si"
   }
  ]
