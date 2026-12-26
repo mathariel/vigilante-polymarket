@@ -1,21 +1,21 @@
 {
- "actualizado": 1798259411221,
- "inicio": 1797304261797,
+ "actualizado": 1798262433394,
+ "inicio": 1797305299102,
  "ejecucion": {
-  "inicio": 1798256410973,
-  "fin": 1798259411221,
-  "mensajes": 9383421,
+  "inicio": 1798259432994,
+  "fin": 1798262433394,
+  "mensajes": 9455755,
   "reconexiones": 0,
-  "eventos": 547,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 48,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.5
  },
- "total": 7780,
- "falsos": 3613,
+ "total": 7828,
+ "falsos": 3618,
  "largos": {
-  "episodios": 24725,
+  "episodios": 24672,
   "eventos": 124,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 105,
   "eventos": 17
  },
- "mediana": 0.305,
+ "mediana": 0.301,
  "captura": [
   {
    "s": 0.5,
-   "n": 3226,
-   "gan": 9735.56,
-   "nNeta": 1129,
-   "neta": 1932.68
+   "n": 3231,
+   "gan": 9739.68,
+   "nNeta": 1134,
+   "neta": 1934.18
   },
   {
    "s": 2,
-   "n": 1460,
-   "gan": 4727.19,
-   "nNeta": 456,
-   "neta": 766.39
+   "n": 1465,
+   "gan": 4731.31,
+   "nNeta": 461,
+   "neta": 767.89
   },
   {
    "s": 5,
-   "n": 784,
-   "gan": 2064.42,
-   "nNeta": 201,
-   "neta": 266.54
+   "n": 788,
+   "gan": 2067.82,
+   "nNeta": 205,
+   "neta": 267.93
   },
   {
    "s": 30,
-   "n": 229,
-   "gan": 693.96,
-   "nNeta": 43,
-   "neta": 71.13
+   "n": 231,
+   "gan": 696.15,
+   "nNeta": 45,
+   "neta": 72.17
   }
  ],
- "rentables": 3000,
+ "rentables": 3048,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 439,
+   "descartadas": 444,
    "neta": 193.19,
-   "dias": 10.97,
-   "semana": 123.29
+   "dias": 11,
+   "semana": 122.9
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 439,
+   "descartadas": 444,
    "neta": 273.89,
-   "dias": 10.97,
-   "semana": 174.8
+   "dias": 11,
+   "semana": 174.24
   },
   {
    "capital": 2000,
    "ops": 114,
-   "descartadas": 439,
+   "descartadas": 444,
    "neta": 351.97,
-   "dias": 10.97,
-   "semana": 224.62
+   "dias": 11,
+   "semana": 223.91
   }
  ],
  "maxBloqueoH": 24,
@@ -184,11 +184,11 @@
   },
   {
    "lunes": "2026-12-21",
-   "dias": 5,
-   "horas": 118.3,
-   "episodios": 2008,
+   "dias": 6,
+   "horas": 119.2,
+   "episodios": 2056,
    "sospechosas": 24,
-   "realistaNeta": 235.6,
+   "realistaNeta": 237.1,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7714,
-  "n": 1799,
-  "gan": 5510.33,
-  "nNeta": 584,
-  "neta": 939.62
+  "conDato": 7762,
+  "n": 1804,
+  "gan": 5514.45,
+  "nNeta": 589,
+  "neta": 941.12
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2407
+   "n": 2447
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3102
+   "n": 3105
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1480
+   "n": 1481
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 555
+   "n": 557
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 145
+   "n": 146
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 84
+   "n": 85
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797876000000,
-   "n": 79
-  },
   {
    "h": 1797879600000,
    "n": 37
@@ -704,128 +700,132 @@
   {
    "h": 1798254000000,
    "n": 53
+  },
+  {
+   "h": 1798257600000,
+   "n": 48
   }
  ],
  "recientes": [
   {
-   "inicio": 1798254909328,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 108.14,
-   "gan": 0.85,
-   "neta": 0,
+   "inicio": 1798260766325,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 316.18,
+   "gan": 4.21,
+   "neta": 2.17,
    "lado": "si"
   },
   {
-   "inicio": 1798254891952,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 17.124,
+   "inicio": 1798260217081,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 291.54,
+   "gan": 0.63,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798260124673,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 3.679,
+   "gan": 0.72,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798260118273,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 6.395,
    "gan": 0.59,
-   "neta": 0,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798254310300,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 29.733,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118262,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 1.23,
+   "neta": 0.62,
+   "lado": "si"
   },
   {
-   "inicio": 1798254265972,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 43.698,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118253,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254262470,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.421,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118245,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254262225,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.148,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118236,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254262011,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.101,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118227,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254261783,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.113,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118218,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254261499,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.135,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118209,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254261270,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.115,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118200,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254260817,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.348,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118190,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254260602,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.115,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118180,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 1.24,
+   "neta": 0.63,
+   "lado": "si"
   },
   {
-   "inicio": 1798254260372,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.115,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798254260146,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.113,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798254259915,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.114,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798260118171,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 0.67,
+   "neta": 0.1,
+   "lado": "si"
   }
  ]
 }
