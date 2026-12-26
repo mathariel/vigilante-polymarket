@@ -1,84 +1,84 @@
 {
- "actualizado": 1798295697731,
- "inicio": 1797342113559,
+ "actualizado": 1798298715649,
+ "inicio": 1797356953031,
  "ejecucion": {
-  "inicio": 1798292697335,
-  "fin": 1798295697731,
-  "mensajes": 10452852,
+  "inicio": 1798295715218,
+  "fin": 1798298715649,
+  "mensajes": 12457241,
   "reconexiones": 0,
-  "eventos": 620,
+  "eventos": 618,
   "errores": [],
-  "nuevos": 157,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.36
+  "nuevos": 65,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8113,
- "falsos": 3645,
+ "total": 8111,
+ "falsos": 3614,
  "largos": {
-  "episodios": 24395,
-  "eventos": 122,
+  "episodios": 24431,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
   "episodios": 94,
   "eventos": 15
  },
- "mediana": 0.299,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 3343,
-   "gan": 9984.71,
-   "nNeta": 1189,
-   "neta": 2015.03
+   "n": 3349,
+   "gan": 10017.32,
+   "nNeta": 1190,
+   "neta": 2017.18
   },
   {
    "s": 2,
-   "n": 1522,
-   "gan": 4822.12,
-   "nNeta": 491,
-   "neta": 790.71
+   "n": 1523,
+   "gan": 4836.42,
+   "nNeta": 490,
+   "neta": 789.01
   },
   {
    "s": 5,
    "n": 821,
-   "gan": 2127.56,
-   "nNeta": 230,
-   "neta": 289.19
+   "gan": 2127.18,
+   "nNeta": 229,
+   "neta": 287.49
   },
   {
    "s": 30,
-   "n": 242,
-   "gan": 710.82,
+   "n": 243,
+   "gan": 711.8,
    "nNeta": 54,
    "neta": 80.54
   }
  ],
- "rentables": 3129,
+ "rentables": 3120,
  "porCapital": [
   {
    "capital": 500,
    "ops": 83,
-   "descartadas": 476,
+   "descartadas": 475,
    "neta": 194.35,
-   "dias": 10.84,
-   "semana": 125.49
+   "dias": 10.86,
+   "semana": 125.3
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 476,
+   "descartadas": 475,
    "neta": 275.08,
-   "dias": 10.84,
-   "semana": 177.62
+   "dias": 10.86,
+   "semana": 177.35
   },
   {
    "capital": 2000,
    "ops": 116,
-   "descartadas": 476,
+   "descartadas": 475,
    "neta": 353.16,
-   "dias": 10.84,
-   "semana": 228.03
+   "dias": 10.86,
+   "semana": 227.69
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 128.3,
-   "episodios": 2393,
+   "horas": 129.2,
+   "episodios": 2458,
    "sospechosas": 28,
    "realistaNeta": 264.02,
    "capital": {
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8046,
-  "n": 1867,
-  "gan": 5600.02,
-  "nNeta": 623,
-  "neta": 963.04
+  "conDato": 8044,
+  "n": 1870,
+  "gan": 5622.04,
+  "nNeta": 622,
+  "neta": 961.34
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2512
+   "n": 2487
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3250
+   "n": 3272
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1523
+   "n": 1525
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 579
+   "n": 578
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 157
+   "n": 158
   },
   {
    "et": "> 5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 279,
-   "gan": 346.42,
+   "n": 280,
+   "gan": 347.56,
    "neta": 21.37,
-   "mediana": 0.949
+   "mediana": 0.99
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797930000000,
-   "n": 5
-  },
   {
    "h": 1797933600000,
    "n": 8
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798293600000,
-   "n": 89
+   "n": 93
+  },
+  {
+   "h": 1798297200000,
+   "n": 61
   }
  ],
  "recientes": [
   {
-   "inicio": 1798293506236,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 2191.104,
-   "gan": 0.61,
-   "neta": 0.52,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798293086132,
-   "titulo": "Persijap Jepara vs. PSM Makassar",
-   "dur": 2611.208,
-   "gan": 0.75,
-   "neta": 0.67,
+   "inicio": 1798298715175,
+   "titulo": "Milton Keynes Dons FC vs. Leyton Orient FC",
+   "dur": 0.047,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798295584672,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.117,
-   "gan": 1.19,
+   "inicio": 1798298688748,
+   "titulo": "Southend United FC vs. Hornchurch FC",
+   "dur": 0.173,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798298688274,
+   "titulo": "Southend United FC vs. Hornchurch FC",
+   "dur": 0.135,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798298647671,
+   "titulo": "Bristol Rovers FC vs. Walsall FC",
+   "dur": 0.523,
+   "gan": 0.6,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798298557394,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.057,
+   "gan": 0.81,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798298550764,
+   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
+   "dur": 0.571,
+   "gan": 0.6,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798298550532,
+   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
+   "dur": 0.157,
+   "gan": 2.24,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798295584453,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.102,
-   "gan": 1.19,
+   "inicio": 1798298520467,
+   "titulo": "Stoke City FC vs. Wrexham AFC",
+   "dur": 0.202,
+   "gan": 2.6,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798295584250,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.099,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295584030,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.117,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295583799,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.12,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295583560,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.103,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295583348,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.102,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295583091,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.118,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295582872,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.109,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295582645,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.115,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798295582541,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.001,
+   "inicio": 1798298418958,
+   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
+   "dur": 0.306,
    "gan": 0.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798295581969,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.08,
-   "gan": 0.7,
+   "inicio": 1798298395724,
+   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
+   "dur": 0.629,
+   "gan": 1.12,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798295581722,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.139,
-   "gan": 0.7,
+   "inicio": 1798298395478,
+   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
+   "dur": 0.065,
+   "gan": 1.12,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1798298395222,
+   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
+   "dur": 0.084,
+   "gan": 1.12,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798298388230,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.037,
+   "gan": 1.33,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798298378587,
+   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
+   "dur": 0.662,
+   "gan": 1.93,
+   "neta": 1.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798298358593,
+   "titulo": "Tottenham Hotspur FC vs. AFC Bournemouth",
+   "dur": 0.305,
+   "gan": 2.78,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
