@@ -1,84 +1,84 @@
 {
- "actualizado": 1798316889290,
- "inicio": 1797381287473,
+ "actualizado": 1798319909817,
+ "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798313888902,
-  "fin": 1798316889290,
-  "mensajes": 8096554,
+  "inicio": 1798316909432,
+  "fin": 1798319909817,
+  "mensajes": 7910554,
   "reconexiones": 0,
-  "eventos": 519,
+  "eventos": 526,
   "errores": [],
-  "nuevos": 18,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 23,
+  "nuevosRentables": 2,
+  "nuevosNeta": 9.39
  },
- "total": 8442,
- "falsos": 3640,
+ "total": 8392,
+ "falsos": 3657,
  "largos": {
-  "episodios": 24095,
-  "eventos": 125,
+  "episodios": 24131,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.305,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 3480,
-   "gan": 10427.79,
-   "nNeta": 1238,
-   "neta": 2199.86
+   "n": 3489,
+   "gan": 10462.55,
+   "nNeta": 1240,
+   "neta": 2209.25
   },
   {
    "s": 2,
-   "n": 1550,
-   "gan": 4882.51,
-   "nNeta": 489,
-   "neta": 793.62
+   "n": 1557,
+   "gan": 4915.8,
+   "nNeta": 491,
+   "neta": 803.01
   },
   {
    "s": 5,
-   "n": 843,
-   "gan": 2177.49,
-   "nNeta": 231,
-   "neta": 300.18
+   "n": 848,
+   "gan": 2190.12,
+   "nNeta": 232,
+   "neta": 300.65
   },
   {
    "s": 30,
-   "n": 249,
-   "gan": 698.41,
-   "nNeta": 54,
-   "neta": 80.54
+   "n": 252,
+   "gan": 700.48,
+   "nNeta": 55,
+   "neta": 81.01
   }
  ],
- "rentables": 3243,
+ "rentables": 3181,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 84,
+   "ops": 86,
    "descartadas": 476,
-   "neta": 197.36,
-   "dias": 10.78,
-   "semana": 128.1
+   "neta": 206.75,
+   "dias": 10.82,
+   "semana": 133.77
   },
   {
    "capital": 1000,
-   "ops": 95,
+   "ops": 97,
    "descartadas": 476,
-   "neta": 279.51,
-   "dias": 10.78,
-   "semana": 181.42
+   "neta": 288.9,
+   "dias": 10.82,
+   "semana": 186.91
   },
   {
    "capital": 2000,
-   "ops": 115,
+   "ops": 117,
    "descartadas": 476,
-   "neta": 363.82,
-   "dias": 10.78,
-   "semana": 236.14
+   "neta": 373.21,
+   "dias": 10.82,
+   "semana": 241.46
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 134.2,
-   "episodios": 2938,
+   "horas": 135,
+   "episodios": 2961,
    "sospechosas": 34,
-   "realistaNeta": 285.14,
+   "realistaNeta": 294.53,
    "capital": {
-    "500": 56.23,
-    "1000": 93.06,
-    "2000": 126.27
+    "500": 65.62,
+    "1000": 102.45,
+    "2000": 135.66
    },
    "cumple": true
   }
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8369,
-  "n": 1906,
-  "gan": 5688.6,
-  "nNeta": 622,
-  "neta": 968.66
+  "conDato": 8319,
+  "n": 1914,
+  "gan": 5722.69,
+  "nNeta": 624,
+  "neta": 978.05
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2522
+   "n": 2473
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3498
+   "n": 3489
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1573
+   "n": 1576
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 594
+   "n": 596
   },
   {
    "et": "30 s–5 min",
@@ -341,15 +341,15 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 85
+   "n": 88
   }
  ],
  "porEvento": [
   {
    "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 611,
-   "gan": 338.32,
-   "neta": 34.51,
+   "n": 538,
+   "gan": 299.97,
+   "neta": 32.01,
    "mediana": 0.072
   },
   {
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797951600000,
-   "n": 6
-  },
   {
    "h": 1797955200000,
    "n": 31
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798315200000,
-   "n": 18
+   "n": 36
+  },
+  {
+   "h": 1798318800000,
+   "n": 5
   }
  ],
  "recientes": [
   {
-   "inicio": 1798316708585,
+   "inicio": 1798318345582,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 180.321,
+   "dur": 1563.857,
    "gan": 0.73,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798316420338,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.384,
-   "gan": 1,
-   "neta": 0,
+   "inicio": 1798317048750,
+   "titulo": "Standard Liege vs. Union Saint-Gilloise - Halftime Result",
+   "dur": 2860.689,
+   "gan": 0.55,
+   "neta": 0.47,
    "lado": "si"
   },
   {
-   "inicio": 1798316413963,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.11,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798315803585,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 610.882,
-   "gan": 1.27,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798316411407,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.321,
-   "gan": 0.81,
+   "inicio": 1798319356914,
+   "titulo": "RAAL La Louviere vs. SK Beveren",
+   "dur": 0.345,
+   "gan": 0.61,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798316320069,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 8.085,
-   "gan": 1.26,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798319356808,
+   "titulo": "RAAL La Louviere vs. SK Beveren",
+   "dur": 0.006,
+   "gan": 0.64,
+   "neta": 0.07,
+   "lado": "no"
   },
   {
-   "inicio": 1798316312665,
+   "inicio": 1798319324821,
    "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.278,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798316312493,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.164,
-   "gan": 3.19,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798316296734,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.103,
-   "gan": 0.76,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798316292535,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 2.741,
+   "dur": 0.004,
    "gan": 0.72,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798316288632,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.574,
-   "gan": 0.82,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798316288623,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0,
-   "gan": 0.54,
    "neta": 0.03,
    "lado": "no"
   },
   {
-   "inicio": 1798316106888,
+   "inicio": 1798319199030,
    "titulo": "RAAL La Louviere vs. SK Beveren",
-   "dur": 0.317,
-   "gan": 1.25,
-   "neta": 0,
+   "dur": 0.171,
+   "gan": 1.96,
+   "neta": 1.32,
    "lado": "si"
   },
   {
-   "inicio": 1798316049921,
-   "titulo": "Standard Liege vs. Union Saint-Gilloise",
-   "dur": 0.1,
-   "gan": 0.51,
+   "inicio": 1798319194246,
+   "titulo": "RAAL La Louviere vs. SK Beveren",
+   "dur": 0.371,
+   "gan": 0.95,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798315518638,
+   "inicio": 1798318750417,
+   "titulo": "Standard Liege vs. Union Saint-Gilloise",
+   "dur": 0.302,
+   "gan": 0.85,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798316912026,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 284.372,
-   "gan": 0.82,
+   "dur": 1013.384,
+   "gan": 0.73,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798317840429,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 0.606,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798317825915,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 9.946,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798317825420,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 0.14,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798317815691,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 0.114,
+   "gan": 1.17,
+   "neta": 0.48,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798317813312,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 0.43,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798317812210,
+   "titulo": "Newcastle United FC vs. Manchester City FC",
+   "dur": 0.026,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
