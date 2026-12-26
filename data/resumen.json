@@ -1,84 +1,84 @@
 {
- "actualizado": 1798322928980,
+ "actualizado": 1798325947054,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798319928564,
-  "fin": 1798322928980,
-  "mensajes": 7885964,
+  "inicio": 1798322946761,
+  "fin": 1798325947054,
+  "mensajes": 6479113,
   "reconexiones": 0,
-  "eventos": 517,
+  "eventos": 516,
   "errores": [],
-  "nuevos": 56,
-  "nuevosRentables": 9,
-  "nuevosNeta": 5.77
+  "nuevos": 12,
+  "nuevosRentables": 10,
+  "nuevosNeta": 0.52
  },
- "total": 8322,
- "falsos": 3751,
+ "total": 8262,
+ "falsos": 3776,
  "largos": {
-  "episodios": 24110,
-  "eventos": 127,
+  "episodios": 24147,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.316,
+ "mediana": 0.324,
  "captura": [
   {
    "s": 0.5,
-   "n": 3510,
-   "gan": 10560.78,
-   "nNeta": 1254,
-   "neta": 2239.94
+   "n": 3521,
+   "gan": 10570.18,
+   "nNeta": 1265,
+   "neta": 2240.64
   },
   {
    "s": 2,
-   "n": 1562,
-   "gan": 4942.8,
-   "nNeta": 496,
-   "neta": 808.71
+   "n": 1572,
+   "gan": 4952.27,
+   "nNeta": 506,
+   "neta": 809.33
   },
   {
    "s": 5,
-   "n": 846,
-   "gan": 2192.92,
-   "nNeta": 234,
-   "neta": 300.78
+   "n": 856,
+   "gan": 2202.23,
+   "nNeta": 244,
+   "neta": 301.37
   },
   {
    "s": 30,
-   "n": 250,
-   "gan": 701.2,
-   "nNeta": 56,
-   "neta": 81.09
+   "n": 256,
+   "gan": 707.65,
+   "nNeta": 62,
+   "neta": 81.54
   }
  ],
- "rentables": 3094,
+ "rentables": 3034,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 479,
+   "descartadas": 490,
    "neta": 212.17,
-   "dias": 10.85,
-   "semana": 136.9
+   "dias": 10.88,
+   "semana": 136.47
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 479,
+   "descartadas": 490,
    "neta": 294.32,
-   "dias": 10.85,
-   "semana": 189.9
+   "dias": 10.88,
+   "semana": 189.31
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 479,
+   "descartadas": 490,
    "neta": 378.63,
-   "dias": 10.85,
-   "semana": 244.3
+   "dias": 10.88,
+   "semana": 243.53
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 135.8,
-   "episodios": 3018,
+   "horas": 136.7,
+   "episodios": 3031,
    "sospechosas": 35,
-   "realistaNeta": 300.34,
+   "realistaNeta": 301.04,
    "capital": {
     "500": 71.04,
     "1000": 107.87,
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8248,
-  "n": 1920,
-  "gan": 5750.89,
-  "nNeta": 629,
-  "neta": 983.75
+  "conDato": 8188,
+  "n": 1931,
+  "gan": 5760.29,
+  "nNeta": 640,
+  "neta": 984.45
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2388
+   "n": 2327
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3490
+   "n": 3481
   },
   {
    "et": "1–5 s",
@@ -331,33 +331,33 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 596
+   "n": 600
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 159
+   "n": 164
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 91
+   "n": 92
   }
  ],
  "porEvento": [
-  {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 412,
-   "gan": 233.67,
-   "neta": 27.92,
-   "mediana": 0.073
-  },
   {
    "titulo": "Test Match: Australia vs New Zealand",
    "n": 342,
    "gan": 716.3,
    "neta": 58.09,
    "mediana": 0.945
+  },
+  {
+   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "n": 339,
+   "gan": 194.98,
+   "neta": 25.08,
+   "mediana": 0.073
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797955200000,
-   "n": 31
-  },
   {
    "h": 1797962400000,
    "n": 6
@@ -704,9 +700,117 @@
   {
    "h": 1798318800000,
    "n": 62
+  },
+  {
+   "h": 1798322400000,
+   "n": 13
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798325865961,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 80.806,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325835549,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.162,
+   "gan": 0.88,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325395297,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 248.586,
+   "gan": 0.66,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325377299,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 17.754,
+   "gan": 0.72,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325314434,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 62.168,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325255169,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 32.292,
+   "gan": 0.69,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325085906,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 169.13,
+   "gan": 0.71,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325036191,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 49.466,
+   "gan": 0.51,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325019931,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 15.306,
+   "gan": 0.97,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798325003476,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 16.21,
+   "gan": 0.72,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798324987448,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 15.776,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798324985873,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.674,
+   "gan": 0.62,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798322946460,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 2039.16,
+   "gan": 2.4,
+   "neta": 0.18,
+   "lado": "si"
+  },
   {
    "inicio": 1798322250145,
    "titulo": "COD Meknès vs. Maghreb AS de Fès",
@@ -721,110 +825,6 @@
    "dur": 1205.853,
    "gan": 0.69,
    "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798322024215,
-   "titulo": "Newcastle United FC vs. Manchester City FC",
-   "dur": 2.267,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798322017769,
-   "titulo": "Newcastle United FC vs. Manchester City FC",
-   "dur": 0.283,
-   "gan": 0.65,
-   "neta": 0.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321969536,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 2.03,
-   "gan": 8.62,
-   "neta": 5.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798321968352,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 0.268,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798321961479,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.269,
-   "gan": 20.02,
-   "neta": 11.57,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321960464,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.011,
-   "gan": 1.46,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321959313,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.004,
-   "gan": 0.98,
-   "neta": 0.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321956304,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.376,
-   "gan": 0.6,
-   "neta": 0.28,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321955423,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 0.757,
-   "gan": 1.73,
-   "neta": 1.23,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798321916020,
-   "titulo": "COD Meknès vs. Maghreb AS de Fès",
-   "dur": 1.38,
-   "gan": 1.15,
-   "neta": 1.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798321887984,
-   "titulo": "Newcastle United FC vs. Manchester City FC",
-   "dur": 0.355,
-   "gan": 1.05,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798321887549,
-   "titulo": "Newcastle United FC vs. Manchester City FC",
-   "dur": 0.274,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798321887231,
-   "titulo": "Newcastle United FC vs. Manchester City FC",
-   "dur": 0.1,
-   "gan": 1.91,
-   "neta": 0,
    "lado": "si"
   }
  ]
