@@ -1,21 +1,21 @@
 {
- "actualizado": 1798247321356,
- "inicio": 1797293848097,
+ "actualizado": 1798250353945,
+ "inicio": 1797296774263,
  "ejecucion": {
-  "inicio": 1798244320967,
-  "fin": 1798247321356,
-  "mensajes": 7353382,
+  "inicio": 1798247353664,
+  "fin": 1798250353945,
+  "mensajes": 8113628,
   "reconexiones": 0,
-  "eventos": 543,
+  "eventos": 553,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 1.33
  },
- "total": 7727,
- "falsos": 3591,
+ "total": 7728,
+ "falsos": 3614,
  "largos": {
-  "episodios": 24794,
+  "episodios": 24772,
   "eventos": 124,
   "dias": 7
  },
@@ -28,23 +28,23 @@
   {
    "s": 0.5,
    "n": 3220,
-   "gan": 9727.59,
+   "gan": 9729.37,
    "nNeta": 1129,
-   "neta": 1931.93
+   "neta": 1932.95
   },
   {
    "s": 2,
    "n": 1456,
-   "gan": 4720.47,
+   "gan": 4722.84,
    "nNeta": 457,
-   "neta": 765.62
+   "neta": 766.85
   },
   {
    "s": 5,
    "n": 780,
-   "gan": 2058.32,
+   "gan": 2060.69,
    "nNeta": 201,
-   "neta": 265.31
+   "neta": 266.54
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 71.13
   }
  ],
- "rentables": 3000,
+ "rentables": 3001,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
    "descartadas": 439,
    "neta": 193.19,
-   "dias": 10.99,
-   "semana": 123.02
+   "dias": 11,
+   "semana": 122.97
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 439,
    "neta": 273.89,
-   "dias": 10.99,
-   "semana": 174.42
+   "dias": 11,
+   "semana": 174.33
   },
   {
    "capital": 2000,
    "ops": 114,
    "descartadas": 439,
    "neta": 351.97,
-   "dias": 10.99,
-   "semana": 224.13
+   "dias": 11,
+   "semana": 224.03
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 115,
-   "episodios": 1952,
+   "horas": 115.8,
+   "episodios": 1954,
    "sospechosas": 24,
-   "realistaNeta": 234.08,
+   "realistaNeta": 235.41,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7661,
+  "conDato": 7662,
   "n": 1793,
-  "gan": 5502.26,
+  "gan": 5504.04,
   "nNeta": 584,
-  "neta": 938.87
+  "neta": 939.89
  },
  "duraciones": [
   {
@@ -321,7 +321,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3057
+   "n": 3058
   },
   {
    "et": "1–5 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797865200000,
-   "n": 45
-  },
   {
    "h": 1797868800000,
    "n": 3
@@ -704,9 +700,29 @@
   {
    "h": 1798243200000,
    "n": 1
+  },
+  {
+   "h": 1798246800000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798250098298,
+   "titulo": "Highest temperature in Shanghai on December 26?",
+   "dur": 0.11,
+   "gan": 0.53,
+   "neta": 0.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798249859518,
+   "titulo": "OpenAI’s valuation end of December 2026?",
+   "dur": 19.623,
+   "gan": 1.21,
+   "neta": 0.72,
+   "lado": "si"
+  },
   {
    "inicio": 1798245912714,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -810,22 +826,6 @@
    "gan": 0.71,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798241015191,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 3.134,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798240368086,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 557.089,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
