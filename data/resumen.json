@@ -1,21 +1,21 @@
 {
- "actualizado": 1798265451837,
- "inicio": 1797308858008,
+ "actualizado": 1798268488486,
+ "inicio": 1797310286827,
  "ejecucion": {
-  "inicio": 1798262451445,
-  "fin": 1798265451837,
-  "mensajes": 8604342,
+  "inicio": 1798265488206,
+  "fin": 1798268488486,
+  "mensajes": 8493156,
   "reconexiones": 0,
-  "eventos": 558,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.75
  },
- "total": 7827,
- "falsos": 3613,
+ "total": 7824,
+ "falsos": 3609,
  "largos": {
-  "episodios": 24680,
+  "episodios": 24687,
   "eventos": 124,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 105,
   "eventos": 17
  },
- "mediana": 0.301,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
    "n": 3231,
-   "gan": 9739.68,
+   "gan": 9738.25,
    "nNeta": 1134,
-   "neta": 1934.18
+   "neta": 1931.78
   },
   {
    "s": 2,
-   "n": 1465,
-   "gan": 4731.31,
-   "nNeta": 461,
-   "neta": 767.89
+   "n": 1467,
+   "gan": 4733.39,
+   "nNeta": 463,
+   "neta": 768.64
   },
   {
    "s": 5,
-   "n": 788,
-   "gan": 2067.82,
-   "nNeta": 205,
-   "neta": 267.93
+   "n": 790,
+   "gan": 2069.9,
+   "nNeta": 207,
+   "neta": 268.68
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 72.17
   }
  ],
- "rentables": 3047,
+ "rentables": 3044,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 82,
-   "descartadas": 444,
-   "neta": 193.19,
-   "dias": 11.03,
-   "semana": 122.62
+   "ops": 81,
+   "descartadas": 445,
+   "neta": 192.41,
+   "dias": 10.98,
+   "semana": 122.65
   },
   {
    "capital": 1000,
-   "ops": 95,
-   "descartadas": 444,
-   "neta": 273.89,
-   "dias": 11.03,
-   "semana": 173.85
+   "ops": 94,
+   "descartadas": 445,
+   "neta": 273.11,
+   "dias": 10.98,
+   "semana": 174.1
   },
   {
    "capital": 2000,
-   "ops": 114,
-   "descartadas": 444,
-   "neta": 351.97,
-   "dias": 11.03,
-   "semana": 223.41
+   "ops": 113,
+   "descartadas": 445,
+   "neta": 351.19,
+   "dias": 10.98,
+   "semana": 223.87
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 120,
-   "episodios": 2057,
+   "horas": 120.8,
+   "episodios": 2060,
    "sospechosas": 24,
-   "realistaNeta": 237.1,
+   "realistaNeta": 237.85,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 66,
+  "n": 65,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,17 +306,17 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7761,
+  "conDato": 7759,
   "n": 1804,
-  "gan": 5514.45,
+  "gan": 5513.02,
   "nNeta": 589,
-  "neta": 941.12
+  "neta": 938.72
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2446
+   "n": 2442
   },
   {
    "et": "0.1–1 s",
@@ -326,12 +326,12 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1481
+   "n": 1480
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 557
+   "n": 559
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797883200000,
-   "n": 79
-  },
   {
    "h": 1797886800000,
    "n": 176
@@ -704,9 +700,37 @@
   {
    "h": 1798261200000,
    "n": 1
+  },
+  {
+   "h": 1798264800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798265873796,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 14.191,
+   "gan": 0.51,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798265799418,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 13.591,
+   "gan": 1.57,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798265799263,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 0.105,
+   "gan": 0.6,
+   "neta": 0.25,
+   "lado": "si"
+  },
   {
    "inicio": 1798264351273,
    "titulo": "Gas prices on December 26?",
@@ -799,30 +823,6 @@
    "inicio": 1798260118209,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
    "dur": 0.004,
-   "gan": 1.24,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798260118200,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.004,
-   "gan": 1.24,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798260118190,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.005,
-   "gan": 1.24,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798260118180,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.005,
    "gan": 1.24,
    "neta": 0.63,
    "lado": "si"
