@@ -1,84 +1,84 @@
 {
- "actualizado": 1798301733339,
- "inicio": 1797359218680,
+ "actualizado": 1798304772725,
+ "inicio": 1797366223130,
  "ejecucion": {
-  "inicio": 1798298732914,
-  "fin": 1798301733339,
-  "mensajes": 16308719,
-  "reconexiones": 0,
-  "eventos": 623,
+  "inicio": 1798301772455,
+  "fin": 1798304772725,
+  "mensajes": 15524900,
+  "reconexiones": 1,
+  "eventos": 621,
   "errores": [],
-  "nuevos": 155,
-  "nuevosRentables": 2,
-  "nuevosNeta": 15.72
+  "nuevos": 235,
+  "nuevosRentables": 7,
+  "nuevosNeta": 5.33
  },
- "total": 8178,
- "falsos": 3610,
+ "total": 8354,
+ "falsos": 3605,
  "largos": {
-  "episodios": 24376,
+  "episodios": 24210,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 87,
-  "eventos": 12
+  "episodios": 85,
+  "eventos": 11
  },
- "mediana": 0.305,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3363,
-   "gan": 10070.9,
-   "nNeta": 1190,
-   "neta": 2027.16
+   "n": 3429,
+   "gan": 10272.53,
+   "nNeta": 1220,
+   "neta": 2141.12
   },
   {
    "s": 2,
-   "n": 1516,
-   "gan": 4839.42,
-   "nNeta": 484,
-   "neta": 791.5
+   "n": 1530,
+   "gan": 4848.21,
+   "nNeta": 488,
+   "neta": 793.6
   },
   {
    "s": 5,
-   "n": 821,
-   "gan": 2146.95,
-   "nNeta": 229,
-   "neta": 299.36
+   "n": 826,
+   "gan": 2146.61,
+   "nNeta": 231,
+   "neta": 300.18
   },
   {
    "s": 30,
-   "n": 241,
-   "gan": 697.78,
+   "n": 239,
+   "gan": 687.49,
    "nNeta": 54,
    "neta": 80.54
   }
  ],
- "rentables": 3154,
+ "rentables": 3211,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 85,
-   "descartadas": 469,
-   "neta": 198.22,
-   "dias": 10.8,
-   "semana": 128.48
+   "ops": 84,
+   "descartadas": 474,
+   "neta": 197.36,
+   "dias": 10.67,
+   "semana": 129.54
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 469,
-   "neta": 280.37,
-   "dias": 10.8,
-   "semana": 181.73
+   "ops": 95,
+   "descartadas": 474,
+   "neta": 279.51,
+   "dias": 10.67,
+   "semana": 183.45
   },
   {
    "capital": 2000,
    "ops": 115,
-   "descartadas": 469,
-   "neta": 363.35,
-   "dias": 10.8,
-   "semana": 235.51
+   "descartadas": 474,
+   "neta": 363.82,
+   "dias": 10.67,
+   "semana": 238.78
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 130,
-   "episodios": 2613,
-   "sospechosas": 29,
-   "realistaNeta": 279.74,
+   "horas": 130.8,
+   "episodios": 2848,
+   "sospechosas": 33,
+   "realistaNeta": 285.07,
    "capital": {
     "500": 56.23,
     "1000": 93.06,
-    "2000": 124.94
+    "2000": 126.27
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 68,
+  "n": 72,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8110,
-  "n": 1866,
-  "gan": 5630,
-  "nNeta": 615,
-  "neta": 966.34
+  "conDato": 8282,
+  "n": 1881,
+  "gan": 5643.88,
+  "nNeta": 620,
+  "neta": 968.59
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2473
+   "n": 2509
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3351
+   "n": 3460
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1527
+   "n": 1553
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 580
+   "n": 587
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 83
+   "n": 81
   }
  ],
  "porEvento": [
@@ -703,129 +703,129 @@
   },
   {
    "h": 1798300800000,
-   "n": 94
+   "n": 329
   }
  ],
  "recientes": [
   {
-   "inicio": 1798301699341,
-   "titulo": "Stoke City FC vs. Wrexham AFC",
-   "dur": 0.307,
-   "gan": 3.68,
-   "neta": 0.95,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301698805,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.042,
-   "gan": 2.98,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301698441,
-   "titulo": "Preston North End FC vs. Derby County FC",
-   "dur": 0.305,
-   "gan": 4.81,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301691702,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 5.743,
-   "gan": 34.44,
-   "neta": 12.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301685772,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.113,
-   "gan": 0.87,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301684937,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.428,
-   "gan": 3.97,
-   "neta": 1.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301684565,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.328,
-   "gan": 1.68,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301683554,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.145,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301682323,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.296,
+   "inicio": 1798304165020,
+   "titulo": "Hull City AFC vs. Liverpool FC - First Team to Score",
+   "dur": 80.708,
    "gan": 0.59,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301682170,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.146,
-   "gan": 0.53,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301681560,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.595,
-   "gan": 0.74,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301681463,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.081,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798301681292,
-   "titulo": "Preston North End FC vs. Derby County FC",
-   "dur": 0.146,
-   "gan": 0.54,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798301681336,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.039,
-   "gan": 0.66,
-   "neta": 0.19,
+   "inicio": 1798304142557,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304125971,
+   "titulo": "Rotherham United FC vs. Rochdale AFC",
+   "dur": 0.959,
+   "gan": 0.83,
+   "neta": 0.1,
    "lado": "si"
   },
   {
-   "inicio": 1798301681124,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.009,
-   "gan": 0.57,
-   "neta": 0.05,
+   "inicio": 1798304118065,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0.901,
+   "gan": 0.87,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798304087073,
+   "titulo": "Portsmouth FC vs. Watford FC",
+   "dur": 1,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798304084736,
+   "titulo": "Portsmouth FC vs. Watford FC",
+   "dur": 1.312,
+   "gan": 3.9,
+   "neta": 2.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798304081287,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0.772,
+   "gan": 0.91,
+   "neta": 0.35,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304080202,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0.01,
+   "gan": 0.55,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304076138,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 1.555,
+   "gan": 1.39,
+   "neta": 0.64,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304076045,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0.005,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304073283,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 2.639,
+   "gan": 3.58,
+   "neta": 2.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304067436,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 1.014,
+   "gan": 4.76,
+   "neta": 4.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304065582,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 1.014,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304064143,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 1.431,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798304063214,
+   "titulo": "Ipswich Town FC vs. Brentford FC",
+   "dur": 0.556,
+   "gan": 0.87,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
