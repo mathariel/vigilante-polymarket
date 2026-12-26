@@ -1,84 +1,84 @@
 {
- "actualizado": 1798298715649,
- "inicio": 1797356953031,
+ "actualizado": 1798301733339,
+ "inicio": 1797359218680,
  "ejecucion": {
-  "inicio": 1798295715218,
-  "fin": 1798298715649,
-  "mensajes": 12457241,
+  "inicio": 1798298732914,
+  "fin": 1798301733339,
+  "mensajes": 16308719,
   "reconexiones": 0,
-  "eventos": 618,
+  "eventos": 623,
   "errores": [],
-  "nuevos": 65,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 155,
+  "nuevosRentables": 2,
+  "nuevosNeta": 15.72
  },
- "total": 8111,
- "falsos": 3614,
+ "total": 8178,
+ "falsos": 3610,
  "largos": {
-  "episodios": 24431,
+  "episodios": 24376,
   "eventos": 123,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 94,
-  "eventos": 15
+  "episodios": 87,
+  "eventos": 12
  },
- "mediana": 0.302,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 3349,
-   "gan": 10017.32,
+   "n": 3363,
+   "gan": 10070.9,
    "nNeta": 1190,
-   "neta": 2017.18
+   "neta": 2027.16
   },
   {
    "s": 2,
-   "n": 1523,
-   "gan": 4836.42,
-   "nNeta": 490,
-   "neta": 789.01
+   "n": 1516,
+   "gan": 4839.42,
+   "nNeta": 484,
+   "neta": 791.5
   },
   {
    "s": 5,
    "n": 821,
-   "gan": 2127.18,
+   "gan": 2146.95,
    "nNeta": 229,
-   "neta": 287.49
+   "neta": 299.36
   },
   {
    "s": 30,
-   "n": 243,
-   "gan": 711.8,
+   "n": 241,
+   "gan": 697.78,
    "nNeta": 54,
    "neta": 80.54
   }
  ],
- "rentables": 3120,
+ "rentables": 3154,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 83,
-   "descartadas": 475,
-   "neta": 194.35,
-   "dias": 10.86,
-   "semana": 125.3
+   "ops": 85,
+   "descartadas": 469,
+   "neta": 198.22,
+   "dias": 10.8,
+   "semana": 128.48
   },
   {
    "capital": 1000,
-   "ops": 97,
-   "descartadas": 475,
-   "neta": 275.08,
-   "dias": 10.86,
-   "semana": 177.35
+   "ops": 96,
+   "descartadas": 469,
+   "neta": 280.37,
+   "dias": 10.8,
+   "semana": 181.73
   },
   {
    "capital": 2000,
-   "ops": 116,
-   "descartadas": 475,
-   "neta": 353.16,
-   "dias": 10.86,
-   "semana": 227.69
+   "ops": 115,
+   "descartadas": 469,
+   "neta": 363.35,
+   "dias": 10.8,
+   "semana": 235.51
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 129.2,
-   "episodios": 2458,
-   "sospechosas": 28,
-   "realistaNeta": 264.02,
+   "horas": 130,
+   "episodios": 2613,
+   "sospechosas": 29,
+   "realistaNeta": 279.74,
    "capital": {
-    "500": 50.65,
-    "1000": 82.24,
-    "2000": 109.22
+    "500": 56.23,
+    "1000": 93.06,
+    "2000": 124.94
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 67,
+  "n": 68,
   "top": [
    {
     "inicio": 1797831063544,
@@ -241,6 +241,16 @@
     "neta": 13.89,
     "costo": 85,
     "ret": 17.6
+   },
+   {
+    "inicio": 1798301218849,
+    "titulo": "Lowest temperature in Hong Kong on December 26?",
+    "lado": "si",
+    "dur": 0.024,
+    "gan": 14.06,
+    "neta": 13.92,
+    "costo": 53.52,
+    "ret": 26.3
    },
    {
     "inicio": 1797715827627,
@@ -291,47 +301,37 @@
     "neta": 8.93,
     "costo": 89.44,
     "ret": 10.5
-   },
-   {
-    "inicio": 1797771997066,
-    "titulo": "FC Vizela vs. FC Penafiel",
-    "lado": "si",
-    "dur": 0.688,
-    "gan": 9.13,
-    "neta": 7.22,
-    "costo": 71.87,
-    "ret": 12.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8044,
-  "n": 1870,
-  "gan": 5622.04,
-  "nNeta": 622,
-  "neta": 961.34
+  "conDato": 8110,
+  "n": 1866,
+  "gan": 5630,
+  "nNeta": 615,
+  "neta": 966.34
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2487
+   "n": 2473
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3272
+   "n": 3351
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1525
+   "n": 1527
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 578
+   "n": 580
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 85
+   "n": 83
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797933600000,
-   "n": 8
-  },
   {
    "h": 1797937200000,
    "n": 3
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798297200000,
-   "n": 61
+   "n": 122
+  },
+  {
+   "h": 1798300800000,
+   "n": 94
   }
  ],
  "recientes": [
   {
-   "inicio": 1798298715175,
-   "titulo": "Milton Keynes Dons FC vs. Leyton Orient FC",
-   "dur": 0.047,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298688748,
-   "titulo": "Southend United FC vs. Hornchurch FC",
-   "dur": 0.173,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298688274,
-   "titulo": "Southend United FC vs. Hornchurch FC",
-   "dur": 0.135,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298647671,
-   "titulo": "Bristol Rovers FC vs. Walsall FC",
-   "dur": 0.523,
-   "gan": 0.6,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298557394,
-   "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.057,
-   "gan": 0.81,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298550764,
-   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
-   "dur": 0.571,
-   "gan": 0.6,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298550532,
-   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
-   "dur": 0.157,
-   "gan": 2.24,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298520467,
+   "inicio": 1798301699341,
    "titulo": "Stoke City FC vs. Wrexham AFC",
-   "dur": 0.202,
-   "gan": 2.6,
-   "neta": 0,
+   "dur": 0.307,
+   "gan": 3.68,
+   "neta": 0.95,
    "lado": "si"
   },
   {
-   "inicio": 1798298418958,
-   "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
-   "dur": 0.306,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298395724,
-   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
-   "dur": 0.629,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298395478,
-   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
-   "dur": 0.065,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298395222,
-   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
-   "dur": 0.084,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798298388230,
+   "inicio": 1798301698805,
    "titulo": "Celtic FC vs. Motherwell FC",
-   "dur": 0.037,
-   "gan": 1.33,
-   "neta": 0.21,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298378587,
-   "titulo": "Huddersfield Town AFC vs. Blackpool FC",
-   "dur": 0.662,
-   "gan": 1.93,
-   "neta": 1.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798298358593,
-   "titulo": "Tottenham Hotspur FC vs. AFC Bournemouth",
-   "dur": 0.305,
-   "gan": 2.78,
+   "dur": 0.042,
+   "gan": 2.98,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301698441,
+   "titulo": "Preston North End FC vs. Derby County FC",
+   "dur": 0.305,
+   "gan": 4.81,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301691702,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 5.743,
+   "gan": 34.44,
+   "neta": 12.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301685772,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.113,
+   "gan": 0.87,
+   "neta": 0.16,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301684937,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.428,
+   "gan": 3.97,
+   "neta": 1.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301684565,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.328,
+   "gan": 1.68,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301683554,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.145,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301682323,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.296,
+   "gan": 0.59,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301682170,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.146,
+   "gan": 0.53,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301681560,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.595,
+   "gan": 0.74,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301681463,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.081,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301681292,
+   "titulo": "Preston North End FC vs. Derby County FC",
+   "dur": 0.146,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798301681336,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.039,
+   "gan": 0.66,
+   "neta": 0.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798301681124,
+   "titulo": "Celtic FC vs. Motherwell FC",
+   "dur": 0.009,
+   "gan": 0.57,
+   "neta": 0.05,
    "lado": "si"
   }
  ]
