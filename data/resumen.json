@@ -1,22 +1,22 @@
 {
- "actualizado": 1798280585168,
- "inicio": 1797330035048,
+ "actualizado": 1798283605716,
+ "inicio": 1797335990188,
  "ejecucion": {
-  "inicio": 1798277584782,
-  "fin": 1798280585168,
-  "mensajes": 9054320,
+  "inicio": 1798280605357,
+  "fin": 1798283605716,
+  "mensajes": 8405885,
   "reconexiones": 0,
-  "eventos": 586,
+  "eventos": 595,
   "errores": [],
-  "nuevos": 38,
-  "nuevosRentables": 17,
-  "nuevosNeta": 16.62
+  "nuevos": 6,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.47
  },
- "total": 7873,
- "falsos": 3618,
+ "total": 7879,
+ "falsos": 3620,
  "largos": {
-  "episodios": 24639,
-  "eventos": 122,
+  "episodios": 24634,
+  "eventos": 121,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3265,
-   "gan": 9829.78,
-   "nNeta": 1156,
-   "neta": 1953.3
+   "n": 3268,
+   "gan": 9823.54,
+   "nNeta": 1158,
+   "neta": 1955.42
   },
   {
    "s": 2,
-   "n": 1479,
-   "gan": 4769.42,
-   "nNeta": 474,
-   "neta": 782.47
+   "n": 1481,
+   "gan": 4773.19,
+   "nNeta": 475,
+   "neta": 784.12
   },
   {
    "s": 5,
-   "n": 800,
-   "gan": 2103.87,
-   "nNeta": 218,
-   "neta": 282.59
+   "n": 802,
+   "gan": 2110.01,
+   "nNeta": 219,
+   "neta": 284.24
   },
   {
    "s": 30,
-   "n": 236,
-   "gan": 701.87,
-   "nNeta": 50,
-   "neta": 77.32
+   "n": 237,
+   "gan": 703.64,
+   "nNeta": 51,
+   "neta": 78.97
   }
  ],
- "rentables": 3074,
+ "rentables": 3078,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 82,
-   "descartadas": 460,
-   "neta": 192.71,
-   "dias": 10.9,
-   "semana": 123.75
+   "ops": 83,
+   "descartadas": 461,
+   "neta": 193.18,
+   "dias": 10.85,
+   "semana": 124.61
   },
   {
    "capital": 1000,
-   "ops": 95,
-   "descartadas": 460,
-   "neta": 273.41,
-   "dias": 10.9,
-   "semana": 175.57
+   "ops": 96,
+   "descartadas": 461,
+   "neta": 273.88,
+   "dias": 10.85,
+   "semana": 176.66
   },
   {
    "capital": 2000,
-   "ops": 114,
-   "descartadas": 460,
-   "neta": 351.49,
-   "dias": 10.9,
-   "semana": 225.7
+   "ops": 115,
+   "descartadas": 461,
+   "neta": 351.96,
+   "dias": 10.85,
+   "semana": 227.02
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 124.2,
-   "episodios": 2125,
+   "horas": 125,
+   "episodios": 2132,
    "sospechosas": 24,
-   "realistaNeta": 254.67,
+   "realistaNeta": 256.79,
    "capital": {
-    "500": 48.48,
-    "1000": 80.07,
-    "2000": 107.05
+    "500": 48.95,
+    "1000": 80.54,
+    "2000": 107.52
    },
    "cumple": true
   }
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7810,
-  "n": 1822,
-  "gan": 5553.27,
-  "nNeta": 605,
-  "neta": 954.79
+  "conDato": 7816,
+  "n": 1825,
+  "gan": 5547.04,
+  "nNeta": 607,
+  "neta": 956.91
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2449
+   "n": 2451
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3128
+   "n": 3130
   },
   {
    "et": "1–5 s",
@@ -331,12 +331,12 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 564
+   "n": 565
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 151
+   "n": 152
   },
   {
    "et": "> 5 min",
@@ -375,8 +375,8 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 212,
-   "gan": 275.38,
+   "n": 213,
+   "gan": 277.38,
    "neta": 21.37,
    "mediana": 1.999
   },
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797897600000,
-   "n": 3
-  },
   {
    "h": 1797904800000,
    "n": 1
@@ -703,10 +699,70 @@
   },
   {
    "h": 1798279200000,
-   "n": 35
+   "n": 39
+  },
+  {
+   "h": 1798282800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798283027291,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 5.497,
+   "gan": 2,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798282918309,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 0.738,
+   "gan": 0.55,
+   "neta": 0.34,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798282918052,
+   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "dur": 0.005,
+   "gan": 1.75,
+   "neta": 0.97,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280761932,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.285,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280761911,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0,
+   "gan": 0.99,
+   "neta": 0.65,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280586370,
+   "titulo": "Elon Musk # tweets in December 2026?",
+   "dur": 131.631,
+   "gan": 1.77,
+   "neta": 1.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280689692,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 1.695,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798280574036,
    "titulo": "Elon Musk # tweets in December 2026?",
@@ -770,62 +826,6 @@
    "gan": 0.53,
    "neta": 0.17,
    "lado": "no"
-  },
-  {
-   "inicio": 1798280533635,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.011,
-   "gan": 0.63,
-   "neta": 0.24,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280533627,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.003,
-   "gan": 1.43,
-   "neta": 1.02,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280532891,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.731,
-   "gan": 1,
-   "neta": 0.51,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280532759,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.101,
-   "gan": 7.77,
-   "neta": 3.59,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280263377,
-   "titulo": "Elon Musk # tweets in December 2026?",
-   "dur": 11.829,
-   "gan": 1.08,
-   "neta": 1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798280190729,
-   "titulo": "Elon Musk # tweets in December 2026?",
-   "dur": 69.476,
-   "gan": 1.76,
-   "neta": 1.62,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798280233718,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.119,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
