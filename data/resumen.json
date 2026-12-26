@@ -1,84 +1,84 @@
 {
- "actualizado": 1798277561788,
- "inicio": 1797320350515,
+ "actualizado": 1798280585168,
+ "inicio": 1797330035048,
  "ejecucion": {
-  "inicio": 1798274561534,
-  "fin": 1798277561788,
-  "mensajes": 9796375,
+  "inicio": 1798277584782,
+  "fin": 1798280585168,
+  "mensajes": 9054320,
   "reconexiones": 0,
-  "eventos": 583,
+  "eventos": 586,
   "errores": [],
-  "nuevos": 27,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.2
+  "nuevos": 38,
+  "nuevosRentables": 17,
+  "nuevosNeta": 16.62
  },
- "total": 7836,
+ "total": 7873,
  "falsos": 3618,
  "largos": {
-  "episodios": 24669,
-  "eventos": 123,
+  "episodios": 24639,
+  "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 104,
+  "episodios": 99,
   "eventos": 16
  },
- "mediana": 0.302,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3241,
-   "gan": 9799.78,
-   "nNeta": 1137,
-   "neta": 1934.93
+   "n": 3265,
+   "gan": 9829.78,
+   "nNeta": 1156,
+   "neta": 1953.3
   },
   {
    "s": 2,
-   "n": 1466,
-   "gan": 4753.33,
-   "nNeta": 461,
-   "neta": 767.89
+   "n": 1479,
+   "gan": 4769.42,
+   "nNeta": 474,
+   "neta": 782.47
   },
   {
    "s": 5,
-   "n": 788,
-   "gan": 2088.31,
-   "nNeta": 206,
-   "neta": 268.48
+   "n": 800,
+   "gan": 2103.87,
+   "nNeta": 218,
+   "neta": 282.59
   },
   {
    "s": 30,
-   "n": 231,
-   "gan": 696.15,
-   "nNeta": 45,
-   "neta": 72.17
+   "n": 236,
+   "gan": 701.87,
+   "nNeta": 50,
+   "neta": 77.32
   }
  ],
- "rentables": 3047,
+ "rentables": 3074,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
-   "descartadas": 444,
-   "neta": 192.41,
-   "dias": 10.87,
-   "semana": 123.95
+   "ops": 82,
+   "descartadas": 460,
+   "neta": 192.71,
+   "dias": 10.9,
+   "semana": 123.75
   },
   {
    "capital": 1000,
-   "ops": 94,
-   "descartadas": 444,
-   "neta": 273.11,
-   "dias": 10.87,
-   "semana": 175.94
+   "ops": 95,
+   "descartadas": 460,
+   "neta": 273.41,
+   "dias": 10.9,
+   "semana": 175.57
   },
   {
    "capital": 2000,
-   "ops": 113,
-   "descartadas": 444,
-   "neta": 351.19,
-   "dias": 10.87,
-   "semana": 226.24
+   "ops": 114,
+   "descartadas": 460,
+   "neta": 351.49,
+   "dias": 10.9,
+   "semana": 225.7
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 123.3,
-   "episodios": 2087,
+   "horas": 124.2,
+   "episodios": 2125,
    "sospechosas": 24,
-   "realistaNeta": 238.05,
+   "realistaNeta": 254.67,
    "capital": {
-    "500": 48.18,
-    "1000": 79.77,
-    "2000": 106.75
+    "500": 48.48,
+    "1000": 80.07,
+    "2000": 107.05
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 64,
+  "n": 63,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7772,
-  "n": 1805,
-  "gan": 5534.36,
-  "nNeta": 588,
-  "neta": 938.17
+  "conDato": 7810,
+  "n": 1822,
+  "gan": 5553.27,
+  "nNeta": 605,
+  "neta": 954.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2444
+   "n": 2449
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3111
+   "n": 3128
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1486
+   "n": 1489
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 557
+   "n": 564
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 146
+   "n": 151
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797894000000,
-   "n": 3
-  },
   {
    "h": 1797897600000,
    "n": 3
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798275600000,
-   "n": 8
+   "n": 11
+  },
+  {
+   "h": 1798279200000,
+   "n": 35
   }
  ],
  "recientes": [
   {
-   "inicio": 1798277220221,
+   "inicio": 1798280574036,
+   "titulo": "Elon Musk # tweets in December 2026?",
+   "dur": 10.749,
+   "gan": 1.77,
+   "neta": 1.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280275280,
+   "titulo": "Elon Musk # tweets in December 2026?",
+   "dur": 298.737,
+   "gan": 1.49,
+   "neta": 1.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280542332,
    "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.867,
-   "gan": 2.22,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798277215896,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.085,
-   "gan": 0.5,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798276883662,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.771,
-   "gan": 0.61,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798276754618,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.097,
-   "gan": 1.1,
-   "neta": 0.58,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798276185352,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.846,
-   "gan": 0.54,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798276130440,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.728,
-   "gan": 0.52,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798276005691,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 1.27,
-   "gan": 12.56,
-   "neta": 5.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275613992,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.106,
-   "gan": 0.56,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275536289,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.605,
+   "dur": 1.881,
    "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275373857,
-   "titulo": "Java United FC vs. Dewa United - Halftime Result",
-   "dur": 1.36,
-   "gan": 3.38,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275371087,
-   "titulo": "Java United FC vs. Dewa United - Halftime Result",
-   "dur": 2.528,
-   "gan": 3.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275161202,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 4.932,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798275111025,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC - Halftime Result",
-   "dur": 0.154,
-   "gan": 0.71,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798274938797,
-   "titulo": "Bali United vs. Persebaya Surabaya - Halftime Result",
-   "dur": 0.255,
-   "gan": 0.6,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798274938766,
-   "titulo": "Bali United vs. Persebaya Surabaya",
-   "dur": 0.098,
-   "gan": 0.54,
-   "neta": 0.39,
+   "neta": 0.11,
    "lado": "no"
+  },
+  {
+   "inicio": 1798280540733,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.225,
+   "gan": 0.52,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280537029,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.106,
+   "gan": 0.98,
+   "neta": 0.23,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280536828,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.183,
+   "gan": 0.56,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280536425,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.3,
+   "gan": 0.56,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280533649,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.018,
+   "gan": 0.53,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280533635,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.011,
+   "gan": 0.63,
+   "neta": 0.24,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280533627,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.003,
+   "gan": 1.43,
+   "neta": 1.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280532891,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.731,
+   "gan": 1,
+   "neta": 0.51,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280532759,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.101,
+   "gan": 7.77,
+   "neta": 3.59,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798280263377,
+   "titulo": "Elon Musk # tweets in December 2026?",
+   "dur": 11.829,
+   "gan": 1.08,
+   "neta": 1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280190729,
+   "titulo": "Elon Musk # tweets in December 2026?",
+   "dur": 69.476,
+   "gan": 1.76,
+   "neta": 1.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798280233718,
+   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
+   "dur": 0.119,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
