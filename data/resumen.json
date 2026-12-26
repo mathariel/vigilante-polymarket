@@ -1,84 +1,84 @@
 {
- "actualizado": 1798292676131,
- "inicio": 1797339061724,
+ "actualizado": 1798295697731,
+ "inicio": 1797342113559,
  "ejecucion": {
-  "inicio": 1798289675851,
-  "fin": 1798292676131,
-  "mensajes": 10177812,
+  "inicio": 1798292697335,
+  "fin": 1798295697731,
+  "mensajes": 10452852,
   "reconexiones": 0,
-  "eventos": 622,
+  "eventos": 620,
   "errores": [],
-  "nuevos": 50,
+  "nuevos": 157,
   "nuevosRentables": 4,
-  "nuevosNeta": 0.59
+  "nuevosNeta": 1.36
  },
- "total": 7983,
- "falsos": 3665,
+ "total": 8113,
+ "falsos": 3645,
  "largos": {
-  "episodios": 24496,
+  "episodios": 24395,
   "eventos": 122,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 99,
-  "eventos": 16
+  "episodios": 94,
+  "eventos": 15
  },
- "mediana": 0.305,
+ "mediana": 0.299,
  "captura": [
   {
    "s": 0.5,
-   "n": 3319,
-   "gan": 9919.01,
-   "nNeta": 1181,
-   "neta": 1978.74
+   "n": 3343,
+   "gan": 9984.71,
+   "nNeta": 1189,
+   "neta": 2015.03
   },
   {
    "s": 2,
-   "n": 1510,
-   "gan": 4809.34,
-   "nNeta": 490,
-   "neta": 789.99
+   "n": 1522,
+   "gan": 4822.12,
+   "nNeta": 491,
+   "neta": 790.71
   },
   {
    "s": 5,
-   "n": 819,
-   "gan": 2132.06,
+   "n": 821,
+   "gan": 2127.56,
    "nNeta": 230,
-   "neta": 288.55
+   "neta": 289.19
   },
   {
    "s": 30,
-   "n": 241,
-   "gan": 710.58,
-   "nNeta": 53,
-   "neta": 79.85
+   "n": 242,
+   "gan": 710.82,
+   "nNeta": 54,
+   "neta": 80.54
   }
  ],
- "rentables": 3116,
+ "rentables": 3129,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 84,
-   "descartadas": 475,
-   "neta": 194.36,
-   "dias": 10.96,
-   "semana": 124.17
+   "ops": 83,
+   "descartadas": 476,
+   "neta": 194.35,
+   "dias": 10.84,
+   "semana": 125.49
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 475,
-   "neta": 275.06,
-   "dias": 10.96,
-   "semana": 175.73
+   "descartadas": 476,
+   "neta": 275.08,
+   "dias": 10.84,
+   "semana": 177.62
   },
   {
    "capital": 2000,
    "ops": 116,
-   "descartadas": 475,
-   "neta": 353.14,
-   "dias": 10.96,
-   "semana": 225.6
+   "descartadas": 476,
+   "neta": 353.16,
+   "dias": 10.84,
+   "semana": 228.03
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 127.5,
-   "episodios": 2236,
-   "sospechosas": 26,
-   "realistaNeta": 262.66,
+   "horas": 128.3,
+   "episodios": 2393,
+   "sospechosas": 28,
+   "realistaNeta": 264.02,
    "capital": {
-    "500": 50.13,
-    "1000": 81.72,
-    "2000": 108.7
+    "500": 50.65,
+    "1000": 82.24,
+    "2000": 109.22
    },
    "cumple": true
   }
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 65,
+  "n": 67,
   "top": [
    {
     "inicio": 1797831063544,
@@ -253,6 +253,16 @@
     "ret": 13.6
    },
    {
+    "inicio": 1798292985500,
+    "titulo": "PSS Sleman vs. Persija Jakarta",
+    "lado": "si",
+    "dur": 0.855,
+    "gan": 13.4,
+    "neta": 11.23,
+    "costo": 70.56,
+    "ret": 19
+   },
+   {
     "inicio": 1797777175984,
     "titulo": "Neftchi Baku PFC vs. Gabala FK",
     "lado": "si",
@@ -273,6 +283,16 @@
     "ret": 21.2
    },
    {
+    "inicio": 1798294543574,
+    "titulo": "Club Brugge vs. Royal Charleroi SC",
+    "lado": "no",
+    "dur": 0.774,
+    "gan": 9.38,
+    "neta": 8.93,
+    "costo": 89.44,
+    "ret": 10.5
+   },
+   {
     "inicio": 1797771997066,
     "titulo": "FC Vizela vs. FC Penafiel",
     "lado": "si",
@@ -281,62 +301,42 @@
     "neta": 7.22,
     "costo": 71.87,
     "ret": 12.7
-   },
-   {
-    "inicio": 1797663370703,
-    "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
-    "lado": "si",
-    "dur": 0.721,
-    "gan": 8.76,
-    "neta": 6.7,
-    "costo": 69.24,
-    "ret": 12.7
-   },
-   {
-    "inicio": 1797970279669,
-    "titulo": "SC Braga vs. Académico de Viseu FC",
-    "lado": "no",
-    "dur": 0.757,
-    "gan": 7.81,
-    "neta": 6.94,
-    "costo": 72.19,
-    "ret": 10.8
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7918,
-  "n": 1854,
-  "gan": 5583.19,
-  "nNeta": 622,
-  "neta": 962.78
+  "conDato": 8046,
+  "n": 1867,
+  "gan": 5600.02,
+  "nNeta": 623,
+  "neta": 963.04
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2475
+   "n": 2512
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3175
+   "n": 3250
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1507
+   "n": 1523
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 578
+   "n": 579
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 156
+   "n": 157
   },
   {
    "et": "> 5 min",
@@ -367,18 +367,18 @@
    "mediana": 0.333
   },
   {
+   "titulo": "Test Match: South Africa vs England",
+   "n": 279,
+   "gan": 346.42,
+   "neta": 21.37,
+   "mediana": 0.949
+  },
+  {
    "titulo": "Sporting CP vs. Estoril Praia",
    "n": 235,
    "gan": 359,
    "neta": 18.3,
    "mediana": 0.209
-  },
-  {
-   "titulo": "Test Match: South Africa vs England",
-   "n": 220,
-   "gan": 290.23,
-   "neta": 21.37,
-   "mediana": 2
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797922800000,
-   "n": 3
-  },
   {
    "h": 1797930000000,
    "n": 5
@@ -703,127 +699,131 @@
   },
   {
    "h": 1798290000000,
-   "n": 43
+   "n": 111
+  },
+  {
+   "h": 1798293600000,
+   "n": 89
   }
  ],
  "recientes": [
   {
-   "inicio": 1798292654402,
+   "inicio": 1798293506236,
    "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 0.247,
-   "gan": 0.56,
-   "neta": 0,
+   "dur": 2191.104,
+   "gan": 0.61,
+   "neta": 0.52,
    "lado": "no"
   },
   {
-   "inicio": 1798292652411,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 0.408,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798292652169,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 0.098,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798292641866,
-   "titulo": "PSS Sleman vs. Persija Jakarta",
-   "dur": 0.826,
-   "gan": 0.68,
-   "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798292641837,
-   "titulo": "PSS Sleman vs. Persija Jakarta",
-   "dur": 0.008,
-   "gan": 0.67,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798292490091,
-   "titulo": "Aldershot Town FC vs. Woking FC",
-   "dur": 0.299,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798292440534,
-   "titulo": "PSS Sleman vs. Persija Jakarta",
-   "dur": 5.499,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798292422542,
-   "titulo": "Club Brugge vs. Royal Charleroi SC",
-   "dur": 0.853,
-   "gan": 0.7,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798292376386,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 0.307,
-   "gan": 3.3,
-   "neta": 2.94,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798292358974,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 0.948,
+   "inicio": 1798293086132,
+   "titulo": "Persijap Jepara vs. PSM Makassar",
+   "dur": 2611.208,
    "gan": 0.75,
+   "neta": 0.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798295584672,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.117,
+   "gan": 1.19,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798292327273,
-   "titulo": "Aldershot Town FC vs. Woking FC",
-   "dur": 0.033,
-   "gan": 2,
+   "inicio": 1798295584453,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.102,
+   "gan": 1.19,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798292203526,
-   "titulo": "Bolton Wanderers FC vs. Burnley FC",
-   "dur": 0.497,
-   "gan": 0.96,
+   "inicio": 1798295584250,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.099,
+   "gan": 1.19,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798291886010,
-   "titulo": "Persijap Jepara vs. PSM Makassar",
-   "dur": 3.515,
-   "gan": 0.63,
+   "inicio": 1798295584030,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.117,
+   "gan": 1.19,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798291837245,
-   "titulo": "Persijap Jepara vs. PSM Makassar",
-   "dur": 0.182,
-   "gan": 1.63,
+   "inicio": 1798295583799,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.12,
+   "gan": 1.19,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798291799735,
-   "titulo": "Port FC vs. Uthai Thani FC",
-   "dur": 1.491,
-   "gan": 0.62,
+   "inicio": 1798295583560,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.103,
+   "gan": 1.19,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295583348,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.102,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295583091,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.118,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295582872,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.109,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295582645,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.115,
+   "gan": 0.95,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295582541,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.001,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295581969,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.08,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798295581722,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.139,
+   "gan": 0.7,
    "neta": 0,
    "lado": "no"
   }
