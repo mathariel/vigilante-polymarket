@@ -1,21 +1,21 @@
 {
- "actualizado": 1798283605716,
- "inicio": 1797335990188,
+ "actualizado": 1798286625480,
+ "inicio": 1797339061724,
  "ejecucion": {
-  "inicio": 1798280605357,
-  "fin": 1798283605716,
-  "mensajes": 8405885,
-  "reconexiones": 0,
-  "eventos": 595,
+  "inicio": 1798283625160,
+  "fin": 1798286625480,
+  "mensajes": 8692957,
+  "reconexiones": 1,
+  "eventos": 593,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.47
+  "nuevos": 19,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7879,
- "falsos": 3620,
+ "total": 7898,
+ "falsos": 3623,
  "largos": {
-  "episodios": 24634,
+  "episodios": 24615,
   "eventos": 121,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 99,
   "eventos": 16
  },
- "mediana": 0.303,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 3268,
-   "gan": 9823.54,
-   "nNeta": 1158,
-   "neta": 1955.42
+   "n": 3281,
+   "gan": 9851.64,
+   "nNeta": 1160,
+   "neta": 1959.72
   },
   {
    "s": 2,
-   "n": 1481,
-   "gan": 4773.19,
+   "n": 1489,
+   "gan": 4787,
    "nNeta": 475,
    "neta": 784.12
   },
   {
    "s": 5,
-   "n": 802,
-   "gan": 2110.01,
+   "n": 807,
+   "gan": 2117.92,
    "nNeta": 219,
    "neta": 284.24
   },
   {
    "s": 30,
-   "n": 237,
-   "gan": 703.64,
+   "n": 239,
+   "gan": 709.42,
    "nNeta": 51,
    "neta": 78.97
   }
  ],
- "rentables": 3078,
+ "rentables": 3079,
  "porCapital": [
   {
    "capital": 500,
    "ops": 83,
    "descartadas": 461,
    "neta": 193.18,
-   "dias": 10.85,
-   "semana": 124.61
+   "dias": 10.89,
+   "semana": 124.21
   },
   {
    "capital": 1000,
    "ops": 96,
    "descartadas": 461,
    "neta": 273.88,
-   "dias": 10.85,
-   "semana": 176.66
+   "dias": 10.89,
+   "semana": 176.1
   },
   {
    "capital": 2000,
    "ops": 115,
    "descartadas": 461,
    "neta": 351.96,
-   "dias": 10.85,
-   "semana": 227.02
+   "dias": 10.89,
+   "semana": 226.3
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 125,
-   "episodios": 2132,
+   "horas": 125.8,
+   "episodios": 2151,
    "sospechosas": 24,
    "realistaNeta": 256.79,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7816,
-  "n": 1825,
-  "gan": 5547.04,
+  "conDato": 7835,
+  "n": 1833,
+  "gan": 5560.85,
   "nNeta": 607,
   "neta": 956.91
  },
@@ -316,27 +316,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2451
+   "n": 2455
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3130
+   "n": 3137
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1489
+   "n": 1492
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 565
+   "n": 568
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 152
+   "n": 154
   },
   {
    "et": "> 5 min",
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 213,
-   "gan": 277.38,
+   "n": 220,
+   "gan": 290.23,
    "neta": 21.37,
-   "mediana": 1.999
+   "mediana": 2
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797904800000,
-   "n": 1
-  },
   {
    "h": 1797919200000,
    "n": 1
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798282800000,
-   "n": 3
+   "n": 21
+  },
+  {
+   "h": 1798286400000,
+   "n": 1
   }
  ],
  "recientes": [
   {
-   "inicio": 1798283027291,
+   "inicio": 1798286415454,
+   "titulo": "Persijap Jepara vs. PSM Makassar",
+   "dur": 0.887,
+   "gan": 1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798286323436,
+   "titulo": "Prachuap FC vs. Ayutthaya United FC",
+   "dur": 0.771,
+   "gan": 1.11,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285812705,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 5.497,
-   "gan": 2,
+   "dur": 72.436,
+   "gan": 4.95,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798282918309,
-   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
-   "dur": 0.738,
-   "gan": 0.55,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798282918052,
-   "titulo": "Elon Musk # tweets December 24 - December 26, 2026?",
-   "dur": 0.005,
-   "gan": 1.75,
-   "neta": 0.97,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798280761932,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.285,
-   "gan": 1.03,
+   "inicio": 1798285801472,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.512,
+   "gan": 1.9,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280761911,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0,
-   "gan": 0.99,
-   "neta": 0.65,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280586370,
-   "titulo": "Elon Musk # tweets in December 2026?",
-   "dur": 131.631,
-   "gan": 1.77,
-   "neta": 1.65,
    "lado": "si"
   },
   {
-   "inicio": 1798280689692,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 1.695,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798280574036,
-   "titulo": "Elon Musk # tweets in December 2026?",
-   "dur": 10.749,
-   "gan": 1.77,
-   "neta": 1.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798280275280,
-   "titulo": "Elon Musk # tweets in December 2026?",
-   "dur": 298.737,
-   "gan": 1.49,
-   "neta": 1.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798280542332,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 1.881,
-   "gan": 0.55,
+   "inicio": 1798285742031,
+   "titulo": "Buriram United vs. Bangkok United FC",
+   "dur": 0.794,
+   "gan": 0.82,
    "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285546800,
+   "titulo": "Prachuap FC vs. Ayutthaya United FC",
+   "dur": 0.436,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798280540733,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.225,
-   "gan": 0.52,
-   "neta": 0.01,
+   "inicio": 1798285505439,
+   "titulo": "Prachuap FC vs. Ayutthaya United FC",
+   "dur": 0.835,
+   "gan": 3.16,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798280537029,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.106,
-   "gan": 0.98,
-   "neta": 0.23,
+   "inicio": 1798285440245,
+   "titulo": "Prachuap FC vs. Ayutthaya United FC",
+   "dur": 0.763,
+   "gan": 0.71,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798280536828,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.183,
-   "gan": 0.56,
-   "neta": 0.04,
+   "inicio": 1798285440179,
+   "titulo": "Prachuap FC vs. Ayutthaya United FC",
+   "dur": 0.005,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798280536425,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.3,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "no"
+   "inicio": 1798285421503,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 3.322,
+   "gan": 3.6,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798280533649,
-   "titulo": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-   "dur": 0.018,
-   "gan": 0.53,
-   "neta": 0.17,
+   "inicio": 1798285353052,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 44.511,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285335082,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 12.013,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285332404,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.344,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285328875,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 3.288,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798285159927,
+   "titulo": "Buriram United vs. Bangkok United FC",
+   "dur": 0.099,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "no"
   }
  ]
