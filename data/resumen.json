@@ -1,22 +1,22 @@
 {
- "actualizado": 1798289643129,
+ "actualizado": 1798292676131,
  "inicio": 1797339061724,
  "ejecucion": {
-  "inicio": 1798286642769,
-  "fin": 1798289643129,
-  "mensajes": 9593775,
-  "reconexiones": 1,
-  "eventos": 614,
+  "inicio": 1798289675851,
+  "fin": 1798292676131,
+  "mensajes": 10177812,
+  "reconexiones": 0,
+  "eventos": 622,
   "errores": [],
-  "nuevos": 34,
-  "nuevosRentables": 10,
-  "nuevosNeta": 4.84
+  "nuevos": 50,
+  "nuevosRentables": 4,
+  "nuevosNeta": 0.59
  },
- "total": 7932,
- "falsos": 3644,
+ "total": 7983,
+ "falsos": 3665,
  "largos": {
-  "episodios": 24563,
-  "eventos": 121,
+  "episodios": 24496,
+  "eventos": 122,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3296,
-   "gan": 9883.61,
-   "nNeta": 1173,
-   "neta": 1973
+   "n": 3319,
+   "gan": 9919.01,
+   "nNeta": 1181,
+   "neta": 1978.74
   },
   {
    "s": 2,
-   "n": 1499,
-   "gan": 4794.67,
-   "nNeta": 485,
-   "neta": 788.96
+   "n": 1510,
+   "gan": 4809.34,
+   "nNeta": 490,
+   "neta": 789.99
   },
   {
    "s": 5,
-   "n": 814,
-   "gan": 2121.77,
-   "nNeta": 226,
-   "neta": 287.11
+   "n": 819,
+   "gan": 2132.06,
+   "nNeta": 230,
+   "neta": 288.55
   },
   {
    "s": 30,
-   "n": 240,
-   "gan": 710,
-   "nNeta": 52,
-   "neta": 79.41
+   "n": 241,
+   "gan": 710.58,
+   "nNeta": 53,
+   "neta": 79.85
   }
  ],
- "rentables": 3101,
+ "rentables": 3116,
  "porCapital": [
   {
    "capital": 500,
    "ops": 84,
-   "descartadas": 470,
+   "descartadas": 475,
    "neta": 194.36,
-   "dias": 10.92,
-   "semana": 124.57
+   "dias": 10.96,
+   "semana": 124.17
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 470,
+   "descartadas": 475,
    "neta": 275.06,
-   "dias": 10.92,
-   "semana": 176.29
+   "dias": 10.96,
+   "semana": 175.73
   },
   {
    "capital": 2000,
    "ops": 116,
-   "descartadas": 470,
+   "descartadas": 475,
    "neta": 353.14,
-   "dias": 10.92,
-   "semana": 226.33
+   "dias": 10.96,
+   "semana": 225.6
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 126.7,
-   "episodios": 2185,
-   "sospechosas": 24,
-   "realistaNeta": 261.63,
+   "horas": 127.5,
+   "episodios": 2236,
+   "sospechosas": 26,
+   "realistaNeta": 262.66,
    "capital": {
     "500": 50.13,
     "1000": 81.72,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 63,
+  "n": 65,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7869,
-  "n": 1843,
-  "gan": 5568.52,
-  "nNeta": 617,
-  "neta": 961.75
+  "conDato": 7918,
+  "n": 1854,
+  "gan": 5583.19,
+  "nNeta": 622,
+  "neta": 962.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2465
+   "n": 2475
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3149
+   "n": 3175
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1497
+   "n": 1507
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 574
+   "n": 578
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 155
+   "n": 156
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797919200000,
-   "n": 1
-  },
   {
    "h": 1797922800000,
    "n": 3
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798286400000,
-   "n": 35
+   "n": 43
+  },
+  {
+   "h": 1798290000000,
+   "n": 43
   }
  ],
  "recientes": [
   {
-   "inicio": 1798289489863,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 152.91,
-   "gan": 0.58,
+   "inicio": 1798292654402,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 0.247,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798292652411,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 0.408,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798292652169,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 0.098,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798292641866,
+   "titulo": "PSS Sleman vs. Persija Jakarta",
+   "dur": 0.826,
+   "gan": 0.68,
+   "neta": 0.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798292641837,
+   "titulo": "PSS Sleman vs. Persija Jakarta",
+   "dur": 0.008,
+   "gan": 0.67,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798292490091,
+   "titulo": "Aldershot Town FC vs. Woking FC",
+   "dur": 0.299,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798292440534,
+   "titulo": "PSS Sleman vs. Persija Jakarta",
+   "dur": 5.499,
+   "gan": 0.93,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798292422542,
+   "titulo": "Club Brugge vs. Royal Charleroi SC",
+   "dur": 0.853,
+   "gan": 0.7,
    "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1798289558933,
-   "titulo": "Aldershot Town FC vs. Woking FC",
-   "dur": 0.034,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289483674,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 6.139,
-   "gan": 0.56,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289476859,
-   "titulo": "Aldershot Town FC vs. Woking FC",
-   "dur": 0.058,
-   "gan": 0.5,
-   "neta": 0.16,
+   "inicio": 1798292376386,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 0.307,
+   "gan": 3.3,
+   "neta": 2.94,
    "lado": "no"
   },
   {
-   "inicio": 1798289476854,
-   "titulo": "Aldershot Town FC vs. Woking FC",
-   "dur": 0.004,
-   "gan": 0.5,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798289473328,
-   "titulo": "Aston Villa FC vs. Leeds United FC",
-   "dur": 0.202,
-   "gan": 0.74,
+   "inicio": 1798292358974,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 0.948,
+   "gan": 0.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798289449406,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 14.814,
-   "gan": 0.58,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289443504,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 5.819,
-   "gan": 0.56,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289408468,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 14.178,
-   "gan": 0.53,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289402163,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 6.261,
-   "gan": 0.51,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289367898,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 13.784,
-   "gan": 0.53,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289365433,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 2.404,
-   "gan": 0.51,
-   "neta": 0.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289347521,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 3.953,
-   "gan": 0.53,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798289231513,
-   "titulo": "Sheffield United FC vs. Middlesbrough FC",
-   "dur": 0.868,
-   "gan": 1.58,
-   "neta": 0.43,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798289198642,
-   "titulo": "Chiangrai United vs. Rayong FC",
-   "dur": 0.362,
-   "gan": 2.27,
+   "inicio": 1798292327273,
+   "titulo": "Aldershot Town FC vs. Woking FC",
+   "dur": 0.033,
+   "gan": 2,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798292203526,
+   "titulo": "Bolton Wanderers FC vs. Burnley FC",
+   "dur": 0.497,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798291886010,
+   "titulo": "Persijap Jepara vs. PSM Makassar",
+   "dur": 3.515,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798291837245,
+   "titulo": "Persijap Jepara vs. PSM Makassar",
+   "dur": 0.182,
+   "gan": 1.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798291799735,
+   "titulo": "Port FC vs. Uthai Thani FC",
+   "dur": 1.491,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
