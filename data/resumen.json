@@ -1,84 +1,84 @@
 {
- "actualizado": 1798241284439,
+ "actualizado": 1798244301092,
  "inicio": 1797284702366,
  "ejecucion": {
-  "inicio": 1798238284035,
-  "fin": 1798241284439,
-  "mensajes": 7821749,
-  "reconexiones": 1,
-  "eventos": 558,
+  "inicio": 1798241300773,
+  "fin": 1798244301092,
+  "mensajes": 7467249,
+  "reconexiones": 0,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.13
+  "nuevos": 12,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7793,
- "falsos": 3585,
+ "total": 7726,
+ "falsos": 3575,
  "largos": {
-  "episodios": 24729,
-  "eventos": 126,
+  "episodios": 24808,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 107,
+  "episodios": 106,
   "eventos": 18
  },
- "mediana": 0.305,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 3237,
-   "gan": 9798.44,
-   "nNeta": 1138,
-   "neta": 1945.19
+   "n": 3219,
+   "gan": 9725.83,
+   "nNeta": 1129,
+   "neta": 1931.93
   },
   {
    "s": 2,
-   "n": 1456,
-   "gan": 4741.71,
-   "nNeta": 461,
-   "neta": 768.32
+   "n": 1455,
+   "gan": 4718.71,
+   "nNeta": 457,
+   "neta": 765.62
   },
   {
    "s": 5,
-   "n": 777,
-   "gan": 2067.97,
-   "nNeta": 204,
-   "neta": 267.97
+   "n": 779,
+   "gan": 2056.56,
+   "nNeta": 201,
+   "neta": 265.31
   },
   {
    "s": 30,
-   "n": 228,
-   "gan": 693.06,
+   "n": 227,
+   "gan": 692.41,
    "nNeta": 43,
    "neta": 71.13
   }
  ],
- "rentables": 3035,
+ "rentables": 3000,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 83,
-   "descartadas": 442,
-   "neta": 194.77,
-   "dias": 11.06,
-   "semana": 123.24
+   "ops": 82,
+   "descartadas": 439,
+   "neta": 193.19,
+   "dias": 10.96,
+   "semana": 123.42
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 442,
-   "neta": 275.47,
-   "dias": 11.06,
-   "semana": 174.31
+   "ops": 95,
+   "descartadas": 439,
+   "neta": 273.89,
+   "dias": 10.96,
+   "semana": 174.97
   },
   {
    "capital": 2000,
-   "ops": 115,
-   "descartadas": 442,
-   "neta": 353.55,
-   "dias": 11.06,
-   "semana": 223.71
+   "ops": 114,
+   "descartadas": 439,
+   "neta": 351.97,
+   "dias": 10.96,
+   "semana": 224.85
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 113.3,
-   "episodios": 1939,
+   "horas": 114.2,
+   "episodios": 1951,
    "sospechosas": 24,
    "realistaNeta": 234.08,
    "capital": {
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7727,
-  "n": 1794,
-  "gan": 5524.56,
-  "nNeta": 588,
-  "neta": 941.57
+  "conDato": 7660,
+  "n": 1792,
+  "gan": 5500.5,
+  "nNeta": 584,
+  "neta": 938.87
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2426
+   "n": 2405
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3090
+   "n": 3057
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1492
+   "n": 1478
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 549
+   "n": 552
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 144
+   "n": 143
   },
   {
    "et": "> 5 min",
@@ -353,18 +353,18 @@
    "mediana": 0.072
   },
   {
+   "titulo": "Test Match: Australia vs New Zealand",
+   "n": 290,
+   "gan": 673.48,
+   "neta": 58.09,
+   "mediana": 1.349
+  },
+  {
    "titulo": "FC Basel 1893 vs. FC Zurich",
    "n": 288,
    "gan": 719,
    "neta": 258.63,
    "mediana": 0.333
-  },
-  {
-   "titulo": "Test Match: Australia vs New Zealand",
-   "n": 278,
-   "gan": 664,
-   "neta": 58.09,
-   "mediana": 1.193
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -703,10 +703,106 @@
   },
   {
    "h": 1798239600000,
-   "n": 2
+   "n": 14
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798242467620,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 14.256,
+   "gan": 1.07,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242438044,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 29.56,
+   "gan": 1.15,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242434664,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.349,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242422778,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.912,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242396028,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 26.642,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242371849,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 24.166,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242345818,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 10.235,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242331762,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.517,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242272698,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.132,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242128670,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.418,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798242093962,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 6.754,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798241765175,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.574,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798241015191,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
@@ -730,102 +826,6 @@
    "gan": 1.03,
    "neta": 0.13,
    "lado": "si"
-  },
-  {
-   "inicio": 1798237281488,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 0.016,
-   "gan": 1.82,
-   "neta": 1.82,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798237280029,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 0.576,
-   "gan": 0.72,
-   "neta": 0.72,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798234106208,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 26.801,
-   "gan": 0.55,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798219322850,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.136,
-   "gan": 2.3,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798219097950,
-   "titulo": "Kawkab AC vs. Fath Union Sport",
-   "dur": 0.211,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798218931604,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 2.137,
-   "gan": 1.13,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798218922227,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.666,
-   "gan": 1.18,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798218133149,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.784,
-   "gan": 2,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798217831358,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.105,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798217829062,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.099,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798217828758,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.201,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798217828359,
-   "titulo": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE)",
-   "dur": 0.297,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
