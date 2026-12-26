@@ -1,21 +1,21 @@
 {
- "actualizado": 1798253370010,
+ "actualizado": 1798256386326,
  "inicio": 1797296774263,
  "ejecucion": {
-  "inicio": 1798250369690,
-  "fin": 1798253370010,
-  "mensajes": 7905102,
+  "inicio": 1798253385954,
+  "fin": 1798256386326,
+  "mensajes": 8840910,
   "reconexiones": 0,
-  "eventos": 551,
+  "eventos": 548,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 54,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.19
  },
- "total": 7728,
- "falsos": 3614,
+ "total": 7780,
+ "falsos": 3611,
  "largos": {
-  "episodios": 24774,
+  "episodios": 24726,
   "eventos": 124,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 105,
   "eventos": 17
  },
- "mediana": 0.306,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 3220,
-   "gan": 9729.37,
+   "n": 3226,
+   "gan": 9735.56,
    "nNeta": 1129,
-   "neta": 1932.95
+   "neta": 1932.68
   },
   {
    "s": 2,
-   "n": 1456,
-   "gan": 4722.84,
-   "nNeta": 457,
-   "neta": 766.85
+   "n": 1460,
+   "gan": 4727.19,
+   "nNeta": 456,
+   "neta": 766.39
   },
   {
    "s": 5,
-   "n": 780,
-   "gan": 2060.69,
+   "n": 784,
+   "gan": 2064.42,
    "nNeta": 201,
    "neta": 266.54
   },
   {
    "s": 30,
-   "n": 227,
-   "gan": 692.41,
+   "n": 229,
+   "gan": 693.96,
    "nNeta": 43,
    "neta": 71.13
   }
  ],
- "rentables": 3001,
+ "rentables": 3000,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
    "descartadas": 439,
    "neta": 193.19,
-   "dias": 11.03,
-   "semana": 122.58
+   "dias": 10.93,
+   "semana": 123.69
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 439,
    "neta": 273.89,
-   "dias": 11.03,
-   "semana": 173.78
+   "dias": 10.93,
+   "semana": 175.36
   },
   {
    "capital": 2000,
    "ops": 114,
    "descartadas": 439,
    "neta": 351.97,
-   "dias": 11.03,
-   "semana": 223.32
+   "dias": 10.93,
+   "semana": 225.34
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 5,
-   "horas": 116.7,
-   "episodios": 1954,
+   "horas": 117.5,
+   "episodios": 2008,
    "sospechosas": 24,
-   "realistaNeta": 235.41,
+   "realistaNeta": 235.6,
    "capital": {
     "500": 48.18,
     "1000": 79.77,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7662,
-  "n": 1793,
-  "gan": 5504.04,
+  "conDato": 7714,
+  "n": 1799,
+  "gan": 5510.33,
   "nNeta": 584,
-  "neta": 939.89
+  "neta": 939.62
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2405
+   "n": 2407
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3058
+   "n": 3102
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1478
+   "n": 1480
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 553
+   "n": 555
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 143
+   "n": 145
   },
   {
    "et": "> 5 min",
@@ -354,10 +354,10 @@
   },
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 291,
-   "gan": 674.09,
+   "n": 342,
+   "gan": 716.3,
    "neta": 58.09,
-   "mediana": 1.349
+   "mediana": 0.945
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797868800000,
-   "n": 3
-  },
-  {
-   "h": 1797872400000,
-   "n": 42
-  },
   {
    "h": 1797876000000,
    "n": 79
@@ -704,126 +696,134 @@
   {
    "h": 1798246800000,
    "n": 2
+  },
+  {
+   "h": 1798250400000,
+   "n": 1
+  },
+  {
+   "h": 1798254000000,
+   "n": 53
   }
  ],
  "recientes": [
   {
-   "inicio": 1798250098298,
-   "titulo": "Highest temperature in Shanghai on December 26?",
-   "dur": 0.11,
-   "gan": 0.53,
-   "neta": 0.32,
+   "inicio": 1798254909328,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 108.14,
+   "gan": 0.85,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798249859518,
-   "titulo": "OpenAI’s valuation end of December 2026?",
-   "dur": 19.623,
-   "gan": 1.21,
-   "neta": 0.72,
+   "inicio": 1798254891952,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 17.124,
+   "gan": 0.59,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798245912714,
+   "inicio": 1798254310300,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 22.868,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242467620,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 14.256,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242438044,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 29.56,
-   "gan": 1.15,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242434664,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.349,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242422778,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.912,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242396028,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 26.642,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242371849,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 24.166,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242345818,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 10.235,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242331762,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.517,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242272698,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.132,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242128670,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.418,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798242093962,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 6.754,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798241765175,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.574,
+   "dur": 29.733,
    "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254265972,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 43.698,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254262470,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.421,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254262225,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.148,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254262011,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.101,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254261783,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.113,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254261499,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.135,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254261270,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.115,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254260817,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.348,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254260602,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.115,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254260372,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.115,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254260146,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.113,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798254259915,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.114,
+   "gan": 0.83,
    "neta": 0,
    "lado": "no"
   }
