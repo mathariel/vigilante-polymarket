@@ -1,21 +1,21 @@
 {
- "actualizado": 1798304772725,
- "inicio": 1797366223130,
+ "actualizado": 1798307791454,
+ "inicio": 1797381287473,
  "ejecucion": {
-  "inicio": 1798301772455,
-  "fin": 1798304772725,
-  "mensajes": 15524900,
-  "reconexiones": 1,
-  "eventos": 621,
+  "inicio": 1798304791112,
+  "fin": 1798307791454,
+  "mensajes": 8217635,
+  "reconexiones": 2,
+  "eventos": 556,
   "errores": [],
-  "nuevos": 235,
-  "nuevosRentables": 7,
-  "nuevosNeta": 5.33
+  "nuevos": 21,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.02
  },
- "total": 8354,
- "falsos": 3605,
+ "total": 8375,
+ "falsos": 3611,
  "largos": {
-  "episodios": 24210,
+  "episodios": 24185,
   "eventos": 123,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3429,
-   "gan": 10272.53,
-   "nNeta": 1220,
-   "neta": 2141.12
+   "n": 3440,
+   "gan": 10343.35,
+   "nNeta": 1225,
+   "neta": 2189.21
   },
   {
    "s": 2,
-   "n": 1530,
-   "gan": 4848.21,
-   "nNeta": 488,
-   "neta": 793.6
+   "n": 1533,
+   "gan": 4851.99,
+   "nNeta": 489,
+   "neta": 793.62
   },
   {
    "s": 5,
-   "n": 826,
-   "gan": 2146.61,
+   "n": 828,
+   "gan": 2149.12,
    "nNeta": 231,
    "neta": 300.18
   },
   {
    "s": 30,
-   "n": 239,
-   "gan": 687.49,
+   "n": 240,
+   "gan": 689.4,
    "nNeta": 54,
    "neta": 80.54
   }
  ],
- "rentables": 3211,
+ "rentables": 3222,
  "porCapital": [
   {
    "capital": 500,
    "ops": 84,
-   "descartadas": 474,
+   "descartadas": 475,
    "neta": 197.36,
-   "dias": 10.67,
-   "semana": 129.54
+   "dias": 10.7,
+   "semana": 129.11
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 474,
+   "descartadas": 475,
    "neta": 279.51,
-   "dias": 10.67,
-   "semana": 183.45
+   "dias": 10.7,
+   "semana": 182.85
   },
   {
    "capital": 2000,
    "ops": 115,
-   "descartadas": 474,
+   "descartadas": 475,
    "neta": 363.82,
-   "dias": 10.67,
-   "semana": 238.78
+   "dias": 10.7,
+   "semana": 238
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 130.8,
-   "episodios": 2848,
-   "sospechosas": 33,
-   "realistaNeta": 285.07,
+   "horas": 131.7,
+   "episodios": 2869,
+   "sospechosas": 34,
+   "realistaNeta": 285.09,
    "capital": {
     "500": 56.23,
     "1000": 93.06,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 72,
+  "n": 73,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8282,
-  "n": 1881,
-  "gan": 5643.88,
-  "nNeta": 620,
-  "neta": 968.59
+  "conDato": 8302,
+  "n": 1885,
+  "gan": 5653,
+  "nNeta": 621,
+  "neta": 968.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2509
+   "n": 2516
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3460
+   "n": 3468
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1553
+   "n": 1557
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 587
+   "n": 588
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 158
+   "n": 159
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797937200000,
-   "n": 3
-  },
   {
    "h": 1797940800000,
    "n": 12
@@ -704,128 +700,132 @@
   {
    "h": 1798300800000,
    "n": 329
+  },
+  {
+   "h": 1798304400000,
+   "n": 21
   }
  ],
  "recientes": [
   {
-   "inicio": 1798304165020,
-   "titulo": "Hull City AFC vs. Liverpool FC - First Team to Score",
-   "dur": 80.708,
+   "inicio": 1798307733143,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 9.767,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307733128,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 0.014,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307729877,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 0.567,
+   "gan": 4.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307728208,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 1.55,
+   "gan": 6.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307559504,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 0.331,
+   "gan": 3.28,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307538509,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 1.221,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798307494566,
+   "titulo": "Hull City AFC vs. Liverpool FC",
+   "dur": 0.307,
    "gan": 0.59,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798304142557,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304125971,
-   "titulo": "Rotherham United FC vs. Rochdale AFC",
-   "dur": 0.959,
-   "gan": 0.83,
-   "neta": 0.1,
+   "inicio": 1798307300560,
+   "titulo": "Kilmarnock FC vs. Rangers FC",
+   "dur": 0.81,
+   "gan": 0.79,
+   "neta": 0.27,
    "lado": "si"
   },
   {
-   "inicio": 1798304118065,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0.901,
-   "gan": 0.87,
-   "neta": 0,
+   "inicio": 1798307278570,
+   "titulo": "Kilmarnock FC vs. Rangers FC",
+   "dur": 2.661,
+   "gan": 1.27,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798304087073,
-   "titulo": "Portsmouth FC vs. Watford FC",
-   "dur": 1,
-   "gan": 0.61,
-   "neta": 0,
+   "inicio": 1798307278510,
+   "titulo": "Kilmarnock FC vs. Rangers FC",
+   "dur": 0.046,
+   "gan": 1.27,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798304084736,
-   "titulo": "Portsmouth FC vs. Watford FC",
-   "dur": 1.312,
-   "gan": 3.9,
-   "neta": 2.58,
+   "inicio": 1798307277366,
+   "titulo": "Kilmarnock FC vs. Rangers FC",
+   "dur": 0.126,
+   "gan": 0.5,
+   "neta": 0.01,
    "lado": "si"
   },
   {
-   "inicio": 1798304081287,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0.772,
-   "gan": 0.91,
-   "neta": 0.35,
-   "lado": "no"
+   "inicio": 1798307277354,
+   "titulo": "Kilmarnock FC vs. Rangers FC",
+   "dur": 0.007,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "si"
   },
   {
-   "inicio": 1798304080202,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0.01,
-   "gan": 0.55,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304076138,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 1.555,
-   "gan": 1.39,
-   "neta": 0.64,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304076045,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0.005,
-   "gan": 0.71,
+   "inicio": 1798305932693,
+   "titulo": "Hull City AFC vs. Liverpool FC - First Team to Score",
+   "dur": 211.599,
+   "gan": 1.81,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798304073283,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 2.639,
-   "gan": 3.58,
-   "neta": 2.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304067436,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 1.014,
-   "gan": 4.76,
-   "neta": 4.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304065582,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 1.014,
-   "gan": 0.7,
+   "inicio": 1798305727461,
+   "titulo": "Fleetwood Town FC vs. Crewe Alexandra FC",
+   "dur": 0.524,
+   "gan": 0.73,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798304064143,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 1.431,
-   "gan": 0.67,
+   "inicio": 1798305574648,
+   "titulo": "Fleetwood Town FC vs. Crewe Alexandra FC",
+   "dur": 0.015,
+   "gan": 0.69,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798304063214,
-   "titulo": "Ipswich Town FC vs. Brentford FC",
-   "dur": 0.556,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "no"
+   "lado": "si"
   }
  ]
 }
