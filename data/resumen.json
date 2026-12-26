@@ -1,21 +1,21 @@
 {
- "actualizado": 1798262433394,
- "inicio": 1797305299102,
+ "actualizado": 1798265451837,
+ "inicio": 1797308858008,
  "ejecucion": {
-  "inicio": 1798259432994,
-  "fin": 1798262433394,
-  "mensajes": 9455755,
+  "inicio": 1798262451445,
+  "fin": 1798265451837,
+  "mensajes": 8604342,
   "reconexiones": 0,
-  "eventos": 551,
+  "eventos": 558,
   "errores": [],
-  "nuevos": 48,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.5
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7828,
- "falsos": 3618,
+ "total": 7827,
+ "falsos": 3613,
  "largos": {
-  "episodios": 24672,
+  "episodios": 24680,
   "eventos": 124,
   "dias": 7
  },
@@ -54,31 +54,31 @@
    "neta": 72.17
   }
  ],
- "rentables": 3048,
+ "rentables": 3047,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
    "descartadas": 444,
    "neta": 193.19,
-   "dias": 11,
-   "semana": 122.9
+   "dias": 11.03,
+   "semana": 122.62
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 444,
    "neta": 273.89,
-   "dias": 11,
-   "semana": 174.24
+   "dias": 11.03,
+   "semana": 173.85
   },
   {
    "capital": 2000,
    "ops": 114,
    "descartadas": 444,
    "neta": 351.97,
-   "dias": 11,
-   "semana": 223.91
+   "dias": 11.03,
+   "semana": 223.41
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 119.2,
-   "episodios": 2056,
+   "horas": 120,
+   "episodios": 2057,
    "sospechosas": 24,
    "realistaNeta": 237.1,
    "capital": {
@@ -306,7 +306,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7762,
+  "conDato": 7761,
   "n": 1804,
   "gan": 5514.45,
   "nNeta": 589,
@@ -316,7 +316,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2447
+   "n": 2446
   },
   {
    "et": "0.1–1 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797879600000,
-   "n": 37
-  },
   {
    "h": 1797883200000,
    "n": 79
@@ -704,9 +700,21 @@
   {
    "h": 1798257600000,
    "n": 48
+  },
+  {
+   "h": 1798261200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798264351273,
+   "titulo": "Gas prices on December 26?",
+   "dur": 0.056,
+   "gan": 1.54,
+   "neta": 0.64,
+   "lado": "no"
+  },
   {
    "inicio": 1798260766325,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
@@ -817,14 +825,6 @@
    "dur": 0.005,
    "gan": 1.24,
    "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798260118171,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.005,
-   "gan": 0.67,
-   "neta": 0.1,
    "lado": "si"
   }
  ]
