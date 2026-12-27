@@ -1,84 +1,84 @@
 {
- "actualizado": 1798392404667,
- "inicio": 1797405415249,
+ "actualizado": 1798395422140,
+ "inicio": 1797411475200,
  "ejecucion": {
-  "inicio": 1798389404215,
-  "fin": 1798392404667,
-  "mensajes": 8590459,
+  "inicio": 1798392421827,
+  "fin": 1798395422140,
+  "mensajes": 8774781,
   "reconexiones": 0,
-  "eventos": 545,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 70,
-  "nuevosRentables": 6,
-  "nuevosNeta": 9.35
+  "nuevos": 73,
+  "nuevosRentables": 16,
+  "nuevosNeta": 28.87
  },
- "total": 8446,
- "falsos": 3851,
+ "total": 8474,
+ "falsos": 3791,
  "largos": {
-  "episodios": 23974,
-  "eventos": 129,
+  "episodios": 24013,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.337,
+ "mediana": 0.336,
  "captura": [
   {
    "s": 0.5,
-   "n": 3695,
-   "gan": 11057.42,
-   "nNeta": 1315,
-   "neta": 2319.33
+   "n": 3702,
+   "gan": 11204.69,
+   "nNeta": 1333,
+   "neta": 2415.62
   },
   {
    "s": 2,
-   "n": 1637,
-   "gan": 5182.08,
-   "nNeta": 518,
-   "neta": 808.18
+   "n": 1633,
+   "gan": 5203.05,
+   "nNeta": 525,
+   "neta": 828.9
   },
   {
    "s": 5,
-   "n": 883,
-   "gan": 2324.54,
-   "nNeta": 252,
-   "neta": 292.9
+   "n": 879,
+   "gan": 2346.32,
+   "nNeta": 257,
+   "neta": 314.41
   },
   {
    "s": 30,
-   "n": 260,
-   "gan": 812.43,
+   "n": 253,
+   "gan": 802.11,
    "nNeta": 62,
    "neta": 78.51
   }
  ],
- "rentables": 2818,
+ "rentables": 2864,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 95,
-   "descartadas": 491,
-   "neta": 216.53,
-   "dias": 11.34,
-   "semana": 133.64
+   "ops": 96,
+   "descartadas": 498,
+   "neta": 218.78,
+   "dias": 11.14,
+   "semana": 137.5
   },
   {
    "capital": 1000,
-   "ops": 107,
-   "descartadas": 491,
-   "neta": 302.26,
-   "dias": 11.34,
-   "semana": 186.55
+   "ops": 112,
+   "descartadas": 498,
+   "neta": 307.42,
+   "dias": 11.14,
+   "semana": 193.21
   },
   {
    "capital": 2000,
-   "ops": 127,
-   "descartadas": 491,
-   "neta": 386.57,
-   "dias": 11.34,
-   "semana": 238.58
+   "ops": 136,
+   "descartadas": 498,
+   "neta": 413.32,
+   "dias": 11.14,
+   "semana": 259.76
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 154.2,
-   "episodios": 3624,
+   "horas": 155,
+   "episodios": 3697,
    "sospechosas": 37,
-   "realistaNeta": 326.05,
+   "realistaNeta": 354.92,
    "capital": {
-    "500": 79.22,
-    "1000": 119.63,
-    "2000": 152.84
+    "500": 81.47,
+    "1000": 124.79,
+    "2000": 179.6
    },
    "cumple": true
   }
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8370,
-  "n": 2009,
-  "gan": 6021.61,
-  "nNeta": 649,
-  "neta": 988.48
+  "conDato": 8398,
+  "n": 2013,
+  "gan": 6057.71,
+  "nNeta": 665,
+  "neta": 1017.35
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2317
+   "n": 2338
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3556
+   "n": 3561
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1683
+   "n": 1689
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 623
+   "n": 626
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 161
+   "n": 160
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 99
+   "n": 93
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798038000000,
-   "n": 28
-  },
   {
    "h": 1798041600000,
    "n": 33
@@ -703,127 +699,131 @@
   },
   {
    "h": 1798390800000,
-   "n": 20
+   "n": 76
+  },
+  {
+   "h": 1798394400000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1798391238343,
-   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
-   "dur": 1165.876,
-   "gan": 0.91,
-   "neta": 0.35,
+   "inicio": 1798395398722,
+   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+   "dur": 5.489,
+   "gan": 21.12,
+   "neta": 18.71,
    "lado": "si"
   },
   {
-   "inicio": 1798391895561,
-   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
-   "dur": 0.033,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391895314,
-   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
-   "dur": 0.145,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391891544,
-   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
-   "dur": 0.928,
-   "gan": 11.38,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391811622,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 1,
-   "gan": 5.85,
-   "neta": 5.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391806309,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 1.224,
-   "gan": 1.82,
-   "neta": 1.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391226047,
-   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
-   "dur": 0.146,
-   "gan": 0.79,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391224810,
-   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
-   "dur": 1.226,
-   "gan": 0.8,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391204973,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 0.076,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798391182153,
+   "inicio": 1798395281802,
    "titulo": "Manchester United FC vs. Nottingham Forest FC",
-   "dur": 2.917,
+   "dur": 3.569,
+   "gan": 0.5,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798395064086,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 1.16,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798395033632,
+   "titulo": "KAA Gent vs. Royal Antwerp FC",
+   "dur": 0.243,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798394990753,
+   "titulo": "FC Felgueiras 1932 vs. Academica de Coimbra",
+   "dur": 0.113,
    "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798391179882,
+   "inicio": 1798394972840,
    "titulo": "Manchester United FC vs. Nottingham Forest FC",
-   "dur": 0.229,
-   "gan": 2.82,
+   "dur": 1.527,
+   "gan": 2.1,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798394952701,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC",
+   "dur": 0.676,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798394931067,
+   "titulo": "Pyramids FC vs. Zamalek SC",
+   "dur": 0.546,
+   "gan": 1.54,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798391176244,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 0.031,
-   "gan": 0.5,
+   "inicio": 1798394929597,
+   "titulo": "KAA Gent vs. Royal Antwerp FC",
+   "dur": 0.334,
+   "gan": 0.63,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798394832341,
+   "titulo": "Cesena FC vs. Pisa SC",
+   "dur": 1.454,
+   "gan": 1.51,
+   "neta": 1.4,
    "lado": "si"
   },
   {
-   "inicio": 1798391174685,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 0.509,
-   "gan": 1.28,
-   "neta": 0.9,
-   "lado": "si"
+   "inicio": 1798394776707,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 0.171,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798391169385,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
-   "dur": 5.163,
-   "gan": 1.43,
-   "neta": 0.19,
-   "lado": "si"
+   "inicio": 1798394776014,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 0.665,
+   "gan": 15.91,
+   "neta": 8.95,
+   "lado": "no"
   },
   {
-   "inicio": 1798391167384,
-   "titulo": "Manchester United FC vs. Nottingham Forest FC",
-   "dur": 2.857,
-   "gan": 3.54,
+   "inicio": 1798394691518,
+   "titulo": "FC Felgueiras 1932 vs. Academica de Coimbra",
+   "dur": 0.085,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798394689487,
+   "titulo": "FC Felgueiras 1932 vs. Academica de Coimbra",
+   "dur": 1.004,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798394687441,
+   "titulo": "FC Felgueiras 1932 vs. Academica de Coimbra",
+   "dur": 2.027,
+   "gan": 1.39,
    "neta": 0,
    "lado": "no"
   }
