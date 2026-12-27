@@ -1,21 +1,21 @@
 {
- "actualizado": 1798371261480,
- "inicio": 1797384159673,
+ "actualizado": 1798374282508,
+ "inicio": 1797387327887,
  "ejecucion": {
-  "inicio": 1798368261215,
-  "fin": 1798371261480,
-  "mensajes": 8021432,
+  "inicio": 1798371282112,
+  "fin": 1798374282508,
+  "mensajes": 9028730,
   "reconexiones": 5,
-  "eventos": 575,
+  "eventos": 573,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.11
+  "nuevos": 26,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.68
  },
- "total": 8011,
- "falsos": 3832,
+ "total": 8037,
+ "falsos": 3840,
  "largos": {
-  "episodios": 24399,
+  "episodios": 24369,
   "eventos": 129,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.35,
+ "mediana": 0.349,
  "captura": [
   {
    "s": 0.5,
-   "n": 3553,
-   "gan": 10637.2,
-   "nNeta": 1269,
-   "neta": 2256.32
+   "n": 3563,
+   "gan": 10645,
+   "nNeta": 1273,
+   "neta": 2257.26
   },
   {
    "s": 2,
-   "n": 1599,
-   "gan": 5003.38,
-   "nNeta": 515,
-   "neta": 813.31
+   "n": 1601,
+   "gan": 5005.36,
+   "nNeta": 517,
+   "neta": 813.99
   },
   {
    "s": 5,
-   "n": 880,
-   "gan": 2249,
-   "nNeta": 256,
-   "neta": 304.61
+   "n": 881,
+   "gan": 2249.74,
+   "nNeta": 257,
+   "neta": 304.88
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 84.29
   }
  ],
- "rentables": 2737,
+ "rentables": 2748,
  "porCapital": [
   {
    "capital": 500,
    "ops": 89,
-   "descartadas": 487,
+   "descartadas": 489,
    "neta": 213.03,
-   "dias": 11.38,
-   "semana": 131.03
+   "dias": 11.42,
+   "semana": 130.63
   },
   {
    "capital": 1000,
    "ops": 100,
-   "descartadas": 487,
+   "descartadas": 489,
    "neta": 295.18,
-   "dias": 11.38,
-   "semana": 181.56
+   "dias": 11.42,
+   "semana": 181
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 487,
+   "descartadas": 489,
    "neta": 379.49,
-   "dias": 11.38,
-   "semana": 233.41
+   "dias": 11.42,
+   "semana": 232.7
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 148.3,
-   "episodios": 3125,
+   "horas": 149.2,
+   "episodios": 3151,
    "sospechosas": 35,
-   "realistaNeta": 308.68,
+   "realistaNeta": 309.36,
    "capital": {
     "500": 71.9,
     "1000": 108.73,
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7937,
-  "n": 1949,
-  "gan": 5808.81,
-  "nNeta": 638,
-  "neta": 990.7
+  "conDato": 7963,
+  "n": 1951,
+  "gan": 5810.79,
+  "nNeta": 640,
+  "neta": 991.38
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2122
+   "n": 2131
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3404
+   "n": 3417
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1599
+   "n": 1602
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 606
+   "n": 607
   },
   {
    "et": "30 s–5 min",
@@ -361,10 +361,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 286,
-   "gan": 371.01,
+   "n": 287,
+   "gan": 371.61,
    "neta": 21.48,
-   "mediana": 1.023
+   "mediana": 0.99
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798012800000,
-   "n": 19
-  },
   {
    "h": 1798016400000,
    "n": 5
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798369200000,
-   "n": 9
+   "n": 16
+  },
+  {
+   "h": 1798372800000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1798370986095,
+   "inicio": 1798374063580,
    "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 0.575,
-   "gan": 0.6,
+   "dur": 1.223,
+   "gan": 1.14,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798370985894,
+   "inicio": 1798374021258,
    "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 0.195,
-   "gan": 0.56,
+   "dur": 0.503,
+   "gan": 0.58,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798370680066,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.297,
-   "gan": 0.55,
+   "inicio": 1798374015417,
+   "titulo": "GD Chaves vs. SCU Torreense",
+   "dur": 1.422,
+   "gan": 0.97,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798370524927,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 4.46,
-   "gan": 2.1,
+   "inicio": 1798374015148,
+   "titulo": "GD Chaves vs. SCU Torreense",
+   "dur": 0.165,
+   "gan": 1.27,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798370524495,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.22,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798370523964,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.016,
-   "gan": 2.1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798370451053,
+   "inicio": 1798373974094,
    "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 1.019,
-   "gan": 0.51,
+   "dur": 0.102,
+   "gan": 0.54,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798373973939,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.12,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798373748488,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.002,
+   "gan": 0.65,
+   "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1798370451043,
+   "inicio": 1798373745018,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 3.441,
+   "gan": 0.56,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798373743552,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.858,
+   "gan": 0.63,
+   "neta": 0.18,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798373742531,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.106,
+   "gan": 0.5,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798373741497,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.862,
+   "gan": 0.51,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798373352569,
    "titulo": "Ratchaburi FC vs. Rasisalai United",
    "dur": 0.001,
-   "gan": 0.52,
-   "neta": 0,
+   "gan": 0.61,
+   "neta": 0.41,
    "lado": "no"
   },
   {
-   "inicio": 1798370443163,
+   "inicio": 1798373352482,
    "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.095,
-   "gan": 0.86,
-   "neta": 0,
+   "dur": 0.081,
+   "gan": 1.14,
+   "neta": 0.64,
    "lado": "no"
   },
   {
-   "inicio": 1798369191830,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 7.702,
-   "gan": 2.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798369168115,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 7.341,
-   "gan": 13.77,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798368327205,
-   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
-   "dur": 0.062,
-   "gan": 1.11,
-   "neta": 1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798368327032,
-   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
-   "dur": 0.048,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798368327022,
-   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
-   "dur": 0.007,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798368326996,
-   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "inicio": 1798373352473,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
    "dur": 0.003,
-   "gan": 0.62,
-   "neta": 0,
+   "gan": 1.26,
+   "neta": 0.51,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798373352467,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.001,
+   "gan": 0.67,
+   "neta": 0.15,
    "lado": "no"
   }
  ]
