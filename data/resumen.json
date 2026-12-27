@@ -1,21 +1,21 @@
 {
- "actualizado": 1798410532609,
- "inicio": 1797490019094,
+ "actualizado": 1798413551918,
+ "inicio": 1797532252321,
  "ejecucion": {
-  "inicio": 1798407532196,
-  "fin": 1798410532609,
-  "mensajes": 6784076,
+  "inicio": 1798410551525,
+  "fin": 1798413551918,
+  "mensajes": 6654039,
   "reconexiones": 0,
-  "eventos": 552,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.47
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8369,
- "falsos": 3333,
+ "total": 8331,
+ "falsos": 3332,
  "largos": {
-  "episodios": 24597,
+  "episodios": 24639,
   "eventos": 120,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.327,
+ "mediana": 0.328,
  "captura": [
   {
    "s": 0.5,
-   "n": 3602,
-   "gan": 11183.51,
+   "n": 3595,
+   "gan": 11177.48,
    "nNeta": 1324,
    "neta": 2502.01
   },
   {
    "s": 2,
-   "n": 1575,
-   "gan": 5119.81,
+   "n": 1570,
+   "gan": 5114.98,
    "nNeta": 527,
    "neta": 870.25
   },
   {
    "s": 5,
-   "n": 852,
-   "gan": 2278.03,
+   "n": 850,
+   "gan": 2276.39,
    "nNeta": 265,
    "neta": 339.89
   },
   {
    "s": 30,
-   "n": 245,
-   "gan": 747.82,
+   "n": 244,
+   "gan": 746.83,
    "nNeta": 70,
    "neta": 92.86
   }
  ],
- "rentables": 2914,
+ "rentables": 2900,
  "porCapital": [
   {
    "capital": 500,
    "ops": 86,
    "descartadas": 490,
    "neta": 208.37,
-   "dias": 10.15,
-   "semana": 143.76
+   "dias": 10.17,
+   "semana": 143.38
   },
   {
    "capital": 1000,
    "ops": 103,
    "descartadas": 490,
    "neta": 296.11,
-   "dias": 10.15,
-   "semana": 204.3
+   "dias": 10.17,
+   "semana": 203.76
   },
   {
    "capital": 2000,
    "ops": 127,
    "descartadas": 490,
    "neta": 402.01,
-   "dias": 10.15,
-   "semana": 277.36
+   "dias": 10.17,
+   "semana": 276.63
   }
  ],
  "maxBloqueoH": 24,
@@ -185,7 +185,7 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 159.2,
+   "horas": 160,
    "episodios": 4048,
    "sospechosas": 41,
    "realistaNeta": 450.4,
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8291,
-  "n": 1952,
-  "gan": 5983.54,
+  "conDato": 8253,
+  "n": 1947,
+  "gan": 5978.71,
   "nNeta": 669,
   "neta": 1076.46
  },
@@ -316,27 +316,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2317
+   "n": 2307
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3558
+   "n": 3535
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1636
+   "n": 1633
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 607
+   "n": 606
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 159
+   "n": 158
   },
   {
    "et": "> 5 min",
