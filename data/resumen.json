@@ -1,21 +1,21 @@
 {
- "actualizado": 1798331982172,
+ "actualizado": 1798335001932,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798328981863,
-  "fin": 1798331982172,
-  "mensajes": 6538968,
-  "reconexiones": 0,
-  "eventos": 518,
+  "inicio": 1798332001526,
+  "fin": 1798335001932,
+  "mensajes": 6770836,
+  "reconexiones": 2,
+  "eventos": 529,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.05
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8159,
+ "total": 8116,
  "falsos": 3778,
  "largos": {
-  "episodios": 24255,
+  "episodios": 24300,
   "eventos": 128,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.331,
+ "mediana": 0.336,
  "captura": [
   {
    "s": 0.5,
    "n": 3536,
-   "gan": 10579.69,
-   "nNeta": 1272,
-   "neta": 2240.8
+   "gan": 10580.08,
+   "nNeta": 1271,
+   "neta": 2240.79
   },
   {
    "s": 2,
-   "n": 1588,
-   "gan": 4963.01,
+   "n": 1589,
+   "gan": 4963.93,
    "nNeta": 515,
    "neta": 809.69
   },
   {
    "s": 5,
-   "n": 872,
-   "gan": 2212.97,
+   "n": 873,
+   "gan": 2213.89,
    "nNeta": 253,
    "neta": 301.73
   },
   {
    "s": 30,
-   "n": 266,
-   "gan": 719.53,
+   "n": 267,
+   "gan": 720.45,
    "nNeta": 65,
    "neta": 81.65
   }
  ],
- "rentables": 2922,
+ "rentables": 2879,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 497,
+   "descartadas": 496,
    "neta": 212.17,
-   "dias": 10.95,
-   "semana": 135.61
+   "dias": 10.99,
+   "semana": 135.18
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 497,
+   "descartadas": 496,
    "neta": 294.32,
-   "dias": 10.95,
-   "semana": 188.11
+   "dias": 10.99,
+   "semana": 187.51
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 497,
+   "descartadas": 496,
    "neta": 378.63,
-   "dias": 10.95,
-   "semana": 241.99
+   "dias": 10.99,
+   "semana": 241.22
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 138.3,
-   "episodios": 3052,
+   "horas": 139.2,
+   "episodios": 3053,
    "sospechosas": 35,
    "realistaNeta": 301.41,
    "capital": {
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8085,
+  "conDato": 8042,
   "n": 1946,
-  "gan": 5769.8,
-  "nNeta": 647,
-  "neta": 984.61
+  "gan": 5770.19,
+  "nNeta": 646,
+  "neta": 984.6
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2238
+   "n": 2199
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3450
+   "n": 3445
   },
   {
    "et": "1–5 s",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 97
+   "n": 98
   }
  ],
  "porEvento": [
@@ -374,18 +374,18 @@
    "mediana": 0.209
   },
   {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 215,
-   "gan": 131.01,
-   "neta": 20.83,
-   "mediana": 0.07
-  },
-  {
    "titulo": "A Team Test: South Africa A vs England Lions",
    "n": 187,
    "gan": 491.34,
    "neta": 39.48,
    "mediana": 0.255
+  },
+  {
+   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "n": 171,
+   "gan": 107.58,
+   "neta": 19.81,
+   "mediana": 0.075
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -703,10 +703,18 @@
   },
   {
    "h": 1798329600000,
-   "n": 1
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798332001755,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 716.66,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798329597167,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
@@ -816,14 +824,6 @@
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
    "dur": 17.717,
    "gan": 0.55,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327645245,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 16.224,
-   "gan": 0.61,
    "neta": 0.04,
    "lado": "si"
   }
