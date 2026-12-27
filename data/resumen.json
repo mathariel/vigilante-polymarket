@@ -1,21 +1,21 @@
 {
- "actualizado": 1798353121733,
+ "actualizado": 1798356140440,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798350121326,
-  "fin": 1798353121733,
-  "mensajes": 7390119,
+  "inicio": 1798353140049,
+  "fin": 1798356140440,
+  "mensajes": 8040669,
   "reconexiones": 0,
-  "eventos": 538,
+  "eventos": 545,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 15,
+  "nuevosRentables": 12,
+  "nuevosNeta": 3.89
  },
- "total": 7967,
- "falsos": 3813,
+ "total": 7981,
+ "falsos": 3819,
  "largos": {
-  "episodios": 24437,
+  "episodios": 24424,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.349,
+ "mediana": 0.351,
  "captura": [
   {
    "s": 0.5,
-   "n": 3530,
-   "gan": 10581.37,
-   "nNeta": 1258,
-   "neta": 2244.35
+   "n": 3543,
+   "gan": 10601.1,
+   "nNeta": 1269,
+   "neta": 2247.81
   },
   {
    "s": 2,
-   "n": 1592,
-   "gan": 4967.95,
-   "nNeta": 511,
-   "neta": 811.07
+   "n": 1603,
+   "gan": 4976.91,
+   "nNeta": 522,
+   "neta": 814.37
   },
   {
    "s": 5,
-   "n": 876,
-   "gan": 2217.69,
-   "nNeta": 253,
-   "neta": 303.23
+   "n": 886,
+   "gan": 2226.15,
+   "nNeta": 263,
+   "neta": 306.46
   },
   {
    "s": 30,
-   "n": 269,
-   "gan": 722.5,
-   "nNeta": 67,
-   "neta": 83.12
+   "n": 276,
+   "gan": 728.44,
+   "nNeta": 74,
+   "neta": 85.41
   }
  ],
- "rentables": 2717,
+ "rentables": 2728,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 483,
+   "descartadas": 494,
    "neta": 212.17,
-   "dias": 11.19,
-   "semana": 132.71
+   "dias": 11.22,
+   "semana": 132.38
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 483,
+   "descartadas": 494,
    "neta": 294.32,
-   "dias": 11.19,
-   "semana": 184.09
+   "dias": 11.22,
+   "semana": 183.63
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 483,
+   "descartadas": 494,
    "neta": 378.63,
-   "dias": 11.19,
-   "semana": 236.82
+   "dias": 11.22,
+   "semana": 236.23
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 144.2,
-   "episodios": 3072,
+   "horas": 145,
+   "episodios": 3087,
    "sospechosas": 35,
-   "realistaNeta": 305.62,
+   "realistaNeta": 309.51,
    "capital": {
     "500": 71.04,
     "1000": 107.87,
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7893,
-  "n": 1940,
-  "gan": 5771.48,
-  "nNeta": 633,
-  "neta": 988.16
+  "conDato": 7907,
+  "n": 1951,
+  "gan": 5787.3,
+  "nNeta": 644,
+  "neta": 991.62
  },
  "duraciones": [
   {
@@ -321,7 +321,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3387
+   "n": 3391
   },
   {
    "et": "1–5 s",
@@ -331,12 +331,12 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 607
+   "n": 610
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 171
+   "n": 178
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797991200000,
-   "n": 16
-  },
   {
    "h": 1797994800000,
    "n": 10
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798351200000,
-   "n": 1
+   "n": 2
+  },
+  {
+   "h": 1798354800000,
+   "n": 14
   }
  ],
  "recientes": [
   {
-   "inicio": 1798352987536,
-   "titulo": "Melbourne City FC vs. Auckland FC",
-   "dur": 11.755,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798343922603,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798342593497,
+   "inicio": 1798356056812,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.03,
-   "gan": 1.36,
-   "neta": 0.76,
+   "dur": 83.241,
+   "gan": 1.09,
+   "neta": 0.57,
    "lado": "si"
   },
   {
-   "inicio": 1798339446331,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 2.315,
-   "gan": 0.6,
+   "inicio": 1798356042095,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 14.683,
+   "gan": 0.96,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355981730,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 60.301,
+   "gan": 0.73,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355944830,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 4.497,
+   "gan": 0.5,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355777210,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 153.518,
+   "gan": 0.55,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355596867,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 89.881,
+   "gan": 1.33,
+   "neta": 0.69,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355516782,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 80.045,
+   "gan": 1.02,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355486857,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 29.883,
+   "gan": 0.9,
+   "neta": 0.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355426588,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 60.196,
+   "gan": 0.74,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355411641,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 14.899,
+   "gan": 0.62,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798355358348,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 53.242,
+   "gan": 0.5,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798354874169,
+   "titulo": "Melbourne City FC vs. Auckland FC",
+   "dur": 0.301,
+   "gan": 1.91,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798339442209,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.489,
-   "gan": 0.6,
+   "inicio": 1798354852776,
+   "titulo": "Melbourne City FC vs. Auckland FC",
+   "dur": 0.941,
+   "gan": 1.91,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798339429158,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 12.218,
-   "gan": 0.6,
+   "inicio": 1798354851864,
+   "titulo": "Melbourne City FC vs. Auckland FC",
+   "dur": 0.905,
+   "gan": 2,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798339397954,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 2.876,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339388847,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.038,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339368753,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.023,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339357069,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 11.637,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339352968,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.043,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339352537,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.006,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339352301,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339351869,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339351722,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.005,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798354550017,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.719,
+   "gan": 8.12,
+   "neta": 0.59,
+   "lado": "si"
   }
  ]
 }
