@@ -1,21 +1,21 @@
 {
- "actualizado": 1798365210712,
+ "actualizado": 1798368231352,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798362210340,
-  "fin": 1798365210712,
-  "mensajes": 8326365,
+  "inicio": 1798365230953,
+  "fin": 1798368231352,
+  "mensajes": 8036263,
   "reconexiones": 0,
-  "eventos": 561,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 20,
-  "nuevosRentables": 2,
-  "nuevosNeta": 1.24
+  "nuevos": 7,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7996,
- "falsos": 3819,
+ "total": 7998,
+ "falsos": 3823,
  "largos": {
-  "episodios": 24418,
+  "episodios": 24416,
   "eventos": 129,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3548,
-   "gan": 10605.81,
-   "nNeta": 1266,
-   "neta": 2247.04
+   "n": 3549,
+   "gan": 10606.94,
+   "nNeta": 1268,
+   "neta": 2247.32
   },
   {
    "s": 2,
-   "n": 1599,
-   "gan": 4982.84,
+   "n": 1598,
+   "gan": 4982.31,
    "nNeta": 516,
    "neta": 813.29
   },
   {
    "s": 5,
-   "n": 881,
-   "gan": 2230.44,
+   "n": 880,
+   "gan": 2229.93,
    "nNeta": 257,
    "neta": 304.59
   },
@@ -54,31 +54,31 @@
    "neta": 84.29
   }
  ],
- "rentables": 2733,
+ "rentables": 2736,
  "porCapital": [
   {
    "capital": 500,
    "ops": 89,
    "descartadas": 488,
    "neta": 213.03,
-   "dias": 11.32,
-   "semana": 131.73
+   "dias": 11.35,
+   "semana": 131.36
   },
   {
    "capital": 1000,
    "ops": 100,
    "descartadas": 488,
    "neta": 295.18,
-   "dias": 11.32,
-   "semana": 182.53
+   "dias": 11.35,
+   "semana": 182.01
   },
   {
    "capital": 2000,
    "ops": 120,
    "descartadas": 488,
    "neta": 379.49,
-   "dias": 11.32,
-   "semana": 234.66
+   "dias": 11.35,
+   "semana": 233.99
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 146.7,
-   "episodios": 3103,
+   "horas": 147.5,
+   "episodios": 3110,
    "sospechosas": 35,
    "realistaNeta": 308.57,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7922,
-  "n": 1950,
-  "gan": 5788.79,
+  "conDato": 7924,
+  "n": 1948,
+  "gan": 5787.74,
   "nNeta": 639,
   "neta": 990.68
  },
@@ -316,12 +316,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2116
+   "n": 2115
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3397
+   "n": 3401
   },
   {
    "et": "1–5 s",
@@ -331,7 +331,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 607
+   "n": 606
   },
   {
    "et": "30 s–5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798005600000,
-   "n": 3
-  },
   {
    "h": 1798009200000,
    "n": 10
@@ -704,9 +700,69 @@
   {
    "h": 1798362000000,
    "n": 20
+  },
+  {
+   "h": 1798365600000,
+   "n": 7
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798366271412,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.786,
+   "gan": 0.92,
+   "neta": 0.07,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798366270960,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.132,
+   "gan": 0.8,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798366269815,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.913,
+   "gan": 0.7,
+   "neta": 0.21,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798366268980,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.121,
+   "gan": 1.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798366268475,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.5,
+   "gan": 2.98,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798365970481,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.238,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798365969838,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.639,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798364500054,
    "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
@@ -770,62 +826,6 @@
    "gan": 0.84,
    "neta": 0.42,
    "lado": "si"
-  },
-  {
-   "inicio": 1798363956483,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 1.071,
-   "gan": 0.51,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798363883099,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.003,
-   "gan": 0.68,
-   "neta": 0.33,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798363398220,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 452.349,
-   "gan": 0.52,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798363593772,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 1.098,
-   "gan": 1.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798363528173,
-   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
-   "dur": 1.023,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798363332713,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.911,
-   "gan": 0.66,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798363327574,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.031,
-   "gan": 0.93,
-   "neta": 0.23,
-   "lado": "no"
   }
  ]
 }
