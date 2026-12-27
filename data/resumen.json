@@ -1,21 +1,21 @@
 {
- "actualizado": 1798374282508,
+ "actualizado": 1798377299148,
  "inicio": 1797387327887,
  "ejecucion": {
-  "inicio": 1798371282112,
-  "fin": 1798374282508,
-  "mensajes": 9028730,
-  "reconexiones": 5,
-  "eventos": 573,
+  "inicio": 1798374298819,
+  "fin": 1798377299148,
+  "mensajes": 9206621,
+  "reconexiones": 0,
+  "eventos": 579,
   "errores": [],
-  "nuevos": 26,
+  "nuevos": 48,
   "nuevosRentables": 2,
-  "nuevosNeta": 0.68
+  "nuevosNeta": 0.31
  },
- "total": 8037,
- "falsos": 3840,
+ "total": 8079,
+ "falsos": 3847,
  "largos": {
-  "episodios": 24369,
+  "episodios": 24325,
   "eventos": 129,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3563,
-   "gan": 10645,
-   "nNeta": 1273,
-   "neta": 2257.26
+   "n": 3583,
+   "gan": 10687.03,
+   "nNeta": 1283,
+   "neta": 2266.91
   },
   {
    "s": 2,
-   "n": 1601,
-   "gan": 5005.36,
-   "nNeta": 517,
-   "neta": 813.99
+   "n": 1606,
+   "gan": 5017.29,
+   "nNeta": 519,
+   "neta": 814.3
   },
   {
    "s": 5,
    "n": 881,
-   "gan": 2249.74,
-   "nNeta": 257,
-   "neta": 304.88
+   "gan": 2255.76,
+   "nNeta": 258,
+   "neta": 305.15
   },
   {
    "s": 30,
-   "n": 274,
-   "gan": 751.92,
-   "nNeta": 70,
-   "neta": 84.29
+   "n": 273,
+   "gan": 754.94,
+   "nNeta": 71,
+   "neta": 84.56
   }
  ],
- "rentables": 2748,
+ "rentables": 2758,
  "porCapital": [
   {
    "capital": 500,
    "ops": 89,
-   "descartadas": 489,
+   "descartadas": 491,
    "neta": 213.03,
-   "dias": 11.42,
-   "semana": 130.63
+   "dias": 11.44,
+   "semana": 130.3
   },
   {
    "capital": 1000,
    "ops": 100,
-   "descartadas": 489,
+   "descartadas": 491,
    "neta": 295.18,
-   "dias": 11.42,
-   "semana": 181
+   "dias": 11.44,
+   "semana": 180.54
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 489,
+   "descartadas": 491,
    "neta": 379.49,
-   "dias": 11.42,
-   "semana": 232.7
+   "dias": 11.44,
+   "semana": 232.1
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 149.2,
-   "episodios": 3151,
-   "sospechosas": 35,
-   "realistaNeta": 309.36,
+   "horas": 150,
+   "episodios": 3199,
+   "sospechosas": 36,
+   "realistaNeta": 309.67,
    "capital": {
     "500": 71.9,
     "1000": 108.73,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 74,
+  "n": 75,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7963,
-  "n": 1951,
-  "gan": 5810.79,
-  "nNeta": 640,
-  "neta": 991.38
+  "conDato": 8004,
+  "n": 1957,
+  "gan": 5823.65,
+  "nNeta": 642,
+  "neta": 991.69
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2131
+   "n": 2144
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3417
+   "n": 3436
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1602
+   "n": 1611
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 607
+   "n": 608
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 172
+   "n": 171
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798016400000,
-   "n": 5
-  },
   {
    "h": 1798020000000,
    "n": 12
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798372800000,
-   "n": 19
+   "n": 62
+  },
+  {
+   "h": 1798376400000,
+   "n": 5
   }
  ],
  "recientes": [
   {
-   "inicio": 1798374063580,
-   "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 1.223,
-   "gan": 1.14,
-   "neta": 0,
+   "inicio": 1798377041247,
+   "titulo": "RSC Anderlecht vs. St. Truidense VV",
+   "dur": 0.841,
+   "gan": 1.22,
+   "neta": 0.53,
    "lado": "no"
   },
   {
-   "inicio": 1798374021258,
-   "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 0.503,
-   "gan": 0.58,
+   "inicio": 1798377040020,
+   "titulo": "Modena FC 2018 vs. Palermo FC",
+   "dur": 0.094,
+   "gan": 0.53,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798374015417,
-   "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 1.422,
-   "gan": 0.97,
+   "inicio": 1798376886733,
+   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
+   "dur": 1.18,
+   "gan": 0.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798374015148,
-   "titulo": "GD Chaves vs. SCU Torreense",
-   "dur": 0.165,
-   "gan": 1.27,
+   "inicio": 1798376859775,
+   "titulo": "Modena FC 2018 vs. Palermo FC",
+   "dur": 1.438,
+   "gan": 0.82,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798373974094,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.102,
-   "gan": 0.54,
-   "neta": 0,
+   "inicio": 1798376559461,
+   "titulo": "Modena FC 2018 vs. Palermo FC",
+   "dur": 0.699,
+   "gan": 3.29,
+   "neta": 2.58,
    "lado": "si"
   },
   {
-   "inicio": 1798373973939,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.12,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798373748488,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.002,
-   "gan": 0.65,
-   "neta": 0.38,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798373745018,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 3.441,
-   "gan": 0.56,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798373743552,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.858,
-   "gan": 0.63,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798373742531,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.106,
-   "gan": 0.5,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798373741497,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.862,
+   "inicio": 1798376298561,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.71,
    "gan": 0.51,
-   "neta": 0.05,
-   "lado": "no"
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798373352569,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.001,
-   "gan": 0.61,
-   "neta": 0.41,
-   "lado": "no"
+   "inicio": 1798376241419,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.016,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798373352482,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.081,
-   "gan": 1.14,
-   "neta": 0.64,
-   "lado": "no"
+   "inicio": 1798376241413,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.004,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798373352473,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.003,
-   "gan": 1.26,
-   "neta": 0.51,
-   "lado": "no"
+   "inicio": 1798376239824,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": -0.001,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798373352467,
-   "titulo": "Ratchaburi FC vs. Rasisalai United",
-   "dur": 0.001,
-   "gan": 0.67,
-   "neta": 0.15,
-   "lado": "no"
+   "inicio": 1798376239778,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.016,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798376239550,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.226,
+   "gan": 0.62,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798376238745,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.219,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798376238585,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.156,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798376238517,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 0.03,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798376230345,
+   "titulo": "Sisaket United FC vs. Pattani FC",
+   "dur": 8.139,
+   "gan": 0.96,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
