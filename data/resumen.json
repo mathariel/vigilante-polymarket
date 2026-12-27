@@ -1,21 +1,21 @@
 {
- "actualizado": 1798362190348,
+ "actualizado": 1798365210712,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798359190062,
-  "fin": 1798362190348,
-  "mensajes": 8366056,
-  "reconexiones": 5,
-  "eventos": 550,
+  "inicio": 1798362210340,
+  "fin": 1798365210712,
+  "mensajes": 8326365,
+  "reconexiones": 0,
+  "eventos": 561,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 20,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.24
  },
- "total": 7977,
- "falsos": 3817,
+ "total": 7996,
+ "falsos": 3819,
  "largos": {
-  "episodios": 24433,
+  "episodios": 24418,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.35,
+ "mediana": 0.351,
  "captura": [
   {
    "s": 0.5,
-   "n": 3537,
-   "gan": 10595.86,
-   "nNeta": 1262,
-   "neta": 2245.63
+   "n": 3548,
+   "gan": 10605.81,
+   "nNeta": 1266,
+   "neta": 2247.04
   },
   {
    "s": 2,
-   "n": 1597,
-   "gan": 4981.23,
-   "nNeta": 514,
-   "neta": 812.05
+   "n": 1599,
+   "gan": 4982.84,
+   "nNeta": 516,
+   "neta": 813.29
   },
   {
    "s": 5,
    "n": 881,
-   "gan": 2230.97,
-   "nNeta": 256,
-   "neta": 304.21
+   "gan": 2230.44,
+   "nNeta": 257,
+   "neta": 304.59
   },
   {
    "s": 30,
-   "n": 273,
-   "gan": 751.4,
-   "nNeta": 69,
-   "neta": 83.91
+   "n": 274,
+   "gan": 751.92,
+   "nNeta": 70,
+   "neta": 84.29
   }
  ],
- "rentables": 2724,
+ "rentables": 2733,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 88,
-   "descartadas": 487,
-   "neta": 212.17,
-   "dias": 11.29,
-   "semana": 131.56
+   "ops": 89,
+   "descartadas": 488,
+   "neta": 213.03,
+   "dias": 11.32,
+   "semana": 131.73
   },
   {
    "capital": 1000,
-   "ops": 99,
-   "descartadas": 487,
-   "neta": 294.32,
-   "dias": 11.29,
-   "semana": 182.49
+   "ops": 100,
+   "descartadas": 488,
+   "neta": 295.18,
+   "dias": 11.32,
+   "semana": 182.53
   },
   {
    "capital": 2000,
-   "ops": 119,
-   "descartadas": 487,
-   "neta": 378.63,
-   "dias": 11.29,
-   "semana": 234.76
+   "ops": 120,
+   "descartadas": 488,
+   "neta": 379.49,
+   "dias": 11.32,
+   "semana": 234.66
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 145.8,
-   "episodios": 3083,
+   "horas": 146.7,
+   "episodios": 3103,
    "sospechosas": 35,
-   "realistaNeta": 307.33,
+   "realistaNeta": 308.57,
    "capital": {
-    "500": 71.04,
-    "1000": 107.87,
-    "2000": 141.08
+    "500": 71.9,
+    "1000": 108.73,
+    "2000": 141.94
    },
    "cumple": true
   }
@@ -306,32 +306,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7903,
-  "n": 1946,
-  "gan": 5784.91,
-  "nNeta": 637,
-  "neta": 989.44
+  "conDato": 7922,
+  "n": 1950,
+  "gan": 5788.79,
+  "nNeta": 639,
+  "neta": 990.68
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2111
+   "n": 2116
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3390
+   "n": 3397
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1589
+   "n": 1596
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 608
+   "n": 607
   },
   {
    "et": "30 s–5 min",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 101
+   "n": 102
   }
  ],
  "porEvento": [
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797998400000,
-   "n": 1
-  },
   {
    "h": 1798005600000,
    "n": 3
@@ -704,127 +700,131 @@
   {
    "h": 1798358400000,
    "n": 3
+  },
+  {
+   "h": 1798362000000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798360608010,
-   "titulo": "Melbourne City FC vs. Auckland FC",
-   "dur": 0.005,
-   "gan": 0.5,
-   "neta": 0.4,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798359178154,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 806.462,
-   "gan": 2.6,
+   "inicio": 1798364500054,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.422,
+   "gan": 0.75,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798358747297,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 413.943,
-   "gan": 0.51,
+   "inicio": 1798364092573,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 1.779,
+   "gan": 0.73,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798357309494,
-   "titulo": "Melbourne City FC vs. Auckland FC",
-   "dur": 0.963,
-   "gan": 0.85,
+   "inicio": 1798364072002,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 4.882,
+   "gan": 0.72,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798356843678,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.078,
-   "gan": 0.67,
+   "inicio": 1798364067418,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 1.776,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798364066693,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.722,
+   "gan": 1.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798364008544,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.2,
+   "gan": 0.56,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798364008239,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.204,
+   "gan": 0.61,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798364004803,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 3.334,
+   "gan": 0.84,
    "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1798356161279,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 649.916,
+   "inicio": 1798363956483,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 1.071,
+   "gan": 0.51,
+   "neta": 0.06,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798363883099,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.003,
+   "gan": 0.68,
+   "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798363398220,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 452.349,
+   "gan": 0.52,
+   "neta": 0.38,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798363593772,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 1.098,
+   "gan": 1.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798363528173,
+   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "dur": 1.023,
+   "gan": 0.94,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798363332713,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.911,
+   "gan": 0.66,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798363327574,
+   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
+   "dur": 0.031,
    "gan": 0.93,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798356732949,
-   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
-   "dur": 0.431,
-   "gan": 0.71,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798356431717,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.508,
-   "gan": 0.53,
-   "neta": 0.3,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798356359824,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 71.829,
-   "gan": 0.61,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798356211163,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 18.947,
-   "gan": 0.65,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798356184065,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 1.65,
-   "gan": 0.88,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798352987536,
-   "titulo": "Melbourne City FC vs. Auckland FC",
-   "dur": 11.755,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798343922603,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798342593497,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.03,
-   "gan": 1.36,
-   "neta": 0.76,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798339446331,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 2.315,
-   "gan": 0.6,
-   "neta": 0,
+   "neta": 0.23,
    "lado": "no"
   }
  ]
