@@ -1,21 +1,21 @@
 {
- "actualizado": 1798350102083,
+ "actualizado": 1798353121733,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798347101654,
-  "fin": 1798350102083,
-  "mensajes": 7837164,
+  "inicio": 1798350121326,
+  "fin": 1798353121733,
+  "mensajes": 7390119,
   "reconexiones": 0,
-  "eventos": 540,
+  "eventos": 538,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 7990,
- "falsos": 3810,
+ "total": 7967,
+ "falsos": 3813,
  "largos": {
-  "episodios": 24413,
+  "episodios": 24437,
   "eventos": 129,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.347,
+ "mediana": 0.349,
  "captura": [
   {
    "s": 0.5,
    "n": 3530,
-   "gan": 10581.2,
-   "nNeta": 1259,
-   "neta": 2244.42
+   "gan": 10581.37,
+   "nNeta": 1258,
+   "neta": 2244.35
   },
   {
    "s": 2,
    "n": 1592,
-   "gan": 4967.78,
-   "nNeta": 512,
-   "neta": 811.14
+   "gan": 4967.95,
+   "nNeta": 511,
+   "neta": 811.07
   },
   {
    "s": 5,
    "n": 876,
-   "gan": 2217.52,
-   "nNeta": 254,
-   "neta": 303.3
+   "gan": 2217.69,
+   "nNeta": 253,
+   "neta": 303.23
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 83.12
   }
  ],
- "rentables": 2740,
+ "rentables": 2717,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 484,
+   "descartadas": 483,
    "neta": 212.17,
-   "dias": 11.16,
-   "semana": 133.07
+   "dias": 11.19,
+   "semana": 132.71
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 484,
+   "descartadas": 483,
    "neta": 294.32,
-   "dias": 11.16,
-   "semana": 184.6
+   "dias": 11.19,
+   "semana": 184.09
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 484,
+   "descartadas": 483,
    "neta": 378.63,
-   "dias": 11.16,
-   "semana": 237.47
+   "dias": 11.19,
+   "semana": 236.82
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 143.3,
-   "episodios": 3071,
+   "horas": 144.2,
+   "episodios": 3072,
    "sospechosas": 35,
    "realistaNeta": 305.62,
    "capital": {
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7916,
+  "conDato": 7893,
   "n": 1940,
-  "gan": 5771.31,
-  "nNeta": 634,
-  "neta": 988.23
+  "gan": 5771.48,
+  "nNeta": 633,
+  "neta": 988.16
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2130
+   "n": 2109
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3389
+   "n": 3387
   },
   {
    "et": "1–5 s",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797980400000,
-   "n": 13
-  },
   {
    "h": 1797991200000,
    "n": 16
@@ -704,9 +700,21 @@
   {
    "h": 1798340400000,
    "n": 2
+  },
+  {
+   "h": 1798351200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798352987536,
+   "titulo": "Melbourne City FC vs. Auckland FC",
+   "dur": 11.755,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798343922603,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -818,14 +826,6 @@
    "gan": 0.6,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798339011420,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 14.747,
-   "gan": 0.69,
-   "neta": 0.18,
-   "lado": "si"
   }
  ]
 }
