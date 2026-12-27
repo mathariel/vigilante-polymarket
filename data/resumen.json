@@ -1,21 +1,21 @@
 {
- "actualizado": 1798359161634,
+ "actualizado": 1798362190348,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798356161232,
-  "fin": 1798359161634,
-  "mensajes": 8021600,
+  "inicio": 1798359190062,
+  "fin": 1798362190348,
+  "mensajes": 8366056,
   "reconexiones": 5,
-  "eventos": 545,
+  "eventos": 550,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.71
+  "nuevos": 1,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 7975,
+ "total": 7977,
  "falsos": 3817,
  "largos": {
-  "episodios": 24430,
+  "episodios": 24433,
   "eventos": 129,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3536,
-   "gan": 10593.26,
+   "n": 3537,
+   "gan": 10595.86,
    "nNeta": 1262,
    "neta": 2245.63
   },
   {
    "s": 2,
-   "n": 1596,
-   "gan": 4978.63,
+   "n": 1597,
+   "gan": 4981.23,
    "nNeta": 514,
    "neta": 812.05
   },
   {
    "s": 5,
-   "n": 880,
-   "gan": 2228.37,
+   "n": 881,
+   "gan": 2230.97,
    "nNeta": 256,
    "neta": 304.21
   },
   {
    "s": 30,
-   "n": 272,
-   "gan": 732.53,
+   "n": 273,
+   "gan": 751.4,
    "nNeta": 69,
    "neta": 83.91
   }
  ],
- "rentables": 2723,
+ "rentables": 2724,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
    "descartadas": 487,
    "neta": 212.17,
-   "dias": 11.25,
-   "semana": 131.97
+   "dias": 11.29,
+   "semana": 131.56
   },
   {
    "capital": 1000,
    "ops": 99,
    "descartadas": 487,
    "neta": 294.32,
-   "dias": 11.25,
-   "semana": 183.06
+   "dias": 11.29,
+   "semana": 182.49
   },
   {
    "capital": 2000,
    "ops": 119,
    "descartadas": 487,
    "neta": 378.63,
-   "dias": 11.25,
-   "semana": 235.49
+   "dias": 11.29,
+   "semana": 234.76
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 145,
-   "episodios": 3081,
+   "horas": 145.8,
+   "episodios": 3083,
    "sospechosas": 35,
    "realistaNeta": 307.33,
    "capital": {
@@ -306,9 +306,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7901,
-  "n": 1945,
-  "gan": 5782.31,
+  "conDato": 7903,
+  "n": 1946,
+  "gan": 5784.91,
   "nNeta": 637,
   "neta": 989.44
  },
@@ -316,7 +316,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2110
+   "n": 2111
   },
   {
    "et": "0.1–1 s",
@@ -341,7 +341,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 100
+   "n": 101
   }
  ],
  "porEvento": [
@@ -703,10 +703,26 @@
   },
   {
    "h": 1798358400000,
-   "n": 1
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798360608010,
+   "titulo": "Melbourne City FC vs. Auckland FC",
+   "dur": 0.005,
+   "gan": 0.5,
+   "neta": 0.4,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798359178154,
+   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
+   "dur": 806.462,
+   "gan": 2.6,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798358747297,
    "titulo": "Heart of Midlothian FC vs. Hibernian FC",
@@ -807,22 +823,6 @@
    "inicio": 1798339446331,
    "titulo": "Test Match: Australia vs New Zealand",
    "dur": 2.315,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339442209,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.489,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798339429158,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 12.218,
    "gan": 0.6,
    "neta": 0,
    "lado": "no"
