@@ -1,21 +1,21 @@
 {
- "actualizado": 1798328965318,
+ "actualizado": 1798331982172,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798325964978,
-  "fin": 1798328965318,
-  "mensajes": 6403464,
+  "inicio": 1798328981863,
+  "fin": 1798331982172,
+  "mensajes": 6538968,
   "reconexiones": 0,
-  "eventos": 516,
+  "eventos": 518,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 8,
-  "nuevosNeta": 0.32
+  "nuevos": 6,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.05
  },
- "total": 8210,
- "falsos": 3777,
+ "total": 8159,
+ "falsos": 3778,
  "largos": {
-  "episodios": 24201,
+  "episodios": 24255,
   "eventos": 128,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.328,
+ "mediana": 0.331,
  "captura": [
   {
    "s": 0.5,
-   "n": 3534,
-   "gan": 10578.72,
-   "nNeta": 1273,
-   "neta": 2240.96
+   "n": 3536,
+   "gan": 10579.69,
+   "nNeta": 1272,
+   "neta": 2240.8
   },
   {
    "s": 2,
-   "n": 1584,
-   "gan": 4960.57,
-   "nNeta": 514,
-   "neta": 809.67
+   "n": 1588,
+   "gan": 4963.01,
+   "nNeta": 515,
+   "neta": 809.69
   },
   {
    "s": 5,
-   "n": 868,
-   "gan": 2210.53,
-   "nNeta": 252,
-   "neta": 301.71
+   "n": 872,
+   "gan": 2212.97,
+   "nNeta": 253,
+   "neta": 301.73
   },
   {
    "s": 30,
-   "n": 262,
-   "gan": 717.12,
-   "nNeta": 64,
-   "neta": 81.62
+   "n": 266,
+   "gan": 719.53,
+   "nNeta": 65,
+   "neta": 81.65
   }
  ],
- "rentables": 2976,
+ "rentables": 2922,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 498,
+   "descartadas": 497,
    "neta": 212.17,
-   "dias": 10.92,
-   "semana": 136.03
+   "dias": 10.95,
+   "semana": 135.61
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 498,
+   "descartadas": 497,
    "neta": 294.32,
-   "dias": 10.92,
-   "semana": 188.7
+   "dias": 10.95,
+   "semana": 188.11
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 498,
+   "descartadas": 497,
    "neta": 378.63,
-   "dias": 10.92,
-   "semana": 242.76
+   "dias": 10.95,
+   "semana": 241.99
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 137.5,
-   "episodios": 3046,
+   "horas": 138.3,
+   "episodios": 3052,
    "sospechosas": 35,
-   "realistaNeta": 301.36,
+   "realistaNeta": 301.41,
    "capital": {
     "500": 71.04,
     "1000": 107.87,
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8136,
-  "n": 1944,
-  "gan": 5768.83,
-  "nNeta": 648,
-  "neta": 984.77
+  "conDato": 8085,
+  "n": 1946,
+  "gan": 5769.8,
+  "nNeta": 647,
+  "neta": 984.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2270
+   "n": 2238
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3473
+   "n": 3450
   },
   {
    "et": "1–5 s",
@@ -336,12 +336,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 169
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 95
+   "n": 97
   }
  ],
  "porEvento": [
@@ -367,18 +367,18 @@
    "mediana": 0.99
   },
   {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 272,
-   "gan": 160.63,
-   "neta": 22.4,
-   "mediana": 0.072
-  },
-  {
    "titulo": "Sporting CP vs. Estoril Praia",
    "n": 235,
    "gan": 359,
    "neta": 18.3,
    "mediana": 0.209
+  },
+  {
+   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "n": 215,
+   "gan": 131.01,
+   "neta": 20.83,
+   "mediana": 0.07
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797966000000,
-   "n": 39
-  },
   {
    "h": 1797969600000,
    "n": 126
@@ -703,10 +699,62 @@
   },
   {
    "h": 1798326000000,
-   "n": 14
+   "n": 19
+  },
+  {
+   "h": 1798329600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798329597167,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 2384.705,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798331305182,
+   "titulo": "Highest temperature in Wellington on December 27?",
+   "dur": 0.005,
+   "gan": 0.85,
+   "neta": 0.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798329480919,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 63.051,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798329372056,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 108.832,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798329330054,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 17.041,
+   "gan": 0.54,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798328984064,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 310.513,
+   "gan": 0.7,
+   "neta": 0.03,
+   "lado": "si"
+  },
   {
    "inicio": 1798328774589,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
@@ -777,54 +825,6 @@
    "dur": 16.224,
    "gan": 0.61,
    "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327632345,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 12.644,
-   "gan": 0.53,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327494823,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 46.432,
-   "gan": 0.53,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327486290,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.491,
-   "gan": 2.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798326467551,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 903.241,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798326166584,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 300.004,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798325966576,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 199.417,
-   "gan": 0.87,
-   "neta": 0,
    "lado": "si"
   }
  ]
