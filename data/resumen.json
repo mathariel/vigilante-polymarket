@@ -1,21 +1,21 @@
 {
- "actualizado": 1798386368512,
- "inicio": 1797390209355,
+ "actualizado": 1798389385885,
+ "inicio": 1797393200474,
  "ejecucion": {
-  "inicio": 1798383368118,
-  "fin": 1798386368512,
-  "mensajes": 9939018,
+  "inicio": 1798386385509,
+  "fin": 1798389385885,
+  "mensajes": 9221909,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 552,
   "errores": [],
-  "nuevos": 92,
-  "nuevosRentables": 13,
-  "nuevosNeta": 4.8
+  "nuevos": 193,
+  "nuevosRentables": 3,
+  "nuevosNeta": 1.06
  },
- "total": 8223,
- "falsos": 3883,
+ "total": 8394,
+ "falsos": 3878,
  "largos": {
-  "episodios": 24156,
+  "episodios": 23993,
   "eventos": 129,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.35,
+ "mediana": 0.337,
  "captura": [
   {
    "s": 0.5,
-   "n": 3647,
-   "gan": 10838.36,
-   "nNeta": 1308,
-   "neta": 2286.75
+   "n": 3672,
+   "gan": 10960,
+   "nNeta": 1307,
+   "neta": 2287.05
   },
   {
    "s": 2,
-   "n": 1622,
-   "gan": 5083.46,
-   "nNeta": 524,
-   "neta": 814.25
+   "n": 1628,
+   "gan": 5167.8,
+   "nNeta": 519,
+   "neta": 808.64
   },
   {
    "s": 5,
-   "n": 882,
-   "gan": 2254.58,
-   "nNeta": 259,
-   "neta": 302.72
+   "n": 884,
+   "gan": 2334.63,
+   "nNeta": 255,
+   "neta": 297.52
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 748.98,
-   "nNeta": 69,
-   "neta": 83.59
+   "n": 263,
+   "gan": 824.59,
+   "nNeta": 65,
+   "neta": 82.17
   }
  ],
- "rentables": 2806,
+ "rentables": 2808,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 91,
-   "descartadas": 499,
-   "neta": 213.91,
-   "dias": 11.46,
-   "semana": 130.65
+   "ops": 92,
+   "descartadas": 495,
+   "neta": 210.97,
+   "dias": 11.37,
+   "semana": 129.9
   },
   {
    "capital": 1000,
-   "ops": 102,
-   "descartadas": 499,
-   "neta": 296.06,
-   "dias": 11.46,
-   "semana": 180.83
+   "ops": 103,
+   "descartadas": 495,
+   "neta": 293.12,
+   "dias": 11.37,
+   "semana": 180.48
   },
   {
    "capital": 2000,
-   "ops": 122,
-   "descartadas": 499,
-   "neta": 380.37,
-   "dias": 11.46,
-   "semana": 232.32
+   "ops": 123,
+   "descartadas": 495,
+   "neta": 377.43,
+   "dias": 11.37,
+   "semana": 232.39
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 152.5,
-   "episodios": 3361,
+   "horas": 153.3,
+   "episodios": 3554,
    "sospechosas": 37,
-   "realistaNeta": 315.64,
+   "realistaNeta": 316.7,
    "capital": {
-    "500": 72.78,
-    "1000": 109.61,
-    "2000": 142.82
+    "500": 73.66,
+    "1000": 110.49,
+    "2000": 143.7
    },
    "cumple": true
   }
@@ -306,42 +306,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8147,
-  "n": 1986,
-  "gan": 5910.21,
-  "nNeta": 652,
-  "neta": 992.91
+  "conDato": 8318,
+  "n": 1999,
+  "gan": 6003.88,
+  "nNeta": 649,
+  "neta": 988.18
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2187
+   "n": 2307
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3499
+   "n": 3532
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1648
+   "n": 1664
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 615
+   "n": 621
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 167
+   "n": 164
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 100
+   "n": 99
   }
  ],
  "porEvento": [
@@ -381,6 +381,13 @@
    "mediana": 0.255
   },
   {
+   "titulo": "KRC Genk vs. Lommel SK",
+   "n": 185,
+   "gan": 167.99,
+   "neta": 7.69,
+   "mediana": 0.007
+  },
+  {
    "titulo": "Chelsea FC vs. Aston Villa FC",
    "n": 163,
    "gan": 309.19,
@@ -407,20 +414,9 @@
    "gan": 79.08,
    "neta": 7.56,
    "mediana": 0.163
-  },
-  {
-   "titulo": "SC Braga vs. Académico de Viseu FC",
-   "n": 97,
-   "gan": 117.98,
-   "neta": 13.92,
-   "mediana": 0.259
   }
  ],
  "porHora": [
-  {
-   "h": 1798030800000,
-   "n": 6
-  },
   {
    "h": 1798034400000,
    "n": 14
@@ -704,127 +700,131 @@
   {
    "h": 1798383600000,
    "n": 90
+  },
+  {
+   "h": 1798387200000,
+   "n": 193
   }
  ],
  "recientes": [
   {
-   "inicio": 1798386347002,
-   "titulo": "US Catanzaro 1929 vs. Empoli FC",
-   "dur": 1.549,
-   "gan": 1.18,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798386276431,
-   "titulo": "US Catanzaro 1929 vs. Empoli FC",
-   "dur": 0.019,
-   "gan": 1.2,
+   "inicio": 1798389385362,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.105,
+   "gan": 0.78,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798386252735,
-   "titulo": "US Cremonese vs. Ascoli Calcio 1898 FC",
-   "dur": 0.343,
-   "gan": 0.53,
+   "inicio": 1798389385160,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.1,
+   "gan": 0.78,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798386251255,
-   "titulo": "Mantova 1911 vs. Calcio Padova",
-   "dur": 0.121,
-   "gan": 2.21,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798386001415,
-   "titulo": "Mantova 1911 vs. Calcio Padova",
-   "dur": 0.454,
-   "gan": 1.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798385947710,
-   "titulo": "Mantova 1911 vs. Calcio Padova",
-   "dur": 0.782,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798385718984,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 0.05,
-   "gan": 0.72,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798385699031,
-   "titulo": "Cesena FC vs. Pisa SC",
-   "dur": 3.166,
-   "gan": 32.67,
+   "inicio": 1798389384865,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.147,
+   "gan": 0.78,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385668600,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 3.424,
-   "gan": 1.51,
-   "neta": 1.11,
+   "inicio": 1798389383814,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.098,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385668279,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 0.319,
-   "gan": 1.03,
-   "neta": 0.64,
+   "inicio": 1798389383568,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.103,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385668135,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 0.142,
-   "gan": 0.73,
-   "neta": 0.35,
+   "inicio": 1798389383321,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.144,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385668009,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 0.081,
-   "gan": 0.74,
-   "neta": 0.45,
+   "inicio": 1798389382964,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.256,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385650421,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 2,
-   "gan": 0.69,
-   "neta": 0.32,
+   "inicio": 1798389382711,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.099,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385649336,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 0.577,
-   "gan": 0.51,
-   "neta": 0.15,
+   "inicio": 1798389382313,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.249,
+   "gan": 0.78,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798385633151,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 11.26,
-   "gan": 1.29,
-   "neta": 0.42,
+   "inicio": 1798389381861,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.15,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798389374714,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 1.398,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798389374611,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 0.099,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798389371311,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 3.198,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798389359993,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 8.486,
+   "gan": 1.7,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798389358219,
+   "titulo": "KRC Genk vs. Lommel SK",
+   "dur": 1.769,
+   "gan": 2.13,
+   "neta": 0,
    "lado": "si"
   }
  ]
