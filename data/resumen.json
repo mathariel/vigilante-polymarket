@@ -1,21 +1,21 @@
 {
- "actualizado": 1798380322240,
- "inicio": 1797387327887,
+ "actualizado": 1798383346008,
+ "inicio": 1797387345698,
  "ejecucion": {
-  "inicio": 1798377321834,
-  "fin": 1798380322240,
-  "mensajes": 9183078,
-  "reconexiones": 1,
-  "eventos": 570,
+  "inicio": 1798380345627,
+  "fin": 1798383346008,
+  "mensajes": 9528534,
+  "reconexiones": 0,
+  "eventos": 568,
   "errores": [],
-  "nuevos": 33,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.02
+  "nuevos": 37,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.15
  },
- "total": 8100,
- "falsos": 3854,
+ "total": 8135,
+ "falsos": 3872,
  "largos": {
-  "episodios": 24300,
+  "episodios": 24250,
   "eventos": 129,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3589,
-   "gan": 10708.71,
-   "nNeta": 1281,
-   "neta": 2268.99
+   "n": 3606,
+   "gan": 10739.62,
+   "nNeta": 1287,
+   "neta": 2274.38
   },
   {
    "s": 2,
-   "n": 1603,
-   "gan": 5021.75,
-   "nNeta": 514,
-   "neta": 812.94
+   "n": 1607,
+   "gan": 5029.96,
+   "nNeta": 516,
+   "neta": 814.09
   },
   {
    "s": 5,
    "n": 877,
-   "gan": 2252.44,
-   "nNeta": 254,
-   "neta": 303.93
+   "gan": 2252.56,
+   "nNeta": 255,
+   "neta": 304.32
   },
   {
    "s": 30,
-   "n": 270,
-   "gan": 751.6,
+   "n": 269,
+   "gan": 750.6,
    "nNeta": 69,
    "neta": 83.59
   }
  ],
- "rentables": 2758,
+ "rentables": 2768,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 89,
-   "descartadas": 487,
-   "neta": 213.03,
-   "dias": 11.46,
-   "semana": 130.16
+   "ops": 90,
+   "descartadas": 488,
+   "neta": 213.42,
+   "dias": 11.48,
+   "semana": 130.14
   },
   {
    "capital": 1000,
-   "ops": 100,
-   "descartadas": 487,
-   "neta": 295.18,
-   "dias": 11.46,
-   "semana": 180.35
+   "ops": 101,
+   "descartadas": 488,
+   "neta": 295.57,
+   "dias": 11.48,
+   "semana": 180.23
   },
   {
    "capital": 2000,
-   "ops": 120,
-   "descartadas": 487,
-   "neta": 379.49,
-   "dias": 11.46,
-   "semana": 231.86
+   "ops": 121,
+   "descartadas": 488,
+   "neta": 379.88,
+   "dias": 11.48,
+   "semana": 231.64
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 150.8,
-   "episodios": 3232,
+   "horas": 151.7,
+   "episodios": 3269,
    "sospechosas": 37,
-   "realistaNeta": 309.69,
+   "realistaNeta": 310.84,
    "capital": {
-    "500": 71.9,
-    "1000": 108.73,
-    "2000": 141.94
+    "500": 72.29,
+    "1000": 109.12,
+    "2000": 142.33
    },
    "cumple": true
   }
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8024,
-  "n": 1956,
-  "gan": 5835.83,
-  "nNeta": 638,
-  "neta": 990.35
+  "conDato": 8059,
+  "n": 1964,
+  "gan": 5848.98,
+  "nNeta": 640,
+  "neta": 991.5
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2152
+   "n": 2161
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3448
+   "n": 3466
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1616
+   "n": 1624
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 607
+   "n": 608
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 168
+   "n": 167
   },
   {
    "et": "> 5 min",
@@ -354,10 +354,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 288,
-   "gan": 375.71,
+   "n": 290,
+   "gan": 379.91,
    "neta": 21.48,
-   "mediana": 1.023
+   "mediana": 0.99
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -703,129 +703,129 @@
   },
   {
    "h": 1798380000000,
-   "n": 2
+   "n": 39
   }
  ],
  "recientes": [
   {
-   "inicio": 1798380293475,
-   "titulo": "Coventry City FC vs. Chelsea FC",
-   "dur": 3.987,
-   "gan": 5.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798380164976,
-   "titulo": "Coventry City FC vs. Chelsea FC - First Team to Score",
-   "dur": 3.356,
-   "gan": 1.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798379973888,
-   "titulo": "Test Match: South Africa vs England",
+   "inicio": 1798382712796,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
    "dur": 1.715,
-   "gan": 4.1,
+   "gan": 0.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798379731483,
-   "titulo": "RSC Anderlecht vs. St. Truidense VV",
-   "dur": 0.301,
-   "gan": 0.63,
-   "neta": 0.03,
+   "inicio": 1798382609373,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 0.394,
+   "gan": 0.54,
+   "neta": 0.26,
    "lado": "si"
   },
   {
-   "inicio": 1798379642884,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.514,
-   "gan": 0.73,
+   "inicio": 1798382609249,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 0.042,
+   "gan": 0.72,
+   "neta": 0.44,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382609182,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 0.031,
+   "gan": 0.54,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382600783,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 0.624,
+   "gan": 1.37,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798382527517,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 0.559,
+   "gan": 2.86,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382395019,
+   "titulo": "SS Arezzo vs. L.R. Vicenza",
+   "dur": 2.335,
+   "gan": 3.42,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382243926,
+   "titulo": "Coventry City FC vs. Chelsea FC",
+   "dur": 3.088,
+   "gan": 1.03,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382231298,
+   "titulo": "Coventry City FC vs. Chelsea FC",
+   "dur": 5.844,
+   "gan": 0.52,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798382225816,
+   "titulo": "Coventry City FC vs. Chelsea FC",
+   "dur": 0.547,
+   "gan": 1.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798382223671,
+   "titulo": "Coventry City FC vs. Chelsea FC",
+   "dur": 2.139,
+   "gan": 2.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798381899318,
+   "titulo": "FC Südtirol vs. Carrarese Calcio",
+   "dur": 0.721,
+   "gan": 1.3,
    "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798379417244,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.279,
-   "gan": 0.65,
-   "neta": 0.21,
    "lado": "no"
   },
   {
-   "inicio": 1798379232021,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.367,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798379231972,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.019,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798379231856,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.087,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798379231397,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.232,
-   "gan": 1.45,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798379231162,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.166,
+   "inicio": 1798381899210,
+   "titulo": "FC Südtirol vs. Carrarese Calcio",
+   "dur": 0.057,
    "gan": 0.56,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798379231048,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.111,
-   "gan": 0.59,
+   "inicio": 1798381788392,
+   "titulo": "AVS Futebol SAD vs. FC Porto B",
+   "dur": 0.334,
+   "gan": 1.16,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798378351219,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.868,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798378351087,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.09,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798378349097,
-   "titulo": "Heart of Midlothian FC vs. Hibernian FC",
-   "dur": 0.72,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798381456122,
+   "titulo": "RSC Anderlecht vs. St. Truidense VV",
+   "dur": 0.684,
+   "gan": 0.56,
+   "neta": 0.05,
+   "lado": "no"
   }
  ]
 }
