@@ -1,21 +1,21 @@
 {
- "actualizado": 1798368231352,
+ "actualizado": 1798371261480,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798365230953,
-  "fin": 1798368231352,
-  "mensajes": 8036263,
-  "reconexiones": 0,
-  "eventos": 568,
+  "inicio": 1798368261215,
+  "fin": 1798371261480,
+  "mensajes": 8021432,
+  "reconexiones": 5,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 7,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 15,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.11
  },
- "total": 7998,
- "falsos": 3823,
+ "total": 8011,
+ "falsos": 3832,
  "largos": {
-  "episodios": 24416,
+  "episodios": 24399,
   "eventos": 129,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.351,
+ "mediana": 0.35,
  "captura": [
   {
    "s": 0.5,
-   "n": 3549,
-   "gan": 10606.94,
-   "nNeta": 1268,
-   "neta": 2247.32
+   "n": 3553,
+   "gan": 10637.2,
+   "nNeta": 1269,
+   "neta": 2256.32
   },
   {
    "s": 2,
-   "n": 1598,
-   "gan": 4982.31,
-   "nNeta": 516,
-   "neta": 813.29
+   "n": 1599,
+   "gan": 5003.38,
+   "nNeta": 515,
+   "neta": 813.31
   },
   {
    "s": 5,
    "n": 880,
-   "gan": 2229.93,
-   "nNeta": 257,
-   "neta": 304.59
+   "gan": 2249,
+   "nNeta": 256,
+   "neta": 304.61
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 84.29
   }
  ],
- "rentables": 2736,
+ "rentables": 2737,
  "porCapital": [
   {
    "capital": 500,
    "ops": 89,
-   "descartadas": 488,
+   "descartadas": 487,
    "neta": 213.03,
-   "dias": 11.35,
-   "semana": 131.36
+   "dias": 11.38,
+   "semana": 131.03
   },
   {
    "capital": 1000,
    "ops": 100,
-   "descartadas": 488,
+   "descartadas": 487,
    "neta": 295.18,
-   "dias": 11.35,
-   "semana": 182.01
+   "dias": 11.38,
+   "semana": 181.56
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 488,
+   "descartadas": 487,
    "neta": 379.49,
-   "dias": 11.35,
-   "semana": 233.99
+   "dias": 11.38,
+   "semana": 233.41
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 147.5,
-   "episodios": 3110,
+   "horas": 148.3,
+   "episodios": 3125,
    "sospechosas": 35,
-   "realistaNeta": 308.57,
+   "realistaNeta": 308.68,
    "capital": {
     "500": 71.9,
     "1000": 108.73,
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7924,
-  "n": 1948,
-  "gan": 5787.74,
-  "nNeta": 639,
-  "neta": 990.68
+  "conDato": 7937,
+  "n": 1949,
+  "gan": 5808.81,
+  "nNeta": 638,
+  "neta": 990.7
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2115
+   "n": 2122
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3401
+   "n": 3404
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1596
+   "n": 1599
   },
   {
    "et": "5–30 s",
@@ -361,10 +361,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 280,
-   "gan": 347.56,
-   "neta": 21.37,
-   "mediana": 0.99
+   "n": 286,
+   "gan": 371.01,
+   "neta": 21.48,
+   "mediana": 1.023
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798009200000,
-   "n": 10
-  },
   {
    "h": 1798012800000,
    "n": 19
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798365600000,
-   "n": 7
+   "n": 13
+  },
+  {
+   "h": 1798369200000,
+   "n": 9
   }
  ],
  "recientes": [
   {
-   "inicio": 1798366271412,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.786,
-   "gan": 0.92,
-   "neta": 0.07,
+   "inicio": 1798370986095,
+   "titulo": "GD Chaves vs. SCU Torreense",
+   "dur": 0.575,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798366270960,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.132,
-   "gan": 0.8,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798366269815,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.913,
-   "gan": 0.7,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798366268980,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.121,
-   "gan": 1.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798366268475,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.5,
-   "gan": 2.98,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798365970481,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.238,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798365969838,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.639,
+   "inicio": 1798370985894,
+   "titulo": "GD Chaves vs. SCU Torreense",
+   "dur": 0.195,
    "gan": 0.56,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798364500054,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.422,
-   "gan": 0.75,
+   "inicio": 1798370680066,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.297,
+   "gan": 0.55,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798364092573,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 1.779,
-   "gan": 0.73,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798364072002,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 4.882,
-   "gan": 0.72,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798364067418,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 1.776,
-   "gan": 1.32,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798364066693,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.722,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798364008544,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.2,
-   "gan": 0.56,
-   "neta": 0.13,
    "lado": "si"
   },
   {
-   "inicio": 1798364008239,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 0.204,
-   "gan": 0.61,
-   "neta": 0.15,
+   "inicio": 1798370524927,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 4.46,
+   "gan": 2.1,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798364004803,
-   "titulo": "Adelaide United FC vs. Central Coast Mariners FC",
-   "dur": 3.334,
-   "gan": 0.84,
-   "neta": 0.42,
+   "inicio": 1798370524495,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.22,
+   "gan": 2.1,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798370523964,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.016,
+   "gan": 2.1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798370451053,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 1.019,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798370451043,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.001,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798370443163,
+   "titulo": "Ratchaburi FC vs. Rasisalai United",
+   "dur": 0.095,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798369191830,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 7.702,
+   "gan": 2.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798369168115,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 7.341,
+   "gan": 13.77,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798368327205,
+   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "dur": 0.062,
+   "gan": 1.11,
+   "neta": 1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798368327032,
+   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "dur": 0.048,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798368327022,
+   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "dur": 0.007,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798368326996,
+   "titulo": "Bhayangkara Presisi Lampung FC vs. Persik Kediri",
+   "dur": 0.003,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
