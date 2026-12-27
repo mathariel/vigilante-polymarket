@@ -1,84 +1,84 @@
 {
- "actualizado": 1798398442496,
- "inicio": 1797432635631,
+ "actualizado": 1798401460209,
+ "inicio": 1797435643000,
  "ejecucion": {
-  "inicio": 1798395442110,
-  "fin": 1798398442496,
-  "mensajes": 8165686,
+  "inicio": 1798398459881,
+  "fin": 1798401460209,
+  "mensajes": 8922447,
   "reconexiones": 0,
-  "eventos": 554,
+  "eventos": 551,
   "errores": [],
-  "nuevos": 27,
-  "nuevosRentables": 9,
-  "nuevosNeta": 40.71
+  "nuevos": 50,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.48
  },
  "total": 8386,
- "falsos": 3748,
+ "falsos": 3722,
  "largos": {
-  "episodios": 24148,
-  "eventos": 126,
+  "episodios": 24178,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.335,
+ "mediana": 0.332,
  "captura": [
   {
    "s": 0.5,
-   "n": 3660,
-   "gan": 11168.53,
-   "nNeta": 1335,
-   "neta": 2451.16
+   "n": 3648,
+   "gan": 11171.54,
+   "nNeta": 1339,
+   "neta": 2455.95
   },
   {
    "s": 2,
-   "n": 1614,
-   "gan": 5187.89,
-   "nNeta": 529,
-   "neta": 858.78
+   "n": 1606,
+   "gan": 5181.62,
+   "nNeta": 530,
+   "neta": 859.36
   },
   {
    "s": 5,
-   "n": 875,
-   "gan": 2364.13,
+   "n": 869,
+   "gan": 2353.23,
    "nNeta": 262,
    "neta": 330.38
   },
   {
    "s": 30,
-   "n": 249,
-   "gan": 798.2,
+   "n": 247,
+   "gan": 795.79,
    "nNeta": 62,
    "neta": 78.51
   }
  ],
- "rentables": 2861,
+ "rentables": 2877,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 94,
-   "descartadas": 498,
-   "neta": 217.74,
-   "dias": 11.12,
-   "semana": 137.11
+   "ops": 93,
+   "descartadas": 495,
+   "neta": 216.84,
+   "dias": 11.06,
+   "semana": 137.26
   },
   {
    "capital": 1000,
-   "ops": 110,
-   "descartadas": 498,
-   "neta": 306.38,
-   "dias": 11.12,
-   "semana": 192.94
+   "ops": 109,
+   "descartadas": 495,
+   "neta": 305.48,
+   "dias": 11.06,
+   "semana": 193.37
   },
   {
    "capital": 2000,
-   "ops": 134,
-   "descartadas": 498,
-   "neta": 412.28,
-   "dias": 11.12,
-   "semana": 259.62
+   "ops": 133,
+   "descartadas": 495,
+   "neta": 411.38,
+   "dias": 11.06,
+   "semana": 260.41
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 155.8,
-   "episodios": 3724,
-   "sospechosas": 39,
-   "realistaNeta": 395.63,
+   "horas": 156.7,
+   "episodios": 3774,
+   "sospechosas": 40,
+   "realistaNeta": 397.11,
    "capital": {
     "500": 81.47,
     "1000": 124.79,
@@ -200,7 +200,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 78,
+  "n": 79,
   "top": [
    {
     "inicio": 1797831063544,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8308,
-  "n": 1991,
-  "gan": 6053.58,
-  "nNeta": 669,
-  "neta": 1056.49
+  "conDato": 8307,
+  "n": 1978,
+  "gan": 6043.3,
+  "nNeta": 665,
+  "neta": 1055.32
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2304
+   "n": 2311
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3539
+   "n": 3543
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1661
+   "n": 1656
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 626
+   "n": 622
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 156
+   "n": 154
   },
   {
    "et": "> 5 min",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798041600000,
-   "n": 33
-  },
   {
    "h": 1798045200000,
    "n": 51
@@ -704,128 +700,132 @@
   {
    "h": 1798394400000,
    "n": 44
+  },
+  {
+   "h": 1798398000000,
+   "n": 50
   }
  ],
  "recientes": [
   {
-   "inicio": 1798397435393,
-   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
-   "dur": 12.163,
-   "gan": 2.06,
-   "neta": 1.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798397062287,
-   "titulo": "Wydad Athletic Club vs. HUS Agadir",
-   "dur": 0.019,
-   "gan": 0.8,
-   "neta": 0.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798396975634,
+   "inicio": 1798401273317,
    "titulo": "Pyramids FC vs. Zamalek SC",
-   "dur": 1.003,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798396790667,
-   "titulo": "Pyramids FC vs. Zamalek SC",
-   "dur": 0.872,
-   "gan": 0.8,
-   "neta": 0,
+   "dur": 0.44,
+   "gan": 1.95,
+   "neta": 1.44,
    "lado": "no"
   },
   {
-   "inicio": 1798396642145,
-   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
-   "dur": 3.171,
-   "gan": 0.82,
-   "neta": 0.36,
-   "lado": "si"
+   "inicio": 1798401273051,
+   "titulo": "Wydad Sportif Témara vs. IR Tanger",
+   "dur": 0.005,
+   "gan": 0.73,
+   "neta": 0.57,
+   "lado": "no"
   },
   {
-   "inicio": 1798396323082,
-   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
-   "dur": 7.043,
-   "gan": 0.68,
-   "neta": 0.51,
-   "lado": "si"
+   "inicio": 1798401165472,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.799,
+   "gan": 0.5,
+   "neta": 0.16,
+   "lado": "no"
   },
   {
-   "inicio": 1798396308572,
-   "titulo": "Wydad Athletic Club vs. HUS Agadir",
-   "dur": 0.817,
-   "gan": 0.62,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798396308565,
-   "titulo": "Wydad Athletic Club vs. HUS Agadir - Halftime Result",
-   "dur": 0.15,
+   "inicio": 1798401165440,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.004,
    "gan": 0.75,
-   "neta": 0.48,
+   "neta": 0.42,
    "lado": "no"
   },
   {
-   "inicio": 1798396308442,
-   "titulo": "Wydad Athletic Club vs. HUS Agadir - Halftime Result",
-   "dur": 0.124,
-   "gan": 4,
-   "neta": 3.43,
+   "inicio": 1798401165434,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.005,
+   "gan": 0.7,
+   "neta": 0.4,
    "lado": "no"
   },
   {
-   "inicio": 1798396034126,
-   "titulo": "KAA Gent vs. Royal Antwerp FC",
-   "dur": 6.337,
-   "gan": 10.88,
-   "neta": 0,
+   "inicio": 1798401165427,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.004,
+   "gan": 0.63,
+   "neta": 0.31,
    "lado": "no"
   },
   {
-   "inicio": 1798396001898,
-   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
-   "dur": 6.996,
-   "gan": 3.99,
-   "neta": 3.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798395976964,
-   "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
-   "dur": 19.965,
-   "gan": 1.44,
-   "neta": 0.8,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798395993768,
-   "titulo": "Pyramids FC vs. Zamalek SC",
-   "dur": 0.339,
-   "gan": 0.61,
-   "neta": 0,
+   "inicio": 1798401165420,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.006,
+   "gan": 0.6,
+   "neta": 0.3,
    "lado": "no"
   },
   {
-   "inicio": 1798395991959,
-   "titulo": "Pyramids FC vs. Zamalek SC",
-   "dur": 1.038,
-   "gan": 9.57,
-   "neta": 0,
+   "inicio": 1798401165418,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0,
+   "gan": 0.51,
+   "neta": 0.21,
    "lado": "no"
   },
   {
-   "inicio": 1798395970818,
-   "titulo": "Pyramids FC vs. Zamalek SC",
-   "dur": 1.001,
+   "inicio": 1798400988670,
+   "titulo": "UC Sampdoria vs. Hellas Verona FC",
+   "dur": 0.852,
+   "gan": 3.64,
+   "neta": 0.35,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798400317422,
+   "titulo": "Yellow-Red KV Mechelen vs. SV Zulte Waregem",
+   "dur": 0.01,
    "gan": 0.74,
-   "neta": 0,
+   "neta": 0.2,
    "lado": "si"
+  },
+  {
+   "inicio": 1798400263680,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 0.738,
+   "gan": 5.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798400223182,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 2.3,
+   "gan": 7.65,
+   "neta": 1.42,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798400221882,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 0.897,
+   "gan": 9.24,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798400221348,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 0.421,
+   "gan": 14.2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798400214906,
+   "titulo": "Wydad Athletic Club vs. HUS Agadir",
+   "dur": 1.139,
+   "gan": 4.82,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
