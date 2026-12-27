@@ -1,21 +1,21 @@
 {
- "actualizado": 1798341050417,
+ "actualizado": 1798344067594,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798338050128,
-  "fin": 1798341050418,
-  "mensajes": 7408673,
-  "reconexiones": 3,
-  "eventos": 534,
+  "inicio": 1798341067310,
+  "fin": 1798344067594,
+  "mensajes": 7361540,
+  "reconexiones": 0,
+  "eventos": 537,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.67
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8072,
- "falsos": 3803,
+ "total": 8052,
+ "falsos": 3805,
  "largos": {
-  "episodios": 24325,
+  "episodios": 24347,
   "eventos": 128,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.339,
+ "mediana": 0.34,
  "captura": [
   {
    "s": 0.5,
-   "n": 3533,
-   "gan": 10583.09,
-   "nNeta": 1262,
-   "neta": 2244.56
+   "n": 3530,
+   "gan": 10581.2,
+   "nNeta": 1259,
+   "neta": 2244.42
   },
   {
    "s": 2,
-   "n": 1593,
-   "gan": 4968.4,
-   "nNeta": 513,
-   "neta": 811.18
+   "n": 1592,
+   "gan": 4967.78,
+   "nNeta": 512,
+   "neta": 811.14
   },
   {
    "s": 5,
-   "n": 877,
-   "gan": 2218.14,
-   "nNeta": 255,
-   "neta": 303.34
+   "n": 876,
+   "gan": 2217.52,
+   "nNeta": 254,
+   "neta": 303.3
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 83.12
   }
  ],
- "rentables": 2823,
+ "rentables": 2802,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 487,
+   "descartadas": 484,
    "neta": 212.17,
-   "dias": 11.06,
-   "semana": 134.33
+   "dias": 11.09,
+   "semana": 133.91
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 487,
+   "descartadas": 484,
    "neta": 294.32,
-   "dias": 11.06,
-   "semana": 186.34
+   "dias": 11.09,
+   "semana": 185.76
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 487,
+   "descartadas": 484,
    "neta": 378.63,
-   "dias": 11.06,
-   "semana": 239.71
+   "dias": 11.09,
+   "semana": 238.97
   }
  ],
  "maxBloqueoH": 24,
@@ -185,8 +185,8 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 140.8,
-   "episodios": 3069,
+   "horas": 141.7,
+   "episodios": 3071,
    "sospechosas": 35,
    "realistaNeta": 305.62,
    "capital": {
@@ -306,22 +306,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7998,
-  "n": 1943,
-  "gan": 5773.2,
-  "nNeta": 637,
-  "neta": 988.37
+  "conDato": 7978,
+  "n": 1940,
+  "gan": 5771.31,
+  "nNeta": 634,
+  "neta": 988.23
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2194
+   "n": 2188
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3406
+   "n": 3393
   },
   {
    "et": "1–5 s",
@@ -331,7 +331,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 608
+   "n": 607
   },
   {
    "et": "30 s–5 min",
@@ -347,8 +347,8 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 355,
-   "gan": 726.35,
+   "n": 356,
+   "gan": 726.95,
    "neta": 58.09,
    "mediana": 0.883
   },
@@ -402,25 +402,21 @@
    "mediana": 0.149
   },
   {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 111,
-   "gan": 75.6,
-   "neta": 18.76,
-   "mediana": 0.064
-  },
-  {
    "titulo": "SV Excelsior'31 vs. NEC",
    "n": 102,
    "gan": 79.08,
    "neta": 7.56,
    "mediana": 0.163
+  },
+  {
+   "titulo": "SC Braga vs. Académico de Viseu FC",
+   "n": 97,
+   "gan": 117.98,
+   "neta": 13.92,
+   "mediana": 0.259
   }
  ],
  "porHora": [
-  {
-   "h": 1797976800000,
-   "n": 102
-  },
   {
    "h": 1797980400000,
    "n": 13
@@ -704,9 +700,29 @@
   {
    "h": 1798336800000,
    "n": 15
+  },
+  {
+   "h": 1798340400000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798343922603,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.004,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798342593497,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.03,
+   "gan": 1.36,
+   "neta": 0.76,
+   "lado": "si"
+  },
   {
    "inicio": 1798339446331,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -809,22 +825,6 @@
    "dur": 14.747,
    "gan": 0.69,
    "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798338425793,
-   "titulo": "How many Codex resets week of December 21?",
-   "dur": 215.741,
-   "gan": 0.68,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798337593277,
-   "titulo": "How many Codex resets week of December 21?",
-   "dur": 148.181,
-   "gan": 7.04,
-   "neta": 6.2,
    "lado": "si"
   }
  ]
