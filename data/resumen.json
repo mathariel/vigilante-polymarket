@@ -1,21 +1,21 @@
 {
- "actualizado": 1798335001932,
+ "actualizado": 1798338033510,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798332001526,
-  "fin": 1798335001932,
-  "mensajes": 6770836,
+  "inicio": 1798335033235,
+  "fin": 1798338033510,
+  "mensajes": 6852222,
   "reconexiones": 2,
-  "eventos": 529,
+  "eventos": 531,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 3.54
  },
- "total": 8116,
- "falsos": 3778,
+ "total": 8088,
+ "falsos": 3789,
  "largos": {
-  "episodios": 24300,
+  "episodios": 24319,
   "eventos": 128,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.336,
+ "mediana": 0.337,
  "captura": [
   {
    "s": 0.5,
-   "n": 3536,
-   "gan": 10580.08,
-   "nNeta": 1271,
-   "neta": 2240.79
+   "n": 3529,
+   "gan": 10579.65,
+   "nNeta": 1264,
+   "neta": 2244.06
   },
   {
    "s": 2,
-   "n": 1589,
-   "gan": 4963.93,
-   "nNeta": 515,
-   "neta": 809.69
+   "n": 1586,
+   "gan": 4963.04,
+   "nNeta": 512,
+   "neta": 810.55
   },
   {
    "s": 5,
-   "n": 873,
-   "gan": 2213.89,
-   "nNeta": 253,
-   "neta": 301.73
+   "n": 874,
+   "gan": 2215.08,
+   "nNeta": 254,
+   "neta": 302.6
   },
   {
    "s": 30,
-   "n": 267,
-   "gan": 720.45,
-   "nNeta": 65,
-   "neta": 81.65
+   "n": 268,
+   "gan": 721.64,
+   "nNeta": 66,
+   "neta": 82.52
   }
  ],
- "rentables": 2879,
+ "rentables": 2851,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 496,
+   "descartadas": 489,
    "neta": 212.17,
-   "dias": 10.99,
-   "semana": 135.18
+   "dias": 11.02,
+   "semana": 134.75
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 496,
+   "descartadas": 489,
    "neta": 294.32,
-   "dias": 10.99,
-   "semana": 187.51
+   "dias": 11.02,
+   "semana": 186.92
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 496,
+   "descartadas": 489,
    "neta": 378.63,
-   "dias": 10.99,
-   "semana": 241.22
+   "dias": 11.02,
+   "semana": 240.47
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 139.2,
-   "episodios": 3053,
+   "horas": 140,
+   "episodios": 3055,
    "sospechosas": 35,
-   "realistaNeta": 301.41,
+   "realistaNeta": 304.95,
    "capital": {
     "500": 71.04,
     "1000": 107.87,
@@ -306,27 +306,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8042,
-  "n": 1946,
-  "gan": 5770.19,
-  "nNeta": 646,
-  "neta": 984.6
+  "conDato": 8014,
+  "n": 1939,
+  "gan": 5769.76,
+  "nNeta": 639,
+  "neta": 987.87
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2199
+   "n": 2188
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3445
+   "n": 3433
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1593
+   "n": 1587
   },
   {
    "et": "5–30 s",
@@ -336,7 +336,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 169
+   "n": 170
   },
   {
    "et": "> 5 min",
@@ -381,18 +381,18 @@
    "mediana": 0.255
   },
   {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 171,
-   "gan": 107.58,
-   "neta": 19.81,
-   "mediana": 0.075
-  },
-  {
    "titulo": "Chelsea FC vs. Aston Villa FC",
    "n": 163,
    "gan": 309.19,
    "neta": 19.72,
    "mediana": 0.366
+  },
+  {
+   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "n": 141,
+   "gan": 91.5,
+   "neta": 19.06,
+   "mediana": 0.07
   },
   {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1797969600000,
-   "n": 126
-  },
-  {
-   "h": 1797973200000,
-   "n": 164
-  },
   {
    "h": 1797976800000,
    "n": 102
@@ -704,9 +696,33 @@
   {
    "h": 1798329600000,
    "n": 2
+  },
+  {
+   "h": 1798333200000,
+   "n": 1
+  },
+  {
+   "h": 1798336800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798337593277,
+   "titulo": "How many Codex resets week of December 21?",
+   "dur": 148.181,
+   "gan": 7.04,
+   "neta": 6.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798336490577,
+   "titulo": "Highest temperature in Houston on December 27?",
+   "dur": 0.003,
+   "gan": 11.35,
+   "neta": 9.88,
+   "lado": "si"
+  },
   {
    "inicio": 1798332001755,
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
@@ -808,22 +824,6 @@
    "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
    "dur": 28.331,
    "gan": 0.59,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327708390,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 925.673,
-   "gan": 0.65,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798327690418,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 17.717,
-   "gan": 0.55,
    "neta": 0.04,
    "lado": "si"
   }
