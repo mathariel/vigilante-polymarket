@@ -1,21 +1,21 @@
 {
- "actualizado": 1798389385885,
- "inicio": 1797393200474,
+ "actualizado": 1798392404667,
+ "inicio": 1797405415249,
  "ejecucion": {
-  "inicio": 1798386385509,
-  "fin": 1798389385885,
-  "mensajes": 9221909,
+  "inicio": 1798389404215,
+  "fin": 1798392404667,
+  "mensajes": 8590459,
   "reconexiones": 0,
-  "eventos": 552,
+  "eventos": 545,
   "errores": [],
-  "nuevos": 193,
-  "nuevosRentables": 3,
-  "nuevosNeta": 1.06
+  "nuevos": 70,
+  "nuevosRentables": 6,
+  "nuevosNeta": 9.35
  },
- "total": 8394,
- "falsos": 3878,
+ "total": 8446,
+ "falsos": 3851,
  "largos": {
-  "episodios": 23993,
+  "episodios": 23974,
   "eventos": 129,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3672,
-   "gan": 10960,
-   "nNeta": 1307,
-   "neta": 2287.05
+   "n": 3695,
+   "gan": 11057.42,
+   "nNeta": 1315,
+   "neta": 2319.33
   },
   {
    "s": 2,
-   "n": 1628,
-   "gan": 5167.8,
-   "nNeta": 519,
-   "neta": 808.64
+   "n": 1637,
+   "gan": 5182.08,
+   "nNeta": 518,
+   "neta": 808.18
   },
   {
    "s": 5,
-   "n": 884,
-   "gan": 2334.63,
-   "nNeta": 255,
-   "neta": 297.52
+   "n": 883,
+   "gan": 2324.54,
+   "nNeta": 252,
+   "neta": 292.9
   },
   {
    "s": 30,
-   "n": 263,
-   "gan": 824.59,
-   "nNeta": 65,
-   "neta": 82.17
+   "n": 260,
+   "gan": 812.43,
+   "nNeta": 62,
+   "neta": 78.51
   }
  ],
- "rentables": 2808,
+ "rentables": 2818,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 92,
-   "descartadas": 495,
-   "neta": 210.97,
-   "dias": 11.37,
-   "semana": 129.9
+   "ops": 95,
+   "descartadas": 491,
+   "neta": 216.53,
+   "dias": 11.34,
+   "semana": 133.64
   },
   {
    "capital": 1000,
-   "ops": 103,
-   "descartadas": 495,
-   "neta": 293.12,
-   "dias": 11.37,
-   "semana": 180.48
+   "ops": 107,
+   "descartadas": 491,
+   "neta": 302.26,
+   "dias": 11.34,
+   "semana": 186.55
   },
   {
    "capital": 2000,
-   "ops": 123,
-   "descartadas": 495,
-   "neta": 377.43,
-   "dias": 11.37,
-   "semana": 232.39
+   "ops": 127,
+   "descartadas": 491,
+   "neta": 386.57,
+   "dias": 11.34,
+   "semana": 238.58
   }
  ],
  "maxBloqueoH": 24,
@@ -185,14 +185,14 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 153.3,
-   "episodios": 3554,
+   "horas": 154.2,
+   "episodios": 3624,
    "sospechosas": 37,
-   "realistaNeta": 316.7,
+   "realistaNeta": 326.05,
    "capital": {
-    "500": 73.66,
-    "1000": 110.49,
-    "2000": 143.7
+    "500": 79.22,
+    "1000": 119.63,
+    "2000": 152.84
    },
    "cumple": true
   }
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8318,
-  "n": 1999,
-  "gan": 6003.88,
+  "conDato": 8370,
+  "n": 2009,
+  "gan": 6021.61,
   "nNeta": 649,
-  "neta": 988.18
+  "neta": 988.48
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2307
+   "n": 2317
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3532
+   "n": 3556
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1664
+   "n": 1683
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 621
+   "n": 623
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 164
+   "n": 161
   },
   {
    "et": "> 5 min",
@@ -374,18 +374,18 @@
    "mediana": 0.209
   },
   {
+   "titulo": "KRC Genk vs. Lommel SK",
+   "n": 200,
+   "gan": 185.3,
+   "neta": 7.73,
+   "mediana": 0.013
+  },
+  {
    "titulo": "A Team Test: South Africa A vs England Lions",
    "n": 187,
    "gan": 491.34,
    "neta": 39.48,
    "mediana": 0.255
-  },
-  {
-   "titulo": "KRC Genk vs. Lommel SK",
-   "n": 185,
-   "gan": 167.99,
-   "neta": 7.69,
-   "mediana": 0.007
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798034400000,
-   "n": 14
-  },
   {
    "h": 1798038000000,
    "n": 28
@@ -703,129 +699,133 @@
   },
   {
    "h": 1798387200000,
-   "n": 193
+   "n": 243
+  },
+  {
+   "h": 1798390800000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798389385362,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.105,
-   "gan": 0.78,
+   "inicio": 1798391238343,
+   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
+   "dur": 1165.876,
+   "gan": 0.91,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798391895561,
+   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
+   "dur": 0.033,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389385160,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.1,
-   "gan": 0.78,
+   "inicio": 1798391895314,
+   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
+   "dur": 0.145,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389384865,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.147,
-   "gan": 0.78,
+   "inicio": 1798391891544,
+   "titulo": "US Amal Tiznit vs. Raja Club Athletic",
+   "dur": 0.928,
+   "gan": 11.38,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389383814,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.098,
-   "gan": 0.78,
+   "inicio": 1798391811622,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 1,
+   "gan": 5.85,
+   "neta": 5.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798391806309,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 1.224,
+   "gan": 1.82,
+   "neta": 1.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798391226047,
+   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
+   "dur": 0.146,
+   "gan": 0.79,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798391224810,
+   "titulo": "Sharkia ENPPI vs. National Bank of Egypt Club",
+   "dur": 1.226,
+   "gan": 0.8,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798391204973,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 0.076,
+   "gan": 0.72,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389383568,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.103,
-   "gan": 0.78,
+   "inicio": 1798391182153,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC",
+   "dur": 2.917,
+   "gan": 0.6,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389383321,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.144,
-   "gan": 0.78,
+   "inicio": 1798391179882,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC",
+   "dur": 0.229,
+   "gan": 2.82,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389382964,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.256,
-   "gan": 0.78,
+   "inicio": 1798391176244,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 0.031,
+   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798389382711,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.099,
-   "gan": 0.78,
-   "neta": 0,
+   "inicio": 1798391174685,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 0.509,
+   "gan": 1.28,
+   "neta": 0.9,
    "lado": "si"
   },
   {
-   "inicio": 1798389382313,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.249,
-   "gan": 0.78,
-   "neta": 0,
+   "inicio": 1798391169385,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC - Halftime Result",
+   "dur": 5.163,
+   "gan": 1.43,
+   "neta": 0.19,
    "lado": "si"
   },
   {
-   "inicio": 1798389381861,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.15,
-   "gan": 0.78,
+   "inicio": 1798391167384,
+   "titulo": "Manchester United FC vs. Nottingham Forest FC",
+   "dur": 2.857,
+   "gan": 3.54,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798389374714,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 1.398,
-   "gan": 0.81,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798389374611,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 0.099,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798389371311,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 3.198,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798389359993,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 8.486,
-   "gan": 1.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798389358219,
-   "titulo": "KRC Genk vs. Lommel SK",
-   "dur": 1.769,
-   "gan": 2.13,
-   "neta": 0,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
