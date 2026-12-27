@@ -1,21 +1,21 @@
 {
- "actualizado": 1798338033510,
+ "actualizado": 1798341050417,
  "inicio": 1797384159673,
  "ejecucion": {
-  "inicio": 1798335033235,
-  "fin": 1798338033510,
-  "mensajes": 6852222,
-  "reconexiones": 2,
-  "eventos": 531,
+  "inicio": 1798338050128,
+  "fin": 1798341050418,
+  "mensajes": 7408673,
+  "reconexiones": 3,
+  "eventos": 534,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 3.54
+  "nuevos": 14,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.67
  },
- "total": 8088,
- "falsos": 3789,
+ "total": 8072,
+ "falsos": 3803,
  "largos": {
-  "episodios": 24319,
+  "episodios": 24325,
   "eventos": 128,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 85,
   "eventos": 11
  },
- "mediana": 0.337,
+ "mediana": 0.339,
  "captura": [
   {
    "s": 0.5,
-   "n": 3529,
-   "gan": 10579.65,
-   "nNeta": 1264,
-   "neta": 2244.06
+   "n": 3533,
+   "gan": 10583.09,
+   "nNeta": 1262,
+   "neta": 2244.56
   },
   {
    "s": 2,
-   "n": 1586,
-   "gan": 4963.04,
-   "nNeta": 512,
-   "neta": 810.55
+   "n": 1593,
+   "gan": 4968.4,
+   "nNeta": 513,
+   "neta": 811.18
   },
   {
    "s": 5,
-   "n": 874,
-   "gan": 2215.08,
-   "nNeta": 254,
-   "neta": 302.6
+   "n": 877,
+   "gan": 2218.14,
+   "nNeta": 255,
+   "neta": 303.34
   },
   {
    "s": 30,
-   "n": 268,
-   "gan": 721.64,
-   "nNeta": 66,
-   "neta": 82.52
+   "n": 269,
+   "gan": 722.5,
+   "nNeta": 67,
+   "neta": 83.12
   }
  ],
- "rentables": 2851,
+ "rentables": 2823,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 489,
+   "descartadas": 487,
    "neta": 212.17,
-   "dias": 11.02,
-   "semana": 134.75
+   "dias": 11.06,
+   "semana": 134.33
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 489,
+   "descartadas": 487,
    "neta": 294.32,
-   "dias": 11.02,
-   "semana": 186.92
+   "dias": 11.06,
+   "semana": 186.34
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 489,
+   "descartadas": 487,
    "neta": 378.63,
-   "dias": 11.02,
-   "semana": 240.47
+   "dias": 11.06,
+   "semana": 239.71
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 6,
-   "horas": 140,
-   "episodios": 3055,
+   "horas": 140.8,
+   "episodios": 3069,
    "sospechosas": 35,
-   "realistaNeta": 304.95,
+   "realistaNeta": 305.62,
    "capital": {
     "500": 71.04,
     "1000": 107.87,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8014,
-  "n": 1939,
-  "gan": 5769.76,
-  "nNeta": 639,
-  "neta": 987.87
+  "conDato": 7998,
+  "n": 1943,
+  "gan": 5773.2,
+  "nNeta": 637,
+  "neta": 988.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2188
+   "n": 2194
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3433
+   "n": 3406
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1587
+   "n": 1589
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 606
+   "n": 608
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 170
+   "n": 171
   },
   {
    "et": "> 5 min",
@@ -347,8 +347,8 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 343,
-   "gan": 718.95,
+   "n": 355,
+   "gan": 726.35,
    "neta": 58.09,
    "mediana": 0.883
   },
@@ -388,13 +388,6 @@
    "mediana": 0.366
   },
   {
-   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "n": 141,
-   "gan": 91.5,
-   "neta": 19.06,
-   "mediana": 0.07
-  },
-  {
    "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
    "n": 119,
    "gan": 114.8,
@@ -407,6 +400,13 @@
    "gan": 133.45,
    "neta": 3.39,
    "mediana": 0.149
+  },
+  {
+   "titulo": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "n": 111,
+   "gan": 75.6,
+   "neta": 18.76,
+   "mediana": 0.064
   },
   {
    "titulo": "SV Excelsior'31 vs. NEC",
@@ -703,128 +703,128 @@
   },
   {
    "h": 1798336800000,
-   "n": 1
+   "n": 15
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798339446331,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 2.315,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339442209,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.489,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339429158,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 12.218,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339397954,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 2.876,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339388847,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.038,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339368753,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.023,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339357069,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 11.637,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339352968,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.043,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339352537,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.006,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339352301,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.004,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339351869,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.004,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339351722,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.005,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798339011420,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 14.747,
+   "gan": 0.69,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798338425793,
+   "titulo": "How many Codex resets week of December 21?",
+   "dur": 215.741,
+   "gan": 0.68,
+   "neta": 0.42,
+   "lado": "si"
+  },
   {
    "inicio": 1798337593277,
    "titulo": "How many Codex resets week of December 21?",
    "dur": 148.181,
    "gan": 7.04,
    "neta": 6.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798336490577,
-   "titulo": "Highest temperature in Houston on December 27?",
-   "dur": 0.003,
-   "gan": 11.35,
-   "neta": 9.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798332001755,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 716.66,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798329597167,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 2384.705,
-   "gan": 0.69,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798331305182,
-   "titulo": "Highest temperature in Wellington on December 27?",
-   "dur": 0.005,
-   "gan": 0.85,
-   "neta": 0.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798329480919,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 63.051,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798329372056,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 108.832,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798329330054,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 17.041,
-   "gan": 0.54,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328984064,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 310.513,
-   "gan": 0.7,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328774589,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 190.393,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328767415,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 1.408,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328740879,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 26.297,
-   "gan": 0.82,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328725318,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 15.309,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328710521,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.054,
-   "gan": 0.54,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798328634144,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 28.331,
-   "gan": 0.59,
-   "neta": 0.04,
    "lado": "si"
   }
  ]
