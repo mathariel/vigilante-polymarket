@@ -1,22 +1,22 @@
 {
- "actualizado": 1798495126016,
+ "actualizado": 1798498147161,
  "inicio": 1797574551191,
  "ejecucion": {
-  "inicio": 1798492125639,
-  "fin": 1798495126016,
-  "mensajes": 6092213,
+  "inicio": 1798495146751,
+  "fin": 1798498147161,
+  "mensajes": 6084201,
   "reconexiones": 0,
-  "eventos": 505,
+  "eventos": 498,
   "errores": [],
-  "nuevos": 37,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.84
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.41
  },
- "total": 8435,
- "falsos": 3244,
+ "total": 8433,
+ "falsos": 3243,
  "largos": {
-  "episodios": 24732,
-  "eventos": 120,
+  "episodios": 24738,
+  "eventos": 119,
   "dias": 7
  },
  "enEspera": {
@@ -27,29 +27,29 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3693,
-   "gan": 11231.18,
-   "nNeta": 1406,
-   "neta": 2543.77
+   "n": 3692,
+   "gan": 11229.63,
+   "nNeta": 1407,
+   "neta": 2544.18
   },
   {
    "s": 2,
-   "n": 1647,
-   "gan": 5123.35,
-   "nNeta": 594,
-   "neta": 889.27
+   "n": 1646,
+   "gan": 5121.8,
+   "nNeta": 595,
+   "neta": 889.68
   },
   {
    "s": 5,
-   "n": 916,
-   "gan": 2305.83,
-   "nNeta": 324,
-   "neta": 364.71
+   "n": 915,
+   "gan": 2301.68,
+   "nNeta": 325,
+   "neta": 365.12
   },
   {
    "s": 30,
-   "n": 274,
-   "gan": 769.83,
+   "n": 272,
+   "gan": 765.16,
    "nNeta": 105,
    "neta": 112.45
   }
@@ -59,26 +59,26 @@
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 574,
+   "descartadas": 575,
    "neta": 199.4,
-   "dias": 10.64,
-   "semana": 131.16
+   "dias": 10.61,
+   "semana": 131.51
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 574,
+   "descartadas": 575,
    "neta": 278.89,
-   "dias": 10.64,
-   "semana": 183.45
+   "dias": 10.61,
+   "semana": 183.94
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 574,
+   "descartadas": 575,
    "neta": 379.81,
-   "dias": 10.64,
-   "semana": 249.83
+   "dias": 10.61,
+   "semana": 250.5
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 16.7,
-   "episodios": 356,
+   "horas": 17.5,
+   "episodios": 358,
    "sospechosas": 2,
-   "realistaNeta": 26.87,
+   "realistaNeta": 27.28,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,22 +320,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8357,
-  "n": 2032,
-  "gan": 5965.53,
-  "nNeta": 747,
-  "neta": 1090.77
+  "conDato": 8355,
+  "n": 2031,
+  "gan": 5963.98,
+  "nNeta": 748,
+  "neta": 1091.18
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2300
+   "n": 2301
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3571
+   "n": 3569
   },
   {
    "et": "1–5 s",
@@ -345,7 +345,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 642
+   "n": 643
   },
   {
    "et": "30 s–5 min",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 82
+   "n": 80
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798210800000,
-   "n": 2
-  },
   {
    "h": 1798214400000,
    "n": 10
@@ -718,9 +714,29 @@
   {
    "h": 1798491600000,
    "n": 45
+  },
+  {
+   "h": 1798495200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798495694850,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.005,
+   "gan": 0.51,
+   "neta": 0.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798495418375,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 7.618,
+   "gan": 0.52,
+   "neta": 0.41,
+   "lado": "si"
+  },
   {
    "inicio": 1798495069491,
    "titulo": "FC Porto vs. CD Nacional",
@@ -823,22 +839,6 @@
    "dur": 1.348,
    "gan": 0.64,
    "neta": 0.17,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798493928253,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 10.744,
-   "gan": 1.12,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798493604448,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 2.474,
-   "gan": 1.28,
-   "neta": 0,
    "lado": "si"
   }
  ]
