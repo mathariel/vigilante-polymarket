@@ -1,21 +1,21 @@
 {
- "actualizado": 1798425641043,
- "inicio": 1797538293177,
+ "actualizado": 1798428665502,
+ "inicio": 1797541331571,
  "ejecucion": {
-  "inicio": 1798422640638,
-  "fin": 1798425641043,
-  "mensajes": 6317526,
-  "reconexiones": 0,
-  "eventos": 539,
+  "inicio": 1798425665231,
+  "fin": 1798428665502,
+  "mensajes": 6912811,
+  "reconexiones": 3,
+  "eventos": 533,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 4,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.85
  },
- "total": 8114,
- "falsos": 3210,
+ "total": 8087,
+ "falsos": 3177,
  "largos": {
-  "episodios": 24994,
+  "episodios": 25059,
   "eventos": 118,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.331,
+ "mediana": 0.332,
  "captura": [
   {
    "s": 0.5,
-   "n": 3524,
-   "gan": 11031.05,
-   "nNeta": 1309,
-   "neta": 2479.55
+   "n": 3518,
+   "gan": 11018.03,
+   "nNeta": 1306,
+   "neta": 2479.62
   },
   {
    "s": 2,
-   "n": 1552,
-   "gan": 5052.21,
-   "nNeta": 533,
-   "neta": 857.31
+   "n": 1553,
+   "gan": 5047.65,
+   "nNeta": 534,
+   "neta": 857.89
   },
   {
    "s": 5,
-   "n": 848,
-   "gan": 2255.69,
-   "nNeta": 276,
-   "neta": 337.99
+   "n": 850,
+   "gan": 2257.97,
+   "nNeta": 278,
+   "neta": 338.84
   },
   {
    "s": 30,
-   "n": 253,
-   "gan": 754.89,
-   "nNeta": 82,
-   "neta": 95.62
+   "n": 254,
+   "gan": 756.63,
+   "nNeta": 83,
+   "neta": 96.19
   }
  ],
- "rentables": 2824,
+ "rentables": 2815,
  "porCapital": [
   {
    "capital": 500,
    "ops": 84,
-   "descartadas": 495,
+   "descartadas": 493,
    "neta": 207.55,
-   "dias": 10.21,
-   "semana": 142.28
+   "dias": 10.24,
+   "semana": 141.87
   },
   {
    "capital": 1000,
    "ops": 99,
-   "descartadas": 495,
+   "descartadas": 493,
    "neta": 287.1,
-   "dias": 10.21,
-   "semana": 196.82
+   "dias": 10.24,
+   "semana": 196.25
   },
   {
    "capital": 2000,
    "ops": 122,
-   "descartadas": 495,
+   "descartadas": 493,
    "neta": 388.02,
-   "dias": 10.21,
-   "semana": 266
+   "dias": 10.24,
+   "semana": 265.24
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 163.3,
-   "episodios": 4073,
+   "horas": 164.2,
+   "episodios": 4077,
    "sospechosas": 41,
-   "realistaNeta": 453.8,
+   "realistaNeta": 454.65,
    "capital": {
     "500": 83.63,
     "1000": 129.62,
@@ -306,37 +306,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8037,
-  "n": 1917,
-  "gan": 5901.76,
-  "nNeta": 669,
-  "neta": 1062.41
+  "conDato": 8010,
+  "n": 1916,
+  "gan": 5893.67,
+  "nNeta": 668,
+  "neta": 1062.88
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2241
+   "n": 2230
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3429
+   "n": 3416
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1592
+   "n": 1587
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 595
+   "n": 596
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 168
+   "n": 169
   },
   {
    "et": "> 5 min",
@@ -347,10 +347,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 337,
-   "gan": 667.43,
+   "n": 338,
+   "gan": 668.23,
    "neta": 58.09,
-   "mediana": 0.837
+   "mediana": 0.883
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -417,14 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798074000000,
-   "n": 2
-  },
-  {
-   "h": 1798081200000,
-   "n": 1
-  },
   {
    "h": 1798084800000,
    "n": 1
@@ -704,9 +696,49 @@
   {
    "h": 1798419600000,
    "n": 2
+  },
+  {
+   "h": 1798423200000,
+   "n": 3
+  },
+  {
+   "h": 1798426800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798428519227,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.271,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798426665128,
+   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
+   "dur": 101.758,
+   "gan": 0.8,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798426527522,
+   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
+   "dur": 0.005,
+   "gan": 0.56,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798425824733,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 25.618,
+   "gan": 0.54,
+   "neta": 0.28,
+   "lado": "si"
+  },
   {
    "inicio": 1798421203107,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -792,38 +824,6 @@
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
    "dur": 29.858,
    "gan": 1.19,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798417411601,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.048,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798417226241,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 185.351,
-   "gan": 1.76,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798417085421,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 140.746,
-   "gan": 1.32,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798416960513,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 124.867,
-   "gan": 1.32,
    "neta": 0.14,
    "lado": "si"
   }
