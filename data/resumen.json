@@ -1,48 +1,48 @@
 {
- "actualizado": 1798480029260,
+ "actualizado": 1798483045448,
  "inicio": 1797562518931,
  "ejecucion": {
-  "inicio": 1798477028869,
-  "fin": 1798480029260,
-  "mensajes": 6782078,
+  "inicio": 1798480045136,
+  "fin": 1798483045448,
+  "mensajes": 7888623,
   "reconexiones": 0,
-  "eventos": 511,
+  "eventos": 513,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 30,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.45
  },
- "total": 8292,
- "falsos": 3228,
+ "total": 8322,
+ "falsos": 3237,
  "largos": {
-  "episodios": 24871,
-  "eventos": 117,
+  "episodios": 24836,
+  "eventos": 118,
   "dias": 7
  },
  "enEspera": {
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.336,
+ "mediana": 0.335,
  "captura": [
   {
    "s": 0.5,
-   "n": 3626,
-   "gan": 11058.47,
-   "nNeta": 1383,
-   "neta": 2501.35
+   "n": 3634,
+   "gan": 11066.66,
+   "nNeta": 1385,
+   "neta": 2501.8
   },
   {
    "s": 2,
-   "n": 1620,
-   "gan": 5084.67,
+   "n": 1622,
+   "gan": 5086.64,
    "nNeta": 585,
    "neta": 883.59
   },
   {
    "s": 5,
-   "n": 896,
-   "gan": 2282,
+   "n": 898,
+   "gan": 2283.97,
    "nNeta": 315,
    "neta": 359.03
   },
@@ -54,31 +54,31 @@
    "neta": 109.84
   }
  ],
- "rentables": 2941,
+ "rentables": 2944,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 561,
+   "descartadas": 563,
    "neta": 199.4,
-   "dias": 10.56,
-   "semana": 132.15
+   "dias": 10.6,
+   "semana": 131.72
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 561,
+   "descartadas": 563,
    "neta": 278.89,
-   "dias": 10.56,
-   "semana": 184.84
+   "dias": 10.6,
+   "semana": 184.23
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 561,
+   "descartadas": 563,
    "neta": 379.81,
-   "dias": 10.56,
-   "semana": 251.72
+   "dias": 10.6,
+   "semana": 250.89
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 12.5,
-   "episodios": 210,
+   "horas": 13.3,
+   "episodios": 240,
    "sospechosas": 2,
-   "realistaNeta": 19.66,
+   "realistaNeta": 20.11,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8213,
-  "n": 1998,
-  "gan": 5917.84,
-  "nNeta": 734,
-  "neta": 1083.56
+  "conDato": 8243,
+  "n": 2003,
+  "gan": 5923.98,
+  "nNeta": 736,
+  "neta": 1084.01
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2280
+   "n": 2294
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3492
+   "n": 3503
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1620
+   "n": 1623
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 628
+   "n": 630
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798178400000,
-   "n": 2
-  },
   {
    "h": 1798185600000,
    "n": 1
@@ -718,127 +714,131 @@
   {
    "h": 1798477200000,
    "n": 1
+  },
+  {
+   "h": 1798480800000,
+   "n": 30
   }
  ],
  "recientes": [
   {
-   "inicio": 1798477205704,
-   "titulo": "El Mokawloon El Arab SC vs. Abo Qir Semad SC",
-   "dur": 0.172,
-   "gan": 4.13,
-   "neta": 3.37,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476689063,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.092,
-   "gan": 0.67,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476689042,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.006,
-   "gan": 0.67,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476688270,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.737,
-   "gan": 0.97,
-   "neta": 0.55,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476688004,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.261,
-   "gan": 0.55,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476687909,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.039,
-   "gan": 0.53,
-   "neta": 0.4,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476687631,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.235,
-   "gan": 0.76,
-   "neta": 0.64,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476686833,
-   "titulo": "AFC Fylde vs. Gateshead FC",
-   "dur": 0.315,
-   "gan": 0.55,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798476634419,
-   "titulo": "Woking FC vs. Yeovil Town FC",
-   "dur": 0.821,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798476634279,
-   "titulo": "Woking FC vs. Yeovil Town FC",
-   "dur": 0.004,
-   "gan": 0.62,
-   "neta": 0.5,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798476633337,
-   "titulo": "Woking FC vs. Yeovil Town FC",
-   "dur": 0.938,
-   "gan": 0.58,
-   "neta": 0.13,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798476424248,
-   "titulo": "El Mokawloon El Arab SC vs. Abo Qir Semad SC",
-   "dur": 0.194,
+   "inicio": 1798481907060,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.488,
    "gan": 0.61,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798476403943,
-   "titulo": "El Gouna SC vs. Ghazl El Mahalla SC",
-   "dur": 0.037,
-   "gan": 0.51,
-   "neta": 0.33,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798476397302,
-   "titulo": "El Mokawloon El Arab SC vs. Abo Qir Semad SC",
-   "dur": 0.201,
-   "gan": 0.77,
-   "neta": 0.16,
    "lado": "si"
   },
   {
-   "inicio": 1798476388244,
-   "titulo": "El Mokawloon El Arab SC vs. Abo Qir Semad SC",
-   "dur": 0.473,
+   "inicio": 1798481906779,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.277,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481906394,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.363,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481906391,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.002,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481904417,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 1.97,
+   "gan": 1.9,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481903147,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.04,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481903061,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.079,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481902850,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.085,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481902839,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.01,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481902427,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.238,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481753488,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.01,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481753282,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.188,
    "gan": 0.58,
-   "neta": 0.08,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481753274,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.003,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481753267,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.005,
+   "gan": 1.29,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798481753256,
+   "titulo": "El Qanah SC vs. Montakhab Suez Petrojet",
+   "dur": 0.011,
+   "gan": 1.05,
+   "neta": 0,
    "lado": "si"
   }
  ]
