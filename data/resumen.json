@@ -1,21 +1,21 @@
 {
- "actualizado": 1798428665502,
+ "actualizado": 1798431688529,
  "inicio": 1797541331571,
  "ejecucion": {
-  "inicio": 1798425665231,
-  "fin": 1798428665502,
-  "mensajes": 6912811,
-  "reconexiones": 3,
-  "eventos": 533,
+  "inicio": 1798428688148,
+  "fin": 1798431688529,
+  "mensajes": 6555664,
+  "reconexiones": 0,
+  "eventos": 535,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.85
+  "nuevos": 46,
+  "nuevosRentables": 18,
+  "nuevosNeta": 7.99
  },
- "total": 8087,
- "falsos": 3177,
+ "total": 8103,
+ "falsos": 3155,
  "largos": {
-  "episodios": 25059,
+  "episodios": 25070,
   "eventos": 118,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3518,
-   "gan": 11018.03,
-   "nNeta": 1306,
-   "neta": 2479.62
+   "n": 3528,
+   "gan": 11002.17,
+   "nNeta": 1321,
+   "neta": 2478.35
   },
   {
    "s": 2,
-   "n": 1553,
-   "gan": 5047.65,
-   "nNeta": 534,
-   "neta": 857.89
+   "n": 1565,
+   "gan": 5053.45,
+   "nNeta": 549,
+   "neta": 864.76
   },
   {
    "s": 5,
-   "n": 850,
-   "gan": 2257.97,
-   "nNeta": 278,
-   "neta": 338.84
+   "n": 862,
+   "gan": 2266.12,
+   "nNeta": 290,
+   "neta": 344.78
   },
   {
    "s": 30,
-   "n": 254,
-   "gan": 756.63,
-   "nNeta": 83,
-   "neta": 96.19
+   "n": 259,
+   "gan": 760.86,
+   "nNeta": 88,
+   "neta": 98.96
   }
  ],
- "rentables": 2815,
+ "rentables": 2846,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 84,
-   "descartadas": 493,
-   "neta": 207.55,
-   "dias": 10.24,
-   "semana": 141.87
+   "ops": 83,
+   "descartadas": 509,
+   "neta": 199.9,
+   "dias": 10.27,
+   "semana": 136.27
   },
   {
    "capital": 1000,
-   "ops": 99,
-   "descartadas": 493,
-   "neta": 287.1,
-   "dias": 10.24,
-   "semana": 196.25
+   "ops": 98,
+   "descartadas": 509,
+   "neta": 279.45,
+   "dias": 10.27,
+   "semana": 190.51
   },
   {
    "capital": 2000,
-   "ops": 122,
-   "descartadas": 493,
-   "neta": 388.02,
-   "dias": 10.24,
-   "semana": 265.24
+   "ops": 121,
+   "descartadas": 509,
+   "neta": 380.37,
+   "dias": 10.27,
+   "semana": 259.31
   }
  ],
  "maxBloqueoH": 24,
@@ -185,10 +185,10 @@
   {
    "lunes": "2026-12-21",
    "dias": 7,
-   "horas": 164.2,
-   "episodios": 4077,
+   "horas": 165,
+   "episodios": 4123,
    "sospechosas": 41,
-   "realistaNeta": 454.65,
+   "realistaNeta": 462.64,
    "capital": {
     "500": 83.63,
     "1000": 129.62,
@@ -306,11 +306,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8010,
-  "n": 1916,
-  "gan": 5893.67,
-  "nNeta": 668,
-  "neta": 1062.88
+  "conDato": 8026,
+  "n": 1927,
+  "gan": 5882.57,
+  "nNeta": 683,
+  "neta": 1063.13
  },
  "duraciones": [
   {
@@ -321,22 +321,22 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3416
+   "n": 3422
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1587
+   "n": 1585
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 596
+   "n": 603
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 169
+   "n": 174
   },
   {
    "et": "> 5 min",
@@ -347,10 +347,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 338,
-   "gan": 668.23,
+   "n": 345,
+   "gan": 674.13,
    "neta": 58.09,
-   "mediana": 0.883
+   "mediana": 0.823
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -417,10 +417,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798084800000,
-   "n": 1
-  },
   {
    "h": 1798095600000,
    "n": 2
@@ -703,128 +699,132 @@
   },
   {
    "h": 1798426800000,
-   "n": 1
+   "n": 27
+  },
+  {
+   "h": 1798430400000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798428519227,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.271,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798426665128,
-   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
-   "dur": 101.758,
-   "gan": 0.8,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798426527522,
-   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
-   "dur": 0.005,
-   "gan": 0.56,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798425824733,
+   "inicio": 1798431641974,
    "titulo": "USD x Iranian rials End of December?",
-   "dur": 25.618,
-   "gan": 0.54,
-   "neta": 0.28,
+   "dur": 0.003,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798421203107,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.449,
-   "gan": 0.6,
-   "neta": 0,
+   "inicio": 1798431638390,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.254,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798421093375,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 7.002,
-   "gan": 3.87,
-   "neta": 0,
+   "inicio": 1798431637662,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.258,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798417956547,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 302.387,
-   "gan": 1.76,
-   "neta": 0.47,
+   "inicio": 1798431615572,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.006,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798417781291,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 175.239,
-   "gan": 0.5,
-   "neta": 0.06,
+   "inicio": 1798431613304,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.258,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798417701572,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 79.664,
-   "gan": 1.35,
-   "neta": 0.38,
+   "inicio": 1798431612481,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.359,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798417671143,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 30.384,
-   "gan": 1.34,
-   "neta": 0.14,
+   "inicio": 1798431595629,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.004,
+   "gan": 0.82,
+   "neta": 0.41,
    "lado": "si"
   },
   {
-   "inicio": 1798417656276,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 14.792,
-   "gan": 1.1,
-   "neta": 0,
+   "inicio": 1798431582031,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 13.593,
+   "gan": 0.72,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798417595862,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 60.374,
-   "gan": 1.24,
-   "neta": 0.16,
+   "inicio": 1798431458446,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 123.521,
+   "gan": 0.63,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1798417517884,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 77.91,
-   "gan": 0.94,
-   "neta": 0,
+   "inicio": 1798431446583,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 11.782,
+   "gan": 0.92,
+   "neta": 0.56,
    "lado": "si"
   },
   {
-   "inicio": 1798417441673,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 76.166,
-   "gan": 0.53,
-   "neta": 0.08,
+   "inicio": 1798431416669,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.252,
+   "gan": 0.92,
+   "neta": 0.56,
    "lado": "si"
   },
   {
-   "inicio": 1798417411784,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 29.858,
-   "gan": 1.19,
-   "neta": 0.14,
+   "inicio": 1798431415962,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.254,
+   "gan": 0.92,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798431415956,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.003,
+   "gan": 0.92,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798431386625,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 14.511,
+   "gan": 0.92,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798431369748,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.004,
+   "gan": 0.73,
+   "neta": 0.37,
    "lado": "si"
   }
  ]
