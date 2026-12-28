@@ -1,21 +1,21 @@
 {
- "actualizado": 1798434713524,
+ "actualizado": 1798437734097,
  "inicio": 1797544322190,
  "ejecucion": {
-  "inicio": 1798431713127,
-  "fin": 1798434713524,
-  "mensajes": 7221694,
+  "inicio": 1798434733708,
+  "fin": 1798437734097,
+  "mensajes": 8016661,
   "reconexiones": 0,
-  "eventos": 536,
+  "eventos": 533,
   "errores": [],
-  "nuevos": 18,
-  "nuevosRentables": 12,
-  "nuevosNeta": 1.84
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.24
  },
- "total": 8107,
- "falsos": 3154,
+ "total": 8092,
+ "falsos": 3158,
  "largos": {
-  "episodios": 25072,
+  "episodios": 25087,
   "eventos": 118,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.334,
+ "mediana": 0.333,
  "captura": [
   {
    "s": 0.5,
-   "n": 3537,
-   "gan": 11006.12,
-   "nNeta": 1332,
-   "neta": 2479.87
+   "n": 3528,
+   "gan": 10967.74,
+   "nNeta": 1330,
+   "neta": 2467.42
   },
   {
    "s": 2,
-   "n": 1574,
-   "gan": 5058.88,
+   "n": 1568,
+   "gan": 5037.23,
    "nNeta": 558,
-   "neta": 866.12
+   "neta": 865.85
   },
   {
    "s": 5,
-   "n": 871,
-   "gan": 2271.77,
+   "n": 865,
+   "gan": 2250.29,
    "nNeta": 298,
-   "neta": 345.98
+   "neta": 345.71
   },
   {
    "s": 30,
-   "n": 261,
-   "gan": 762.47,
-   "nNeta": 89,
-   "neta": 99.12
+   "n": 257,
+   "gan": 747.13,
+   "nNeta": 90,
+   "neta": 99.36
   }
  ],
- "rentables": 2861,
+ "rentables": 2859,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 83,
-   "descartadas": 521,
-   "neta": 199.9,
-   "dias": 10.3,
-   "semana": 135.81
+   "ops": 81,
+   "descartadas": 522,
+   "neta": 198.89,
+   "dias": 10.27,
+   "semana": 135.56
   },
   {
    "capital": 1000,
-   "ops": 98,
-   "descartadas": 521,
-   "neta": 279.45,
-   "dias": 10.3,
-   "semana": 189.86
+   "ops": 96,
+   "descartadas": 522,
+   "neta": 278.38,
+   "dias": 10.27,
+   "semana": 189.74
   },
   {
    "capital": 2000,
-   "ops": 121,
-   "descartadas": 521,
-   "neta": 380.37,
-   "dias": 10.3,
-   "semana": 258.43
+   "ops": 119,
+   "descartadas": 522,
+   "neta": 379.3,
+   "dias": 10.27,
+   "semana": 258.53
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 0,
-   "episodios": 0,
+   "horas": 0.8,
+   "episodios": 2,
    "sospechosas": 0,
-   "realistaNeta": 0,
+   "realistaNeta": 0.24,
    "capital": {
     "500": 0,
     "1000": 0,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8030,
-  "n": 1939,
-  "gan": 5889.56,
-  "nNeta": 695,
-  "neta": 1064.97
+  "conDato": 8015,
+  "n": 1932,
+  "gan": 5867.16,
+  "nNeta": 694,
+  "neta": 1064.14
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2229
+   "n": 2225
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3416
+   "n": 3412
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1587
+   "n": 1586
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 610
+   "n": 608
   },
   {
    "et": "30 s–5 min",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 86
+   "n": 82
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798095600000,
-   "n": 2
-  },
   {
    "h": 1798102800000,
    "n": 5
@@ -718,9 +714,29 @@
   {
    "h": 1798430400000,
    "n": 38
+  },
+  {
+   "h": 1798434000000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798435814306,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.006,
+   "gan": 0.5,
+   "neta": 0.24,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798435221876,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 187.922,
+   "gan": 0.56,
+   "neta": 0.24,
+   "lado": "si"
+  },
   {
    "inicio": 1798432823057,
    "titulo": "USD x Iranian rials End of December?",
@@ -821,22 +837,6 @@
    "inicio": 1798431985381,
    "titulo": "USD x Iranian rials End of December?",
    "dur": 14.033,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798431966447,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 18.928,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798431966288,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.004,
    "gan": 0.52,
    "neta": 0.16,
    "lado": "si"
