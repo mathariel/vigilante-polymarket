@@ -1,19 +1,19 @@
 {
- "actualizado": 1798498147161,
- "inicio": 1797574551191,
+ "actualizado": 1798501166608,
+ "inicio": 1797580687443,
  "ejecucion": {
-  "inicio": 1798495146751,
-  "fin": 1798498147161,
-  "mensajes": 6084201,
+  "inicio": 1798498166181,
+  "fin": 1798501166608,
+  "mensajes": 5496996,
   "reconexiones": 0,
-  "eventos": 498,
+  "eventos": 491,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.41
+  "nuevos": 15,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.47
  },
- "total": 8433,
- "falsos": 3243,
+ "total": 8444,
+ "falsos": 3239,
  "largos": {
   "episodios": 24738,
   "eventos": 119,
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.339,
+ "mediana": 0.338,
  "captura": [
   {
    "s": 0.5,
-   "n": 3692,
-   "gan": 11229.63,
-   "nNeta": 1407,
-   "neta": 2544.18
+   "n": 3694,
+   "gan": 11215.17,
+   "nNeta": 1406,
+   "neta": 2544.1
   },
   {
    "s": 2,
-   "n": 1646,
-   "gan": 5121.8,
+   "n": 1649,
+   "gan": 5117.25,
    "nNeta": 595,
-   "neta": 889.68
+   "neta": 889.64
   },
   {
    "s": 5,
-   "n": 915,
-   "gan": 2301.68,
-   "nNeta": 325,
-   "neta": 365.12
+   "n": 918,
+   "gan": 2303.89,
+   "nNeta": 326,
+   "neta": 365.47
   },
   {
    "s": 30,
-   "n": 272,
-   "gan": 765.16,
-   "nNeta": 105,
-   "neta": 112.45
+   "n": 274,
+   "gan": 766.57,
+   "nNeta": 106,
+   "neta": 112.8
   }
  ],
- "rentables": 2970,
+ "rentables": 2971,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
    "descartadas": 575,
    "neta": 199.4,
-   "dias": 10.61,
-   "semana": 131.51
+   "dias": 10.62,
+   "semana": 131.43
   },
   {
    "capital": 1000,
    "ops": 97,
    "descartadas": 575,
    "neta": 278.89,
-   "dias": 10.61,
-   "semana": 183.94
+   "dias": 10.62,
+   "semana": 183.83
   },
   {
    "capital": 2000,
    "ops": 120,
    "descartadas": 575,
    "neta": 379.81,
-   "dias": 10.61,
-   "semana": 250.5
+   "dias": 10.62,
+   "semana": 250.35
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 17.5,
-   "episodios": 358,
+   "horas": 18.3,
+   "episodios": 373,
    "sospechosas": 2,
-   "realistaNeta": 27.28,
+   "realistaNeta": 27.75,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8355,
-  "n": 2031,
-  "gan": 5963.98,
+  "conDato": 8366,
+  "n": 2035,
+  "gan": 5960.04,
   "nNeta": 748,
   "neta": 1091.18
  },
@@ -330,7 +330,7 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2301
+   "n": 2310
   },
   {
    "et": "0.1–1 s",
@@ -340,17 +340,17 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1644
+   "n": 1643
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 643
+   "n": 644
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 192
+   "n": 194
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 397,
-   "gan": 719.31,
+   "n": 409,
+   "gan": 727.04,
    "neta": 58.17,
-   "mediana": 0.57
+   "mediana": 0.56
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -403,10 +403,10 @@
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "n": 187,
-   "gan": 491.34,
-   "neta": 39.48,
-   "mediana": 0.255
+   "n": 184,
+   "gan": 486.32,
+   "neta": 39.32,
+   "mediana": 0.254
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798214400000,
-   "n": 10
-  },
   {
    "h": 1798218000000,
    "n": 5
@@ -718,127 +714,131 @@
   {
    "h": 1798495200000,
    "n": 2
+  },
+  {
+   "h": 1798498800000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1798495694850,
-   "titulo": "FC Porto vs. CD Nacional",
+   "inicio": 1798499894584,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 53.562,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499894578,
+   "titulo": "Test Match: Australia vs New Zealand",
    "dur": 0.005,
    "gan": 0.51,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798495418375,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 7.618,
-   "gan": 0.52,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798495069491,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.324,
-   "gan": 1.97,
-   "neta": 0.77,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798495066847,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.506,
-   "gan": 2.17,
-   "neta": 0.83,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798495063242,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.021,
-   "gan": 2.25,
-   "neta": 0.83,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798495019505,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.565,
-   "gan": 1.02,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798495012978,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.947,
-   "gan": 1.02,
+   "inicio": 1798499883131,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.934,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798494847865,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.015,
-   "gan": 1.97,
-   "neta": 0.68,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798494620135,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 2.355,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798494607924,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.087,
-   "gan": 2.04,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798494535097,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.016,
+   "inicio": 1798499881943,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.011,
    "gan": 0.51,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798494534053,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.027,
-   "gan": 0.54,
+   "inicio": 1798499831461,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 3.123,
+   "gan": 0.81,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798493954838,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 13.021,
+   "inicio": 1798499822056,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.011,
    "gan": 0.51,
-   "neta": 0.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499803134,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.011,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499531922,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 259.82,
+   "gan": 0.68,
+   "neta": 0.39,
    "lado": "si"
   },
   {
-   "inicio": 1798493940349,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "inicio": 1798499790540,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.011,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499777909,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.005,
+   "gan": 0.82,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499758917,
+   "titulo": "Test Match: Australia vs New Zealand",
    "dur": 0.004,
-   "gan": 0.74,
-   "neta": 0.22,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499746318,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.004,
+   "gan": 0.73,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499587559,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 23.866,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798499429197,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 4.65,
+   "gan": 0.52,
+   "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1798493939000,
+   "inicio": 1798499429135,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 1.348,
-   "gan": 0.64,
-   "neta": 0.17,
+   "dur": 0,
+   "gan": 0.51,
+   "neta": 0.06,
    "lado": "si"
   }
  ]
