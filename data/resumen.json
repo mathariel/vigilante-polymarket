@@ -1,21 +1,21 @@
 {
- "actualizado": 1798440759969,
- "inicio": 1797550393076,
+ "actualizado": 1798443781299,
+ "inicio": 1797553444256,
  "ejecucion": {
-  "inicio": 1798437759615,
-  "fin": 1798440759969,
-  "mensajes": 6875745,
-  "reconexiones": 0,
-  "eventos": 531,
+  "inicio": 1798440780933,
+  "fin": 1798443781299,
+  "mensajes": 7464726,
+  "reconexiones": 2,
+  "eventos": 528,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.82
+  "nuevos": 18,
+  "nuevosRentables": 10,
+  "nuevosNeta": 4.7
  },
- "total": 8095,
- "falsos": 3152,
+ "total": 8113,
+ "falsos": 3149,
  "largos": {
-  "episodios": 25096,
+  "episodios": 25085,
   "eventos": 117,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.333,
+ "mediana": 0.334,
  "captura": [
   {
    "s": 0.5,
-   "n": 3528,
-   "gan": 10967.6,
-   "nNeta": 1331,
-   "neta": 2468.24
+   "n": 3540,
+   "gan": 10975.73,
+   "nNeta": 1341,
+   "neta": 2472.94
   },
   {
    "s": 2,
-   "n": 1568,
-   "gan": 5037.09,
-   "nNeta": 559,
-   "neta": 866.67
+   "n": 1576,
+   "gan": 5042.13,
+   "nNeta": 566,
+   "neta": 869.94
   },
   {
    "s": 5,
-   "n": 865,
-   "gan": 2250.15,
-   "nNeta": 299,
-   "neta": 346.53
+   "n": 872,
+   "gan": 2254.65,
+   "nNeta": 305,
+   "neta": 349.26
   },
   {
    "s": 30,
-   "n": 257,
-   "gan": 746.99,
-   "nNeta": 91,
-   "neta": 100.18
+   "n": 259,
+   "gan": 748.07,
+   "nNeta": 93,
+   "neta": 101.26
   }
  ],
- "rentables": 2861,
+ "rentables": 2875,
  "porCapital": [
   {
    "capital": 500,
    "ops": 81,
-   "descartadas": 523,
+   "descartadas": 533,
    "neta": 198.89,
-   "dias": 10.27,
-   "semana": 135.56
+   "dias": 10.3,
+   "semana": 135.1
   },
   {
    "capital": 1000,
    "ops": 96,
-   "descartadas": 523,
+   "descartadas": 533,
    "neta": 278.38,
-   "dias": 10.27,
-   "semana": 189.75
+   "dias": 10.3,
+   "semana": 189.1
   },
   {
    "capital": 2000,
    "ops": 119,
-   "descartadas": 523,
+   "descartadas": 533,
    "neta": 379.3,
-   "dias": 10.27,
-   "semana": 258.54
+   "dias": 10.3,
+   "semana": 257.66
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 1.7,
-   "episodios": 6,
+   "horas": 2.5,
+   "episodios": 24,
    "sospechosas": 0,
-   "realistaNeta": 1.06,
+   "realistaNeta": 5.76,
    "capital": {
     "500": 0,
     "1000": 0,
@@ -320,49 +320,49 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8018,
-  "n": 1932,
-  "gan": 5867.02,
-  "nNeta": 695,
-  "neta": 1064.96
+  "conDato": 8036,
+  "n": 1944,
+  "gan": 5875.15,
+  "nNeta": 705,
+  "neta": 1069.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2228
+   "n": 2233
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3412
+   "n": 3416
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1586
+   "n": 1588
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 608
+   "n": 613
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 176
+   "n": 177
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 81
+   "n": 82
   }
  ],
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 349,
-   "gan": 677.24,
+   "n": 352,
+   "gan": 679.34,
    "neta": 58.17,
    "mediana": 0.823
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798113600000,
-   "n": 8
-  },
   {
    "h": 1798117200000,
    "n": 9
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798437600000,
-   "n": 4
+   "n": 7
+  },
+  {
+   "h": 1798441200000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1798440733327,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798440717618,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.01,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798439203807,
-   "titulo": "Highest temperature in Hong Kong on December 28?",
-   "dur": 0.004,
-   "gan": 3.56,
-   "neta": 3.49,
+   "inicio": 1798443143803,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 16.458,
+   "gan": 0.84,
+   "neta": 0.84,
    "lado": "si"
   },
   {
-   "inicio": 1798438135203,
+   "inicio": 1798443047451,
+   "titulo": "Apple’s Market Cap end of 2026?",
+   "dur": 0.898,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798442537977,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 418.215,
+   "gan": 0.5,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798442373333,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 153.177,
+   "gan": 0.58,
+   "neta": 0.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798442436221,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 266.448,
-   "gan": 1.34,
-   "neta": 0.82,
+   "dur": 0.614,
+   "gan": 0.76,
+   "neta": 0.16,
    "lado": "si"
   },
   {
-   "inicio": 1798435814306,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.006,
+   "inicio": 1798442309259,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 22.301,
+   "gan": 0.59,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798442109381,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.038,
+   "gan": 0.67,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798442100210,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 9.1,
    "gan": 0.5,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798435221876,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 187.922,
-   "gan": 0.56,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432823057,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.004,
-   "gan": 0.5,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432770761,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 15.302,
-   "gan": 0.92,
    "neta": 0.08,
    "lado": "si"
   },
   {
-   "inicio": 1798431948378,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 390.176,
-   "gan": 1.09,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432225766,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.004,
-   "gan": 0.92,
-   "neta": 0.56,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432092297,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 1.017,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432076284,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 16.006,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798432075317,
-   "titulo": "USD x Iranian rials End of December?",
+   "inicio": 1798442020985,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
    "dur": 0.005,
-   "gan": 0.52,
-   "neta": 0.16,
+   "gan": 0.63,
+   "neta": 0.63,
    "lado": "si"
   },
   {
-   "inicio": 1798432043286,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 31.768,
-   "gan": 0.52,
-   "neta": 0.16,
+   "inicio": 1798442001034,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 13.599,
+   "gan": 0.69,
+   "neta": 0.69,
    "lado": "si"
   },
   {
-   "inicio": 1798432024553,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 18.32,
-   "gan": 0.52,
-   "neta": 0.16,
+   "inicio": 1798442000956,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.061,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798441990199,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.1,
+   "gan": 0.54,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798441980196,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.301,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798441969383,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.806,
+   "gan": 0.76,
+   "neta": 0.76,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798441966532,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 2.834,
+   "gan": 0.54,
+   "neta": 0.54,
    "lado": "si"
   }
  ]
