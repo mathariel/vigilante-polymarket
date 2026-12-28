@@ -1,19 +1,19 @@
 {
- "actualizado": 1798449819231,
+ "actualizado": 1798452839359,
  "inicio": 1797559468947,
  "ejecucion": {
-  "inicio": 1798446818832,
-  "fin": 1798449819231,
-  "mensajes": 7047872,
-  "reconexiones": 2,
-  "eventos": 547,
+  "inicio": 1798449838974,
+  "fin": 1798452839359,
+  "mensajes": 7058655,
+  "reconexiones": 9,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 6,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.51
  },
- "total": 8129,
- "falsos": 3183,
+ "total": 8135,
+ "falsos": 3182,
  "largos": {
   "episodios": 25043,
   "eventos": 117,
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3547,
-   "gan": 10978.86,
-   "nNeta": 1342,
-   "neta": 2473.49
+   "n": 3549,
+   "gan": 10979.97,
+   "nNeta": 1343,
+   "neta": 2474
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 101.26
   }
  ],
- "rentables": 2877,
+ "rentables": 2881,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
+   "ops": 82,
    "descartadas": 533,
-   "neta": 198.89,
-   "dias": 10.27,
-   "semana": 135.57
+   "neta": 199.4,
+   "dias": 10.3,
+   "semana": 135.45
   },
   {
    "capital": 1000,
-   "ops": 96,
+   "ops": 97,
    "descartadas": 533,
-   "neta": 278.38,
-   "dias": 10.27,
-   "semana": 189.75
+   "neta": 278.89,
+   "dias": 10.3,
+   "semana": 189.45
   },
   {
    "capital": 2000,
-   "ops": 119,
+   "ops": 120,
    "descartadas": 533,
-   "neta": 379.3,
-   "dias": 10.27,
-   "semana": 258.54
+   "neta": 379.81,
+   "dias": 10.3,
+   "semana": 258.01
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 4.2,
-   "episodios": 43,
+   "horas": 5,
+   "episodios": 49,
    "sospechosas": 0,
-   "realistaNeta": 5.76,
+   "realistaNeta": 6.27,
    "capital": {
-    "500": 0,
-    "1000": 0,
-    "2000": 0
+    "500": 0.51,
+    "1000": 0.51,
+    "2000": 0.51
    },
    "cumple": false
   }
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8052,
-  "n": 1947,
-  "gan": 5875.41,
-  "nNeta": 705,
-  "neta": 1069.66
+  "conDato": 8058,
+  "n": 1948,
+  "gan": 5875.99,
+  "nNeta": 706,
+  "neta": 1070.17
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2239
+   "n": 2241
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3420
+   "n": 3422
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1596
+   "n": 1598
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798124400000,
-   "n": 2
-  },
   {
    "h": 1798128000000,
    "n": 26
@@ -717,10 +713,62 @@
   },
   {
    "h": 1798448400000,
-   "n": 13
+   "n": 18
+  },
+  {
+   "h": 1798452000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798452298194,
+   "titulo": "Arema FC vs. Persita Tangerang",
+   "dur": 0.429,
+   "gan": 0.51,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798451421224,
+   "titulo": "Highest temperature in Munich on December 29?",
+   "dur": 0.031,
+   "gan": 0.83,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798451411948,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 1.986,
+   "gan": 0.58,
+   "neta": 0.51,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798451387509,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.062,
+   "gan": 0.77,
+   "neta": 0.47,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798451074458,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 1.291,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798450017828,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.364,
+   "gan": 3.95,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798449286279,
    "titulo": "Sydney FC vs. Macarthur FC",
@@ -790,54 +838,6 @@
    "titulo": "Sydney FC vs. Macarthur FC",
    "dur": 0.117,
    "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798449043772,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.359,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798449043273,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.009,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798449043214,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.02,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798449032697,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.739,
-   "gan": 0.56,
-   "neta": 0.1,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798447443849,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.46,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798445643100,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 4.735,
-   "gan": 0.5,
    "neta": 0,
    "lado": "si"
   }
