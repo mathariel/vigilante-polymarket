@@ -1,21 +1,21 @@
 {
- "actualizado": 1798467945198,
- "inicio": 1797559468947,
+ "actualizado": 1798470967173,
+ "inicio": 1797562518931,
  "ejecucion": {
-  "inicio": 1798464944835,
-  "fin": 1798467945198,
-  "mensajes": 7158070,
-  "reconexiones": 12,
-  "eventos": 557,
+  "inicio": 1798467966782,
+  "fin": 1798470967173,
+  "mensajes": 7677001,
+  "reconexiones": 6,
+  "eventos": 559,
   "errores": [],
-  "nuevos": 17,
-  "nuevosRentables": 8,
-  "nuevosNeta": 1.35
+  "nuevos": 26,
+  "nuevosRentables": 19,
+  "nuevosNeta": 11.93
  },
- "total": 8177,
- "falsos": 3189,
+ "total": 8202,
+ "falsos": 3192,
  "largos": {
-  "episodios": 25010,
+  "episodios": 24986,
   "eventos": 117,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.336,
+ "mediana": 0.338,
  "captura": [
   {
    "s": 0.5,
-   "n": 3575,
-   "gan": 11003.06,
-   "nNeta": 1353,
-   "neta": 2475.98
+   "n": 3596,
+   "gan": 11021.05,
+   "nNeta": 1373,
+   "neta": 2493.84
   },
   {
    "s": 2,
-   "n": 1601,
-   "gan": 5061.77,
-   "nNeta": 574,
-   "neta": 871.29
+   "n": 1611,
+   "gan": 5073.51,
+   "nNeta": 584,
+   "neta": 883.48
   },
   {
    "s": 5,
-   "n": 888,
-   "gan": 2268.24,
-   "nNeta": 311,
-   "neta": 350.59
+   "n": 892,
+   "gan": 2276.23,
+   "nNeta": 315,
+   "neta": 359.03
   },
   {
    "s": 30,
    "n": 268,
-   "gan": 759.66,
-   "nNeta": 101,
-   "neta": 103.91
+   "gan": 764.63,
+   "nNeta": 102,
+   "neta": 109.84
   }
  ],
- "rentables": 2895,
+ "rentables": 2918,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 541,
+   "descartadas": 560,
    "neta": 199.4,
-   "dias": 10.48,
-   "semana": 133.2
+   "dias": 10.46,
+   "semana": 133.48
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 541,
+   "descartadas": 560,
    "neta": 278.89,
-   "dias": 10.48,
-   "semana": 186.3
+   "dias": 10.46,
+   "semana": 186.69
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 541,
+   "descartadas": 560,
    "neta": 379.81,
-   "dias": 10.48,
-   "semana": 253.72
+   "dias": 10.46,
+   "semana": 254.24
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 9.2,
-   "episodios": 94,
-   "sospechosas": 0,
-   "realistaNeta": 7.62,
+   "horas": 10,
+   "episodios": 120,
+   "sospechosas": 1,
+   "realistaNeta": 19.55,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 77,
+  "n": 78,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8100,
-  "n": 1969,
-  "gan": 5894.62,
-  "nNeta": 714,
-  "neta": 1071.52
+  "conDato": 8124,
+  "n": 1989,
+  "gan": 5906.68,
+  "nNeta": 733,
+  "neta": 1083.45
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2248
+   "n": 2251
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3435
+   "n": 3444
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1602
+   "n": 1611
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 620
+   "n": 624
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 187
+   "n": 188
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 81
+   "n": 80
   }
  ],
  "porEvento": [
@@ -368,8 +368,8 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 291,
-   "gan": 382.24,
+   "n": 293,
+   "gan": 383.35,
    "neta": 21.48,
    "mediana": 0.99
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798138800000,
-   "n": 28
-  },
   {
    "h": 1798146000000,
    "n": 1
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798466400000,
-   "n": 8
+   "n": 17
+  },
+  {
+   "h": 1798470000000,
+   "n": 17
   }
  ],
  "recientes": [
   {
-   "inicio": 1798467734362,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 68.192,
-   "gan": 1.26,
-   "neta": 0.02,
+   "inicio": 1798470643361,
+   "titulo": "Torquay United vs. Salisbury FC",
+   "dur": 0.18,
+   "gan": 1.54,
+   "neta": 0.97,
    "lado": "si"
   },
   {
-   "inicio": 1798467501074,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 34.673,
-   "gan": 1.26,
-   "neta": 0,
+   "inicio": 1798470252414,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 190.658,
+   "gan": 0.58,
+   "neta": 0.58,
    "lado": "si"
   },
   {
-   "inicio": 1798467156041,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 32.436,
-   "gan": 2.1,
+   "inicio": 1798470251065,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.021,
+   "gan": 0.63,
+   "neta": 0.63,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470250340,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.724,
+   "gan": 0.71,
+   "neta": 0.71,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470246838,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 3.467,
+   "gan": 0.54,
    "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798467120934,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 34.911,
-   "gan": 0.61,
-   "neta": 0,
+   "inicio": 1798470235322,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 11.487,
+   "gan": 0.74,
+   "neta": 0.74,
    "lado": "si"
   },
   {
-   "inicio": 1798466887576,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 33.411,
-   "gan": 2.1,
+   "inicio": 1798470234682,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.602,
+   "gan": 0.55,
+   "neta": 0.55,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470223098,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.802,
+   "gan": 0.52,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470223065,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.032,
+   "gan": 0.5,
+   "neta": 0.5,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470216496,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 2.398,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470215295,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.109,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798470203196,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 5.114,
+   "gan": 0.54,
    "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798466854825,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 32.566,
-   "gan": 0.61,
-   "neta": 0,
+   "inicio": 1798470201796,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.322,
+   "gan": 0.54,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798466621229,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 32.337,
-   "gan": 1.06,
-   "neta": 0.02,
+   "inicio": 1798470196247,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 5.11,
+   "gan": 0.82,
+   "neta": 0.82,
    "lado": "si"
   },
   {
-   "inicio": 1798466412368,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.986,
-   "gan": 0.97,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798466379436,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 2.361,
-   "gan": 0.57,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798466038169,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 37.921,
-   "gan": 1.26,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798465923385,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.454,
-   "gan": 0.69,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798465896858,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 0.472,
-   "gan": 0.69,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798465882599,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 3.704,
-   "gan": 0.61,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798465769813,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 33.569,
-   "gan": 0.86,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798465696599,
-   "titulo": "Apple’s Market Cap end of 2026?",
-   "dur": 14.299,
-   "gan": 0.9,
-   "neta": 0,
+   "inicio": 1798470192188,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 3.88,
+   "gan": 0.64,
+   "neta": 0.64,
    "lado": "si"
   }
  ]
