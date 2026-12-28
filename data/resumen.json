@@ -1,21 +1,21 @@
 {
- "actualizado": 1798492105601,
- "inicio": 1797571532248,
+ "actualizado": 1798495126016,
+ "inicio": 1797574551191,
  "ejecucion": {
-  "inicio": 1798489105173,
-  "fin": 1798492105601,
-  "mensajes": 6485296,
+  "inicio": 1798492125639,
+  "fin": 1798495126016,
+  "mensajes": 6092213,
   "reconexiones": 0,
-  "eventos": 504,
+  "eventos": 505,
   "errores": [],
-  "nuevos": 35,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 37,
+  "nuevosRentables": 5,
+  "nuevosNeta": 1.84
  },
- "total": 8398,
- "falsos": 3245,
+ "total": 8435,
+ "falsos": 3244,
  "largos": {
-  "episodios": 24765,
+  "episodios": 24732,
   "eventos": 120,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.338,
+ "mediana": 0.339,
  "captura": [
   {
    "s": 0.5,
-   "n": 3671,
-   "gan": 11192.9,
-   "nNeta": 1397,
-   "neta": 2539.18
+   "n": 3693,
+   "gan": 11231.18,
+   "nNeta": 1406,
+   "neta": 2543.77
   },
   {
    "s": 2,
-   "n": 1636,
-   "gan": 5103.26,
-   "nNeta": 591,
-   "neta": 888.51
+   "n": 1647,
+   "gan": 5123.35,
+   "nNeta": 594,
+   "neta": 889.27
   },
   {
    "s": 5,
-   "n": 911,
-   "gan": 2299.95,
-   "nNeta": 321,
-   "neta": 363.95
+   "n": 916,
+   "gan": 2305.83,
+   "nNeta": 324,
+   "neta": 364.71
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 112.45
   }
  ],
- "rentables": 2957,
+ "rentables": 2970,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 569,
+   "descartadas": 574,
    "neta": 199.4,
-   "dias": 10.61,
-   "semana": 131.59
+   "dias": 10.64,
+   "semana": 131.16
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 569,
+   "descartadas": 574,
    "neta": 278.89,
-   "dias": 10.61,
-   "semana": 184.05
+   "dias": 10.64,
+   "semana": 183.45
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 569,
+   "descartadas": 574,
    "neta": 379.81,
-   "dias": 10.61,
-   "semana": 250.65
+   "dias": 10.64,
+   "semana": 249.83
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 15.8,
-   "episodios": 319,
+   "horas": 16.7,
+   "episodios": 356,
    "sospechosas": 2,
-   "realistaNeta": 25.03,
+   "realistaNeta": 26.87,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8320,
-  "n": 2017,
-  "gan": 5940.6,
-  "nNeta": 742,
-  "neta": 1088.93
+  "conDato": 8357,
+  "n": 2032,
+  "gan": 5965.53,
+  "nNeta": 747,
+  "neta": 1090.77
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2292
+   "n": 2300
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3562
+   "n": 3571
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1629
+   "n": 1644
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 637
+   "n": 642
   },
   {
    "et": "30 s–5 min",
@@ -717,129 +717,129 @@
   },
   {
    "h": 1798491600000,
-   "n": 8
+   "n": 45
   }
  ],
  "recientes": [
   {
-   "inicio": 1798492082456,
+   "inicio": 1798495069491,
    "titulo": "FC Porto vs. CD Nacional",
-   "dur": 2.635,
+   "dur": 0.324,
+   "gan": 1.97,
+   "neta": 0.77,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798495066847,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.506,
+   "gan": 2.17,
+   "neta": 0.83,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798495063242,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.021,
+   "gan": 2.25,
+   "neta": 0.83,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798495019505,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.565,
+   "gan": 1.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798495012978,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.947,
+   "gan": 1.02,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798494847865,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.015,
+   "gan": 1.97,
+   "neta": 0.68,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798494620135,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 2.355,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798494607924,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.087,
+   "gan": 2.04,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798494535097,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.016,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798494534053,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.027,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798493954838,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 13.021,
+   "gan": 0.51,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798493940349,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 0.74,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798493939000,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 1.348,
    "gan": 0.64,
-   "neta": 0,
+   "neta": 0.17,
    "lado": "si"
   },
   {
-   "inicio": 1798492067376,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 9.272,
-   "gan": 1.59,
-   "neta": 0,
+   "inicio": 1798493928253,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 10.744,
+   "gan": 1.12,
+   "neta": 0.68,
    "lado": "si"
   },
   {
-   "inicio": 1798492066582,
+   "inicio": 1798493604448,
    "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.294,
-   "gan": 8.01,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798492065778,
-   "titulo": "FC Porto vs. CD Nacional - Halftime Result",
-   "dur": 0.748,
-   "gan": 0.84,
-   "neta": 0.74,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798492066318,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.182,
-   "gan": 0.57,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798492065593,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.699,
-   "gan": 1.94,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491758514,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 49.081,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491707393,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 0.522,
-   "gan": 0.58,
-   "neta": 0.33,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491586157,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 1.073,
-   "gan": 0.52,
+   "dur": 2.474,
+   "gan": 1.28,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1798491586229,
-   "titulo": "FC Porto vs. CD Nacional - Halftime Result",
-   "dur": 1.001,
-   "gan": 4.81,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798491572259,
-   "titulo": "FC Porto vs. CD Nacional",
-   "dur": 13.873,
-   "gan": 3.22,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798491440552,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.57,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491440015,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.533,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491439560,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.451,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798491439070,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.483,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
