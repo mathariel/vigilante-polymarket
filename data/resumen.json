@@ -1,21 +1,21 @@
 {
- "actualizado": 1798446799380,
- "inicio": 1797553444256,
+ "actualizado": 1798449819231,
+ "inicio": 1797559468947,
  "ejecucion": {
-  "inicio": 1798443799046,
-  "fin": 1798446799380,
-  "mensajes": 7479722,
-  "reconexiones": 0,
-  "eventos": 543,
+  "inicio": 1798446818832,
+  "fin": 1798449819231,
+  "mensajes": 7047872,
+  "reconexiones": 2,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 14,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8115,
- "falsos": 3159,
+ "total": 8129,
+ "falsos": 3183,
  "largos": {
-  "episodios": 25078,
+  "episodios": 25043,
   "eventos": 117,
   "dias": 7
  },
@@ -23,19 +23,19 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.333,
+ "mediana": 0.334,
  "captura": [
   {
    "s": 0.5,
-   "n": 3540,
-   "gan": 10973.21,
-   "nNeta": 1341,
-   "neta": 2472.94
+   "n": 3547,
+   "gan": 10978.86,
+   "nNeta": 1342,
+   "neta": 2473.49
   },
   {
    "s": 2,
-   "n": 1576,
-   "gan": 5039.8,
+   "n": 1579,
+   "gan": 5042.39,
    "nNeta": 566,
    "neta": 869.94
   },
@@ -54,31 +54,31 @@
    "neta": 101.26
   }
  ],
- "rentables": 2876,
+ "rentables": 2877,
  "porCapital": [
   {
    "capital": 500,
    "ops": 81,
    "descartadas": 533,
    "neta": 198.89,
-   "dias": 10.23,
-   "semana": 136.03
+   "dias": 10.27,
+   "semana": 135.57
   },
   {
    "capital": 1000,
    "ops": 96,
    "descartadas": 533,
    "neta": 278.38,
-   "dias": 10.23,
-   "semana": 190.4
+   "dias": 10.27,
+   "semana": 189.75
   },
   {
    "capital": 2000,
    "ops": 119,
    "descartadas": 533,
    "neta": 379.3,
-   "dias": 10.23,
-   "semana": 259.42
+   "dias": 10.27,
+   "semana": 258.54
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 3.3,
-   "episodios": 29,
+   "horas": 4.2,
+   "episodios": 43,
    "sospechosas": 0,
    "realistaNeta": 5.76,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8038,
-  "n": 1944,
-  "gan": 5872.82,
+  "conDato": 8052,
+  "n": 1947,
+  "gan": 5875.41,
   "nNeta": 705,
   "neta": 1069.66
  },
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2235
+   "n": 2239
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3416
+   "n": 3420
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1590
+   "n": 1596
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798120800000,
-   "n": 3
-  },
   {
    "h": 1798124400000,
    "n": 2
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798444800000,
-   "n": 3
+   "n": 4
+  },
+  {
+   "h": 1798448400000,
+   "n": 13
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798449286279,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.098,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798449089873,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 1.056,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449088710,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 1.017,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449084540,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 4.127,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449081000,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 1.357,
+   "gan": 0.77,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449079625,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.026,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449058291,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 2.076,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449045738,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 3.914,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449044134,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.117,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449043772,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.359,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449043273,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.009,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449043214,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.02,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798449032697,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.739,
+   "gan": 0.56,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798447443849,
+   "titulo": "Sydney FC vs. Macarthur FC",
+   "dur": 0.46,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798445643100,
    "titulo": "Sydney FC vs. Macarthur FC",
    "dur": 4.735,
    "gan": 0.5,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798445640618,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 2.103,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798445640583,
-   "titulo": "Sydney FC vs. Macarthur FC",
-   "dur": 0.006,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798444791256,
-   "titulo": "Sydney FC vs. Macarthur FC - Halftime Result",
-   "dur": 8.811,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798444504926,
-   "titulo": "Elon Musk # tweets December 26 - December 28, 2026?",
-   "dur": 0.089,
-   "gan": 0.77,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798443143803,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 16.458,
-   "gan": 0.84,
-   "neta": 0.84,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798443047451,
-   "titulo": "Apple’s Market Cap end of 2026?",
-   "dur": 0.898,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442537977,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 418.215,
-   "gan": 0.5,
-   "neta": 0.5,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442373333,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 153.177,
-   "gan": 0.58,
-   "neta": 0.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442436221,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.614,
-   "gan": 0.76,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442309259,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 22.301,
-   "gan": 0.59,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442109381,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.038,
-   "gan": 0.67,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442100210,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 9.1,
-   "gan": 0.5,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442020985,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 0.005,
-   "gan": 0.63,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798442001034,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 13.599,
-   "gan": 0.69,
-   "neta": 0.69,
    "lado": "si"
   }
  ]
