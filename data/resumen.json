@@ -1,21 +1,21 @@
 {
- "actualizado": 1798464925595,
+ "actualizado": 1798467945198,
  "inicio": 1797559468947,
  "ejecucion": {
-  "inicio": 1798461925210,
-  "fin": 1798464925595,
-  "mensajes": 7127410,
-  "reconexiones": 0,
-  "eventos": 545,
+  "inicio": 1798464944835,
+  "fin": 1798467945198,
+  "mensajes": 7158070,
+  "reconexiones": 12,
+  "eventos": 557,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 17,
+  "nuevosRentables": 8,
+  "nuevosNeta": 1.35
  },
- "total": 8163,
+ "total": 8177,
  "falsos": 3189,
  "largos": {
-  "episodios": 25021,
+  "episodios": 25010,
   "eventos": 117,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.334,
+ "mediana": 0.336,
  "captura": [
   {
    "s": 0.5,
-   "n": 3562,
-   "gan": 10989.35,
-   "nNeta": 1345,
-   "neta": 2474.63
+   "n": 3575,
+   "gan": 11003.06,
+   "nNeta": 1353,
+   "neta": 2475.98
   },
   {
    "s": 2,
-   "n": 1587,
-   "gan": 5047.31,
-   "nNeta": 566,
-   "neta": 869.94
+   "n": 1601,
+   "gan": 5061.77,
+   "nNeta": 574,
+   "neta": 871.29
   },
   {
    "s": 5,
-   "n": 876,
-   "gan": 2254.96,
-   "nNeta": 305,
-   "neta": 349.26
+   "n": 888,
+   "gan": 2268.24,
+   "nNeta": 311,
+   "neta": 350.59
   },
   {
    "s": 30,
-   "n": 257,
-   "gan": 744.81,
-   "nNeta": 93,
-   "neta": 101.26
+   "n": 268,
+   "gan": 759.66,
+   "nNeta": 101,
+   "neta": 103.91
   }
  ],
- "rentables": 2885,
+ "rentables": 2895,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
-   "descartadas": 533,
+   "descartadas": 541,
    "neta": 199.4,
-   "dias": 10.44,
-   "semana": 133.64
+   "dias": 10.48,
+   "semana": 133.2
   },
   {
    "capital": 1000,
    "ops": 97,
-   "descartadas": 533,
+   "descartadas": 541,
    "neta": 278.89,
-   "dias": 10.44,
-   "semana": 186.91
+   "dias": 10.48,
+   "semana": 186.3
   },
   {
    "capital": 2000,
    "ops": 120,
-   "descartadas": 533,
+   "descartadas": 541,
    "neta": 379.81,
-   "dias": 10.44,
-   "semana": 254.55
+   "dias": 10.48,
+   "semana": 253.72
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 8.3,
-   "episodios": 77,
+   "horas": 9.2,
+   "episodios": 94,
    "sospechosas": 0,
-   "realistaNeta": 6.27,
+   "realistaNeta": 7.62,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,22 +320,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8086,
-  "n": 1956,
-  "gan": 5880.91,
-  "nNeta": 706,
-  "neta": 1070.17
+  "conDato": 8100,
+  "n": 1969,
+  "gan": 5894.62,
+  "nNeta": 714,
+  "neta": 1071.52
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2249
+   "n": 2248
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3432
+   "n": 3435
   },
   {
    "et": "1–5 s",
@@ -345,12 +345,12 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 619
+   "n": 620
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 176
+   "n": 187
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798135200000,
-   "n": 13
-  },
   {
    "h": 1798138800000,
    "n": 28
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798462800000,
-   "n": 1
+   "n": 10
+  },
+  {
+   "h": 1798466400000,
+   "n": 8
   }
  ],
  "recientes": [
   {
-   "inicio": 1798464246866,
-   "titulo": "Casa Pia AC vs. FC Famalicão",
-   "dur": 9.738,
-   "gan": 0.5,
+   "inicio": 1798467734362,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 68.192,
+   "gan": 1.26,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798467501074,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 34.673,
+   "gan": 1.26,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798461339606,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.006,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798467156041,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 32.436,
+   "gan": 2.1,
+   "neta": 0.54,
+   "lado": "si"
   },
   {
-   "inicio": 1798461177049,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.214,
-   "gan": 1.76,
-   "neta": 0.49,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460328543,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 3.889,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460328077,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.323,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460320469,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 7.604,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460319975,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.006,
-   "gan": 0.77,
-   "neta": 0.12,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460298308,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.979,
-   "gan": 1.08,
-   "neta": 0.19,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460298061,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.243,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460270573,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 26.8,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460269249,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.473,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460267053,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 1.182,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798460265359,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 0.058,
+   "inicio": 1798467120934,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 34.911,
    "gan": 0.61,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798460258015,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 7.178,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798466887576,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 33.411,
+   "gan": 2.1,
+   "neta": 0.54,
+   "lado": "si"
   },
   {
-   "inicio": 1798460255002,
-   "titulo": "Borneo Samarinda vs. Madura United",
-   "dur": 2.85,
-   "gan": 0.58,
+   "inicio": 1798466854825,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 32.566,
+   "gan": 0.61,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
+  },
+  {
+   "inicio": 1798466621229,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 32.337,
+   "gan": 1.06,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798466412368,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.986,
+   "gan": 0.97,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798466379436,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 2.361,
+   "gan": 0.57,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798466038169,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 37.921,
+   "gan": 1.26,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798465923385,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.454,
+   "gan": 0.69,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798465896858,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 0.472,
+   "gan": 0.69,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798465882599,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 3.704,
+   "gan": 0.61,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798465769813,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 33.569,
+   "gan": 0.86,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798465696599,
+   "titulo": "Apple’s Market Cap end of 2026?",
+   "dur": 14.299,
+   "gan": 0.9,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
