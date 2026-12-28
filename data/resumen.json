@@ -1,21 +1,21 @@
 {
- "actualizado": 1798489084729,
- "inicio": 1797568510753,
+ "actualizado": 1798492105601,
+ "inicio": 1797571532248,
  "ejecucion": {
-  "inicio": 1798486084325,
-  "fin": 1798489084729,
-  "mensajes": 6917571,
+  "inicio": 1798489105173,
+  "fin": 1798492105601,
+  "mensajes": 6485296,
   "reconexiones": 0,
-  "eventos": 512,
+  "eventos": 504,
   "errores": [],
-  "nuevos": 5,
+  "nuevos": 35,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8364,
- "falsos": 3242,
+ "total": 8398,
+ "falsos": 3245,
  "largos": {
-  "episodios": 24799,
+  "episodios": 24765,
   "eventos": 120,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.334,
+ "mediana": 0.338,
  "captura": [
   {
    "s": 0.5,
-   "n": 3650,
-   "gan": 11107.76,
-   "nNeta": 1393,
-   "neta": 2509.54
+   "n": 3671,
+   "gan": 11192.9,
+   "nNeta": 1397,
+   "neta": 2539.18
   },
   {
    "s": 2,
-   "n": 1630,
-   "gan": 5095.58,
+   "n": 1636,
+   "gan": 5103.26,
    "nNeta": 591,
    "neta": 888.51
   },
   {
    "s": 5,
-   "n": 906,
-   "gan": 2292.91,
+   "n": 911,
+   "gan": 2299.95,
    "nNeta": 321,
    "neta": 363.95
   },
   {
    "s": 30,
-   "n": 272,
-   "gan": 768.39,
+   "n": 274,
+   "gan": 769.83,
    "nNeta": 105,
    "neta": 112.45
   }
  ],
- "rentables": 2952,
+ "rentables": 2957,
  "porCapital": [
   {
    "capital": 500,
    "ops": 82,
    "descartadas": 569,
    "neta": 199.4,
-   "dias": 10.57,
-   "semana": 132.03
+   "dias": 10.61,
+   "semana": 131.59
   },
   {
    "capital": 1000,
    "ops": 97,
    "descartadas": 569,
    "neta": 278.89,
-   "dias": 10.57,
-   "semana": 184.66
+   "dias": 10.61,
+   "semana": 184.05
   },
   {
    "capital": 2000,
    "ops": 120,
    "descartadas": 569,
    "neta": 379.81,
-   "dias": 10.57,
-   "semana": 251.48
+   "dias": 10.61,
+   "semana": 250.65
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 15,
-   "episodios": 284,
+   "horas": 15.8,
+   "episodios": 319,
    "sospechosas": 2,
    "realistaNeta": 25.03,
    "capital": {
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 79,
+  "n": 78,
   "top": [
    {
     "inicio": 1797831063544,
@@ -235,16 +235,6 @@
     "neta": 25.59,
     "costo": 135.46,
     "ret": 22
-   },
-   {
-    "inicio": 1797573625462,
-    "titulo": "Highest temperature in Toronto on December 18?",
-    "lado": "si",
-    "dur": 0.004,
-    "gan": 16.24,
-    "neta": 15.94,
-    "costo": 116.82,
-    "ret": 13.9
    },
    {
     "inicio": 1797975442268,
@@ -315,14 +305,24 @@
     "neta": 7.22,
     "costo": 71.87,
     "ret": 12.7
+   },
+   {
+    "inicio": 1797663370703,
+    "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
+    "lado": "si",
+    "dur": 0.721,
+    "gan": 8.76,
+    "neta": 6.7,
+    "costo": 69.24,
+    "ret": 12.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8285,
-  "n": 2011,
-  "gan": 5932.92,
+  "conDato": 8320,
+  "n": 2017,
+  "gan": 5940.6,
   "nNeta": 742,
   "neta": 1088.93
  },
@@ -330,27 +330,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2293
+   "n": 2292
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3535
+   "n": 3562
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1626
+   "n": 1629
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 634
+   "n": 637
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 190
+   "n": 192
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 374,
-   "gan": 705.72,
+   "n": 397,
+   "gan": 719.31,
    "neta": 58.17,
-   "mediana": 0.671
+   "mediana": 0.57
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798207200000,
-   "n": 1
-  },
   {
    "h": 1798210800000,
    "n": 2
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798488000000,
-   "n": 4
+   "n": 31
+  },
+  {
+   "h": 1798491600000,
+   "n": 8
   }
  ],
  "recientes": [
   {
-   "inicio": 1798488860278,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 1.474,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798488812730,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 1.117,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798488084833,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 0.474,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798488083786,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 0.615,
+   "inicio": 1798492082456,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 2.635,
    "gan": 0.64,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798486134315,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 0.161,
-   "gan": 0.67,
+   "inicio": 1798492067376,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 9.272,
+   "gan": 1.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798485958686,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 11.344,
-   "gan": 1.04,
+   "inicio": 1798492066582,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.294,
+   "gan": 8.01,
+   "neta": 0.14,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798492065778,
+   "titulo": "FC Porto vs. CD Nacional - Halftime Result",
+   "dur": 0.748,
+   "gan": 0.84,
+   "neta": 0.74,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798492066318,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.182,
+   "gan": 0.57,
+   "neta": 0.42,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798492065593,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.699,
+   "gan": 1.94,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798491758514,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 49.081,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798491707393,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 0.522,
+   "gan": 0.58,
    "neta": 0.33,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798491586157,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 1.073,
+   "gan": 0.52,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798485557078,
-   "titulo": "El Ahly SC vs. El Ittihad SC El Iskandary",
-   "dur": 0.829,
-   "gan": 0.85,
-   "neta": 0.51,
+   "inicio": 1798491586229,
+   "titulo": "FC Porto vs. CD Nacional - Halftime Result",
+   "dur": 1.001,
+   "gan": 4.81,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798485501212,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 0.929,
-   "gan": 0.77,
+   "inicio": 1798491572259,
+   "titulo": "FC Porto vs. CD Nacional",
+   "dur": 13.873,
+   "gan": 3.22,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798491440552,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.57,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798485500925,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 0.26,
-   "gan": 7.3,
+   "inicio": 1798491440015,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.533,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798485287491,
-   "titulo": "Gil Vicente FC vs. FC Arouca",
-   "dur": 0.867,
-   "gan": 0.76,
+   "inicio": 1798491439560,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.451,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798485243919,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 0.679,
-   "gan": 0.61,
-   "neta": 0.28,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798485018339,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 1.046,
-   "gan": 16.71,
+   "inicio": 1798491439070,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.483,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798484987430,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 26.682,
-   "gan": 1.38,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798484963510,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 0.162,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798484943362,
-   "titulo": "CS Marítimo vs. SC Braga",
-   "dur": 0.408,
-   "gan": 0.51,
-   "neta": 0.01,
-   "lado": "si"
+   "lado": "no"
   }
  ]
 }
