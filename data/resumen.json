@@ -1,22 +1,22 @@
 {
- "actualizado": 1798525349434,
- "inicio": 1797601895355,
+ "actualizado": 1798528369524,
+ "inicio": 1797607936819,
  "ejecucion": {
-  "inicio": 1798522349171,
-  "fin": 1798525349434,
-  "mensajes": 6259160,
+  "inicio": 1798525369147,
+  "fin": 1798528369524,
+  "mensajes": 6410834,
   "reconexiones": 0,
-  "eventos": 497,
+  "eventos": 509,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 5,
-  "nuevosNeta": 3.65
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.73
  },
- "total": 8486,
- "falsos": 3205,
+ "total": 8443,
+ "falsos": 3191,
  "largos": {
-  "episodios": 24760,
-  "eventos": 118,
+  "episodios": 24820,
+  "eventos": 117,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3675,
-   "gan": 11100.82,
-   "nNeta": 1428,
-   "neta": 2549.79
+   "n": 3653,
+   "gan": 11058.71,
+   "nNeta": 1422,
+   "neta": 2547.23
   },
   {
    "s": 2,
-   "n": 1648,
-   "gan": 5085.5,
-   "nNeta": 618,
-   "neta": 913.76
+   "n": 1640,
+   "gan": 5073.6,
+   "nNeta": 616,
+   "neta": 913.43
   },
   {
    "s": 5,
-   "n": 919,
-   "gan": 2291.42,
+   "n": 918,
+   "gan": 2290.4,
    "nNeta": 344,
-   "neta": 379.29
+   "neta": 379.34
   },
   {
    "s": 30,
    "n": 276,
-   "gan": 768.82,
+   "gan": 768.35,
    "nNeta": 116,
-   "neta": 120.27
+   "neta": 120.32
   }
  ],
- "rentables": 3086,
+ "rentables": 3071,
  "porCapital": [
   {
    "capital": 500,
    "ops": 79,
-   "descartadas": 614,
+   "descartadas": 610,
    "neta": 185.84,
-   "dias": 10.6,
-   "semana": 122.73
+   "dias": 10.61,
+   "semana": 122.55
   },
   {
    "capital": 1000,
    "ops": 94,
-   "descartadas": 614,
+   "descartadas": 610,
    "neta": 264.92,
-   "dias": 10.6,
-   "semana": 174.95
+   "dias": 10.61,
+   "semana": 174.7
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 614,
+   "descartadas": 610,
    "neta": 365.84,
-   "dias": 10.6,
-   "semana": 241.6
+   "dias": 10.61,
+   "semana": 241.25
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 24.2,
-   "episodios": 567,
+   "horas": 25,
+   "episodios": 568,
    "sospechosas": 3,
-   "realistaNeta": 62.15,
+   "realistaNeta": 62.88,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8407,
-  "n": 2042,
-  "gan": 5907.46,
-  "nNeta": 784,
-  "neta": 1109.01
+  "conDato": 8364,
+  "n": 2030,
+  "gan": 5887.08,
+  "nNeta": 780,
+  "neta": 1107.39
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2382
+   "n": 2373
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3551
+   "n": 3533
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1630
+   "n": 1615
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 643
+   "n": 642
   },
   {
    "et": "30 s–5 min",
@@ -717,10 +717,18 @@
   },
   {
    "h": 1798524000000,
-   "n": 5
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798525369183,
+   "titulo": "French presidential odds leader on December 31?",
+   "dur": 58.465,
+   "gan": 0.78,
+   "neta": 0.73,
+   "lado": "si"
+  },
   {
    "inicio": 1798525217045,
    "titulo": "French presidential odds leader on December 31?",
@@ -829,14 +837,6 @@
    "inicio": 1798522789161,
    "titulo": "Test Match: Australia vs New Zealand",
    "dur": 0.222,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522788719,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.223,
    "gan": 1.05,
    "neta": 0,
    "lado": "no"
