@@ -1,22 +1,22 @@
 {
- "actualizado": 1798543477412,
+ "actualizado": 1798546495073,
  "inicio": 1797616999871,
  "ejecucion": {
-  "inicio": 1798540477092,
-  "fin": 1798543477412,
-  "mensajes": 6312887,
-  "reconexiones": 18,
-  "eventos": 540,
+  "inicio": 1798543494759,
+  "fin": 1798546495073,
+  "mensajes": 6774957,
+  "reconexiones": 8,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.92
+  "nuevos": 10,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.58
  },
- "total": 8520,
- "falsos": 3185,
+ "total": 8494,
+ "falsos": 3183,
  "largos": {
-  "episodios": 24766,
-  "eventos": 121,
+  "episodios": 24801,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3665,
-   "gan": 10952.01,
-   "nNeta": 1442,
-   "neta": 2515.72
+   "n": 3655,
+   "gan": 10930.1,
+   "nNeta": 1433,
+   "neta": 2513.36
   },
   {
    "s": 2,
-   "n": 1645,
-   "gan": 4979.62,
-   "nNeta": 627,
-   "neta": 885.09
+   "n": 1643,
+   "gan": 4977.63,
+   "nNeta": 625,
+   "neta": 884.93
   },
   {
    "s": 5,
-   "n": 926,
-   "gan": 2345.57,
-   "nNeta": 358,
-   "neta": 410.68
+   "n": 925,
+   "gan": 2344.14,
+   "nNeta": 357,
+   "neta": 410.58
   },
   {
    "s": 30,
-   "n": 283,
-   "gan": 777.11,
-   "nNeta": 123,
-   "neta": 125.73
+   "n": 282,
+   "gan": 775.74,
+   "nNeta": 122,
+   "neta": 125.68
   }
  ],
- "rentables": 3086,
+ "rentables": 3072,
  "porCapital": [
   {
    "capital": 500,
    "ops": 78,
-   "descartadas": 634,
+   "descartadas": 632,
    "neta": 184.17,
-   "dias": 10.69,
-   "semana": 120.56
+   "dias": 10.72,
+   "semana": 120.22
   },
   {
    "capital": 1000,
    "ops": 93,
-   "descartadas": 634,
+   "descartadas": 632,
    "neta": 261.92,
-   "dias": 10.69,
-   "semana": 171.46
+   "dias": 10.72,
+   "semana": 170.98
   },
   {
    "capital": 2000,
    "ops": 115,
-   "descartadas": 634,
+   "descartadas": 632,
    "neta": 360.2,
-   "dias": 10.69,
-   "semana": 235.79
+   "dias": 10.72,
+   "semana": 235.13
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 29.2,
-   "episodios": 758,
+   "horas": 30,
+   "episodios": 768,
    "sospechosas": 3,
-   "realistaNeta": 104.9,
+   "realistaNeta": 105.48,
    "capital": {
     "500": 22.96,
     "1000": 22.96,
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8445,
-  "n": 2045,
-  "gan": 5818.4,
-  "nNeta": 802,
-  "neta": 1101.49
+  "conDato": 8419,
+  "n": 2042,
+  "gan": 5814.45,
+  "nNeta": 800,
+  "neta": 1101.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2423
+   "n": 2415
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3551
+   "n": 3540
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1616
+   "n": 1610
   },
   {
    "et": "5–30 s",
@@ -350,7 +350,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 204
+   "n": 203
   },
   {
    "et": "> 5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 393,
-   "gan": 498.97,
-   "neta": 20.99,
-   "mediana": 0.302
+   "n": 394,
+   "gan": 499.62,
+   "neta": 21.2,
+   "mediana": 0.305
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -389,9 +389,9 @@
   },
   {
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "n": 202,
-   "gan": 158.71,
-   "neta": 71.97,
+   "n": 210,
+   "gan": 163.66,
+   "neta": 74.45,
    "mediana": 0.026
   },
   {
@@ -431,14 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798272000000,
-   "n": 19
-  },
-  {
-   "h": 1798275600000,
-   "n": 11
-  },
   {
    "h": 1798279200000,
    "n": 39
@@ -718,9 +710,97 @@
   {
    "h": 1798538400000,
    "n": 18
+  },
+  {
+   "h": 1798542000000,
+   "n": 9
+  },
+  {
+   "h": 1798545600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798545640407,
+   "titulo": "Donald Trump # Truth Social posts December 22 - December 29, 2026?",
+   "dur": 0.005,
+   "gan": 5.37,
+   "neta": 5.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544320886,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 234.454,
+   "gan": 0.67,
+   "neta": 0.39,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544124093,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 0.99,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544122643,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.007,
+   "gan": 0.56,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544122491,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.144,
+   "gan": 0.56,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544122482,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.009,
+   "gan": 0.61,
+   "neta": 0.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544122430,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.045,
+   "gan": 0.53,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798544053375,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.004,
+   "gan": 0.52,
+   "neta": 0.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798543990769,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 51.596,
+   "gan": 0.51,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798543980677,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.762,
+   "gan": 0.65,
+   "neta": 0.21,
+   "lado": "no"
+  },
   {
    "inicio": 1798540785049,
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
@@ -760,86 +840,6 @@
    "gan": 0.68,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798539899593,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.346,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798539175101,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 7.148,
-   "gan": 2.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538835602,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.621,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538700050,
-   "titulo": "Newcastle United FC vs. Nottingham Forest FC",
-   "dur": 0.098,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538473006,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 3.053,
-   "gan": 1.19,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538422132,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.624,
-   "gan": 0.85,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798538422119,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.001,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798538421857,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.257,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798538420969,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.004,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798538420105,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.533,
-   "gan": 0.66,
-   "neta": 0.12,
-   "lado": "si"
   }
  ]
 }
