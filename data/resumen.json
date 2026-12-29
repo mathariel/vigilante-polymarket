@@ -1,84 +1,84 @@
 {
- "actualizado": 1798573664575,
- "inicio": 1797626019690,
+ "actualizado": 1798576694542,
+ "inicio": 1797632118248,
  "ejecucion": {
-  "inicio": 1798570664275,
-  "fin": 1798573664575,
-  "mensajes": 9117042,
+  "inicio": 1798573694286,
+  "fin": 1798576694542,
+  "mensajes": 13560001,
   "reconexiones": 0,
-  "eventos": 540,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 79,
+  "nuevos": 67,
   "nuevosRentables": 1,
-  "nuevosNeta": 0.19
+  "nuevosNeta": 0.44
  },
- "total": 8494,
- "falsos": 3186,
+ "total": 8557,
+ "falsos": 3210,
  "largos": {
-  "episodios": 24827,
-  "eventos": 125,
+  "episodios": 24742,
+  "eventos": 124,
   "dias": 7
  },
  "enEspera": {
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.319,
+ "mediana": 0.318,
  "captura": [
   {
    "s": 0.5,
-   "n": 3612,
-   "gan": 10932.02,
-   "nNeta": 1416,
-   "neta": 2511.54
+   "n": 3629,
+   "gan": 11021.59,
+   "nNeta": 1428,
+   "neta": 2550.55
   },
   {
    "s": 2,
-   "n": 1594,
-   "gan": 4884.22,
-   "nNeta": 610,
-   "neta": 860.49
+   "n": 1595,
+   "gan": 4888.6,
+   "nNeta": 611,
+   "neta": 860.93
   },
   {
    "s": 5,
-   "n": 885,
-   "gan": 2289.61,
+   "n": 884,
+   "gan": 2289.66,
    "nNeta": 350,
    "neta": 407.34
   },
   {
    "s": 30,
-   "n": 270,
-   "gan": 745.08,
+   "n": 268,
+   "gan": 744.44,
    "nNeta": 119,
    "neta": 123.53
   }
  ],
- "rentables": 3049,
+ "rentables": 3083,
  "porCapital": [
   {
    "capital": 500,
    "ops": 76,
-   "descartadas": 619,
+   "descartadas": 620,
    "neta": 173.01,
-   "dias": 10.9,
-   "semana": 111.15
+   "dias": 10.86,
+   "semana": 111.49
   },
   {
    "capital": 1000,
    "ops": 91,
-   "descartadas": 619,
+   "descartadas": 620,
    "neta": 247.58,
-   "dias": 10.9,
-   "semana": 159.06
+   "dias": 10.86,
+   "semana": 159.54
   },
   {
    "capital": 2000,
    "ops": 113,
-   "descartadas": 619,
+   "descartadas": 620,
    "neta": 341.58,
-   "dias": 10.9,
-   "semana": 219.45
+   "dias": 10.86,
+   "semana": 220.11
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 37.5,
-   "episodios": 942,
-   "sospechosas": 3,
-   "realistaNeta": 105.91,
+   "horas": 38.3,
+   "episodios": 1009,
+   "sospechosas": 5,
+   "realistaNeta": 106.35,
    "capital": {
     "500": 23.14,
     "1000": 23.14,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 72,
+  "n": 74,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8422,
-  "n": 1988,
-  "gan": 5717.39,
-  "nNeta": 785,
-  "neta": 1076.51
+  "conDato": 8483,
+  "n": 1990,
+  "gan": 5728.46,
+  "nNeta": 786,
+  "neta": 1076.95
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2444
+   "n": 2462
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3565
+   "n": 3605
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1596
+   "n": 1602
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 615
+   "n": 616
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 194
+   "n": 195
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 76
+   "n": 73
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798304400000,
-   "n": 26
-  },
   {
    "h": 1798308000000,
    "n": 28
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798570800000,
-   "n": 79
+   "n": 89
+  },
+  {
+   "h": 1798574400000,
+   "n": 57
   }
  ],
  "recientes": [
   {
-   "inicio": 1798573644062,
-   "titulo": "Wrexham AFC vs. Blackburn Rovers FC",
-   "dur": 0.824,
-   "gan": 1.38,
-   "neta": 0.61,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798573597747,
-   "titulo": "Beitar Jerusalem FC vs. Bnei Sakhnin FC",
-   "dur": 0.003,
-   "gan": 0.62,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798573550892,
-   "titulo": "Gillingham FC vs. Barnet FC",
-   "dur": 0.157,
-   "gan": 0.6,
-   "neta": 0.03,
+   "inicio": 1798576693097,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 1,
+   "gan": 6.02,
+   "neta": 1.33,
    "lado": "si"
   },
   {
-   "inicio": 1798573513394,
-   "titulo": "Hull City AFC vs. Leeds United FC",
-   "dur": 9.219,
-   "gan": 2.06,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798573283068,
-   "titulo": "Wrexham AFC vs. Blackburn Rovers FC",
-   "dur": 0.307,
+   "inicio": 1798576686354,
+   "titulo": "Casa Pia AC vs. FC Famalicão",
+   "dur": 0.405,
    "gan": 0.51,
+   "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798576682928,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 1.197,
+   "gan": 1.53,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798576682783,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.006,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798573194773,
-   "titulo": "Modern SC vs. El Masry SC",
-   "dur": 0.151,
-   "gan": 1.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798573130849,
-   "titulo": "Modern SC vs. El Masry SC",
-   "dur": 0.003,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798572992977,
-   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
-   "dur": 12.818,
-   "gan": 24.69,
-   "neta": 0,
+   "inicio": 1798576682378,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.404,
+   "gan": 1.83,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798572918564,
+   "inicio": 1798576681706,
+   "titulo": "Casa Pia AC vs. FC Famalicão",
+   "dur": 0.938,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798576681853,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.005,
+   "gan": 0.5,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798576681733,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.032,
+   "gan": 0.7,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798576672601,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.228,
+   "gan": 1,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798576672487,
+   "titulo": "Birmingham City FC vs. Cardiff City FC - Halftime Result",
+   "dur": 0.211,
+   "gan": 5.61,
+   "neta": 4.68,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798576660253,
    "titulo": "Hull City AFC vs. Leeds United FC",
-   "dur": 19.242,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.056,
+   "gan": 0.5,
+   "neta": 0.03,
+   "lado": "no"
   },
   {
-   "inicio": 1798572913723,
-   "titulo": "Hull City AFC vs. Leeds United FC",
-   "dur": 0.306,
-   "gan": 1.99,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798576585064,
+   "titulo": "Casa Pia AC vs. FC Famalicão",
+   "dur": 0.017,
+   "gan": 0.52,
+   "neta": 0.21,
+   "lado": "no"
   },
   {
-   "inicio": 1798572904551,
-   "titulo": "Hull City AFC vs. Leeds United FC",
-   "dur": 1.553,
-   "gan": 1.79,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798576360633,
+   "titulo": "Birmingham City FC vs. Cardiff City FC",
+   "dur": 0.741,
+   "gan": 1.74,
+   "neta": 1.09,
+   "lado": "no"
   },
   {
-   "inicio": 1798572852187,
-   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
-   "dur": 0.001,
-   "gan": 2.49,
+   "inicio": 1798576292890,
+   "titulo": "Casa Pia AC vs. FC Famalicão",
+   "dur": 0.384,
+   "gan": 9.72,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798572852185,
-   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
-   "dur": 0,
-   "gan": 2.49,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798572852180,
-   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
-   "dur": 0.001,
-   "gan": 2.49,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798572852177,
-   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
-   "dur": 0.002,
-   "gan": 2.49,
+   "inicio": 1798576259025,
+   "titulo": "Wycombe Wanderers FC vs. Stevenage FC",
+   "dur": 0.214,
+   "gan": 1.7,
    "neta": 0,
    "lado": "no"
   }
