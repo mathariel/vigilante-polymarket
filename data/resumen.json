@@ -1,21 +1,21 @@
 {
- "actualizado": 1798507205056,
+ "actualizado": 1798510224176,
  "inicio": 1797589780852,
  "ejecucion": {
-  "inicio": 1798504204669,
-  "fin": 1798507205056,
-  "mensajes": 6509417,
-  "reconexiones": 1,
-  "eventos": 490,
+  "inicio": 1798507223769,
+  "fin": 1798510224176,
+  "mensajes": 6505013,
+  "reconexiones": 2,
+  "eventos": 495,
   "errores": [],
-  "nuevos": 58,
-  "nuevosRentables": 29,
-  "nuevosNeta": 6.28
+  "nuevos": 40,
+  "nuevosRentables": 24,
+  "nuevosNeta": 22.64
  },
- "total": 8474,
- "falsos": 3238,
+ "total": 8457,
+ "falsos": 3237,
  "largos": {
-  "episodios": 24721,
+  "episodios": 24738,
   "eventos": 119,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.339,
+ "mediana": 0.34,
  "captura": [
   {
    "s": 0.5,
-   "n": 3714,
-   "gan": 11192.98,
-   "nNeta": 1432,
-   "neta": 2534.55
+   "n": 3710,
+   "gan": 11200.2,
+   "nNeta": 1427,
+   "neta": 2550.91
   },
   {
    "s": 2,
-   "n": 1670,
-   "gan": 5125.2,
-   "nNeta": 617,
-   "neta": 894.48
+   "n": 1666,
+   "gan": 5130.97,
+   "nNeta": 613,
+   "neta": 907.9
   },
   {
    "s": 5,
-   "n": 931,
-   "gan": 2310.34,
-   "nNeta": 339,
-   "neta": 368.3
+   "n": 930,
+   "gan": 2312.45,
+   "nNeta": 338,
+   "neta": 374.5
   },
   {
    "s": 30,
    "n": 276,
-   "gan": 765.56,
+   "gan": 766.1,
    "nNeta": 108,
-   "neta": 113.03
+   "neta": 114.01
   }
  ],
- "rentables": 3019,
+ "rentables": 3001,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 608,
+   "descartadas": 603,
    "neta": 190.1,
-   "dias": 10.56,
-   "semana": 125.99
+   "dias": 10.61,
+   "semana": 125.42
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 608,
+   "descartadas": 603,
    "neta": 269.59,
-   "dias": 10.56,
-   "semana": 178.67
+   "dias": 10.61,
+   "semana": 177.86
   },
   {
    "capital": 2000,
    "ops": 118,
-   "descartadas": 608,
+   "descartadas": 603,
    "neta": 370.51,
-   "dias": 10.56,
-   "semana": 245.56
+   "dias": 10.61,
+   "semana": 244.44
   }
  ],
  "maxBloqueoH": 24,
@@ -200,9 +200,9 @@
    "lunes": "2026-12-28",
    "dias": 1,
    "horas": 20,
-   "episodios": 441,
+   "episodios": 423,
    "sospechosas": 2,
-   "realistaNeta": 34.79,
+   "realistaNeta": 51.15,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8396,
-  "n": 2063,
-  "gan": 5954.72,
-  "nNeta": 779,
-  "neta": 1088.66
+  "conDato": 8379,
+  "n": 2059,
+  "gan": 5961.94,
+  "nNeta": 774,
+  "neta": 1105.02
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2329
+   "n": 2311
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3555
+   "n": 3560
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1655
+   "n": 1652
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 655
+   "n": 654
   },
   {
    "et": "30 s–5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 337,
-   "gan": 416.29,
+   "n": 338,
+   "gan": 417.34,
    "neta": 21.48,
-   "mediana": 0.655
+   "mediana": 0.667
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -416,29 +416,21 @@
    "mediana": 0.366
   },
   {
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "n": 153,
-   "gan": 122.87,
-   "neta": 39.33,
-   "mediana": 0.079
-  },
-  {
    "titulo": "Crystal Palace FC vs. Arsenal FC",
    "n": 134,
    "gan": 261.22,
    "neta": 23.18,
    "mediana": 0.347
+  },
+  {
+   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
+   "n": 119,
+   "gan": 114.8,
+   "neta": 1.43,
+   "mediana": 0.147
   }
  ],
  "porHora": [
-  {
-   "h": 1798232400000,
-   "n": 1
-  },
-  {
-   "h": 1798236000000,
-   "n": 3
-  },
   {
    "h": 1798239600000,
    "n": 14
@@ -717,128 +709,136 @@
   },
   {
    "h": 1798502400000,
-   "n": 67
+   "n": 9
+  },
+  {
+   "h": 1798506000000,
+   "n": 20
+  },
+  {
+   "h": 1798509600000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798505496554,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 2.157,
-   "gan": 0.54,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505494664,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 1.763,
-   "gan": 0.53,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505482047,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 11.401,
-   "gan": 0.57,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505481699,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.318,
-   "gan": 0.67,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505443388,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 38.311,
-   "gan": 0.56,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505428642,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 14.746,
-   "gan": 0.74,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505428589,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.004,
-   "gan": 0.51,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505412918,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 1.427,
-   "gan": 0.56,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505412908,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.01,
-   "gan": 0.51,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505305471,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 2.004,
-   "gan": 0.55,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505304969,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.501,
-   "gan": 0.5,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505280273,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 3.281,
-   "gan": 0.52,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505275384,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.004,
-   "gan": 0.54,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798505219313,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "inicio": 1798509805763,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
    "dur": 0.024,
-   "gan": 0.58,
-   "neta": 0.14,
+   "gan": 0.51,
+   "neta": 0.51,
    "lado": "si"
   },
   {
-   "inicio": 1798505053040,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.027,
-   "gan": 0.63,
-   "neta": 0.12,
+   "inicio": 1798509773179,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.104,
+   "gan": 0.53,
+   "neta": 0.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509771733,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.066,
+   "gan": 0.52,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509763395,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.175,
+   "gan": 0.56,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509762352,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.101,
+   "gan": 0.62,
+   "neta": 0.62,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509762254,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.097,
+   "gan": 0.56,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509762100,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.004,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509762058,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.017,
+   "gan": 0.56,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509755311,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.033,
+   "gan": 0.54,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509754888,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.398,
+   "gan": 0.52,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509750717,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 2.72,
+   "gan": 0.59,
+   "neta": 0.59,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509748715,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.003,
+   "gan": 0.56,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509739110,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.326,
+   "gan": 0.55,
+   "neta": 0.55,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509723690,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.025,
+   "gan": 0.69,
+   "neta": 0.69,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798509689178,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.023,
+   "gan": 0.51,
+   "neta": 0.51,
    "lado": "si"
   }
  ]
