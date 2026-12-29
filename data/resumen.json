@@ -1,22 +1,22 @@
 {
- "actualizado": 1798528369524,
- "inicio": 1797607936819,
+ "actualizado": 1798531402222,
+ "inicio": 1797610896177,
  "ejecucion": {
-  "inicio": 1798525369147,
-  "fin": 1798528369524,
-  "mensajes": 6410834,
-  "reconexiones": 0,
-  "eventos": 509,
+  "inicio": 1798528401841,
+  "fin": 1798531402222,
+  "mensajes": 7697458,
+  "reconexiones": 4,
+  "eventos": 520,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.73
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8443,
- "falsos": 3191,
+ "total": 8425,
+ "falsos": 3199,
  "largos": {
-  "episodios": 24820,
-  "eventos": 117,
+  "episodios": 24834,
+  "eventos": 118,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3653,
-   "gan": 11058.71,
-   "nNeta": 1422,
-   "neta": 2547.23
+   "n": 3651,
+   "gan": 11039.31,
+   "nNeta": 1420,
+   "neta": 2526.41
   },
   {
    "s": 2,
-   "n": 1640,
-   "gan": 5073.6,
-   "nNeta": 616,
-   "neta": 913.43
+   "n": 1638,
+   "gan": 5054.2,
+   "nNeta": 614,
+   "neta": 892.61
   },
   {
    "s": 5,
-   "n": 918,
-   "gan": 2290.4,
+   "n": 919,
+   "gan": 2294.2,
    "nNeta": 344,
    "neta": 379.34
   },
   {
    "s": 30,
-   "n": 276,
-   "gan": 768.35,
+   "n": 277,
+   "gan": 772.15,
    "nNeta": 116,
    "neta": 120.32
   }
  ],
- "rentables": 3071,
+ "rentables": 3054,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 79,
+   "ops": 76,
    "descartadas": 610,
-   "neta": 185.84,
-   "dias": 10.61,
-   "semana": 122.55
+   "neta": 163.62,
+   "dias": 10.64,
+   "semana": 107.63
   },
   {
    "capital": 1000,
-   "ops": 94,
+   "ops": 93,
    "descartadas": 610,
-   "neta": 264.92,
-   "dias": 10.61,
-   "semana": 174.7
+   "neta": 244.65,
+   "dias": 10.64,
+   "semana": 160.93
   },
   {
    "capital": 2000,
-   "ops": 117,
+   "ops": 115,
    "descartadas": 610,
-   "neta": 365.84,
-   "dias": 10.61,
-   "semana": 241.25
+   "neta": 345.02,
+   "dias": 10.64,
+   "semana": 226.95
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 25,
-   "episodios": 568,
+   "horas": 25.8,
+   "episodios": 570,
    "sospechosas": 3,
    "realistaNeta": 62.88,
    "capital": {
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8364,
-  "n": 2030,
-  "gan": 5887.08,
-  "nNeta": 780,
-  "neta": 1107.39
+  "conDato": 8346,
+  "n": 2028,
+  "gan": 5867.68,
+  "nNeta": 778,
+  "neta": 1086.57
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2373
+   "n": 2365
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3533
+   "n": 3525
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1615
+   "n": 1612
   },
   {
    "et": "5–30 s",
@@ -350,7 +350,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 197
+   "n": 198
   },
   {
    "et": "> 5 min",
@@ -368,8 +368,8 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 317,
-   "gan": 384.01,
+   "n": 318,
+   "gan": 385.26,
    "neta": 19.32,
    "mediana": 0.616
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798254000000,
-   "n": 53
-  },
   {
    "h": 1798257600000,
    "n": 48
@@ -718,9 +714,29 @@
   {
    "h": 1798524000000,
    "n": 6
+  },
+  {
+   "h": 1798527600000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798530601462,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0,
+   "gan": 1.25,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798529614178,
+   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
+   "dur": 115.57,
+   "gan": 3.8,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798525369183,
    "titulo": "French presidential odds leader on December 31?",
@@ -821,22 +837,6 @@
    "inicio": 1798522790039,
    "titulo": "Test Match: Australia vs New Zealand",
    "dur": 0.219,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522789600,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.222,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522789161,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.222,
    "gan": 1.05,
    "neta": 0,
    "lado": "no"
