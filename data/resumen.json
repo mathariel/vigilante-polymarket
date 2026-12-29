@@ -1,21 +1,21 @@
 {
- "actualizado": 1798531402222,
+ "actualizado": 1798534421289,
  "inicio": 1797610896177,
  "ejecucion": {
-  "inicio": 1798528401841,
-  "fin": 1798531402222,
-  "mensajes": 7697458,
-  "reconexiones": 4,
-  "eventos": 520,
+  "inicio": 1798531420939,
+  "fin": 1798534421289,
+  "mensajes": 7419446,
+  "reconexiones": 0,
+  "eventos": 526,
   "errores": [],
-  "nuevos": 2,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 72,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.61
  },
- "total": 8425,
- "falsos": 3199,
+ "total": 8475,
+ "falsos": 3214,
  "largos": {
-  "episodios": 24834,
+  "episodios": 24772,
   "eventos": 118,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.33,
+ "mediana": 0.326,
  "captura": [
   {
    "s": 0.5,
-   "n": 3651,
-   "gan": 11039.31,
-   "nNeta": 1420,
-   "neta": 2526.41
+   "n": 3646,
+   "gan": 11015.09,
+   "nNeta": 1422,
+   "neta": 2524.19
   },
   {
    "s": 2,
-   "n": 1638,
-   "gan": 5054.2,
-   "nNeta": 614,
-   "neta": 892.61
+   "n": 1635,
+   "gan": 5036.3,
+   "nNeta": 616,
+   "neta": 892.87
   },
   {
    "s": 5,
-   "n": 919,
-   "gan": 2294.2,
-   "nNeta": 344,
-   "neta": 379.34
+   "n": 914,
+   "gan": 2274.4,
+   "nNeta": 346,
+   "neta": 379.6
   },
   {
    "s": 30,
    "n": 277,
-   "gan": 772.15,
-   "nNeta": 116,
-   "neta": 120.32
+   "gan": 771.95,
+   "nNeta": 117,
+   "neta": 120.57
   }
  ],
- "rentables": 3054,
+ "rentables": 3055,
  "porCapital": [
   {
    "capital": 500,
    "ops": 76,
-   "descartadas": 610,
-   "neta": 163.62,
+   "descartadas": 612,
+   "neta": 157.68,
    "dias": 10.64,
-   "semana": 107.63
+   "semana": 103.75
   },
   {
    "capital": 1000,
    "ops": 93,
-   "descartadas": 610,
-   "neta": 244.65,
+   "descartadas": 612,
+   "neta": 242.29,
    "dias": 10.64,
-   "semana": 160.93
+   "semana": 159.43
   },
   {
    "capital": 2000,
    "ops": 115,
-   "descartadas": 610,
-   "neta": 345.02,
+   "descartadas": 612,
+   "neta": 342.66,
    "dias": 10.64,
-   "semana": 226.95
+   "semana": 225.47
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 25.8,
-   "episodios": 570,
+   "horas": 26.7,
+   "episodios": 642,
    "sospechosas": 3,
-   "realistaNeta": 62.88,
+   "realistaNeta": 63.49,
    "capital": {
-    "500": 0.51,
-    "1000": 0.51,
-    "2000": 0.51
+    "500": 0.86,
+    "1000": 0.86,
+    "2000": 0.86
    },
    "cumple": false
   }
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8346,
-  "n": 2028,
-  "gan": 5867.68,
-  "nNeta": 778,
-  "neta": 1086.57
+  "conDato": 8396,
+  "n": 2025,
+  "gan": 5847.18,
+  "nNeta": 780,
+  "neta": 1084.47
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2365
+   "n": 2399
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3525
+   "n": 3544
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1612
+   "n": 1614
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 642
+   "n": 637
   },
   {
    "et": "30 s–5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 318,
-   "gan": 385.26,
-   "neta": 19.32,
-   "mediana": 0.616
+   "n": 385,
+   "gan": 493.26,
+   "neta": 19.37,
+   "mediana": 0.305
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798257600000,
-   "n": 48
-  },
   {
    "h": 1798261200000,
    "n": 1
@@ -718,127 +714,131 @@
   {
    "h": 1798527600000,
    "n": 2
+  },
+  {
+   "h": 1798531200000,
+   "n": 72
   }
  ],
  "recientes": [
   {
-   "inicio": 1798530601462,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0,
-   "gan": 1.25,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798529614178,
+   "inicio": 1798534190872,
    "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 115.57,
-   "gan": 3.8,
+   "dur": 0.01,
+   "gan": 0.71,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798525369183,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 58.465,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
+   "inicio": 1798534190704,
+   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
+   "dur": 0.052,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798525217045,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 132.129,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
+   "inicio": 1798534188694,
+   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
+   "dur": 1.052,
+   "gan": 1.04,
+   "neta": 0.21,
+   "lado": "no"
   },
   {
-   "inicio": 1798524746876,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 215.041,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798524324805,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 212.377,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798524533523,
+   "inicio": 1798532480154,
    "titulo": "Elon Musk # tweets December 22 - December 29, 2026?",
+   "dur": 0.532,
+   "gan": 0.6,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798531927894,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 30.116,
+   "gan": 0.8,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798531822444,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 2.307,
+   "gan": 2.13,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531818759,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 3.678,
+   "gan": 2.24,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531818682,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.063,
+   "gan": 2.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531817405,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 1.266,
+   "gan": 1.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531817296,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.067,
+   "gan": 2.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531812243,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 5.046,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531812160,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.081,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798531790990,
+   "titulo": "Test Match: South Africa vs England",
    "dur": 0.005,
-   "gan": 0.99,
-   "neta": 0.68,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798524094260,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 23.778,
-   "gan": 1.24,
+   "gan": 1.46,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798523895299,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 212.627,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798523982051,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 84.89,
-   "gan": 2,
+   "inicio": 1798531790808,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.177,
+   "gan": 1.07,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798523489303,
-   "titulo": "French presidential odds leader on December 31?",
-   "dur": 202.314,
-   "gan": 0.78,
-   "neta": 0.73,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798523006065,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.75,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522790931,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.225,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522790481,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.223,
-   "gan": 1.05,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798522790039,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.219,
-   "gan": 1.05,
-   "neta": 0,
+   "inicio": 1798531790799,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.004,
+   "gan": 2.46,
+   "neta": 0.03,
    "lado": "no"
   }
  ]
