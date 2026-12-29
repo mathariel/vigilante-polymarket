@@ -1,21 +1,21 @@
 {
- "actualizado": 1798555553176,
+ "actualizado": 1798558574888,
  "inicio": 1797620038267,
  "ejecucion": {
-  "inicio": 1798552552844,
-  "fin": 1798555553177,
-  "mensajes": 7824970,
+  "inicio": 1798555574499,
+  "fin": 1798558574888,
+  "mensajes": 7202831,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 544,
   "errores": [],
-  "nuevos": 14,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8474,
- "falsos": 3178,
+ "total": 8460,
+ "falsos": 3183,
  "largos": {
-  "episodios": 24839,
+  "episodios": 24850,
   "eventos": 124,
   "dias": 7
  },
@@ -23,26 +23,26 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.325,
+ "mediana": 0.324,
  "captura": [
   {
    "s": 0.5,
-   "n": 3639,
-   "gan": 10916.16,
+   "n": 3625,
+   "gan": 10901.84,
    "nNeta": 1429,
    "neta": 2510.34
   },
   {
    "s": 2,
-   "n": 1631,
-   "gan": 4958.65,
+   "n": 1619,
+   "gan": 4946.65,
    "nNeta": 623,
    "neta": 883.72
   },
   {
    "s": 5,
-   "n": 915,
-   "gan": 2327.91,
+   "n": 903,
+   "gan": 2315.91,
    "nNeta": 357,
    "neta": 410.58
   },
@@ -61,24 +61,24 @@
    "ops": 77,
    "descartadas": 630,
    "neta": 184.1,
-   "dias": 10.8,
-   "semana": 119.36
+   "dias": 10.82,
+   "semana": 119.15
   },
   {
    "capital": 1000,
    "ops": 92,
    "descartadas": 630,
    "neta": 261.85,
-   "dias": 10.8,
-   "semana": 169.77
+   "dias": 10.82,
+   "semana": 169.47
   },
   {
    "capital": 2000,
    "ops": 114,
    "descartadas": 630,
    "neta": 359.88,
-   "dias": 10.8,
-   "semana": 233.32
+   "dias": 10.82,
+   "semana": 232.91
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 32.5,
-   "episodios": 785,
+   "horas": 33.3,
+   "episodios": 786,
    "sospechosas": 3,
    "realistaNeta": 105.48,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8399,
-  "n": 2028,
-  "gan": 5793.96,
+  "conDato": 8385,
+  "n": 2014,
+  "gan": 5779.96,
   "nNeta": 797,
   "neta": 1099.66
  },
@@ -335,17 +335,17 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3536
+   "n": 3537
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1604
+   "n": 1601
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 634
+   "n": 622
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798286400000,
-   "n": 43
-  },
   {
    "h": 1798290000000,
    "n": 111
@@ -718,9 +714,21 @@
   {
    "h": 1798552800000,
    "n": 14
+  },
+  {
+   "h": 1798556400000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798558176931,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.894,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798554646560,
    "titulo": "Dubai United FC vs. Khor Fakkan Club",
@@ -832,14 +840,6 @@
    "gan": 1.14,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798550093619,
-   "titulo": "Sharjah FC vs. Al-Nasr Dubai CSC",
-   "dur": 1.086,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
