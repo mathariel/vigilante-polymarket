@@ -1,21 +1,21 @@
 {
- "actualizado": 1798549514461,
- "inicio": 1797616999871,
+ "actualizado": 1798552535152,
+ "inicio": 1797620038267,
  "ejecucion": {
-  "inicio": 1798546514035,
-  "fin": 1798549514461,
-  "mensajes": 7238112,
-  "reconexiones": 0,
-  "eventos": 548,
+  "inicio": 1798549534787,
+  "fin": 1798552535152,
+  "mensajes": 7493348,
+  "reconexiones": 36,
+  "eventos": 552,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8487,
- "falsos": 3178,
+ "total": 8478,
+ "falsos": 3174,
  "largos": {
-  "episodios": 24818,
+  "episodios": 24836,
   "eventos": 124,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3652,
-   "gan": 10928.22,
+   "n": 3649,
+   "gan": 10931.44,
    "nNeta": 1431,
-   "neta": 2512.6
+   "neta": 2512.62
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 125.68
   }
  ],
- "rentables": 3067,
+ "rentables": 3064,
  "porCapital": [
   {
    "capital": 500,
    "ops": 77,
    "descartadas": 632,
    "neta": 184.1,
-   "dias": 10.74,
-   "semana": 119.94
+   "dias": 10.77,
+   "semana": 119.62
   },
   {
    "capital": 1000,
    "ops": 92,
    "descartadas": 632,
    "neta": 261.85,
-   "dias": 10.74,
-   "semana": 170.6
+   "dias": 10.77,
+   "semana": 170.14
   },
   {
    "capital": 2000,
    "ops": 114,
    "descartadas": 632,
    "neta": 359.88,
-   "dias": 10.74,
-   "semana": 234.47
+   "dias": 10.77,
+   "semana": 233.84
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 30.8,
-   "episodios": 769,
+   "horas": 31.7,
+   "episodios": 771,
    "sospechosas": 3,
    "realistaNeta": 105.48,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8412,
-  "n": 2041,
-  "gan": 5813.9,
+  "conDato": 8403,
+  "n": 2040,
+  "gan": 5813.35,
   "nNeta": 799,
   "neta": 1101.01
  },
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2416
+   "n": 2412
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3534
+   "n": 3531
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1608
+   "n": 1606
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798279200000,
-   "n": 39
-  },
   {
    "h": 1798282800000,
    "n": 21
@@ -718,9 +714,29 @@
   {
    "h": 1798545600000,
    "n": 2
+  },
+  {
+   "h": 1798549200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798550093619,
+   "titulo": "Sharjah FC vs. Al-Nasr Dubai CSC",
+   "dur": 1.086,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798549917346,
+   "titulo": "Sharjah FC vs. Al-Nasr Dubai CSC",
+   "dur": 0.804,
+   "gan": 3.96,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798549001304,
    "titulo": "Highest temperature in Warsaw on December 29?",
@@ -824,22 +840,6 @@
    "gan": 1.01,
    "neta": 0.61,
    "lado": "si"
-  },
-  {
-   "inicio": 1798540784748,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.046,
-   "gan": 0.51,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798539989769,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.173,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
