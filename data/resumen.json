@@ -1,21 +1,21 @@
 {
- "actualizado": 1798561591887,
+ "actualizado": 1798564609965,
  "inicio": 1797623032741,
  "ejecucion": {
-  "inicio": 1798558591565,
-  "fin": 1798561591887,
-  "mensajes": 7281383,
-  "reconexiones": 1,
-  "eventos": 554,
+  "inicio": 1798561609593,
+  "fin": 1798564609965,
+  "mensajes": 7215425,
+  "reconexiones": 0,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 41,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.24
+  "nuevos": 10,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8484,
- "falsos": 3182,
+ "total": 8488,
+ "falsos": 3183,
  "largos": {
-  "episodios": 24829,
+  "episodios": 24827,
   "eventos": 125,
   "dias": 7
  },
@@ -28,57 +28,57 @@
   {
    "s": 0.5,
    "n": 3631,
-   "gan": 10905.76,
-   "nNeta": 1426,
-   "neta": 2507.77
+   "gan": 10897.32,
+   "nNeta": 1425,
+   "neta": 2507.61
   },
   {
    "s": 2,
-   "n": 1620,
-   "gan": 4946.89,
+   "n": 1618,
+   "gan": 4935.89,
    "nNeta": 618,
    "neta": 880.26
   },
   {
    "s": 5,
-   "n": 902,
-   "gan": 2313.94,
+   "n": 899,
+   "gan": 2299.05,
    "nNeta": 353,
    "neta": 408.06
   },
   {
    "s": 30,
-   "n": 278,
-   "gan": 768.21,
+   "n": 275,
+   "gan": 756.44,
    "nNeta": 119,
    "neta": 123.53
   }
  ],
- "rentables": 3062,
+ "rentables": 3061,
  "porCapital": [
   {
    "capital": 500,
    "ops": 78,
    "descartadas": 625,
    "neta": 184.28,
-   "dias": 10.84,
-   "semana": 119
+   "dias": 10.86,
+   "semana": 118.79
   },
   {
    "capital": 1000,
    "ops": 93,
    "descartadas": 625,
    "neta": 262.03,
-   "dias": 10.84,
-   "semana": 169.21
+   "dias": 10.86,
+   "semana": 168.9
   },
   {
    "capital": 2000,
    "ops": 115,
    "descartadas": 625,
    "neta": 360.06,
-   "dias": 10.84,
-   "semana": 232.52
+   "dias": 10.86,
+   "semana": 232.09
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 34.2,
-   "episodios": 827,
+   "horas": 35,
+   "episodios": 837,
    "sospechosas": 3,
    "realistaNeta": 105.72,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8410,
-  "n": 2016,
-  "gan": 5781.04,
+  "conDato": 8414,
+  "n": 2014,
+  "gan": 5770.04,
   "nNeta": 793,
   "neta": 1096.38
  },
@@ -330,12 +330,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2429
+   "n": 2430
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3546
+   "n": 3552
   },
   {
    "et": "1–5 s",
@@ -350,12 +350,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 199
+   "n": 197
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 79
+   "n": 78
   }
  ],
  "porEvento": [
@@ -717,10 +717,90 @@
   },
   {
    "h": 1798560000000,
-   "n": 35
+   "n": 45
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798563050071,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.244,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798563049933,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.129,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798563049864,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.066,
+   "gan": 0.67,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562727798,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 3.323,
+   "gan": 1.23,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562257419,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.607,
+   "gan": 0.76,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562118461,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.557,
+   "gan": 1.46,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562086317,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.601,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562086025,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.285,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562080994,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 0.999,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798562072365,
+   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
+   "dur": 6.223,
+   "gan": 0.75,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798561295481,
    "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
@@ -758,86 +838,6 @@
    "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
    "dur": 0.212,
    "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561290675,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 2.192,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561130798,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.098,
-   "gan": 0.93,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561130698,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.095,
-   "gan": 0.57,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561130674,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.011,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561129996,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561127009,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.018,
-   "gan": 1.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561059134,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.005,
-   "gan": 0.72,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798561059124,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.007,
-   "gan": 0.66,
-   "neta": 0.08,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798561051876,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.838,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798561047644,
-   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
-   "dur": 0.071,
-   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   }
