@@ -1,84 +1,84 @@
 {
- "actualizado": 1798570647959,
+ "actualizado": 1798573664575,
  "inicio": 1797626019690,
  "ejecucion": {
-  "inicio": 1798567647664,
-  "fin": 1798570647959,
-  "mensajes": 8148078,
+  "inicio": 1798570664275,
+  "fin": 1798573664575,
+  "mensajes": 9117042,
   "reconexiones": 0,
-  "eventos": 548,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 21,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 79,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.19
  },
- "total": 8456,
- "falsos": 3175,
+ "total": 8494,
+ "falsos": 3186,
  "largos": {
-  "episodios": 24873,
+  "episodios": 24827,
   "eventos": 125,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 81,
-  "eventos": 8
+  "episodios": 80,
+  "eventos": 7
  },
- "mediana": 0.322,
+ "mediana": 0.319,
  "captura": [
   {
    "s": 0.5,
-   "n": 3611,
-   "gan": 10848.33,
-   "nNeta": 1421,
-   "neta": 2489.64
+   "n": 3612,
+   "gan": 10932.02,
+   "nNeta": 1416,
+   "neta": 2511.54
   },
   {
    "s": 2,
-   "n": 1597,
-   "gan": 4867.6,
-   "nNeta": 612,
-   "neta": 861.15
+   "n": 1594,
+   "gan": 4884.22,
+   "nNeta": 610,
+   "neta": 860.49
   },
   {
    "s": 5,
-   "n": 887,
-   "gan": 2269.77,
-   "nNeta": 351,
-   "neta": 407.55
+   "n": 885,
+   "gan": 2289.61,
+   "nNeta": 350,
+   "neta": 407.34
   },
   {
    "s": 30,
-   "n": 274,
-   "gan": 754.25,
+   "n": 270,
+   "gan": 745.08,
    "nNeta": 119,
    "neta": 123.53
   }
  ],
- "rentables": 3054,
+ "rentables": 3049,
  "porCapital": [
   {
    "capital": 500,
    "ops": 76,
-   "descartadas": 622,
+   "descartadas": 619,
    "neta": 173.01,
-   "dias": 10.92,
-   "semana": 110.89
+   "dias": 10.9,
+   "semana": 111.15
   },
   {
    "capital": 1000,
    "ops": 91,
-   "descartadas": 622,
+   "descartadas": 619,
    "neta": 247.58,
-   "dias": 10.92,
-   "semana": 158.67
+   "dias": 10.9,
+   "semana": 159.06
   },
   {
    "capital": 2000,
    "ops": 113,
-   "descartadas": 622,
+   "descartadas": 619,
    "neta": 341.58,
-   "dias": 10.92,
-   "semana": 218.92
+   "dias": 10.9,
+   "semana": 219.45
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 36.7,
-   "episodios": 863,
+   "horas": 37.5,
+   "episodios": 942,
    "sospechosas": 3,
-   "realistaNeta": 105.72,
+   "realistaNeta": 105.91,
    "capital": {
     "500": 23.14,
     "1000": 23.14,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 73,
+  "n": 72,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8383,
-  "n": 1992,
-  "gan": 5701.02,
-  "nNeta": 788,
-  "neta": 1077.29
+  "conDato": 8422,
+  "n": 1988,
+  "gan": 5717.39,
+  "nNeta": 785,
+  "neta": 1076.51
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2419
+   "n": 2444
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3549
+   "n": 3565
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1597
+   "n": 1596
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 613
+   "n": 615
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 196
+   "n": 194
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 78
+   "n": 76
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798300800000,
-   "n": 329
-  },
   {
    "h": 1798304400000,
    "n": 26
@@ -718,128 +714,132 @@
   {
    "h": 1798567200000,
    "n": 25
+  },
+  {
+   "h": 1798570800000,
+   "n": 79
   }
  ],
  "recientes": [
   {
-   "inicio": 1798570265924,
-   "titulo": "Hapoel Ironi Kiryat Shmona FC vs. Hapoel Jerusalem FC",
-   "dur": 0.119,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798570145523,
-   "titulo": "Wigan Athletic FC vs. Notts County FC",
-   "dur": 0.058,
-   "gan": 1.41,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798570036328,
-   "titulo": "Ironi Tiberias vs. Maccabi Petah Tikva FC",
-   "dur": 0.243,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798569696419,
-   "titulo": "Ironi Tiberias vs. Maccabi Petah Tikva FC",
-   "dur": 0.864,
-   "gan": 1.73,
-   "neta": 1.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798569419908,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 2.462,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798569408737,
+   "inicio": 1798573644062,
    "titulo": "Wrexham AFC vs. Blackburn Rovers FC",
-   "dur": 0.135,
-   "gan": 1.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798569367970,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 0.274,
-   "gan": 0.81,
-   "neta": 0.02,
+   "dur": 0.824,
+   "gan": 1.38,
+   "neta": 0.61,
    "lado": "no"
   },
   {
-   "inicio": 1798569247072,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 0.238,
-   "gan": 0.53,
-   "neta": 0,
+   "inicio": 1798573597747,
+   "titulo": "Beitar Jerusalem FC vs. Bnei Sakhnin FC",
+   "dur": 0.003,
+   "gan": 0.62,
+   "neta": 0.17,
    "lado": "no"
   },
   {
-   "inicio": 1798569219723,
-   "titulo": "Modern SC vs. El Masry SC",
-   "dur": 1.337,
-   "gan": 1.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798569113500,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 7.366,
+   "inicio": 1798573550892,
+   "titulo": "Gillingham FC vs. Barnet FC",
+   "dur": 0.157,
    "gan": 0.6,
-   "neta": 0,
+   "neta": 0.03,
    "lado": "si"
   },
   {
-   "inicio": 1798569047804,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 29.211,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798568709419,
-   "titulo": "Wrexham AFC vs. Blackburn Rovers FC",
-   "dur": 0.553,
-   "gan": 0.59,
+   "inicio": 1798573513394,
+   "titulo": "Hull City AFC vs. Leeds United FC",
+   "dur": 9.219,
+   "gan": 2.06,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798568632214,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 0.499,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798568631396,
-   "titulo": "FC Penafiel vs. Amarante FC",
-   "dur": 0.812,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798568337579,
+   "inicio": 1798573283068,
    "titulo": "Wrexham AFC vs. Blackburn Rovers FC",
    "dur": 0.307,
-   "gan": 1.82,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798573194773,
+   "titulo": "Modern SC vs. El Masry SC",
+   "dur": 0.151,
+   "gan": 1.58,
    "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798573130849,
+   "titulo": "Modern SC vs. El Masry SC",
+   "dur": 0.003,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798572992977,
+   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+   "dur": 12.818,
+   "gan": 24.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798572918564,
+   "titulo": "Hull City AFC vs. Leeds United FC",
+   "dur": 19.242,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798572913723,
+   "titulo": "Hull City AFC vs. Leeds United FC",
+   "dur": 0.306,
+   "gan": 1.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798572904551,
+   "titulo": "Hull City AFC vs. Leeds United FC",
+   "dur": 1.553,
+   "gan": 1.79,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798572852187,
+   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+   "dur": 0.001,
+   "gan": 2.49,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798572852185,
+   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+   "dur": 0,
+   "gan": 2.49,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798572852180,
+   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+   "dur": 0.001,
+   "gan": 2.49,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798572852177,
+   "titulo": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+   "dur": 0.002,
+   "gan": 2.49,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
