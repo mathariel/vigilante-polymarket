@@ -1,21 +1,21 @@
 {
- "actualizado": 1798513253235,
- "inicio": 1797589780852,
+ "actualizado": 1798516274655,
+ "inicio": 1797595787872,
  "ejecucion": {
-  "inicio": 1798510252957,
-  "fin": 1798513253235,
-  "mensajes": 6157452,
-  "reconexiones": 1,
-  "eventos": 490,
+  "inicio": 1798513274229,
+  "fin": 1798516274655,
+  "mensajes": 6517769,
+  "reconexiones": 0,
+  "eventos": 492,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.55
+  "nuevos": 104,
+  "nuevosRentables": 12,
+  "nuevosNeta": 4.1
  },
- "total": 8452,
- "falsos": 3234,
+ "total": 8526,
+ "falsos": 3222,
  "largos": {
-  "episodios": 24750,
+  "episodios": 24690,
   "eventos": 119,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.338,
+ "mediana": 0.33,
  "captura": [
   {
    "s": 0.5,
-   "n": 3700,
-   "gan": 11188.9,
-   "nNeta": 1426,
-   "neta": 2551.4
+   "n": 3695,
+   "gan": 11166.63,
+   "nNeta": 1431,
+   "neta": 2547.8
   },
   {
    "s": 2,
-   "n": 1656,
-   "gan": 5122.46,
-   "nNeta": 612,
-   "neta": 908.39
+   "n": 1653,
+   "gan": 5116.8,
+   "nNeta": 615,
+   "neta": 910.26
   },
   {
    "s": 5,
-   "n": 923,
-   "gan": 2308.44,
-   "nNeta": 339,
-   "neta": 375.05
+   "n": 917,
+   "gan": 2302.1,
+   "nNeta": 338,
+   "neta": 375.23
   },
   {
    "s": 30,
-   "n": 271,
-   "gan": 763.23,
-   "nNeta": 109,
-   "neta": 114.56
+   "n": 267,
+   "gan": 760.57,
+   "nNeta": 108,
+   "neta": 114.51
   }
  ],
- "rentables": 3000,
+ "rentables": 3094,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 80,
-   "descartadas": 602,
-   "neta": 190.1,
-   "dias": 10.62,
-   "semana": 125.31
+   "ops": 79,
+   "descartadas": 611,
+   "neta": 185.84,
+   "dias": 10.55,
+   "semana": 123.27
   },
   {
    "capital": 1000,
-   "ops": 95,
-   "descartadas": 602,
-   "neta": 269.59,
-   "dias": 10.62,
-   "semana": 177.72
+   "ops": 94,
+   "descartadas": 611,
+   "neta": 264.92,
+   "dias": 10.55,
+   "semana": 175.73
   },
   {
    "capital": 2000,
-   "ops": 118,
-   "descartadas": 602,
-   "neta": 370.51,
-   "dias": 10.62,
-   "semana": 244.25
+   "ops": 117,
+   "descartadas": 611,
+   "neta": 365.84,
+   "dias": 10.55,
+   "semana": 242.68
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 1,
-   "horas": 20.8,
-   "episodios": 437,
+   "horas": 21.7,
+   "episodios": 541,
    "sospechosas": 2,
-   "realistaNeta": 51.7,
+   "realistaNeta": 55.8,
    "capital": {
     "500": 0.51,
     "1000": 0.51,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8374,
-  "n": 2048,
-  "gan": 5952.43,
-  "nNeta": 773,
-  "neta": 1105.51
+  "conDato": 8448,
+  "n": 2050,
+  "gan": 5944.08,
+  "nNeta": 781,
+  "neta": 1104.78
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2320
+   "n": 2402
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3557
+   "n": 3554
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1648
+   "n": 1649
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 652
+   "n": 650
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 192
+   "n": 189
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 79
+   "n": 78
   }
  ],
  "porEvento": [
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 331,
-   "gan": 400.16,
+   "n": 329,
+   "gan": 398.07,
    "neta": 21.42,
-   "mediana": 0.667
+   "mediana": 0.655
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -393,6 +393,13 @@
    "gan": 185.3,
    "neta": 7.73,
    "mediana": 0.013
+  },
+  {
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "n": 199,
+   "gan": 156.56,
+   "neta": 70.86,
+   "mediana": 0.026
   },
   {
    "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
@@ -421,20 +428,9 @@
    "gan": 261.22,
    "neta": 23.18,
    "mediana": 0.347
-  },
-  {
-   "titulo": "FC Barcelona vs. Real Sociedad de Fútbol",
-   "n": 119,
-   "gan": 114.8,
-   "neta": 1.43,
-   "mediana": 0.147
   }
  ],
  "porHora": [
-  {
-   "h": 1798239600000,
-   "n": 14
-  },
   {
    "h": 1798243200000,
    "n": 1
@@ -718,127 +714,131 @@
   {
    "h": 1798509600000,
    "n": 34
+  },
+  {
+   "h": 1798513200000,
+   "n": 104
   }
  ],
  "recientes": [
   {
-   "inicio": 1798512437790,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.877,
-   "gan": 0.66,
-   "neta": 0,
+   "inicio": 1798515834210,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 2.595,
+   "gan": 0.68,
+   "neta": 0.45,
    "lado": "si"
   },
   {
-   "inicio": 1798510588582,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 363.792,
-   "gan": 0.55,
-   "neta": 0.55,
+   "inicio": 1798515826941,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.303,
+   "gan": 0.52,
+   "neta": 0.24,
    "lado": "si"
   },
   {
-   "inicio": 1798510854542,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.57,
-   "neta": 0,
+   "inicio": 1798515825746,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.599,
+   "gan": 0.54,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1798510854532,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.62,
-   "neta": 0,
+   "inicio": 1798515824744,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.042,
+   "gan": 0.69,
+   "neta": 0.46,
    "lado": "si"
   },
   {
-   "inicio": 1798510854520,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.005,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798510854510,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.003,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798510854498,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
+   "inicio": 1798515790932,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 3.586,
    "gan": 0.56,
-   "neta": 0,
+   "neta": 0.33,
    "lado": "si"
   },
   {
-   "inicio": 1798510854489,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.003,
-   "gan": 1.14,
-   "neta": 0,
+   "inicio": 1798515785825,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 4.087,
+   "gan": 0.56,
+   "neta": 0.33,
    "lado": "si"
   },
   {
-   "inicio": 1798510854472,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.007,
-   "gan": 0.62,
-   "neta": 0,
+   "inicio": 1798515760066,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.022,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798510854453,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.006,
-   "gan": 0.83,
-   "neta": 0,
+   "inicio": 1798515760021,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.02,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798510854439,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.003,
-   "gan": 0.67,
-   "neta": 0,
+   "inicio": 1798515759971,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.025,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798510854414,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.015,
-   "gan": 0.94,
-   "neta": 0,
+   "inicio": 1798515759918,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.025,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798510854400,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.003,
-   "gan": 1.04,
-   "neta": 0,
+   "inicio": 1798515759868,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.028,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798510854383,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.005,
-   "gan": 0.78,
-   "neta": 0,
+   "inicio": 1798515759819,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.021,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   },
   {
-   "inicio": 1798509805763,
-   "titulo": "How many different countries will the US conduct military action against in 2026?",
-   "dur": 0.024,
-   "gan": 0.51,
-   "neta": 0.51,
+   "inicio": 1798515759771,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.022,
+   "gan": 0.77,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798515759724,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.023,
+   "gan": 0.77,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798515759668,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.023,
+   "gan": 0.77,
+   "neta": 0.54,
    "lado": "si"
   }
  ]
