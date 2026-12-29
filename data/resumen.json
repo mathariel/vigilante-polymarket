@@ -1,21 +1,21 @@
 {
- "actualizado": 1798585754955,
- "inicio": 1797657899476,
+ "actualizado": 1798588774471,
+ "inicio": 1797662336317,
  "ejecucion": {
-  "inicio": 1798582754663,
-  "fin": 1798585754955,
-  "mensajes": 5694156,
+  "inicio": 1798585774073,
+  "fin": 1798588774471,
+  "mensajes": 5478887,
   "reconexiones": 0,
-  "eventos": 480,
+  "eventos": 473,
   "errores": [],
-  "nuevos": 9,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.05
+  "nuevos": 4,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8647,
- "falsos": 3240,
+ "total": 8651,
+ "falsos": 3243,
  "largos": {
-  "episodios": 24632,
+  "episodios": 24630,
   "eventos": 124,
   "dias": 7
  },
@@ -54,31 +54,31 @@
    "neta": 124.29
   }
  ],
- "rentables": 3144,
+ "rentables": 3148,
  "porCapital": [
   {
    "capital": 500,
    "ops": 79,
    "descartadas": 618,
    "neta": 179.77,
-   "dias": 10.69,
-   "semana": 117.74
+   "dias": 10.72,
+   "semana": 117.36
   },
   {
    "capital": 1000,
    "ops": 94,
    "descartadas": 618,
    "neta": 254.34,
-   "dias": 10.69,
-   "semana": 166.58
+   "dias": 10.72,
+   "semana": 166.04
   },
   {
    "capital": 2000,
    "ops": 116,
    "descartadas": 618,
    "neta": 348.34,
-   "dias": 10.69,
-   "semana": 228.15
+   "dias": 10.72,
+   "semana": 227.4
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 40.8,
-   "episodios": 1186,
+   "horas": 41.7,
+   "episodios": 1190,
    "sospechosas": 11,
    "realistaNeta": 113.34,
    "capital": {
@@ -320,7 +320,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8567,
+  "conDato": 8571,
   "n": 1979,
   "gan": 5165.77,
   "nNeta": 787,
@@ -330,12 +330,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2505
+   "n": 2508
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3660
+   "n": 3661
   },
   {
    "et": "1–5 s",
@@ -717,10 +717,42 @@
   },
   {
    "h": 1798585200000,
-   "n": 2
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798588735375,
+   "titulo": "Democratic 2028 presidential odds on January 1?",
+   "dur": 0.014,
+   "gan": 0.53,
+   "neta": 0.22,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798586615542,
+   "titulo": "Highest temperature in Amsterdam on December 30?",
+   "dur": 0.225,
+   "gan": 0.57,
+   "neta": 0.54,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798586615240,
+   "titulo": "Highest temperature in Amsterdam on December 30?",
+   "dur": 0.008,
+   "gan": 1.23,
+   "neta": 1.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798586615224,
+   "titulo": "Highest temperature in Amsterdam on December 30?",
+   "dur": 0.005,
+   "gan": 10.5,
+   "neta": 10.2,
+   "lado": "si"
+  },
   {
    "inicio": 1798585442595,
    "titulo": "Test Match: Australia vs New Zealand",
@@ -808,38 +840,6 @@
    "gan": 0.61,
    "neta": 0.2,
    "lado": "no"
-  },
-  {
-   "inicio": 1798582589823,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 0.05,
-   "gan": 0.56,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798582589546,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 0.276,
-   "gan": 0.56,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798582421908,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 2.374,
-   "gan": 2.36,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798581789587,
-   "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 0.374,
-   "gan": 1.08,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
