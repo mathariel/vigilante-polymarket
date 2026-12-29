@@ -1,21 +1,21 @@
 {
- "actualizado": 1798534421289,
- "inicio": 1797610896177,
+ "actualizado": 1798537441121,
+ "inicio": 1797613718761,
  "ejecucion": {
-  "inicio": 1798531420939,
-  "fin": 1798534421289,
-  "mensajes": 7419446,
-  "reconexiones": 0,
-  "eventos": 526,
+  "inicio": 1798534440690,
+  "fin": 1798537441121,
+  "mensajes": 7429826,
+  "reconexiones": 1,
+  "eventos": 535,
   "errores": [],
-  "nuevos": 72,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.61
+  "nuevos": 98,
+  "nuevosRentables": 30,
+  "nuevosNeta": 40.49
  },
- "total": 8475,
- "falsos": 3214,
+ "total": 8540,
+ "falsos": 3187,
  "largos": {
-  "episodios": 24772,
+  "episodios": 24738,
   "eventos": 118,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3646,
-   "gan": 11015.09,
-   "nNeta": 1422,
-   "neta": 2524.19
+   "n": 3674,
+   "gan": 11050.22,
+   "nNeta": 1449,
+   "neta": 2540.1
   },
   {
    "s": 2,
-   "n": 1635,
-   "gan": 5036.3,
-   "nNeta": 616,
-   "neta": 892.87
+   "n": 1649,
+   "gan": 5060.16,
+   "nNeta": 631,
+   "neta": 901.98
   },
   {
    "s": 5,
-   "n": 914,
-   "gan": 2274.4,
-   "nNeta": 346,
-   "neta": 379.6
+   "n": 928,
+   "gan": 2346.13,
+   "nNeta": 361,
+   "neta": 411.43
   },
   {
    "s": 30,
-   "n": 277,
-   "gan": 771.95,
-   "nNeta": 117,
-   "neta": 120.57
+   "n": 283,
+   "gan": 777.11,
+   "nNeta": 123,
+   "neta": 125.73
   }
  ],
- "rentables": 3055,
+ "rentables": 3108,
  "porCapital": [
   {
    "capital": 500,
    "ops": 76,
-   "descartadas": 612,
-   "neta": 157.68,
+   "descartadas": 638,
+   "neta": 177.35,
    "dias": 10.64,
-   "semana": 103.75
+   "semana": 116.71
   },
   {
    "capital": 1000,
-   "ops": 93,
-   "descartadas": 612,
-   "neta": 242.29,
+   "ops": 94,
+   "descartadas": 638,
+   "neta": 263.78,
    "dias": 10.64,
-   "semana": 159.43
+   "semana": 173.59
   },
   {
    "capital": 2000,
-   "ops": 115,
-   "descartadas": 612,
-   "neta": 342.66,
+   "ops": 116,
+   "descartadas": 638,
+   "neta": 364.15,
    "dias": 10.64,
-   "semana": 225.47
+   "semana": 239.64
   }
  ],
  "maxBloqueoH": 24,
@@ -199,22 +199,22 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 26.7,
-   "episodios": 642,
+   "horas": 27.5,
+   "episodios": 740,
    "sospechosas": 3,
-   "realistaNeta": 63.49,
+   "realistaNeta": 103.98,
    "capital": {
-    "500": 0.86,
-    "1000": 0.86,
-    "2000": 0.86
+    "500": 22.96,
+    "1000": 22.96,
+    "2000": 22.96
    },
-   "cumple": false
+   "cumple": true
   }
  ],
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 79,
+  "n": 78,
   "top": [
    {
     "inicio": 1797831063544,
@@ -225,16 +225,6 @@
     "neta": 31.04,
     "costo": 41.44,
     "ret": 75.4
-   },
-   {
-    "inicio": 1797618134989,
-    "titulo": "Stade de Reims vs. FC Rouen",
-    "lado": "si",
-    "dur": 4.09,
-    "gan": 29.77,
-    "neta": 25.59,
-    "costo": 135.46,
-    "ret": 22
    },
    {
     "inicio": 1797975442268,
@@ -315,42 +305,52 @@
     "neta": 6.7,
     "costo": 69.24,
     "ret": 12.7
+   },
+   {
+    "inicio": 1798302929627,
+    "titulo": "Wolverhampton Wanderers FC vs. Swansea City AFC",
+    "lado": "no",
+    "dur": 0.233,
+    "gan": 8.57,
+    "neta": 7.89,
+    "costo": 41.43,
+    "ret": 20.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8396,
-  "n": 2025,
-  "gan": 5847.18,
-  "nNeta": 780,
-  "neta": 1084.47
+  "conDato": 8462,
+  "n": 2051,
+  "gan": 5911.1,
+  "nNeta": 807,
+  "neta": 1124.08
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2399
+   "n": 2429
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3544
+   "n": 3558
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1614
+   "n": 1621
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 637
+   "n": 645
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 198
+   "n": 204
   },
   {
    "et": "> 5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 385,
-   "gan": 493.26,
-   "neta": 19.37,
-   "mediana": 0.305
+   "n": 393,
+   "gan": 498.97,
+   "neta": 20.99,
+   "mediana": 0.302
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798261200000,
-   "n": 1
-  },
   {
    "h": 1798264800000,
    "n": 3
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798531200000,
-   "n": 72
+   "n": 125
+  },
+  {
+   "h": 1798534800000,
+   "n": 45
   }
  ],
  "recientes": [
   {
-   "inicio": 1798534190872,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.01,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798534190704,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.052,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798534188694,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 1.052,
-   "gan": 1.04,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798532480154,
-   "titulo": "Elon Musk # tweets December 22 - December 29, 2026?",
-   "dur": 0.532,
-   "gan": 0.6,
-   "neta": 0.35,
+   "inicio": 1798536713868,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 14.816,
+   "gan": 0.65,
+   "neta": 0.65,
    "lado": "si"
   },
   {
-   "inicio": 1798531927894,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 30.116,
-   "gan": 0.8,
-   "neta": 0.25,
+   "inicio": 1798536694947,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 17.167,
+   "gan": 0.86,
+   "neta": 0.86,
    "lado": "si"
   },
   {
-   "inicio": 1798531822444,
+   "inicio": 1798536611228,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 83.472,
+   "gan": 0.72,
+   "neta": 0.72,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536610129,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.042,
+   "gan": 0.51,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536609118,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.002,
+   "gan": 0.58,
+   "neta": 0.58,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536568010,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 30.122,
+   "gan": 0.67,
+   "neta": 0.67,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536537161,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 24.801,
+   "gan": 1.53,
+   "neta": 1.53,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536499076,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.98,
+   "gan": 1.32,
+   "neta": 1.32,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536497069,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.993,
+   "gan": 1.12,
+   "neta": 1.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536479073,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 1.316,
+   "gan": 0.66,
+   "neta": 0.66,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536478864,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 0.095,
+   "gan": 0.56,
+   "neta": 0.56,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798536267188,
    "titulo": "Test Match: South Africa vs England",
-   "dur": 2.307,
-   "gan": 2.13,
+   "dur": 0.007,
+   "gan": 0.96,
+   "neta": 0.56,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798536267155,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.025,
+   "gan": 0.96,
+   "neta": 0.56,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798536266199,
+   "titulo": "Test Match: South Africa vs England",
+   "dur": 0.456,
+   "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798531818759,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 3.678,
-   "gan": 2.24,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531818682,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.063,
-   "gan": 2.21,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531817405,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 1.266,
-   "gan": 1.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531817296,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.067,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531812243,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 5.046,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531812160,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.081,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531790990,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.005,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531790808,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.177,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798531790799,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.004,
-   "gan": 2.46,
-   "neta": 0.03,
-   "lado": "no"
+   "inicio": 1798535807171,
+   "titulo": "How many different countries will the US conduct military action against in 2026?",
+   "dur": 85.19,
+   "gan": 0.75,
+   "neta": 0.75,
+   "lado": "si"
   }
  ]
 }
