@@ -1,22 +1,22 @@
 {
- "actualizado": 1798558574888,
- "inicio": 1797620038267,
+ "actualizado": 1798561591887,
+ "inicio": 1797623032741,
  "ejecucion": {
-  "inicio": 1798555574499,
-  "fin": 1798558574888,
-  "mensajes": 7202831,
-  "reconexiones": 0,
-  "eventos": 544,
+  "inicio": 1798558591565,
+  "fin": 1798561591887,
+  "mensajes": 7281383,
+  "reconexiones": 1,
+  "eventos": 554,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 41,
+  "nuevosRentables": 2,
+  "nuevosNeta": 0.24
  },
- "total": 8460,
- "falsos": 3183,
+ "total": 8484,
+ "falsos": 3182,
  "largos": {
-  "episodios": 24850,
-  "eventos": 124,
+  "episodios": 24829,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3625,
-   "gan": 10901.84,
-   "nNeta": 1429,
-   "neta": 2510.34
+   "n": 3631,
+   "gan": 10905.76,
+   "nNeta": 1426,
+   "neta": 2507.77
   },
   {
    "s": 2,
-   "n": 1619,
-   "gan": 4946.65,
-   "nNeta": 623,
-   "neta": 883.72
+   "n": 1620,
+   "gan": 4946.89,
+   "nNeta": 618,
+   "neta": 880.26
   },
   {
    "s": 5,
-   "n": 903,
-   "gan": 2315.91,
-   "nNeta": 357,
-   "neta": 410.58
+   "n": 902,
+   "gan": 2313.94,
+   "nNeta": 353,
+   "neta": 408.06
   },
   {
    "s": 30,
-   "n": 281,
-   "gan": 771.78,
-   "nNeta": 122,
-   "neta": 125.68
+   "n": 278,
+   "gan": 768.21,
+   "nNeta": 119,
+   "neta": 123.53
   }
  ],
- "rentables": 3064,
+ "rentables": 3062,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 77,
-   "descartadas": 630,
-   "neta": 184.1,
-   "dias": 10.82,
-   "semana": 119.15
+   "ops": 78,
+   "descartadas": 625,
+   "neta": 184.28,
+   "dias": 10.84,
+   "semana": 119
   },
   {
    "capital": 1000,
-   "ops": 92,
-   "descartadas": 630,
-   "neta": 261.85,
-   "dias": 10.82,
-   "semana": 169.47
+   "ops": 93,
+   "descartadas": 625,
+   "neta": 262.03,
+   "dias": 10.84,
+   "semana": 169.21
   },
   {
    "capital": 2000,
-   "ops": 114,
-   "descartadas": 630,
-   "neta": 359.88,
-   "dias": 10.82,
-   "semana": 232.91
+   "ops": 115,
+   "descartadas": 625,
+   "neta": 360.06,
+   "dias": 10.84,
+   "semana": 232.52
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 33.3,
-   "episodios": 786,
+   "horas": 34.2,
+   "episodios": 827,
    "sospechosas": 3,
-   "realistaNeta": 105.48,
+   "realistaNeta": 105.72,
    "capital": {
-    "500": 22.96,
-    "1000": 22.96,
-    "2000": 22.96
+    "500": 23.14,
+    "1000": 23.14,
+    "2000": 23.14
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 75,
+  "n": 74,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8385,
-  "n": 2014,
-  "gan": 5779.96,
-  "nNeta": 797,
-  "neta": 1099.66
+  "conDato": 8410,
+  "n": 2016,
+  "gan": 5781.04,
+  "nNeta": 793,
+  "neta": 1096.38
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2415
+   "n": 2429
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3537
+   "n": 3546
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1601
+   "n": 1603
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 622
+   "n": 624
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 202
+   "n": 199
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798290000000,
-   "n": 111
-  },
   {
    "h": 1798293600000,
    "n": 93
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798556400000,
-   "n": 1
+   "n": 7
+  },
+  {
+   "h": 1798560000000,
+   "n": 35
   }
  ],
  "recientes": [
   {
-   "inicio": 1798558176931,
-   "titulo": "Wadi Degla SC vs. Asyut Petroleum SC",
-   "dur": 0.894,
-   "gan": 0.62,
+   "inicio": 1798561295481,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.028,
+   "gan": 1.07,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798554646560,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.1,
-   "gan": 1.34,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798554645112,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.546,
-   "gan": 1.23,
-   "neta": 0.15,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798554644868,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.142,
-   "gan": 3.49,
-   "neta": 1.64,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798554114063,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.305,
-   "gan": 0.85,
-   "neta": 0.11,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798553305016,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.229,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798553268566,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 3.553,
-   "gan": 1.14,
+   "inicio": 1798561295455,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.025,
+   "gan": 2.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798553264095,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.64,
-   "gan": 2.46,
+   "inicio": 1798561295448,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.004,
+   "gan": 2.63,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798553236842,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 1.033,
-   "gan": 1.92,
+   "inicio": 1798561293708,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.753,
+   "gan": 0.93,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798553236741,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.097,
-   "gan": 0.81,
+   "inicio": 1798561292969,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.212,
+   "gan": 0.93,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798553234570,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 1.044,
-   "gan": 0.71,
+   "inicio": 1798561290675,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 2.192,
+   "gan": 0.93,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798553234470,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.096,
-   "gan": 1.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798553233943,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.522,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798553233376,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "inicio": 1798561130798,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
    "dur": 0.098,
-   "gan": 1.14,
+   "gan": 0.93,
    "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561130698,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.095,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561130674,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.011,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561129996,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561127009,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.018,
+   "gan": 1.84,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561059134,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.005,
+   "gan": 0.72,
+   "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1798553232331,
-   "titulo": "Dubai United FC vs. Khor Fakkan Club",
-   "dur": 0.096,
-   "gan": 1.14,
-   "neta": 0,
+   "inicio": 1798561059124,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.007,
+   "gan": 0.66,
+   "neta": 0.08,
    "lado": "no"
+  },
+  {
+   "inicio": 1798561051876,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.838,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798561047644,
+   "titulo": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club",
+   "dur": 0.071,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
