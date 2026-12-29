@@ -1,21 +1,21 @@
 {
- "actualizado": 1798552535152,
+ "actualizado": 1798555553176,
  "inicio": 1797620038267,
  "ejecucion": {
-  "inicio": 1798549534787,
-  "fin": 1798552535152,
-  "mensajes": 7493348,
-  "reconexiones": 36,
-  "eventos": 552,
+  "inicio": 1798552552844,
+  "fin": 1798555553177,
+  "mensajes": 7824970,
+  "reconexiones": 0,
+  "eventos": 542,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 14,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8478,
- "falsos": 3174,
+ "total": 8474,
+ "falsos": 3178,
  "largos": {
-  "episodios": 24836,
+  "episodios": 24839,
   "eventos": 124,
   "dias": 7
  },
@@ -23,33 +23,33 @@
   "episodios": 81,
   "eventos": 8
  },
- "mediana": 0.326,
+ "mediana": 0.325,
  "captura": [
   {
    "s": 0.5,
-   "n": 3649,
-   "gan": 10931.44,
-   "nNeta": 1431,
-   "neta": 2512.62
+   "n": 3639,
+   "gan": 10916.16,
+   "nNeta": 1429,
+   "neta": 2510.34
   },
   {
    "s": 2,
-   "n": 1642,
-   "gan": 4977.08,
-   "nNeta": 624,
-   "neta": 884.61
+   "n": 1631,
+   "gan": 4958.65,
+   "nNeta": 623,
+   "neta": 883.72
   },
   {
    "s": 5,
-   "n": 925,
-   "gan": 2344.14,
+   "n": 915,
+   "gan": 2327.91,
    "nNeta": 357,
    "neta": 410.58
   },
   {
    "s": 30,
-   "n": 282,
-   "gan": 775.74,
+   "n": 281,
+   "gan": 771.78,
    "nNeta": 122,
    "neta": 125.68
   }
@@ -59,26 +59,26 @@
   {
    "capital": 500,
    "ops": 77,
-   "descartadas": 632,
+   "descartadas": 630,
    "neta": 184.1,
-   "dias": 10.77,
-   "semana": 119.62
+   "dias": 10.8,
+   "semana": 119.36
   },
   {
    "capital": 1000,
    "ops": 92,
-   "descartadas": 632,
+   "descartadas": 630,
    "neta": 261.85,
-   "dias": 10.77,
-   "semana": 170.14
+   "dias": 10.8,
+   "semana": 169.77
   },
   {
    "capital": 2000,
    "ops": 114,
-   "descartadas": 632,
+   "descartadas": 630,
    "neta": 359.88,
-   "dias": 10.77,
-   "semana": 233.84
+   "dias": 10.8,
+   "semana": 233.32
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 31.7,
-   "episodios": 771,
+   "horas": 32.5,
+   "episodios": 785,
    "sospechosas": 3,
    "realistaNeta": 105.48,
    "capital": {
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8403,
-  "n": 2040,
-  "gan": 5813.35,
-  "nNeta": 799,
-  "neta": 1101.01
+  "conDato": 8399,
+  "n": 2028,
+  "gan": 5793.96,
+  "nNeta": 797,
+  "neta": 1099.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2412
+   "n": 2415
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3531
+   "n": 3536
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1606
+   "n": 1604
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 643
+   "n": 634
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 203
+   "n": 202
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798282800000,
-   "n": 21
-  },
   {
    "h": 1798286400000,
    "n": 43
@@ -718,127 +714,131 @@
   {
    "h": 1798549200000,
    "n": 2
+  },
+  {
+   "h": 1798552800000,
+   "n": 14
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798554646560,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.1,
+   "gan": 1.34,
+   "neta": 0.16,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798554645112,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.546,
+   "gan": 1.23,
+   "neta": 0.15,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798554644868,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.142,
+   "gan": 3.49,
+   "neta": 1.64,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798554114063,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.305,
+   "gan": 0.85,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553305016,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.229,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553268566,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 3.553,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798553264095,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.64,
+   "gan": 2.46,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553236842,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 1.033,
+   "gan": 1.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553236741,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.097,
+   "gan": 0.81,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553234570,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 1.044,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553234470,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.096,
+   "gan": 1.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553233943,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.522,
+   "gan": 0.71,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553233376,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.098,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798553232331,
+   "titulo": "Dubai United FC vs. Khor Fakkan Club",
+   "dur": 0.096,
+   "gan": 1.14,
+   "neta": 0,
+   "lado": "no"
+  },
   {
    "inicio": 1798550093619,
    "titulo": "Sharjah FC vs. Al-Nasr Dubai CSC",
    "dur": 1.086,
    "gan": 0.51,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798549917346,
-   "titulo": "Sharjah FC vs. Al-Nasr Dubai CSC",
-   "dur": 0.804,
-   "gan": 3.96,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798549001304,
-   "titulo": "Highest temperature in Warsaw on December 29?",
-   "dur": 0,
-   "gan": 0.97,
-   "neta": 0.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798545640407,
-   "titulo": "Donald Trump # Truth Social posts December 22 - December 29, 2026?",
-   "dur": 0.005,
-   "gan": 5.37,
-   "neta": 5.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544320886,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 234.454,
-   "gan": 0.67,
-   "neta": 0.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544124093,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.004,
-   "gan": 0.99,
-   "neta": 0.72,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544122643,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.007,
-   "gan": 0.56,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544122491,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.144,
-   "gan": 0.56,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544122482,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.009,
-   "gan": 0.61,
-   "neta": 0.31,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544122430,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.045,
-   "gan": 0.53,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798544053375,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.004,
-   "gan": 0.52,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798543990769,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 51.596,
-   "gan": 0.51,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798543980677,
-   "titulo": "Test Match: South Africa vs England",
-   "dur": 0.762,
-   "gan": 0.65,
-   "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798540785049,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.991,
-   "gan": 0.63,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798540784795,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.241,
-   "gan": 1.01,
-   "neta": 0.61,
    "lado": "si"
   }
  ]
