@@ -1,22 +1,22 @@
 {
- "actualizado": 1798540459589,
+ "actualizado": 1798543477412,
  "inicio": 1797616999871,
  "ejecucion": {
-  "inicio": 1798537459256,
-  "fin": 1798540459589,
-  "mensajes": 7152334,
-  "reconexiones": 2,
-  "eventos": 528,
+  "inicio": 1798540477092,
+  "fin": 1798543477412,
+  "mensajes": 6312887,
+  "reconexiones": 18,
+  "eventos": 540,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.92
  },
- "total": 8544,
- "falsos": 3182,
+ "total": 8520,
+ "falsos": 3185,
  "largos": {
-  "episodios": 24742,
-  "eventos": 118,
+  "episodios": 24766,
+  "eventos": 121,
   "dias": 7
  },
  "enEspera": {
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3672,
-   "gan": 11036.05,
-   "nNeta": 1446,
-   "neta": 2532.13
+   "n": 3665,
+   "gan": 10952.01,
+   "nNeta": 1442,
+   "neta": 2515.72
   },
   {
    "s": 2,
-   "n": 1649,
-   "gan": 5062.05,
-   "nNeta": 630,
-   "neta": 901.65
+   "n": 1645,
+   "gan": 4979.62,
+   "nNeta": 627,
+   "neta": 885.09
   },
   {
    "s": 5,
-   "n": 928,
-   "gan": 2347.54,
-   "nNeta": 360,
-   "neta": 411.1
+   "n": 926,
+   "gan": 2345.57,
+   "nNeta": 358,
+   "neta": 410.68
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 125.73
   }
  ],
- "rentables": 3104,
+ "rentables": 3086,
  "porCapital": [
   {
    "capital": 500,
    "ops": 78,
-   "descartadas": 637,
+   "descartadas": 634,
    "neta": 184.17,
-   "dias": 10.67,
-   "semana": 120.85
+   "dias": 10.69,
+   "semana": 120.56
   },
   {
    "capital": 1000,
    "ops": 93,
-   "descartadas": 637,
+   "descartadas": 634,
    "neta": 261.92,
-   "dias": 10.67,
-   "semana": 171.86
+   "dias": 10.69,
+   "semana": 171.46
   },
   {
    "capital": 2000,
    "ops": 115,
-   "descartadas": 637,
+   "descartadas": 634,
    "neta": 360.2,
-   "dias": 10.67,
-   "semana": 236.35
+   "dias": 10.69,
+   "semana": 235.79
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 28.3,
-   "episodios": 755,
+   "horas": 29.2,
+   "episodios": 758,
    "sospechosas": 3,
-   "realistaNeta": 103.98,
+   "realistaNeta": 104.9,
    "capital": {
     "500": 22.96,
     "1000": 22.96,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8469,
-  "n": 2050,
-  "gan": 5901,
-  "nNeta": 805,
-  "neta": 1117.43
+  "conDato": 8445,
+  "n": 2045,
+  "gan": 5818.4,
+  "nNeta": 802,
+  "neta": 1101.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2431
+   "n": 2423
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3562
+   "n": 3551
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1619
+   "n": 1616
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 645
+   "n": 643
   },
   {
    "et": "30 s–5 min",
@@ -388,18 +388,18 @@
    "mediana": 0.209
   },
   {
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "n": 202,
+   "gan": 158.71,
+   "neta": 71.97,
+   "mediana": 0.026
+  },
+  {
    "titulo": "KRC Genk vs. Lommel SK",
    "n": 200,
    "gan": 185.3,
    "neta": 7.73,
    "mediana": 0.013
-  },
-  {
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "n": 199,
-   "gan": 156.56,
-   "neta": 70.86,
-   "mediana": 0.026
   },
   {
    "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
@@ -717,10 +717,34 @@
   },
   {
    "h": 1798538400000,
-   "n": 15
+   "n": 18
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798540785049,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.991,
+   "gan": 0.63,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798540784795,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.241,
+   "gan": 1.01,
+   "neta": 0.61,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798540784748,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.046,
+   "gan": 0.51,
+   "neta": 0.15,
+   "lado": "si"
+  },
   {
    "inicio": 1798539989769,
    "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
@@ -815,30 +839,6 @@
    "dur": 0.533,
    "gan": 0.66,
    "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538420081,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.005,
-   "gan": 0.76,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538419975,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.065,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798538419943,
-   "titulo": "Melbourne Victory FC vs. Wellington Phoenix FC",
-   "dur": 0.031,
-   "gan": 0.51,
-   "neta": 0.17,
    "lado": "si"
   }
  ]
