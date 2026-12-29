@@ -1,21 +1,21 @@
 {
- "actualizado": 1798579716049,
- "inicio": 1797638116474,
+ "actualizado": 1798582737337,
+ "inicio": 1797653241319,
  "ejecucion": {
-  "inicio": 1798576715662,
-  "fin": 1798579716049,
-  "mensajes": 12735366,
+  "inicio": 1798579736942,
+  "fin": 1798582737337,
+  "mensajes": 8264221,
   "reconexiones": 0,
-  "eventos": 530,
+  "eventos": 500,
   "errores": [],
-  "nuevos": 107,
-  "nuevosRentables": 3,
-  "nuevosNeta": 4.91
+  "nuevos": 61,
+  "nuevosRentables": 2,
+  "nuevosNeta": 2.03
  },
- "total": 8623,
- "falsos": 3218,
+ "total": 8645,
+ "falsos": 3234,
  "largos": {
-  "episodios": 24673,
+  "episodios": 24638,
   "eventos": 124,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.311,
+ "mediana": 0.308,
  "captura": [
   {
    "s": 0.5,
    "n": 3633,
-   "gan": 10910.82,
-   "nNeta": 1436,
-   "neta": 2598.03
+   "gan": 10569.4,
+   "nNeta": 1441,
+   "neta": 2575.71
   },
   {
    "s": 2,
-   "n": 1588,
-   "gan": 4667.5,
-   "nNeta": 611,
-   "neta": 851.26
+   "n": 1584,
+   "gan": 4313.45,
+   "nNeta": 610,
+   "neta": 812.2
   },
   {
    "s": 5,
-   "n": 877,
-   "gan": 2278.66,
-   "nNeta": 350,
-   "neta": 406.5
+   "n": 872,
+   "gan": 2268.7,
+   "nNeta": 351,
+   "neta": 408.25
   },
   {
    "s": 30,
-   "n": 258,
-   "gan": 724.62,
-   "nNeta": 118,
-   "neta": 122.54
+   "n": 255,
+   "gan": 717.32,
+   "nNeta": 119,
+   "neta": 124.29
   }
  ],
- "rentables": 3117,
+ "rentables": 3143,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 77,
-   "descartadas": 620,
-   "neta": 177.74,
-   "dias": 10.71,
-   "semana": 116.22
+   "ops": 79,
+   "descartadas": 617,
+   "neta": 179.77,
+   "dias": 10.7,
+   "semana": 117.61
   },
   {
    "capital": 1000,
-   "ops": 92,
-   "descartadas": 620,
-   "neta": 252.31,
-   "dias": 10.71,
-   "semana": 164.97
+   "ops": 94,
+   "descartadas": 617,
+   "neta": 254.34,
+   "dias": 10.7,
+   "semana": 166.4
   },
   {
    "capital": 2000,
-   "ops": 114,
-   "descartadas": 620,
-   "neta": 346.31,
-   "dias": 10.71,
-   "semana": 226.43
+   "ops": 116,
+   "descartadas": 617,
+   "neta": 348.34,
+   "dias": 10.7,
+   "semana": 227.9
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 39.2,
-   "episodios": 1116,
-   "sospechosas": 8,
-   "realistaNeta": 111.26,
+   "horas": 40,
+   "episodios": 1177,
+   "sospechosas": 11,
+   "realistaNeta": 113.29,
    "capital": {
-    "500": 27.87,
-    "1000": 27.87,
-    "2000": 27.87
+    "500": 29.9,
+    "1000": 29.9,
+    "2000": 29.9
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 77,
+  "n": 80,
   "top": [
    {
     "inicio": 1797831063544,
@@ -225,6 +225,36 @@
     "neta": 31.04,
     "costo": 41.44,
     "ret": 75.4
+   },
+   {
+    "inicio": 1798580965075,
+    "titulo": "Reading FC vs. Peterborough United FC",
+    "lado": "no",
+    "dur": 0.006,
+    "gan": 17.24,
+    "neta": 16,
+    "costo": 81.26,
+    "ret": 21.2
+   },
+   {
+    "inicio": 1798580965085,
+    "titulo": "Reading FC vs. Peterborough United FC",
+    "lado": "no",
+    "dur": 0.004,
+    "gan": 17.24,
+    "neta": 16,
+    "costo": 81.26,
+    "ret": 21.2
+   },
+   {
+    "inicio": 1798580965092,
+    "titulo": "Reading FC vs. Peterborough United FC",
+    "lado": "no",
+    "dur": 0.004,
+    "gan": 17.24,
+    "neta": 16,
+    "costo": 81.26,
+    "ret": 21.2
    },
    {
     "inicio": 1797975442268,
@@ -285,57 +315,27 @@
     "neta": 8.93,
     "costo": 89.44,
     "ret": 10.5
-   },
-   {
-    "inicio": 1797771997066,
-    "titulo": "FC Vizela vs. FC Penafiel",
-    "lado": "si",
-    "dur": 0.688,
-    "gan": 9.13,
-    "neta": 7.22,
-    "costo": 71.87,
-    "ret": 12.7
-   },
-   {
-    "inicio": 1798577474667,
-    "titulo": "York City FC vs. Fleetwood Town FC",
-    "lado": "si",
-    "dur": 0.193,
-    "gan": 8.9,
-    "neta": 6.72,
-    "costo": 71.1,
-    "ret": 12.5
-   },
-   {
-    "inicio": 1797663370703,
-    "titulo": "V-Varen Nagasaki vs. Urawa Red Diamonds",
-    "lado": "si",
-    "dur": 0.721,
-    "gan": 8.76,
-    "neta": 6.7,
-    "costo": 69.24,
-    "ret": 12.7
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8546,
-  "n": 1983,
-  "gan": 5518.85,
-  "nNeta": 787,
-  "neta": 1072.01
+  "conDato": 8565,
+  "n": 1978,
+  "gan": 5164.4,
+  "nNeta": 786,
+  "neta": 1032.95
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2491
+   "n": 2508
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3647
+   "n": 3657
   },
   {
    "et": "1–5 s",
@@ -345,7 +345,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 619
+   "n": 617
   },
   {
    "et": "30 s–5 min",
@@ -355,14 +355,14 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 66
+   "n": 63
   }
  ],
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 438,
-   "gan": 754.26,
+   "n": 437,
+   "gan": 753.26,
    "neta": 58.17,
    "mediana": 0.506
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798311600000,
-   "n": 18
-  },
   {
    "h": 1798315200000,
    "n": 36
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798578000000,
-   "n": 87
+   "n": 129
+  },
+  {
+   "h": 1798581600000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1798579689905,
-   "titulo": "Swansea City AFC vs. Queens Park Rangers FC",
-   "dur": 0.61,
-   "gan": 15.42,
-   "neta": 12.76,
+   "inicio": 1798580498051,
+   "titulo": "Stockport County FC vs. Huddersfield Town AFC",
+   "dur": 2238.894,
+   "gan": 2.28,
+   "neta": 1.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798582589910,
+   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
+   "dur": 0.006,
+   "gan": 0.61,
+   "neta": 0.2,
    "lado": "no"
   },
   {
-   "inicio": 1798579582284,
-   "titulo": "Millwall FC vs. Portsmouth FC",
-   "dur": 0.754,
+   "inicio": 1798582589823,
+   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
+   "dur": 0.05,
+   "gan": 0.56,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798582589546,
+   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
+   "dur": 0.276,
+   "gan": 0.56,
+   "neta": 0.11,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798582421908,
+   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
+   "dur": 2.374,
+   "gan": 2.36,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798581789587,
+   "titulo": "Everton FC vs. Manchester City FC",
+   "dur": 0.374,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798581789494,
+   "titulo": "Everton FC vs. Manchester City FC",
+   "dur": 0.024,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798581786400,
+   "titulo": "Everton FC vs. Manchester City FC",
+   "dur": 3.015,
+   "gan": 4.49,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798581766168,
+   "titulo": "Everton FC vs. Manchester City FC",
+   "dur": 0.273,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798581760309,
+   "titulo": "Everton FC vs. Manchester City FC",
+   "dur": 0.033,
    "gan": 0.7,
-   "neta": 0,
-   "lado": "si"
+   "neta": 0.2,
+   "lado": "no"
   },
   {
-   "inicio": 1798579498524,
+   "inicio": 1798581759864,
    "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 0.072,
-   "gan": 0.54,
-   "neta": 0.24,
+   "dur": 0.445,
+   "gan": 2.23,
+   "neta": 0.16,
    "lado": "no"
   },
   {
-   "inicio": 1798579497810,
+   "inicio": 1798581759679,
    "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 0.027,
-   "gan": 2.72,
-   "neta": 0.06,
+   "dur": 0.086,
+   "gan": 2.44,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798579497430,
+   "inicio": 1798581756763,
    "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 0.151,
-   "gan": 0.73,
-   "neta": 0,
+   "dur": 0.09,
+   "gan": 0.83,
+   "neta": 0.12,
    "lado": "no"
   },
   {
-   "inicio": 1798579496115,
+   "inicio": 1798581756605,
    "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 1.163,
-   "gan": 1.28,
-   "neta": 0,
+   "dur": 0.134,
+   "gan": 0.56,
+   "neta": 0.14,
    "lado": "no"
   },
   {
-   "inicio": 1798579489188,
-   "titulo": "Southampton FC vs. West Ham United FC",
-   "dur": 0.148,
-   "gan": 2.4,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579480461,
-   "titulo": "Middlesbrough FC vs. Bolton Wanderers FC",
-   "dur": 3.637,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579474446,
-   "titulo": "Burnley FC vs. Lincoln City FC",
-   "dur": 0.02,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579474178,
-   "titulo": "Burnley FC vs. Lincoln City FC",
-   "dur": 0.147,
-   "gan": 1.47,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579430849,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 7.094,
-   "gan": 8.78,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798579412901,
-   "titulo": "Birmingham City FC vs. Cardiff City FC",
-   "dur": 0.135,
-   "gan": 0.85,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798579385459,
+   "inicio": 1798581756529,
    "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 0.35,
-   "gan": 0.91,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579377802,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 0.325,
-   "gan": 0.94,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798579340527,
-   "titulo": "Everton FC vs. Manchester City FC",
-   "dur": 3.776,
-   "gan": 0.85,
-   "neta": 0,
+   "dur": 0.07,
+   "gan": 0.78,
+   "neta": 0.28,
    "lado": "no"
   }
  ]
