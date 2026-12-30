@@ -1,21 +1,21 @@
 {
- "actualizado": 1798625046172,
- "inicio": 1797670101796,
+ "actualizado": 1798628064583,
+ "inicio": 1797673149756,
  "ejecucion": {
-  "inicio": 1798622045798,
-  "fin": 1798625046172,
-  "mensajes": 6369239,
-  "reconexiones": 0,
-  "eventos": 489,
+  "inicio": 1798625064162,
+  "fin": 1798628064583,
+  "mensajes": 6295075,
+  "reconexiones": 1,
+  "eventos": 492,
   "errores": [],
-  "nuevos": 15,
-  "nuevosRentables": 1,
-  "nuevosNeta": 9.87
+  "nuevos": 2,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8712,
- "falsos": 3316,
+ "total": 8710,
+ "falsos": 3315,
  "largos": {
-  "episodios": 24543,
+  "episodios": 24549,
   "eventos": 125,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3664,
-   "gan": 10529.14,
-   "nNeta": 1466,
-   "neta": 2583.93
+   "n": 3660,
+   "gan": 10523.05,
+   "nNeta": 1462,
+   "neta": 2580.61
   },
   {
    "s": 2,
-   "n": 1598,
-   "gan": 4303.64,
-   "nNeta": 628,
-   "neta": 826.9
+   "n": 1594,
+   "gan": 4297.55,
+   "nNeta": 624,
+   "neta": 823.58
   },
   {
    "s": 5,
-   "n": 870,
-   "gan": 2230.72,
-   "nNeta": 357,
-   "neta": 411.14
+   "n": 866,
+   "gan": 2224.63,
+   "nNeta": 353,
+   "neta": 407.82
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 125.56
   }
  ],
- "rentables": 3166,
+ "rentables": 3164,
  "porCapital": [
   {
    "capital": 500,
    "ops": 81,
-   "descartadas": 633,
+   "descartadas": 629,
    "neta": 189.97,
-   "dias": 11.01,
-   "semana": 120.82
+   "dias": 11.02,
+   "semana": 120.67
   },
   {
    "capital": 1000,
    "ops": 96,
-   "descartadas": 633,
+   "descartadas": 629,
    "neta": 264.54,
-   "dias": 11.01,
-   "semana": 168.24
+   "dias": 11.02,
+   "semana": 168.03
   },
   {
    "capital": 2000,
    "ops": 118,
-   "descartadas": 633,
+   "descartadas": 629,
    "neta": 358.54,
-   "dias": 11.01,
-   "semana": 228.02
+   "dias": 11.02,
+   "semana": 227.74
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 51.7,
-   "episodios": 1298,
+   "horas": 52.5,
+   "episodios": 1300,
    "sospechosas": 11,
    "realistaNeta": 128.35,
    "capital": {
@@ -320,11 +320,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8635,
-  "n": 2003,
-  "gan": 5154.45,
-  "nNeta": 804,
-  "neta": 1047.95
+  "conDato": 8633,
+  "n": 1999,
+  "gan": 5148.36,
+  "nNeta": 800,
+  "neta": 1044.63
  },
  "duraciones": [
   {
@@ -335,7 +335,7 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3687
+   "n": 3689
   },
   {
    "et": "1–5 s",
@@ -345,7 +345,7 @@
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 618
+   "n": 614
   },
   {
    "et": "30 s–5 min",
@@ -410,10 +410,10 @@
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "n": 184,
-   "gan": 486.32,
-   "neta": 39.32,
-   "mediana": 0.254
+   "n": 180,
+   "gan": 480.63,
+   "neta": 36.06,
+   "mediana": 0.245
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -717,10 +717,26 @@
   },
   {
    "h": 1798624800000,
-   "n": 2
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798626557249,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 0.367,
+   "gan": 0.76,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798626336735,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 0.231,
+   "gan": 1.27,
+   "neta": 0.65,
+   "lado": "si"
+  },
   {
    "inicio": 1798624808099,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
@@ -824,22 +840,6 @@
    "gan": 14.91,
    "neta": 10.36,
    "lado": "no"
-  },
-  {
-   "inicio": 1798622354319,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.064,
-   "gan": 0.68,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798622129010,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 1.025,
-   "gan": 1.16,
-   "neta": 0.23,
-   "lado": "si"
   }
  ]
 }
