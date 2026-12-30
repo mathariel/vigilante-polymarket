@@ -1,48 +1,48 @@
 {
- "actualizado": 1798670351219,
+ "actualizado": 1798673371170,
  "inicio": 1797703398402,
  "ejecucion": {
-  "inicio": 1798667350958,
-  "fin": 1798670351219,
-  "mensajes": 6776327,
+  "inicio": 1798670370795,
+  "fin": 1798673371170,
+  "mensajes": 6213964,
   "reconexiones": 0,
-  "eventos": 468,
+  "eventos": 469,
   "errores": [],
-  "nuevos": 16,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 3.51
  },
- "total": 8641,
- "falsos": 3169,
+ "total": 8608,
+ "falsos": 3141,
  "largos": {
-  "episodios": 24809,
-  "eventos": 127,
+  "episodios": 24875,
+  "eventos": 128,
   "dias": 7
  },
  "enEspera": {
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.298,
+ "mediana": 0.297,
  "captura": [
   {
    "s": 0.5,
-   "n": 3508,
-   "gan": 10563.45,
-   "nNeta": 1412,
-   "neta": 2544.4
+   "n": 3496,
+   "gan": 10550.16,
+   "nNeta": 1410,
+   "neta": 2547
   },
   {
    "s": 2,
-   "n": 1542,
-   "gan": 4433.79,
+   "n": 1540,
+   "gan": 4429.41,
    "nNeta": 609,
    "neta": 852.74
   },
   {
    "s": 5,
-   "n": 829,
-   "gan": 2174.97,
+   "n": 828,
+   "gan": 2171.91,
    "nNeta": 343,
    "neta": 396.59
   },
@@ -54,31 +54,31 @@
    "neta": 120.1
   }
  ],
- "rentables": 3153,
+ "rentables": 3146,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
    "descartadas": 614,
    "neta": 205,
-   "dias": 11.18,
-   "semana": 128.39
+   "dias": 11.2,
+   "semana": 128.13
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 614,
    "neta": 282.54,
-   "dias": 11.18,
-   "semana": 176.95
+   "dias": 11.2,
+   "semana": 176.59
   },
   {
    "capital": 2000,
    "ops": 117,
    "descartadas": 614,
    "neta": 381.76,
-   "dias": 11.18,
-   "semana": 239.09
+   "dias": 11.2,
+   "semana": 238.6
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 64.2,
-   "episodios": 2036,
-   "sospechosas": 20,
-   "realistaNeta": 215.23,
+   "horas": 65,
+   "episodios": 2038,
+   "sospechosas": 21,
+   "realistaNeta": 218.74,
    "capital": {
     "500": 90.14,
     "1000": 93.7,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 76,
+  "n": 77,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8565,
-  "n": 1919,
-  "gan": 5317.93,
-  "nNeta": 786,
-  "neta": 1077.82
+  "conDato": 8531,
+  "n": 1917,
+  "gan": 5315.79,
+  "nNeta": 787,
+  "neta": 1081.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2657
+   "n": 2649
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3588
+   "n": 3569
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1564
+   "n": 1559
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 590
+   "n": 589
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798401600000,
-   "n": 256
-  },
   {
    "h": 1798405200000,
    "n": 11
@@ -718,9 +714,29 @@
   {
    "h": 1798668000000,
    "n": 4
+  },
+  {
+   "h": 1798671600000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798671620910,
+   "titulo": "Highest temperature in Paris on December 31?",
+   "dur": 0.683,
+   "gan": 1.3,
+   "neta": 1.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798671620904,
+   "titulo": "Highest temperature in Paris on December 31?",
+   "dur": 0,
+   "gan": 3.61,
+   "neta": 3.58,
+   "lado": "si"
+  },
   {
    "inicio": 1798668430270,
    "titulo": "Aston Villa FC vs. Liverpool FC",
@@ -823,22 +839,6 @@
    "dur": 0.131,
    "gan": 1.1,
    "neta": 0.83,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667412432,
-   "titulo": "Ipswich Town FC vs. Chelsea FC",
-   "dur": 0.119,
-   "gan": 0.52,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667412284,
-   "titulo": "Ipswich Town FC vs. Chelsea FC",
-   "dur": 0.124,
-   "gan": 1.09,
-   "neta": 0.82,
    "lado": "si"
   }
  ]
