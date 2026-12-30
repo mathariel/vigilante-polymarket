@@ -1,22 +1,22 @@
 {
- "actualizado": 1798649193026,
- "inicio": 1797688223957,
+ "actualizado": 1798652213241,
+ "inicio": 1797691285632,
  "ejecucion": {
-  "inicio": 1798646192658,
-  "fin": 1798649193026,
-  "mensajes": 7781384,
+  "inicio": 1798649212856,
+  "fin": 1798652213241,
+  "mensajes": 7553944,
   "reconexiones": 0,
-  "eventos": 495,
+  "eventos": 499,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 4,
-  "nuevosNeta": 1.8
+  "nuevos": 14,
+  "nuevosRentables": 2,
+  "nuevosNeta": 2.86
  },
- "total": 8568,
- "falsos": 3245,
+ "total": 8516,
+ "falsos": 3240,
  "largos": {
-  "episodios": 24779,
-  "eventos": 127,
+  "episodios": 24840,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3560,
-   "gan": 10153.42,
-   "nNeta": 1437,
-   "neta": 2456.33
+   "n": 3533,
+   "gan": 10127.62,
+   "nNeta": 1436,
+   "neta": 2457.1
   },
   {
    "s": 2,
-   "n": 1567,
-   "gan": 4125.46,
-   "nNeta": 622,
-   "neta": 804.27
+   "n": 1555,
+   "gan": 4103.7,
+   "nNeta": 619,
+   "neta": 804.58
   },
   {
    "s": 5,
-   "n": 854,
-   "gan": 2183.28,
-   "nNeta": 352,
-   "neta": 406.54
+   "n": 847,
+   "gan": 2171.99,
+   "nNeta": 350,
+   "neta": 405.97
   },
   {
    "s": 30,
-   "n": 246,
-   "gan": 642.39,
+   "n": 245,
+   "gan": 638.29,
    "nNeta": 125,
    "neta": 125.79
   }
  ],
- "rentables": 3145,
+ "rentables": 3150,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 80,
-   "descartadas": 626,
-   "neta": 172.69,
-   "dias": 11.09,
-   "semana": 109.03
+   "ops": 81,
+   "descartadas": 624,
+   "neta": 175.18,
+   "dias": 11.12,
+   "semana": 110.26
   },
   {
    "capital": 1000,
-   "ops": 95,
-   "descartadas": 626,
-   "neta": 246.67,
-   "dias": 11.09,
-   "semana": 155.74
+   "ops": 96,
+   "descartadas": 624,
+   "neta": 249.16,
+   "dias": 11.12,
+   "semana": 156.82
   },
   {
    "capital": 2000,
-   "ops": 117,
-   "descartadas": 626,
-   "neta": 340.67,
-   "dias": 11.09,
-   "semana": 215.09
+   "ops": 118,
+   "descartadas": 624,
+   "neta": 343.16,
+   "dias": 11.12,
+   "semana": 215.98
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 58.3,
-   "episodios": 1396,
+   "horas": 59.2,
+   "episodios": 1410,
    "sospechosas": 16,
-   "realistaNeta": 136.42,
+   "realistaNeta": 139.28,
    "capital": {
-    "500": 47.45,
-    "1000": 47.45,
-    "2000": 47.45
+    "500": 49.94,
+    "1000": 49.94,
+    "2000": 49.94
    },
    "cumple": true
   }
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8489,
-  "n": 1951,
-  "gan": 4950.26,
-  "nNeta": 796,
-  "neta": 1025.14
+  "conDato": 8437,
+  "n": 1935,
+  "gan": 4922.04,
+  "nNeta": 795,
+  "neta": 1026.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2515
+   "n": 2507
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3617
+   "n": 3592
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1578
+   "n": 1566
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 608
+   "n": 602
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 194
+   "n": 193
   },
   {
    "et": "> 5 min",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 371,
-   "gan": 486.52,
-   "neta": 21.08,
-   "mediana": 0.251
+   "n": 362,
+   "gan": 476.94,
+   "neta": 19.5,
+   "mediana": 0.244
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798380000000,
-   "n": 41
-  },
   {
    "h": 1798383600000,
    "n": 90
@@ -717,10 +713,126 @@
   },
   {
    "h": 1798646400000,
-   "n": 19
+   "n": 24
+  },
+  {
+   "h": 1798650000000,
+   "n": 9
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798652145592,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.246,
+   "gan": 0.63,
+   "neta": 0.02,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798651759794,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 2.286,
+   "gan": 1.35,
+   "neta": 0.19,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798651759786,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.004,
+   "gan": 1.55,
+   "neta": 0.63,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798651759777,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.004,
+   "gan": 1.1,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798651759774,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.001,
+   "gan": 0.52,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798651759769,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.004,
+   "gan": 0.95,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798651710832,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 1.092,
+   "gan": 21.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798650904673,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.952,
+   "gan": 1,
+   "neta": 0.45,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798650904638,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.023,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649516844,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 0.925,
+   "gan": 0.8,
+   "neta": 0.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798649516657,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 0.186,
+   "gan": 0.72,
+   "neta": 0.2,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798649516445,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 0.211,
+   "gan": 0.53,
+   "neta": 0.05,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798649506993,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 0.005,
+   "gan": 0.54,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798649501368,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 0.025,
+   "gan": 0.93,
+   "neta": 0.63,
+   "lado": "si"
+  },
   {
    "inicio": 1798649100865,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
@@ -728,118 +840,6 @@
    "gan": 1.06,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798649098107,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.151,
-   "gan": 2.61,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649080364,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.146,
-   "gan": 0.64,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649076890,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.108,
-   "gan": 0.71,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649076700,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.014,
-   "gan": 1.64,
-   "neta": 0.32,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649076337,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.355,
-   "gan": 0.56,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649074928,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.958,
-   "gan": 0.6,
-   "neta": 0.04,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798648377726,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 2.336,
-   "gan": 2.2,
-   "neta": 1.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798648083769,
-   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
-   "dur": 0.661,
-   "gan": 0.96,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798648074264,
-   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
-   "dur": 9.35,
-   "gan": 1,
-   "neta": 0.27,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798648023683,
-   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
-   "dur": 0.831,
-   "gan": 0.62,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798647572913,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.748,
-   "gan": 0.6,
-   "neta": 0.07,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798647572889,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.009,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798647572823,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.055,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798647482346,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.006,
-   "gan": 0.6,
-   "neta": 0.08,
-   "lado": "si"
   }
  ]
 }
