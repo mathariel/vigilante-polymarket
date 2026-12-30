@@ -1,21 +1,21 @@
 {
- "actualizado": 1798652213241,
+ "actualizado": 1798655233298,
  "inicio": 1797691285632,
  "ejecucion": {
-  "inicio": 1798649212856,
-  "fin": 1798652213241,
-  "mensajes": 7553944,
+  "inicio": 1798652232926,
+  "fin": 1798655233298,
+  "mensajes": 7652706,
   "reconexiones": 0,
-  "eventos": 499,
+  "eventos": 500,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 2,
-  "nuevosNeta": 2.86
+  "nuevos": 32,
+  "nuevosRentables": 3,
+  "nuevosNeta": 37.07
  },
- "total": 8516,
- "falsos": 3240,
+ "total": 8499,
+ "falsos": 3218,
  "largos": {
-  "episodios": 24840,
+  "episodios": 24883,
   "eventos": 126,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3533,
-   "gan": 10127.62,
-   "nNeta": 1436,
-   "neta": 2457.1
+   "n": 3525,
+   "gan": 10183.96,
+   "nNeta": 1439,
+   "neta": 2494.94
   },
   {
    "s": 2,
-   "n": 1555,
-   "gan": 4103.7,
-   "nNeta": 619,
-   "neta": 804.58
+   "n": 1553,
+   "gan": 4165.02,
+   "nNeta": 622,
+   "neta": 841.65
   },
   {
    "s": 5,
-   "n": 847,
-   "gan": 2171.99,
-   "nNeta": 350,
-   "neta": 405.97
+   "n": 844,
+   "gan": 2166.76,
+   "nNeta": 351,
+   "neta": 405.99
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 125.79
   }
  ],
- "rentables": 3150,
+ "rentables": 3167,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
-   "descartadas": 624,
-   "neta": 175.18,
-   "dias": 11.12,
-   "semana": 110.26
+   "ops": 82,
+   "descartadas": 625,
+   "neta": 211.01,
+   "dias": 11.16,
+   "semana": 132.39
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 624,
-   "neta": 249.16,
-   "dias": 11.12,
-   "semana": 156.82
+   "ops": 97,
+   "descartadas": 625,
+   "neta": 285.93,
+   "dias": 11.16,
+   "semana": 179.4
   },
   {
    "capital": 2000,
-   "ops": 118,
-   "descartadas": 624,
-   "neta": 343.16,
-   "dias": 11.12,
-   "semana": 215.98
+   "ops": 119,
+   "descartadas": 625,
+   "neta": 379.93,
+   "dias": 11.16,
+   "semana": 238.38
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 59.2,
-   "episodios": 1410,
-   "sospechosas": 16,
-   "realistaNeta": 139.28,
+   "horas": 60,
+   "episodios": 1442,
+   "sospechosas": 18,
+   "realistaNeta": 176.35,
    "capital": {
-    "500": 49.94,
-    "1000": 49.94,
-    "2000": 49.94
+    "500": 86.05,
+    "1000": 86.99,
+    "2000": 86.99
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 79,
+  "n": 81,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8437,
-  "n": 1935,
-  "gan": 4922.04,
-  "nNeta": 795,
-  "neta": 1026.37
+  "conDato": 8418,
+  "n": 1931,
+  "gan": 4979.85,
+  "nNeta": 797,
+  "neta": 1063.16
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2507
+   "n": 2510
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3592
+   "n": 3579
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1566
+   "n": 1562
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 602
+   "n": 599
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798383600000,
-   "n": 90
-  },
   {
    "h": 1798387200000,
    "n": 243
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798650000000,
-   "n": 9
+   "n": 34
+  },
+  {
+   "h": 1798653600000,
+   "n": 7
   }
  ],
  "recientes": [
   {
-   "inicio": 1798652145592,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.246,
-   "gan": 0.63,
+   "inicio": 1798655133102,
+   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
+   "dur": 0.113,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798655131760,
+   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
+   "dur": 0.352,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798655041883,
+   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
+   "dur": 0.168,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798654506034,
+   "titulo": "OpenRouter token usage week of December 28?",
+   "dur": 0.005,
+   "gan": 0.75,
+   "neta": 0.14,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798654182333,
+   "titulo": "CD Feirense vs. CD Tondela",
+   "dur": 0.599,
+   "gan": 0.79,
+   "neta": 0.03,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798654050393,
+   "titulo": "Wydad Athletic Club vs. AS FAR",
+   "dur": 0.027,
+   "gan": 0.51,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798654008770,
+   "titulo": "CD Feirense vs. CD Tondela",
+   "dur": 0.011,
+   "gan": 0.65,
    "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798651759794,
+   "inicio": 1798653404023,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 2.286,
-   "gan": 1.35,
-   "neta": 0.19,
+   "dur": 2.89,
+   "gan": 3.47,
+   "neta": 2.88,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798653386537,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.327,
+   "gan": 0.5,
+   "neta": 0.46,
    "lado": "no"
   },
   {
-   "inicio": 1798651759786,
+   "inicio": 1798652645647,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.004,
-   "gan": 1.55,
-   "neta": 0.63,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798651759777,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.004,
-   "gan": 1.1,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798651759774,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.001,
+   "dur": 0.224,
    "gan": 0.52,
-   "neta": 0.01,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798651759769,
+   "inicio": 1798652645622,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
    "dur": 0.004,
-   "gan": 0.95,
-   "neta": 0.03,
+   "gan": 0.52,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798651710832,
+   "inicio": 1798652645617,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 1.092,
-   "gan": 21.01,
-   "neta": 0,
+   "dur": 0.004,
+   "gan": 0.97,
+   "neta": 0.28,
    "lado": "no"
   },
   {
-   "inicio": 1798650904673,
+   "inicio": 1798652645587,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.952,
-   "gan": 1,
-   "neta": 0.45,
+   "dur": 0.028,
+   "gan": 0.52,
+   "neta": 0.22,
    "lado": "no"
   },
   {
-   "inicio": 1798650904638,
+   "inicio": 1798652645552,
    "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.023,
+   "dur": 0,
+   "gan": 0.74,
+   "neta": 0.13,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798652643025,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.141,
    "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798649516844,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 0.925,
-   "gan": 0.8,
-   "neta": 0.31,
+   "neta": 0.34,
    "lado": "si"
-  },
-  {
-   "inicio": 1798649516657,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 0.186,
-   "gan": 0.72,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798649516445,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 0.211,
-   "gan": 0.53,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798649506993,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 0.005,
-   "gan": 0.54,
-   "neta": 0.12,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798649501368,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 0.025,
-   "gan": 0.93,
-   "neta": 0.63,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798649100865,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.471,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
