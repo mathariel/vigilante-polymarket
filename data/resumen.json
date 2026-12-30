@@ -1,21 +1,21 @@
 {
- "actualizado": 1798622026981,
+ "actualizado": 1798625046172,
  "inicio": 1797670101796,
  "ejecucion": {
-  "inicio": 1798619026613,
-  "fin": 1798622026981,
-  "mensajes": 6746849,
-  "reconexiones": 2,
-  "eventos": 491,
+  "inicio": 1798622045798,
+  "fin": 1798625046172,
+  "mensajes": 6369239,
+  "reconexiones": 0,
+  "eventos": 489,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 15,
+  "nuevosRentables": 1,
+  "nuevosNeta": 9.87
  },
- "total": 8700,
- "falsos": 3318,
+ "total": 8712,
+ "falsos": 3316,
  "largos": {
-  "episodios": 24550,
+  "episodios": 24543,
   "eventos": 125,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3660,
-   "gan": 10536.36,
-   "nNeta": 1464,
-   "neta": 2573.76
+   "n": 3664,
+   "gan": 10529.14,
+   "nNeta": 1466,
+   "neta": 2583.93
   },
   {
    "s": 2,
-   "n": 1595,
-   "gan": 4287.32,
-   "nNeta": 627,
-   "neta": 817.03
+   "n": 1598,
+   "gan": 4303.64,
+   "nNeta": 628,
+   "neta": 826.9
   },
   {
    "s": 5,
-   "n": 869,
-   "gan": 2230.08,
+   "n": 870,
+   "gan": 2230.72,
    "nNeta": 357,
    "neta": 411.14
   },
@@ -54,31 +54,31 @@
    "neta": 125.56
   }
  ],
- "rentables": 3162,
+ "rentables": 3166,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 80,
+   "ops": 81,
    "descartadas": 633,
-   "neta": 180.1,
-   "dias": 10.99,
-   "semana": 114.77
+   "neta": 189.97,
+   "dias": 11.01,
+   "semana": 120.82
   },
   {
    "capital": 1000,
-   "ops": 95,
+   "ops": 96,
    "descartadas": 633,
-   "neta": 254.67,
-   "dias": 10.99,
-   "semana": 162.28
+   "neta": 264.54,
+   "dias": 11.01,
+   "semana": 168.24
   },
   {
    "capital": 2000,
-   "ops": 117,
+   "ops": 118,
    "descartadas": 633,
-   "neta": 348.67,
-   "dias": 10.99,
-   "semana": 222.18
+   "neta": 358.54,
+   "dias": 11.01,
+   "semana": 228.02
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 50.8,
-   "episodios": 1283,
+   "horas": 51.7,
+   "episodios": 1298,
    "sospechosas": 11,
-   "realistaNeta": 118.48,
+   "realistaNeta": 128.35,
    "capital": {
-    "500": 30.23,
-    "1000": 30.23,
-    "2000": 30.23
+    "500": 40.1,
+    "1000": 40.1,
+    "2000": 40.1
    },
    "cumple": true
   }
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8623,
-  "n": 2000,
-  "gan": 5144.9,
-  "nNeta": 803,
-  "neta": 1038.08
+  "conDato": 8635,
+  "n": 2003,
+  "gan": 5154.45,
+  "nNeta": 804,
+  "neta": 1047.95
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2518
+   "n": 2522
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3682
+   "n": 3687
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1627
+   "n": 1629
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 617
+   "n": 618
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798358400000,
-   "n": 3
-  },
   {
    "h": 1798362000000,
    "n": 20
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798621200000,
-   "n": 3
+   "n": 16
+  },
+  {
+   "h": 1798624800000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1798621469716,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC - Halftime Result",
-   "dur": 1.03,
-   "gan": 0.65,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798621464884,
+   "inicio": 1798624808099,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.652,
-   "gan": 0.82,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798621392429,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.194,
-   "gan": 0.55,
-   "neta": 0.33,
+   "dur": 0.497,
+   "gan": 0.63,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798620367075,
+   "inicio": 1798624808052,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.499,
-   "gan": 0.69,
+   "dur": 0.001,
+   "gan": 0.54,
+   "neta": 0.05,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798622841074,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 1.84,
+   "gan": 2.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798622811350,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 18,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798622758624,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 0.026,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798622757918,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 0.646,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798622600967,
+   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
+   "dur": 0.107,
+   "gan": 0.85,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620366969,
+   "inicio": 1798622574042,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.102,
-   "gan": 1.41,
+   "dur": 2.186,
+   "gan": 0.63,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620366113,
+   "inicio": 1798622559008,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.85,
-   "gan": 0.55,
+   "dur": 0.02,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620365674,
+   "inicio": 1798622558245,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.051,
-   "gan": 0.52,
+   "dur": 0.026,
+   "gan": 0.51,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620365617,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.036,
-   "gan": 1.46,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798620357832,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.275,
-   "gan": 1.06,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798620357286,
+   "inicio": 1798622556865,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
    "dur": 0.388,
-   "gan": 0.57,
+   "gan": 2.16,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620348550,
+   "inicio": 1798622542982,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.1,
-   "gan": 0.55,
+   "dur": 0.202,
+   "gan": 1.28,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798620348341,
+   "inicio": 1798622376557,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.103,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
+   "dur": 4.69,
+   "gan": 14.91,
+   "neta": 10.36,
+   "lado": "no"
   },
   {
-   "inicio": 1798620315977,
+   "inicio": 1798622354319,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.092,
-   "gan": 1.2,
+   "dur": 0.064,
+   "gan": 0.68,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798620315508,
+   "inicio": 1798622129010,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.258,
-   "gan": 0.92,
-   "neta": 0.16,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798616231536,
-   "titulo": "Elon Musk # tweets December 29 - January 5, 2027?",
-   "dur": 32.418,
-   "gan": 0.9,
-   "neta": 0.19,
+   "dur": 1.025,
+   "gan": 1.16,
+   "neta": 0.23,
    "lado": "si"
   }
  ]
