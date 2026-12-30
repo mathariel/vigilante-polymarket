@@ -1,21 +1,21 @@
 {
- "actualizado": 1798603890188,
- "inicio": 1797666019141,
+ "actualizado": 1798606914905,
+ "inicio": 1797670101796,
  "ejecucion": {
-  "inicio": 1798600889789,
-  "fin": 1798603890188,
-  "mensajes": 6598261,
+  "inicio": 1798603914513,
+  "fin": 1798606914905,
+  "mensajes": 6668266,
   "reconexiones": 0,
-  "eventos": 463,
+  "eventos": 461,
   "errores": [],
-  "nuevos": 38,
+  "nuevos": 14,
   "nuevosRentables": 3,
-  "nuevosNeta": 0.67
+  "nuevosNeta": 0.36
  },
- "total": 8651,
- "falsos": 3261,
+ "total": 8666,
+ "falsos": 3275,
  "largos": {
-  "episodios": 24632,
+  "episodios": 24607,
   "eventos": 123,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3633,
-   "gan": 10512.89,
-   "nNeta": 1446,
-   "neta": 2568.85
+   "n": 3643,
+   "gan": 10521.71,
+   "nNeta": 1450,
+   "neta": 2569.66
   },
   {
    "s": 2,
-   "n": 1579,
-   "gan": 4272.66,
-   "nNeta": 615,
-   "neta": 813.64
+   "n": 1586,
+   "gan": 4278.54,
+   "nNeta": 619,
+   "neta": 814.29
   },
   {
    "s": 5,
-   "n": 863,
-   "gan": 2223.99,
-   "nNeta": 353,
-   "neta": 409.29
+   "n": 866,
+   "gan": 2226.44,
+   "nNeta": 354,
+   "neta": 409.58
   },
   {
    "s": 30,
-   "n": 250,
-   "gan": 675.51,
-   "nNeta": 122,
-   "neta": 125.08
+   "n": 251,
+   "gan": 676.19,
+   "nNeta": 123,
+   "neta": 125.37
   }
  ],
- "rentables": 3136,
+ "rentables": 3141,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 621,
+   "descartadas": 625,
    "neta": 180.1,
-   "dias": 10.78,
-   "semana": 117
+   "dias": 10.81,
+   "semana": 116.62
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 621,
+   "descartadas": 625,
    "neta": 254.67,
-   "dias": 10.78,
-   "semana": 165.44
+   "dias": 10.81,
+   "semana": 164.9
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 621,
+   "descartadas": 625,
    "neta": 348.67,
-   "dias": 10.78,
-   "semana": 226.51
+   "dias": 10.81,
+   "semana": 225.77
   }
  ],
  "maxBloqueoH": 24,
@@ -198,11 +198,11 @@
   },
   {
    "lunes": "2026-12-28",
-   "dias": 2,
-   "horas": 45.8,
-   "episodios": 1234,
+   "dias": 3,
+   "horas": 46.7,
+   "episodios": 1249,
    "sospechosas": 11,
-   "realistaNeta": 115.01,
+   "realistaNeta": 115.66,
    "capital": {
     "500": 30.23,
     "1000": 30.23,
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8574,
-  "n": 1984,
-  "gan": 5130.59,
-  "nNeta": 791,
-  "neta": 1034.61
+  "conDato": 8589,
+  "n": 1991,
+  "gan": 5136.47,
+  "nNeta": 795,
+  "neta": 1035.26
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2509
+   "n": 2511
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3662
+   "n": 3666
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1613
+   "n": 1619
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 613
+   "n": 615
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 194
+   "n": 195
   },
   {
    "et": "> 5 min",
@@ -361,10 +361,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 442,
-   "gan": 756.99,
-   "neta": 58.91,
-   "mediana": 0.533
+   "n": 456,
+   "gan": 768.35,
+   "neta": 59.57,
+   "mediana": 0.554
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798333200000,
-   "n": 1
-  },
   {
    "h": 1798336800000,
    "n": 15
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798603200000,
-   "n": 2
+   "n": 13
+  },
+  {
+   "h": 1798606800000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1798603881935,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 7.857,
-   "gan": 0.68,
-   "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798603763403,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 56.918,
-   "gan": 0.54,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798602247293,
+   "inicio": 1798606875115,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.805,
-   "gan": 0.65,
-   "neta": 0.05,
+   "dur": 6.023,
+   "gan": 1.04,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798602146758,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 3.246,
-   "gan": 0.7,
+   "inicio": 1798606866662,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.887,
+   "gan": 0.83,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798602100802,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.103,
-   "gan": 0.61,
+   "inicio": 1798606842270,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.203,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798602099973,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.103,
-   "gan": 0.61,
+   "inicio": 1798606837462,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.103,
+   "gan": 0.86,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798602099319,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.173,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798606626896,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.799,
+   "gan": 0.85,
+   "neta": 0.14,
+   "lado": "no"
   },
   {
-   "inicio": 1798602098772,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.03,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798602097751,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.026,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798602096755,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.024,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798602095733,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.022,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798602094109,
-   "titulo": "Next Grok Model (4.8+) released on...?",
+   "inicio": 1798606625382,
+   "titulo": "Test Match: Australia vs New Zealand",
    "dur": 0.004,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
+   "gan": 0.85,
+   "neta": 0.14,
+   "lado": "no"
   },
   {
-   "inicio": 1798602094006,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.024,
-   "gan": 0.59,
+   "inicio": 1798606625372,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.009,
+   "gan": 0.55,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798602092939,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 0.001,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
+   "inicio": 1798606605378,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.801,
+   "gan": 0.58,
+   "neta": 0.16,
+   "lado": "no"
   },
   {
-   "inicio": 1798602089037,
-   "titulo": "Next Grok Model (4.8+) released on...?",
-   "dur": 1.808,
-   "gan": 0.52,
+   "inicio": 1798606601564,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 2.162,
+   "gan": 1.2,
+   "neta": 0.22,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798606573728,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 10.651,
+   "gan": 1.15,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798605987610,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.476,
+   "gan": 0.92,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798605976766,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.307,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798605188935,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 1.299,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798604535073,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 4.721,
+   "gan": 0.78,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798603874003,
+   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
+   "dur": 68.014,
+   "gan": 0.68,
+   "neta": 0.29,
    "lado": "si"
   }
  ]
