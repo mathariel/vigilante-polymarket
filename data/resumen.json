@@ -1,21 +1,21 @@
 {
- "actualizado": 1798628064583,
+ "actualizado": 1798631082091,
  "inicio": 1797673149756,
  "ejecucion": {
-  "inicio": 1798625064162,
-  "fin": 1798628064583,
-  "mensajes": 6295075,
-  "reconexiones": 1,
-  "eventos": 492,
+  "inicio": 1798628081661,
+  "fin": 1798631082091,
+  "mensajes": 6731849,
+  "reconexiones": 3,
+  "eventos": 494,
   "errores": [],
   "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8710,
- "falsos": 3315,
+ "total": 8702,
+ "falsos": 3316,
  "largos": {
-  "episodios": 24549,
+  "episodios": 24559,
   "eventos": 125,
   "dias": 7
  },
@@ -23,33 +23,33 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.308,
+ "mediana": 0.307,
  "captura": [
   {
    "s": 0.5,
-   "n": 3660,
-   "gan": 10523.05,
-   "nNeta": 1462,
-   "neta": 2580.61
+   "n": 3651,
+   "gan": 10486.36,
+   "nNeta": 1461,
+   "neta": 2559.49
   },
   {
    "s": 2,
-   "n": 1594,
-   "gan": 4297.55,
+   "n": 1588,
+   "gan": 4292.27,
    "nNeta": 624,
    "neta": 823.58
   },
   {
    "s": 5,
-   "n": 866,
-   "gan": 2224.63,
+   "n": 861,
+   "gan": 2220.22,
    "nNeta": 353,
    "neta": 407.82
   },
   {
    "s": 30,
-   "n": 252,
-   "gan": 677.09,
+   "n": 250,
+   "gan": 675.67,
    "nNeta": 124,
    "neta": 125.56
   }
@@ -61,24 +61,24 @@
    "ops": 81,
    "descartadas": 629,
    "neta": 189.97,
-   "dias": 11.02,
-   "semana": 120.67
+   "dias": 11,
+   "semana": 120.87
   },
   {
    "capital": 1000,
    "ops": 96,
    "descartadas": 629,
    "neta": 264.54,
-   "dias": 11.02,
-   "semana": 168.03
+   "dias": 11,
+   "semana": 168.31
   },
   {
    "capital": 2000,
    "ops": 118,
    "descartadas": 629,
    "neta": 358.54,
-   "dias": 11.02,
-   "semana": 227.74
+   "dias": 11,
+   "semana": 228.12
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 52.5,
-   "episodios": 1300,
+   "horas": 53.3,
+   "episodios": 1302,
    "sospechosas": 11,
    "realistaNeta": 128.35,
    "capital": {
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 77,
+  "n": 76,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8633,
-  "n": 1999,
-  "gan": 5148.36,
+  "conDato": 8626,
+  "n": 1993,
+  "gan": 5143.08,
   "nNeta": 800,
   "neta": 1044.63
  },
@@ -330,27 +330,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2522
+   "n": 2524
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3689
+   "n": 3686
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1629
+   "n": 1627
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 614
+   "n": 611
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 196
+   "n": 194
   },
   {
    "et": "> 5 min",
@@ -717,10 +717,26 @@
   },
   {
    "h": 1798624800000,
-   "n": 4
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798628178934,
+   "titulo": "Highest temperature in Karachi on December 30?",
+   "dur": 0.012,
+   "gan": 0.53,
+   "neta": 0.52,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798628178929,
+   "titulo": "Highest temperature in Karachi on December 30?",
+   "dur": 0.004,
+   "gan": 1.97,
+   "neta": 1.93,
+   "lado": "si"
+  },
   {
    "inicio": 1798626557249,
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
@@ -824,22 +840,6 @@
    "gan": 2.16,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1798622542982,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.202,
-   "gan": 1.28,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798622376557,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 4.69,
-   "gan": 14.91,
-   "neta": 10.36,
-   "lado": "no"
   }
  ]
 }
