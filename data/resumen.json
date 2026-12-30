@@ -1,21 +1,21 @@
 {
- "actualizado": 1798667326513,
- "inicio": 1797697281387,
+ "actualizado": 1798670351219,
+ "inicio": 1797703398402,
  "ejecucion": {
-  "inicio": 1798664326121,
-  "fin": 1798667326513,
-  "mensajes": 9458669,
+  "inicio": 1798667350958,
+  "fin": 1798670351219,
+  "mensajes": 6776327,
   "reconexiones": 0,
-  "eventos": 493,
+  "eventos": 468,
   "errores": [],
-  "nuevos": 209,
-  "nuevosRentables": 13,
-  "nuevosNeta": 36.23
+  "nuevos": 16,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8659,
- "falsos": 3176,
+ "total": 8641,
+ "falsos": 3169,
  "largos": {
-  "episodios": 24780,
+  "episodios": 24809,
   "eventos": 127,
   "dias": 7
  },
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3517,
-   "gan": 10563.7,
-   "nNeta": 1414,
-   "neta": 2542.76
+   "n": 3508,
+   "gan": 10563.45,
+   "nNeta": 1412,
+   "neta": 2544.4
   },
   {
    "s": 2,
    "n": 1542,
-   "gan": 4425.49,
-   "nNeta": 610,
-   "neta": 852.86
+   "gan": 4433.79,
+   "nNeta": 609,
+   "neta": 852.74
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 120.1
   }
  ],
- "rentables": 3148,
+ "rentables": 3153,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 615,
+   "descartadas": 614,
    "neta": 205,
-   "dias": 11.15,
-   "semana": 128.67
+   "dias": 11.18,
+   "semana": 128.39
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 615,
+   "descartadas": 614,
    "neta": 282.54,
-   "dias": 11.15,
-   "semana": 177.34
+   "dias": 11.18,
+   "semana": 176.95
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 615,
+   "descartadas": 614,
    "neta": 381.76,
-   "dias": 11.15,
-   "semana": 239.61
+   "dias": 11.18,
+   "semana": 239.09
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 63.3,
-   "episodios": 2020,
+   "horas": 64.2,
+   "episodios": 2036,
    "sospechosas": 20,
    "realistaNeta": 215.23,
    "capital": {
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 78,
+  "n": 76,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8581,
-  "n": 1920,
-  "gan": 5311.92,
-  "nNeta": 787,
-  "neta": 1077.94
+  "conDato": 8565,
+  "n": 1919,
+  "gan": 5317.93,
+  "nNeta": 786,
+  "neta": 1077.82
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2666
+   "n": 2657
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3589
+   "n": 3588
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1572
+   "n": 1564
   },
   {
    "et": "5–30 s",
@@ -402,18 +402,18 @@
    "mediana": 0.013
   },
   {
+   "titulo": "Aston Villa FC vs. Liverpool FC",
+   "n": 198,
+   "gan": 355.12,
+   "neta": 8.69,
+   "mediana": 0.118
+  },
+  {
    "titulo": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
    "n": 192,
    "gan": 225.86,
    "neta": 175.96,
    "mediana": 0.155
-  },
-  {
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "n": 191,
-   "gan": 335.96,
-   "neta": 6.02,
-   "mediana": 0.102
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798398000000,
-   "n": 51
-  },
   {
    "h": 1798401600000,
    "n": 256
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798664400000,
-   "n": 200
+   "n": 212
+  },
+  {
+   "h": 1798668000000,
+   "n": 4
   }
  ],
  "recientes": [
   {
-   "inicio": 1798667249384,
+   "inicio": 1798668430270,
    "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.496,
-   "gan": 1.12,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667247669,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 1.704,
-   "gan": 2.64,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667247595,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.021,
-   "gan": 1.24,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667247484,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.092,
-   "gan": 1.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667214255,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.306,
-   "gan": 10.01,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667155349,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 1.379,
-   "gan": 2.15,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667147434,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 7.914,
-   "gan": 1,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667138419,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.667,
-   "gan": 2.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667137938,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.451,
-   "gan": 2.4,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667104810,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 4.278,
-   "gan": 1.1,
+   "dur": 0.546,
+   "gan": 0.58,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798667025573,
+   "inicio": 1798668429350,
    "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.16,
-   "gan": 1.42,
+   "dur": 0.904,
+   "gan": 0.79,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798667016958,
+   "inicio": 1798668426165,
    "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 4.351,
-   "gan": 1.01,
-   "neta": 0.01,
+   "dur": 0.397,
+   "gan": 0.68,
+   "neta": 0.21,
    "lado": "no"
   },
   {
-   "inicio": 1798667012640,
+   "inicio": 1798668410704,
    "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 1.984,
-   "gan": 2.54,
+   "dur": 2.523,
+   "gan": 4.23,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798667010947,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.815,
-   "gan": 1.14,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798667010497,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 0.133,
+   "inicio": 1798667635929,
+   "titulo": "Lusitania FC Lourosa vs. UD Leiria",
+   "dur": 0.088,
    "gan": 0.53,
    "neta": 0,
    "lado": "no"
+  },
+  {
+   "inicio": 1798667480252,
+   "titulo": "Aston Villa FC vs. Liverpool FC",
+   "dur": 4.384,
+   "gan": 3.45,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667451937,
+   "titulo": "Aston Villa FC vs. Liverpool FC",
+   "dur": 0.156,
+   "gan": 3.37,
+   "neta": 2.46,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798667451018,
+   "titulo": "Aston Villa FC vs. Liverpool FC",
+   "dur": 0.909,
+   "gan": 6.06,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667414017,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.506,
+   "gan": 0.77,
+   "neta": 0.47,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412981,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.5,
+   "gan": 0.59,
+   "neta": 0.29,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412839,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.117,
+   "gan": 1.15,
+   "neta": 0.82,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412708,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.131,
+   "gan": 0.74,
+   "neta": 0.41,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412553,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.131,
+   "gan": 1.1,
+   "neta": 0.83,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412432,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.119,
+   "gan": 0.52,
+   "neta": 0.23,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798667412284,
+   "titulo": "Ipswich Town FC vs. Chelsea FC",
+   "dur": 0.124,
+   "gan": 1.09,
+   "neta": 0.82,
+   "lado": "si"
   }
  ]
 }
