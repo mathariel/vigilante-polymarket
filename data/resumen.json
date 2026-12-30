@@ -1,22 +1,22 @@
 {
- "actualizado": 1798615974207,
+ "actualizado": 1798619008213,
  "inicio": 1797670101796,
  "ejecucion": {
-  "inicio": 1798612973811,
-  "fin": 1798615974207,
-  "mensajes": 7010601,
-  "reconexiones": 0,
-  "eventos": 477,
+  "inicio": 1798616007943,
+  "fin": 1798619008213,
+  "mensajes": 7339897,
+  "reconexiones": 4,
+  "eventos": 488,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.19
  },
- "total": 8685,
- "falsos": 3297,
+ "total": 8686,
+ "falsos": 3312,
  "largos": {
-  "episodios": 24579,
-  "eventos": 124,
+  "episodios": 24567,
+  "eventos": 125,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3656,
-   "gan": 10532.45,
-   "nNeta": 1462,
-   "neta": 2573.45
+   "n": 3657,
+   "gan": 10533.35,
+   "nNeta": 1463,
+   "neta": 2573.64
   },
   {
    "s": 2,
-   "n": 1594,
-   "gan": 4286.42,
-   "nNeta": 626,
-   "neta": 816.84
+   "n": 1595,
+   "gan": 4287.32,
+   "nNeta": 627,
+   "neta": 817.03
   },
   {
    "s": 5,
-   "n": 868,
-   "gan": 2229.18,
-   "nNeta": 356,
-   "neta": 410.95
+   "n": 869,
+   "gan": 2230.08,
+   "nNeta": 357,
+   "neta": 411.14
   },
   {
    "s": 30,
-   "n": 251,
-   "gan": 676.19,
-   "nNeta": 123,
-   "neta": 125.37
+   "n": 252,
+   "gan": 677.09,
+   "nNeta": 124,
+   "neta": 125.56
   }
  ],
- "rentables": 3159,
+ "rentables": 3160,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 632,
+   "descartadas": 633,
    "neta": 180.1,
-   "dias": 10.92,
-   "semana": 115.5
+   "dias": 10.95,
+   "semana": 115.13
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 632,
+   "descartadas": 633,
    "neta": 254.67,
-   "dias": 10.92,
-   "semana": 163.32
+   "dias": 10.95,
+   "semana": 162.8
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 632,
+   "descartadas": 633,
    "neta": 348.67,
-   "dias": 10.92,
-   "semana": 223.6
+   "dias": 10.95,
+   "semana": 222.89
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 49.2,
-   "episodios": 1268,
+   "horas": 50,
+   "episodios": 1269,
    "sospechosas": 11,
-   "realistaNeta": 118.29,
+   "realistaNeta": 118.48,
    "capital": {
     "500": 30.23,
     "1000": 30.23,
@@ -320,11 +320,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8608,
-  "n": 1999,
-  "gan": 5144,
-  "nNeta": 802,
-  "neta": 1037.89
+  "conDato": 8609,
+  "n": 2000,
+  "gan": 5144.9,
+  "nNeta": 803,
+  "neta": 1038.08
  },
  "duraciones": [
   {
@@ -350,7 +350,7 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 195
+   "n": 196
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798340400000,
-   "n": 2
-  },
   {
    "h": 1798351200000,
    "n": 1
@@ -718,9 +714,21 @@
   {
    "h": 1798610400000,
    "n": 1
+  },
+  {
+   "h": 1798614000000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798616231536,
+   "titulo": "Elon Musk # tweets December 29 - January 5, 2027?",
+   "dur": 32.418,
+   "gan": 0.9,
+   "neta": 0.19,
+   "lado": "si"
+  },
   {
    "inicio": 1798610889640,
    "titulo": "Apple’s Market Cap end of 2026?",
@@ -831,14 +839,6 @@
    "dur": 0.7,
    "gan": 0.5,
    "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798607200386,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.799,
-   "gan": 0.96,
-   "neta": 0.33,
    "lado": "no"
   }
  ]
