@@ -1,22 +1,22 @@
 {
- "actualizado": 1798600868356,
+ "actualizado": 1798603890188,
  "inicio": 1797666019141,
  "ejecucion": {
-  "inicio": 1798597868017,
-  "fin": 1798600868356,
-  "mensajes": 6360546,
+  "inicio": 1798600889789,
+  "fin": 1798603890188,
+  "mensajes": 6598261,
   "reconexiones": 0,
-  "eventos": 461,
+  "eventos": 463,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.3
+  "nuevos": 38,
+  "nuevosRentables": 3,
+  "nuevosNeta": 0.67
  },
- "total": 8631,
- "falsos": 3264,
+ "total": 8651,
+ "falsos": 3261,
  "largos": {
-  "episodios": 24643,
-  "eventos": 124,
+  "episodios": 24632,
+  "eventos": 123,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3631,
-   "gan": 10552.16,
-   "nNeta": 1445,
-   "neta": 2568.22
+   "n": 3633,
+   "gan": 10512.89,
+   "nNeta": 1446,
+   "neta": 2568.85
   },
   {
    "s": 2,
-   "n": 1584,
-   "gan": 4313.56,
-   "nNeta": 614,
-   "neta": 813.01
+   "n": 1579,
+   "gan": 4272.66,
+   "nNeta": 615,
+   "neta": 813.64
   },
   {
    "s": 5,
-   "n": 870,
-   "gan": 2266.44,
+   "n": 863,
+   "gan": 2223.99,
    "nNeta": 353,
-   "neta": 408.71
+   "neta": 409.29
   },
   {
    "s": 30,
-   "n": 255,
-   "gan": 716.14,
-   "nNeta": 121,
-   "neta": 124.75
+   "n": 250,
+   "gan": 675.51,
+   "nNeta": 122,
+   "neta": 125.08
   }
  ],
- "rentables": 3138,
+ "rentables": 3136,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 79,
-   "descartadas": 622,
-   "neta": 179.77,
-   "dias": 10.82,
-   "semana": 116.3
+   "ops": 80,
+   "descartadas": 621,
+   "neta": 180.1,
+   "dias": 10.78,
+   "semana": 117
   },
   {
    "capital": 1000,
-   "ops": 94,
-   "descartadas": 622,
-   "neta": 254.34,
-   "dias": 10.82,
-   "semana": 164.54
+   "ops": 95,
+   "descartadas": 621,
+   "neta": 254.67,
+   "dias": 10.78,
+   "semana": 165.44
   },
   {
    "capital": 2000,
-   "ops": 116,
-   "descartadas": 622,
-   "neta": 348.34,
-   "dias": 10.82,
-   "semana": 225.36
+   "ops": 117,
+   "descartadas": 621,
+   "neta": 348.67,
+   "dias": 10.78,
+   "semana": 226.51
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 2,
-   "horas": 45,
-   "episodios": 1196,
+   "horas": 45.8,
+   "episodios": 1234,
    "sospechosas": 11,
-   "realistaNeta": 114.34,
+   "realistaNeta": 115.01,
    "capital": {
-    "500": 29.9,
-    "1000": 29.9,
-    "2000": 29.9
+    "500": 30.23,
+    "1000": 30.23,
+    "2000": 30.23
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 78,
+  "n": 77,
   "top": [
    {
     "inicio": 1797831063544,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8553,
-  "n": 1979,
-  "gan": 5165.11,
+  "conDato": 8574,
+  "n": 1984,
+  "gan": 5130.59,
   "nNeta": 791,
-  "neta": 1034
+  "neta": 1034.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2501
+   "n": 2509
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3647
+   "n": 3662
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1609
+   "n": 1613
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 615
+   "n": 613
   },
   {
    "et": "30 s–5 min",
@@ -355,23 +355,23 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 61
+   "n": 56
   }
  ],
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 441,
-   "gan": 756.34,
-   "neta": 58.86,
-   "mediana": 0.529
+   "n": 442,
+   "gan": 756.99,
+   "neta": 58.91,
+   "mediana": 0.533
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 394,
-   "gan": 499.62,
-   "neta": 21.2,
-   "mediana": 0.305
+   "n": 390,
+   "gan": 496.66,
+   "neta": 21.16,
+   "mediana": 0.294
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798329600000,
-   "n": 2
-  },
   {
    "h": 1798333200000,
    "n": 1
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798599600000,
-   "n": 1
+   "n": 37
+  },
+  {
+   "h": 1798603200000,
+   "n": 2
   }
  ],
  "recientes": [
   {
-   "inicio": 1798600790435,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.799,
-   "gan": 0.6,
-   "neta": 0.2,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798597445617,
+   "inicio": 1798603881935,
    "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 34.459,
-   "gan": 0.52,
-   "neta": 0.23,
+   "dur": 7.857,
+   "gan": 0.68,
+   "neta": 0.29,
    "lado": "si"
   },
   {
-   "inicio": 1798597389532,
+   "inicio": 1798603763403,
    "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 50.897,
-   "gan": 0.52,
-   "neta": 0.23,
+   "dur": 56.918,
+   "gan": 0.54,
+   "neta": 0.26,
    "lado": "si"
   },
   {
-   "inicio": 1798597306875,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 1.859,
-   "gan": 0.6,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798590126953,
-   "titulo": "Highest temperature in London on December 30?",
-   "dur": 0.036,
-   "gan": 10.01,
-   "neta": 9.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798589174953,
+   "inicio": 1798602247293,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.006,
-   "gan": 0.6,
-   "neta": 0.39,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798588735375,
-   "titulo": "Democratic 2028 presidential odds on January 1?",
-   "dur": 0.014,
-   "gan": 0.53,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798586615542,
-   "titulo": "Highest temperature in Amsterdam on December 30?",
-   "dur": 0.225,
-   "gan": 0.57,
-   "neta": 0.54,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798586615240,
-   "titulo": "Highest temperature in Amsterdam on December 30?",
-   "dur": 0.008,
-   "gan": 1.23,
-   "neta": 1.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798586615224,
-   "titulo": "Highest temperature in Amsterdam on December 30?",
-   "dur": 0.005,
-   "gan": 10.5,
-   "neta": 10.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798585442595,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 3.839,
-   "gan": 0.94,
+   "dur": 4.805,
+   "gan": 0.65,
    "neta": 0.05,
    "lado": "no"
   },
   {
-   "inicio": 1798585441190,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.402,
-   "gan": 0.94,
-   "neta": 0.05,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798583839675,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 0.308,
-   "gan": 0.51,
+   "inicio": 1798602146758,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 3.246,
+   "gan": 0.7,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798583809035,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
+   "inicio": 1798602100802,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.103,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602099973,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.103,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602099319,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.173,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602098772,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.03,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602097751,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.026,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602096755,
+   "titulo": "Next Grok Model (4.8+) released on...?",
    "dur": 0.024,
-   "gan": 0.58,
+   "gan": 0.59,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798583808292,
-   "titulo": "Sport Lisboa e Benfica vs. Sporting CP",
-   "dur": 0.496,
-   "gan": 4.3,
-   "neta": 0.11,
+   "inicio": 1798602095733,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.022,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602094109,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.004,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602094006,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.024,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602092939,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 0.001,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798602089037,
+   "titulo": "Next Grok Model (4.8+) released on...?",
+   "dur": 1.808,
+   "gan": 0.52,
+   "neta": 0,
    "lado": "si"
   }
  ]
