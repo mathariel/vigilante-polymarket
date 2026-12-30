@@ -1,21 +1,21 @@
 {
- "actualizado": 1798634100200,
- "inicio": 1797679213598,
+ "actualizado": 1798637116643,
+ "inicio": 1797680490792,
  "ejecucion": {
-  "inicio": 1798631099816,
-  "fin": 1798634100200,
-  "mensajes": 6980990,
-  "reconexiones": 0,
+  "inicio": 1798634116339,
+  "fin": 1798637116643,
+  "mensajes": 6775514,
+  "reconexiones": 5,
   "eventos": 504,
   "errores": [],
-  "nuevos": 4,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 68,
+  "nuevosRentables": 4,
+  "nuevosNeta": 6.04
  },
- "total": 8678,
- "falsos": 3316,
+ "total": 8691,
+ "falsos": 3296,
  "largos": {
-  "episodios": 24586,
+  "episodios": 24594,
   "eventos": 126,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3633,
-   "gan": 10492.34,
-   "nNeta": 1460,
-   "neta": 2559.35
+   "n": 3621,
+   "gan": 10357.07,
+   "nNeta": 1454,
+   "neta": 2516.25
   },
   {
    "s": 2,
-   "n": 1585,
-   "gan": 4290.77,
-   "nNeta": 624,
-   "neta": 823.58
+   "n": 1583,
+   "gan": 4233.48,
+   "nNeta": 626,
+   "neta": 827.92
   },
   {
    "s": 5,
-   "n": 861,
-   "gan": 2220.22,
-   "nNeta": 353,
-   "neta": 407.82
+   "n": 858,
+   "gan": 2200.99,
+   "nNeta": 351,
+   "neta": 406.12
   },
   {
    "s": 30,
-   "n": 250,
-   "gan": 675.67,
+   "n": 247,
+   "gan": 656.27,
    "nNeta": 124,
    "neta": 125.56
   }
  ],
- "rentables": 3157,
+ "rentables": 3179,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
-   "descartadas": 628,
-   "neta": 189.97,
-   "dias": 11.04,
-   "semana": 120.49
+   "ops": 83,
+   "descartadas": 627,
+   "neta": 195.83,
+   "dias": 11.02,
+   "semana": 124.43
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 628,
-   "neta": 264.54,
-   "dias": 11.04,
-   "semana": 167.78
+   "ops": 98,
+   "descartadas": 627,
+   "neta": 270.4,
+   "dias": 11.02,
+   "semana": 171.81
   },
   {
    "capital": 2000,
-   "ops": 118,
-   "descartadas": 628,
-   "neta": 358.54,
-   "dias": 11.04,
-   "semana": 227.39
+   "ops": 120,
+   "descartadas": 627,
+   "neta": 364.4,
+   "dias": 11.02,
+   "semana": 231.54
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 54.2,
-   "episodios": 1306,
-   "sospechosas": 11,
-   "realistaNeta": 128.35,
+   "horas": 55,
+   "episodios": 1374,
+   "sospechosas": 16,
+   "realistaNeta": 134.39,
    "capital": {
-    "500": 40.1,
-    "1000": 40.1,
-    "2000": 40.1
+    "500": 45.96,
+    "1000": 45.96,
+    "2000": 45.96
    },
    "cumple": true
   }
@@ -214,8 +214,18 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 76,
+  "n": 79,
   "top": [
+   {
+    "inicio": 1798634735851,
+    "titulo": "Buriram United vs. BG Pathum United",
+    "lado": "si",
+    "dur": 0.019,
+    "gan": 58.82,
+    "neta": 54.93,
+    "costo": 114.18,
+    "ret": 51.5
+   },
    {
     "inicio": 1797831063544,
     "titulo": "Highest temperature in Warsaw on December 21?",
@@ -305,42 +315,32 @@
     "neta": 9.79,
     "costo": 48.57,
     "ret": 23.5
-   },
-   {
-    "inicio": 1798294543574,
-    "titulo": "Club Brugge vs. Royal Charleroi SC",
-    "lado": "no",
-    "dur": 0.774,
-    "gan": 9.38,
-    "neta": 8.93,
-    "costo": 89.44,
-    "ret": 10.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8602,
-  "n": 1976,
-  "gan": 5133.26,
-  "nNeta": 799,
-  "neta": 1044.49
+  "conDato": 8612,
+  "n": 1972,
+  "gan": 5073.12,
+  "nNeta": 800,
+  "neta": 1048.79
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2521
+   "n": 2542
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3683
+   "n": 3681
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1609
+   "n": 1606
   },
   {
    "et": "5–30 s",
@@ -350,12 +350,12 @@
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 194
+   "n": 193
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 56
+   "n": 54
   }
  ],
  "porEvento": [
@@ -410,10 +410,10 @@
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "n": 180,
-   "gan": 480.63,
-   "neta": 36.06,
-   "mediana": 0.245
+   "n": 178,
+   "gan": 477.38,
+   "neta": 34.36,
+   "mediana": 0.24
   },
   {
    "titulo": "Chelsea FC vs. Aston Villa FC",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798365600000,
-   "n": 13
-  },
   {
    "h": 1798369200000,
    "n": 16
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798632000000,
-   "n": 4
+   "n": 69
+  },
+  {
+   "h": 1798635600000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1798633703183,
-   "titulo": "Chiangrai United vs. Port FC",
-   "dur": 0.861,
-   "gan": 4.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798633702505,
-   "titulo": "Chiangrai United vs. Port FC",
-   "dur": 0.056,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798633402698,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.73,
-   "gan": 6.45,
+   "inicio": 1798637066222,
+   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
+   "dur": 0.936,
+   "gan": 0.58,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798633401906,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.089,
-   "gan": 6.45,
+   "inicio": 1798637066216,
+   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
+   "dur": 0.003,
+   "gan": 0.55,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798628178934,
-   "titulo": "Highest temperature in Karachi on December 30?",
-   "dur": 0.012,
+   "inicio": 1798636796763,
+   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
+   "dur": 0.095,
    "gan": 0.53,
-   "neta": 0.52,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798628178929,
-   "titulo": "Highest temperature in Karachi on December 30?",
-   "dur": 0.004,
-   "gan": 1.97,
-   "neta": 1.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798626557249,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.367,
-   "gan": 0.76,
-   "neta": 0.03,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798626336735,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.231,
-   "gan": 1.27,
-   "neta": 0.65,
+   "inicio": 1798635042617,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.405,
+   "gan": 2.34,
+   "neta": 0.43,
    "lado": "si"
   },
   {
-   "inicio": 1798624808099,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.497,
-   "gan": 0.63,
-   "neta": 0.07,
-   "lado": "no"
+   "inicio": 1798635015868,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.021,
+   "gan": 0.86,
+   "neta": 0.15,
+   "lado": "si"
   },
   {
-   "inicio": 1798624808052,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.001,
-   "gan": 0.54,
+   "inicio": 1798635009778,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 4.283,
+   "gan": 0.86,
+   "neta": 0.15,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798635007557,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.14,
+   "gan": 0.79,
+   "neta": 0.11,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798635004917,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.601,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798635004559,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.248,
+   "gan": 1.2,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798635004050,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.05,
+   "gan": 1.22,
    "neta": 0.05,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798622841074,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 1.84,
-   "gan": 2.69,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798635003950,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.048,
+   "gan": 0.63,
+   "neta": 0.04,
+   "lado": "si"
   },
   {
-   "inicio": 1798622811350,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 18,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798634999513,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 4.345,
+   "gan": 3.4,
+   "neta": 0.03,
+   "lado": "si"
   },
   {
-   "inicio": 1798622758624,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.026,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798634999199,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.31,
+   "gan": 0.86,
+   "neta": 0.01,
+   "lado": "si"
   },
   {
-   "inicio": 1798622757918,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.646,
-   "gan": 0.54,
+   "inicio": 1798634999113,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.063,
+   "gan": 0.66,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798622600967,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.107,
-   "gan": 0.85,
-   "neta": 0,
+   "inicio": 1798634998862,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.128,
+   "gan": 2.29,
+   "neta": 0.58,
    "lado": "si"
   }
  ]
