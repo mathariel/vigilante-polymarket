@@ -1,21 +1,21 @@
 {
- "actualizado": 1798646173048,
+ "actualizado": 1798649193026,
  "inicio": 1797688223957,
  "ejecucion": {
-  "inicio": 1798643172663,
-  "fin": 1798646173048,
-  "mensajes": 6951781,
+  "inicio": 1798646192658,
+  "fin": 1798649193026,
+  "mensajes": 7781384,
   "reconexiones": 0,
-  "eventos": 507,
+  "eventos": 495,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 19,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.8
  },
- "total": 8608,
- "falsos": 3243,
+ "total": 8568,
+ "falsos": 3245,
  "largos": {
-  "episodios": 24738,
+  "episodios": 24779,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.307,
+ "mediana": 0.306,
  "captura": [
   {
    "s": 0.5,
-   "n": 3586,
-   "gan": 10257.71,
-   "nNeta": 1439,
-   "neta": 2504.06
+   "n": 3560,
+   "gan": 10153.42,
+   "nNeta": 1437,
+   "neta": 2456.33
   },
   {
    "s": 2,
-   "n": 1574,
-   "gan": 4178.22,
+   "n": 1567,
+   "gan": 4125.46,
    "nNeta": 622,
-   "neta": 823.55
+   "neta": 804.27
   },
   {
    "s": 5,
-   "n": 857,
-   "gan": 2192.71,
+   "n": 854,
+   "gan": 2183.28,
    "nNeta": 352,
-   "neta": 406.35
+   "neta": 406.54
   },
   {
    "s": 30,
-   "n": 247,
-   "gan": 649.22,
+   "n": 246,
+   "gan": 642.39,
    "nNeta": 125,
    "neta": 125.79
   }
  ],
- "rentables": 3147,
+ "rentables": 3145,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
-   "descartadas": 625,
-   "neta": 191.54,
+   "ops": 80,
+   "descartadas": 626,
+   "neta": 172.69,
    "dias": 11.09,
-   "semana": 120.94
+   "semana": 109.03
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 625,
-   "neta": 266.11,
+   "ops": 95,
+   "descartadas": 626,
+   "neta": 246.67,
    "dias": 11.09,
-   "semana": 168.02
+   "semana": 155.74
   },
   {
    "capital": 2000,
-   "ops": 118,
-   "descartadas": 625,
-   "neta": 360.11,
+   "ops": 117,
+   "descartadas": 626,
+   "neta": 340.67,
    "dias": 11.09,
-   "semana": 227.37
+   "semana": 215.09
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 57.5,
-   "episodios": 1377,
+   "horas": 58.3,
+   "episodios": 1396,
    "sospechosas": 16,
-   "realistaNeta": 134.62,
+   "realistaNeta": 136.42,
    "capital": {
-    "500": 45.96,
-    "1000": 45.96,
-    "2000": 45.96
+    "500": 47.45,
+    "1000": 47.45,
+    "2000": 47.45
    },
    "cumple": true
   }
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8529,
-  "n": 1960,
-  "gan": 5005.05,
+  "conDato": 8489,
+  "n": 1951,
+  "gan": 4950.26,
   "nNeta": 796,
-  "neta": 1044.42
+  "neta": 1025.14
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2522
+   "n": 2515
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3637
+   "n": 3617
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1588
+   "n": 1578
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 610
+   "n": 608
   },
   {
    "et": "30 s–5 min",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 53
+   "n": 52
   }
  ],
  "porEvento": [
@@ -368,8 +368,8 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 372,
-   "gan": 487.22,
+   "n": 371,
+   "gan": 486.52,
    "neta": 21.08,
    "mediana": 0.251
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798376400000,
-   "n": 36
-  },
   {
    "h": 1798380000000,
    "n": 41
@@ -718,127 +714,131 @@
   {
    "h": 1798642800000,
    "n": 1
+  },
+  {
+   "h": 1798646400000,
+   "n": 19
   }
  ],
  "recientes": [
   {
-   "inicio": 1798644114640,
-   "titulo": "Number of North Korea Missile Tests in December 2026?",
-   "dur": 0.456,
-   "gan": 0.92,
-   "neta": 0.92,
+   "inicio": 1798649100865,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.471,
+   "gan": 1.06,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649098107,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.151,
+   "gan": 2.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649080364,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.146,
+   "gan": 0.64,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649076890,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.108,
+   "gan": 0.71,
+   "neta": 0.09,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649076700,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.014,
+   "gan": 1.64,
+   "neta": 0.32,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649076337,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.355,
+   "gan": 0.56,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798649074928,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.958,
+   "gan": 0.6,
+   "neta": 0.04,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798648377726,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 2.336,
+   "gan": 2.2,
+   "neta": 1.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798648083769,
+   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
+   "dur": 0.661,
+   "gan": 0.96,
+   "neta": 0.26,
    "lado": "si"
   },
   {
-   "inicio": 1798639846300,
-   "titulo": "Club Tijuana vs. FC Juarez",
-   "dur": 1.36,
+   "inicio": 1798648074264,
+   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
+   "dur": 9.35,
    "gan": 1,
-   "neta": 0,
+   "neta": 0.27,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798648023683,
+   "titulo": "Al Jazira (UAE) vs. Baniyas Club",
+   "dur": 0.831,
+   "gan": 0.62,
+   "neta": 0.13,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798647572913,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.748,
+   "gan": 0.6,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798639094823,
-   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
-   "dur": 217.663,
-   "gan": 0.91,
-   "neta": 0.23,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798637066222,
-   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
-   "dur": 0.936,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798637066216,
-   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
-   "dur": 0.003,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798636796763,
-   "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
-   "dur": 0.095,
-   "gan": 0.53,
-   "neta": 0,
+   "inicio": 1798647572889,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.009,
+   "gan": 0.56,
+   "neta": 0.06,
    "lado": "no"
   },
   {
-   "inicio": 1798635042617,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.405,
-   "gan": 2.34,
-   "neta": 0.43,
-   "lado": "si"
+   "inicio": 1798647572823,
+   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
+   "dur": 0.055,
+   "gan": 0.56,
+   "neta": 0.06,
+   "lado": "no"
   },
   {
-   "inicio": 1798635015868,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.021,
-   "gan": 0.86,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635009778,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 4.283,
-   "gan": 0.86,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635007557,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.14,
-   "gan": 0.79,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635004917,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.601,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635004559,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.248,
-   "gan": 1.2,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635004050,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.05,
-   "gan": 1.22,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798635003950,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.048,
-   "gan": 0.63,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798634999513,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 4.345,
-   "gan": 3.4,
-   "neta": 0.03,
+   "inicio": 1798647482346,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.006,
+   "gan": 0.6,
+   "neta": 0.08,
    "lado": "si"
   }
  ]
