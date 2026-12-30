@@ -1,21 +1,21 @@
 {
- "actualizado": 1798637116643,
- "inicio": 1797680490792,
+ "actualizado": 1798640135150,
+ "inicio": 1797685255368,
  "ejecucion": {
-  "inicio": 1798634116339,
-  "fin": 1798637116643,
-  "mensajes": 6775514,
-  "reconexiones": 5,
-  "eventos": 504,
+  "inicio": 1798637134774,
+  "fin": 1798640135150,
+  "mensajes": 6585997,
+  "reconexiones": 0,
+  "eventos": 509,
   "errores": [],
-  "nuevos": 68,
-  "nuevosRentables": 4,
-  "nuevosNeta": 6.04
+  "nuevos": 2,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.23
  },
- "total": 8691,
- "falsos": 3296,
+ "total": 8633,
+ "falsos": 3264,
  "largos": {
-  "episodios": 24594,
+  "episodios": 24686,
   "eventos": 126,
   "dias": 7
  },
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3621,
-   "gan": 10357.07,
-   "nNeta": 1454,
-   "neta": 2516.25
+   "n": 3594,
+   "gan": 10274.38,
+   "nNeta": 1442,
+   "neta": 2505.01
   },
   {
    "s": 2,
-   "n": 1583,
-   "gan": 4233.48,
-   "nNeta": 626,
-   "neta": 827.92
+   "n": 1575,
+   "gan": 4179.33,
+   "nNeta": 623,
+   "neta": 823.79
   },
   {
    "s": 5,
-   "n": 858,
-   "gan": 2200.99,
-   "nNeta": 351,
-   "neta": 406.12
+   "n": 857,
+   "gan": 2192.71,
+   "nNeta": 352,
+   "neta": 406.35
   },
   {
    "s": 30,
    "n": 247,
-   "gan": 656.27,
-   "nNeta": 124,
-   "neta": 125.56
+   "gan": 649.22,
+   "nNeta": 125,
+   "neta": 125.79
   }
  ],
- "rentables": 3179,
+ "rentables": 3153,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 83,
-   "descartadas": 627,
-   "neta": 195.83,
+   "ops": 81,
+   "descartadas": 626,
+   "neta": 191.54,
    "dias": 11.02,
-   "semana": 124.43
+   "semana": 121.71
   },
   {
    "capital": 1000,
-   "ops": 98,
-   "descartadas": 627,
-   "neta": 270.4,
+   "ops": 96,
+   "descartadas": 626,
+   "neta": 266.11,
    "dias": 11.02,
-   "semana": 171.81
+   "semana": 169.09
   },
   {
    "capital": 2000,
-   "ops": 120,
-   "descartadas": 627,
-   "neta": 364.4,
+   "ops": 118,
+   "descartadas": 626,
+   "neta": 360.11,
    "dias": 11.02,
-   "semana": 231.54
+   "semana": 228.81
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 55,
-   "episodios": 1374,
+   "horas": 55.8,
+   "episodios": 1376,
    "sospechosas": 16,
-   "realistaNeta": 134.39,
+   "realistaNeta": 134.62,
    "capital": {
     "500": 45.96,
     "1000": 45.96,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8612,
-  "n": 1972,
-  "gan": 5073.12,
-  "nNeta": 800,
-  "neta": 1048.79
+  "conDato": 8554,
+  "n": 1962,
+  "gan": 5015,
+  "nNeta": 797,
+  "neta": 1044.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2542
+   "n": 2530
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3681
+   "n": 3649
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1606
+   "n": 1593
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 611
+   "n": 610
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 194
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 54
+   "n": 53
   }
  ],
  "porEvento": [
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 374,
-   "gan": 488.34,
-   "neta": 21.16,
-   "mediana": 0.253
+   "n": 372,
+   "gan": 487.22,
+   "neta": 21.08,
+   "mediana": 0.251
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798369200000,
-   "n": 16
-  },
   {
    "h": 1798372800000,
    "n": 62
@@ -717,10 +713,30 @@
   },
   {
    "h": 1798635600000,
-   "n": 3
+   "n": 4
+  },
+  {
+   "h": 1798639200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798639846300,
+   "titulo": "Club Tijuana vs. FC Juarez",
+   "dur": 1.36,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798639094823,
+   "titulo": "Jensen Huang resigned or removed & Nvidia above $4T end of 2026?",
+   "dur": 217.663,
+   "gan": 0.91,
+   "neta": 0.23,
+   "lado": "si"
+  },
   {
    "inicio": 1798637066222,
    "titulo": "Al Wahda FC (UAE) vs. Hatta SC",
@@ -823,22 +839,6 @@
    "dur": 0.31,
    "gan": 0.86,
    "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798634999113,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.063,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798634998862,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.128,
-   "gan": 2.29,
-   "neta": 0.58,
    "lado": "si"
   }
  ]
