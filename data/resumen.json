@@ -1,21 +1,21 @@
 {
- "actualizado": 1798658267515,
- "inicio": 1797691285632,
+ "actualizado": 1798661285611,
+ "inicio": 1797694314395,
  "ejecucion": {
-  "inicio": 1798655267246,
-  "fin": 1798658267515,
-  "mensajes": 7900627,
+  "inicio": 1798658285320,
+  "fin": 1798661285611,
+  "mensajes": 9684087,
   "reconexiones": 0,
-  "eventos": 501,
+  "eventos": 497,
   "errores": [],
-  "nuevos": 6,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 143,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.26
  },
- "total": 8480,
- "falsos": 3213,
+ "total": 8493,
+ "falsos": 3209,
  "largos": {
-  "episodios": 24911,
+  "episodios": 24905,
   "eventos": 127,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.306,
+ "mediana": 0.305,
  "captura": [
   {
    "s": 0.5,
-   "n": 3519,
-   "gan": 10178.49,
-   "nNeta": 1437,
-   "neta": 2495.54
+   "n": 3501,
+   "gan": 10213.56,
+   "nNeta": 1434,
+   "neta": 2540.91
   },
   {
    "s": 2,
-   "n": 1550,
-   "gan": 4157.03,
+   "n": 1537,
+   "gan": 4115.21,
    "nNeta": 621,
-   "neta": 841.19
+   "neta": 840.65
   },
   {
    "s": 5,
-   "n": 841,
-   "gan": 2158.77,
-   "nNeta": 350,
-   "neta": 405.53
+   "n": 826,
+   "gan": 2125.56,
+   "nNeta": 349,
+   "neta": 404.78
   },
   {
    "s": 30,
-   "n": 243,
-   "gan": 630.87,
+   "n": 239,
+   "gan": 622.39,
    "nNeta": 124,
    "neta": 125.33
   }
  ],
- "rentables": 3165,
+ "rentables": 3164,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 81,
-   "descartadas": 625,
-   "neta": 210.55,
+   "ops": 79,
+   "descartadas": 629,
+   "neta": 208.99,
    "dias": 11.16,
-   "semana": 132.1
+   "semana": 131.05
   },
   {
    "capital": 1000,
-   "ops": 96,
-   "descartadas": 625,
-   "neta": 285.47,
+   "ops": 94,
+   "descartadas": 629,
+   "neta": 283.91,
    "dias": 11.16,
-   "semana": 179.11
+   "semana": 178.03
   },
   {
    "capital": 2000,
-   "ops": 118,
-   "descartadas": 625,
-   "neta": 379.47,
+   "ops": 116,
+   "descartadas": 629,
+   "neta": 377.91,
    "dias": 11.16,
-   "semana": 238.09
+   "semana": 236.97
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 60.8,
-   "episodios": 1448,
-   "sospechosas": 18,
-   "realistaNeta": 176.35,
+   "horas": 61.7,
+   "episodios": 1591,
+   "sospechosas": 20,
+   "realistaNeta": 177.61,
    "capital": {
     "500": 86.05,
     "1000": 86.99,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 80,
+  "n": 81,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8400,
-  "n": 1928,
-  "gan": 4971.86,
-  "nNeta": 796,
-  "neta": 1062.7
+  "conDato": 8412,
+  "n": 1912,
+  "gan": 4952.54,
+  "nNeta": 798,
+  "neta": 1062.4
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2509
+   "n": 2559
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3564
+   "n": 3542
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1562
+   "n": 1563
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 598
+   "n": 587
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 190
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 50
+   "n": 49
   }
  ],
  "porEvento": [
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 362,
-   "gan": 476.94,
+   "n": 359,
+   "gan": 475.27,
    "neta": 19.5,
-   "mediana": 0.244
+   "mediana": 0.222
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798390800000,
-   "n": 76
-  },
   {
    "h": 1798394400000,
    "n": 44
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798657200000,
-   "n": 2
+   "n": 135
+  },
+  {
+   "h": 1798660800000,
+   "n": 10
   }
  ],
  "recientes": [
   {
-   "inicio": 1798658071676,
-   "titulo": "SL Benfica B vs. Sporting CP B",
-   "dur": 0.958,
-   "gan": 0.6,
-   "neta": 0.03,
+   "inicio": 1798661231322,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.78,
+   "gan": 0.53,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798657811321,
-   "titulo": "Wydad Athletic Club vs. AS FAR",
-   "dur": 0.095,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655424924,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.134,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655424423,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.49,
-   "gan": 2.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655347206,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.102,
-   "gan": 0.85,
-   "neta": 0.34,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655347158,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.001,
-   "gan": 0.6,
-   "neta": 0.18,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655133102,
-   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
-   "dur": 0.113,
-   "gan": 0.8,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655131760,
-   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
-   "dur": 0.352,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798655041883,
-   "titulo": "Hapoel Haifa FC vs. Maccabi Netanya FC",
-   "dur": 0.168,
+   "inicio": 1798661230935,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.302,
    "gan": 0.5,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798654506034,
-   "titulo": "OpenRouter token usage week of December 28?",
-   "dur": 0.005,
-   "gan": 0.75,
-   "neta": 0.14,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798654182333,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.599,
-   "gan": 0.79,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798654050393,
-   "titulo": "Wydad Athletic Club vs. AS FAR",
-   "dur": 0.027,
+   "inicio": 1798661221275,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.904,
    "gan": 0.51,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798654008770,
-   "titulo": "CD Feirense vs. CD Tondela",
-   "dur": 0.011,
-   "gan": 0.65,
-   "neta": 0.02,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798653404023,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 2.89,
-   "gan": 3.47,
-   "neta": 2.88,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798653386537,
-   "titulo": "Wydad Sportif Témara vs. Raja Club Athletic",
-   "dur": 0.327,
-   "gan": 0.5,
-   "neta": 0.46,
    "lado": "no"
+  },
+  {
+   "inicio": 1798661220242,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.032,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798661219591,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.637,
+   "gan": 0.61,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798661162563,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.18,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798661140597,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 2.126,
+   "gan": 1.36,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798661103381,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 1.165,
+   "gan": 1.18,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798661064374,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 3.147,
+   "gan": 0.65,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798661063037,
+   "titulo": "Aberdeen FC vs. Motherwell FC",
+   "dur": 0.209,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798660678508,
+   "titulo": "Kilmarnock FC vs. Falkirk FC",
+   "dur": 0.162,
+   "gan": 0.98,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798660678039,
+   "titulo": "Kilmarnock FC vs. Falkirk FC",
+   "dur": 0.021,
+   "gan": 0.52,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798660678024,
+   "titulo": "Kilmarnock FC vs. Falkirk FC",
+   "dur": 0.005,
+   "gan": 0.72,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798660661498,
+   "titulo": "Fulham FC vs. Arsenal FC",
+   "dur": 4.532,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798660661492,
+   "titulo": "Fulham FC vs. Arsenal FC",
+   "dur": 0.005,
+   "gan": 1.35,
+   "neta": 0,
+   "lado": "si"
   }
  ]
 }
