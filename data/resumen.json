@@ -1,22 +1,22 @@
 {
- "actualizado": 1798631082091,
- "inicio": 1797673149756,
+ "actualizado": 1798634100200,
+ "inicio": 1797679213598,
  "ejecucion": {
-  "inicio": 1798628081661,
-  "fin": 1798631082091,
-  "mensajes": 6731849,
-  "reconexiones": 3,
-  "eventos": 494,
+  "inicio": 1798631099816,
+  "fin": 1798634100200,
+  "mensajes": 6980990,
+  "reconexiones": 0,
+  "eventos": 504,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 4,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8702,
+ "total": 8678,
  "falsos": 3316,
  "largos": {
-  "episodios": 24559,
-  "eventos": 125,
+  "episodios": 24586,
+  "eventos": 126,
   "dias": 7
  },
  "enEspera": {
@@ -27,15 +27,15 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3651,
-   "gan": 10486.36,
-   "nNeta": 1461,
-   "neta": 2559.49
+   "n": 3633,
+   "gan": 10492.34,
+   "nNeta": 1460,
+   "neta": 2559.35
   },
   {
    "s": 2,
-   "n": 1588,
-   "gan": 4292.27,
+   "n": 1585,
+   "gan": 4290.77,
    "nNeta": 624,
    "neta": 823.58
   },
@@ -54,31 +54,31 @@
    "neta": 125.56
   }
  ],
- "rentables": 3164,
+ "rentables": 3157,
  "porCapital": [
   {
    "capital": 500,
    "ops": 81,
-   "descartadas": 629,
+   "descartadas": 628,
    "neta": 189.97,
-   "dias": 11,
-   "semana": 120.87
+   "dias": 11.04,
+   "semana": 120.49
   },
   {
    "capital": 1000,
    "ops": 96,
-   "descartadas": 629,
+   "descartadas": 628,
    "neta": 264.54,
-   "dias": 11,
-   "semana": 168.31
+   "dias": 11.04,
+   "semana": 167.78
   },
   {
    "capital": 2000,
    "ops": 118,
-   "descartadas": 629,
+   "descartadas": 628,
    "neta": 358.54,
-   "dias": 11,
-   "semana": 228.12
+   "dias": 11.04,
+   "semana": 227.39
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 53.3,
-   "episodios": 1302,
+   "horas": 54.2,
+   "episodios": 1306,
    "sospechosas": 11,
    "realistaNeta": 128.35,
    "capital": {
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8626,
-  "n": 1993,
-  "gan": 5143.08,
-  "nNeta": 800,
-  "neta": 1044.63
+  "conDato": 8602,
+  "n": 1976,
+  "gan": 5133.26,
+  "nNeta": 799,
+  "neta": 1044.49
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2524
+   "n": 2521
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3686
+   "n": 3683
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1627
+   "n": 1609
   },
   {
    "et": "5–30 s",
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 390,
-   "gan": 496.66,
+   "n": 374,
+   "gan": 488.34,
    "neta": 21.16,
-   "mediana": 0.294
+   "mediana": 0.253
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798362000000,
-   "n": 20
-  },
   {
    "h": 1798365600000,
    "n": 13
@@ -718,9 +714,45 @@
   {
    "h": 1798624800000,
    "n": 6
+  },
+  {
+   "h": 1798632000000,
+   "n": 4
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798633703183,
+   "titulo": "Chiangrai United vs. Port FC",
+   "dur": 0.861,
+   "gan": 4.54,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798633702505,
+   "titulo": "Chiangrai United vs. Port FC",
+   "dur": 0.056,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798633402698,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.73,
+   "gan": 6.45,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798633401906,
+   "titulo": "Buriram United vs. BG Pathum United",
+   "dur": 0.089,
+   "gan": 6.45,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798628178934,
    "titulo": "Highest temperature in Karachi on December 30?",
@@ -806,38 +838,6 @@
    "titulo": "Brisbane Roar FC vs. Perth Glory FC",
    "dur": 0.107,
    "gan": 0.85,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798622574042,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 2.186,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798622559008,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.02,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798622558245,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.026,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798622556865,
-   "titulo": "Brisbane Roar FC vs. Perth Glory FC",
-   "dur": 0.388,
-   "gan": 2.16,
    "neta": 0,
    "lado": "si"
   }
