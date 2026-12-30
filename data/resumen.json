@@ -1,21 +1,21 @@
 {
- "actualizado": 1798606914905,
+ "actualizado": 1798609935587,
  "inicio": 1797670101796,
  "ejecucion": {
-  "inicio": 1798603914513,
-  "fin": 1798606914905,
-  "mensajes": 6668266,
+  "inicio": 1798606935241,
+  "fin": 1798609935587,
+  "mensajes": 7390073,
   "reconexiones": 0,
-  "eventos": 461,
+  "eventos": 455,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 3,
-  "nuevosNeta": 0.36
+  "nuevos": 16,
+  "nuevosRentables": 4,
+  "nuevosNeta": 1.49
  },
- "total": 8666,
- "falsos": 3275,
+ "total": 8682,
+ "falsos": 3279,
  "largos": {
-  "episodios": 24607,
+  "episodios": 24591,
   "eventos": 123,
   "dias": 7
  },
@@ -27,24 +27,24 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3643,
-   "gan": 10521.71,
-   "nNeta": 1450,
-   "neta": 2569.66
+   "n": 3653,
+   "gan": 10529.27,
+   "nNeta": 1459,
+   "neta": 2572.31
   },
   {
    "s": 2,
-   "n": 1586,
-   "gan": 4278.54,
-   "nNeta": 619,
-   "neta": 814.29
+   "n": 1591,
+   "gan": 4282.64,
+   "nNeta": 623,
+   "neta": 815.62
   },
   {
    "s": 5,
-   "n": 866,
-   "gan": 2226.44,
-   "nNeta": 354,
-   "neta": 409.58
+   "n": 867,
+   "gan": 2227.28,
+   "nNeta": 355,
+   "neta": 410.08
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 125.37
   }
  ],
- "rentables": 3141,
+ "rentables": 3156,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 625,
+   "descartadas": 629,
    "neta": 180.1,
-   "dias": 10.81,
-   "semana": 116.62
+   "dias": 10.85,
+   "semana": 116.25
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 625,
+   "descartadas": 629,
    "neta": 254.67,
-   "dias": 10.81,
-   "semana": 164.9
+   "dias": 10.85,
+   "semana": 164.37
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 625,
+   "descartadas": 629,
    "neta": 348.67,
-   "dias": 10.81,
-   "semana": 225.77
+   "dias": 10.85,
+   "semana": 225.04
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 46.7,
-   "episodios": 1249,
+   "horas": 47.5,
+   "episodios": 1265,
    "sospechosas": 11,
-   "realistaNeta": 115.66,
+   "realistaNeta": 117.15,
    "capital": {
     "500": 30.23,
     "1000": 30.23,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8589,
-  "n": 1991,
-  "gan": 5136.47,
-  "nNeta": 795,
-  "neta": 1035.26
+  "conDato": 8605,
+  "n": 1996,
+  "gan": 5140.82,
+  "nNeta": 799,
+  "neta": 1036.75
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2511
+   "n": 2515
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3666
+   "n": 3672
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1619
+   "n": 1624
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 615
+   "n": 616
   },
   {
    "et": "30 s–5 min",
@@ -361,10 +361,10 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 456,
-   "gan": 768.35,
-   "neta": 59.57,
-   "mediana": 0.554
+   "n": 471,
+   "gan": 778.7,
+   "neta": 63,
+   "mediana": 0.56
   },
   {
    "titulo": "Test Match: South Africa vs England",
@@ -717,129 +717,129 @@
   },
   {
    "h": 1798606800000,
-   "n": 4
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798606875115,
+   "inicio": 1798609899528,
+   "titulo": "Highest temperature in Seoul (Incheon) on December 30?",
+   "dur": 0.005,
+   "gan": 1,
+   "neta": 0.91,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798608780477,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 6.023,
-   "gan": 1.04,
-   "neta": 0,
+   "dur": 4.806,
+   "gan": 0.56,
+   "neta": 0.17,
    "lado": "no"
   },
   {
-   "inicio": 1798606866662,
+   "inicio": 1798607266331,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.887,
-   "gan": 0.83,
-   "neta": 0,
+   "dur": 4.8,
+   "gan": 0.61,
+   "neta": 0.28,
    "lado": "no"
   },
   {
-   "inicio": 1798606842270,
+   "inicio": 1798607247944,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.203,
-   "gan": 0.57,
-   "neta": 0,
+   "dur": 0.841,
+   "gan": 0.62,
+   "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1798606837462,
+   "inicio": 1798607243009,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.103,
-   "gan": 0.86,
-   "neta": 0,
+   "dur": 0.57,
+   "gan": 0.56,
+   "neta": 0.36,
    "lado": "no"
   },
   {
-   "inicio": 1798606626896,
+   "inicio": 1798607234752,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 8.23,
+   "gan": 1.1,
+   "neta": 0.66,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607217865,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.005,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607213289,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.048,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607213231,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.052,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607213070,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.139,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607212074,
+   "titulo": "Test Match: Australia vs New Zealand",
+   "dur": 0.7,
+   "gan": 0.5,
+   "neta": 0.17,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798607200386,
    "titulo": "Test Match: Australia vs New Zealand",
    "dur": 4.799,
-   "gan": 0.85,
-   "neta": 0.14,
+   "gan": 0.96,
+   "neta": 0.33,
    "lado": "no"
   },
   {
-   "inicio": 1798606625382,
+   "inicio": 1798607170354,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.004,
-   "gan": 0.85,
-   "neta": 0.14,
+   "dur": 0.599,
+   "gan": 0.75,
+   "neta": 0.1,
    "lado": "no"
   },
   {
-   "inicio": 1798606625372,
+   "inicio": 1798607169572,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.009,
-   "gan": 0.55,
-   "neta": 0,
+   "dur": 0.118,
+   "gan": 0.91,
+   "neta": 0.12,
    "lado": "no"
   },
   {
-   "inicio": 1798606605378,
+   "inicio": 1798607145550,
    "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.801,
-   "gan": 0.58,
-   "neta": 0.16,
+   "dur": 1.104,
+   "gan": 0.79,
+   "neta": 0.18,
    "lado": "no"
-  },
-  {
-   "inicio": 1798606601564,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 2.162,
-   "gan": 1.2,
-   "neta": 0.22,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798606573728,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 10.651,
-   "gan": 1.15,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798605987610,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.476,
-   "gan": 0.92,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798605976766,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 0.307,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798605188935,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 1.299,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798604535073,
-   "titulo": "Test Match: Australia vs New Zealand",
-   "dur": 4.721,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798603874003,
-   "titulo": "Elon Musk # tweets December 28 - December 30, 2026?",
-   "dur": 68.014,
-   "gan": 0.68,
-   "neta": 0.29,
-   "lado": "si"
   }
  ]
 }
