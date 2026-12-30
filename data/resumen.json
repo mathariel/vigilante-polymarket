@@ -1,22 +1,22 @@
 {
- "actualizado": 1798643155380,
- "inicio": 1797685273559,
+ "actualizado": 1798646173048,
+ "inicio": 1797688223957,
  "ejecucion": {
-  "inicio": 1798640154995,
-  "fin": 1798643155380,
-  "mensajes": 7314618,
+  "inicio": 1798643172663,
+  "fin": 1798646173048,
+  "mensajes": 6951781,
   "reconexiones": 0,
-  "eventos": 505,
+  "eventos": 507,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8617,
- "falsos": 3247,
+ "total": 8608,
+ "falsos": 3243,
  "largos": {
-  "episodios": 24721,
-  "eventos": 126,
+  "episodios": 24738,
+  "eventos": 127,
   "dias": 7
  },
  "enEspera": {
@@ -27,17 +27,17 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3588,
-   "gan": 10261.99,
-   "nNeta": 1440,
-   "neta": 2504.3
+   "n": 3586,
+   "gan": 10257.71,
+   "nNeta": 1439,
+   "neta": 2504.06
   },
   {
    "s": 2,
-   "n": 1575,
-   "gan": 4179.33,
-   "nNeta": 623,
-   "neta": 823.79
+   "n": 1574,
+   "gan": 4178.22,
+   "nNeta": 622,
+   "neta": 823.55
   },
   {
    "s": 5,
@@ -54,31 +54,31 @@
    "neta": 125.79
   }
  ],
- "rentables": 3149,
+ "rentables": 3147,
  "porCapital": [
   {
    "capital": 500,
    "ops": 81,
-   "descartadas": 626,
+   "descartadas": 625,
    "neta": 191.54,
-   "dias": 11.05,
-   "semana": 121.32
+   "dias": 11.09,
+   "semana": 120.94
   },
   {
    "capital": 1000,
    "ops": 96,
-   "descartadas": 626,
+   "descartadas": 625,
    "neta": 266.11,
-   "dias": 11.05,
-   "semana": 168.55
+   "dias": 11.09,
+   "semana": 168.02
   },
   {
    "capital": 2000,
    "ops": 118,
-   "descartadas": 626,
+   "descartadas": 625,
    "neta": 360.11,
-   "dias": 11.05,
-   "semana": 228.09
+   "dias": 11.09,
+   "semana": 227.37
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 56.7,
-   "episodios": 1376,
+   "horas": 57.5,
+   "episodios": 1377,
    "sospechosas": 16,
    "realistaNeta": 134.62,
    "capital": {
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8538,
-  "n": 1961,
-  "gan": 5006.16,
-  "nNeta": 797,
-  "neta": 1044.66
+  "conDato": 8529,
+  "n": 1960,
+  "gan": 5005.05,
+  "nNeta": 796,
+  "neta": 1044.42
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2527
+   "n": 2522
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3639
+   "n": 3637
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1590
+   "n": 1588
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798372800000,
-   "n": 62
-  },
   {
    "h": 1798376400000,
    "n": 36
@@ -718,9 +714,21 @@
   {
    "h": 1798639200000,
    "n": 1
+  },
+  {
+   "h": 1798642800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798644114640,
+   "titulo": "Number of North Korea Missile Tests in December 2026?",
+   "dur": 0.456,
+   "gan": 0.92,
+   "neta": 0.92,
+   "lado": "si"
+  },
   {
    "inicio": 1798639846300,
    "titulo": "Club Tijuana vs. FC Juarez",
@@ -831,14 +839,6 @@
    "dur": 4.345,
    "gan": 3.4,
    "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798634999199,
-   "titulo": "Buriram United vs. BG Pathum United",
-   "dur": 0.31,
-   "gan": 0.86,
-   "neta": 0.01,
    "lado": "si"
   }
  ]
