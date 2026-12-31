@@ -1,22 +1,22 @@
 {
- "actualizado": 1798694530840,
+ "actualizado": 1798697549546,
  "inicio": 1797706366525,
  "ejecucion": {
-  "inicio": 1798691530417,
-  "fin": 1798694530840,
-  "mensajes": 6693259,
+  "inicio": 1798694549165,
+  "fin": 1798697549546,
+  "mensajes": 6875511,
   "reconexiones": 0,
-  "eventos": 480,
+  "eventos": 485,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.94
+  "nuevos": 0,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8418,
- "falsos": 3096,
+ "total": 8412,
+ "falsos": 3099,
  "largos": {
-  "episodios": 25157,
-  "eventos": 130,
+  "episodios": 25169,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
@@ -27,58 +27,58 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3421,
-   "gan": 10435.9,
-   "nNeta": 1393,
-   "neta": 2544.88
+   "n": 3418,
+   "gan": 10433.79,
+   "nNeta": 1394,
+   "neta": 2545.86
   },
   {
    "s": 2,
-   "n": 1517,
-   "gan": 4384.78,
-   "nNeta": 606,
-   "neta": 853.22
+   "n": 1516,
+   "gan": 4384.47,
+   "nNeta": 607,
+   "neta": 854.2
   },
   {
    "s": 5,
-   "n": 820,
-   "gan": 2165.44,
-   "nNeta": 344,
-   "neta": 397.53
+   "n": 821,
+   "gan": 2166.62,
+   "nNeta": 345,
+   "neta": 398.51
   },
   {
    "s": 30,
-   "n": 240,
-   "gan": 617.64,
-   "nNeta": 126,
-   "neta": 121.08
+   "n": 241,
+   "gan": 618.82,
+   "nNeta": 127,
+   "neta": 122.06
   }
  ],
- "rentables": 3120,
+ "rentables": 3121,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 609,
+   "descartadas": 610,
    "neta": 205,
-   "dias": 11.41,
-   "semana": 125.75
+   "dias": 11.44,
+   "semana": 125.42
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 609,
+   "descartadas": 610,
    "neta": 282.54,
-   "dias": 11.41,
-   "semana": 173.32
+   "dias": 11.44,
+   "semana": 172.85
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 609,
+   "descartadas": 610,
    "neta": 381.76,
-   "dias": 11.41,
-   "semana": 234.18
+   "dias": 11.44,
+   "semana": 233.55
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 70.8,
-   "episodios": 2047,
+   "horas": 71.7,
+   "episodios": 2048,
    "sospechosas": 21,
-   "realistaNeta": 219.68,
+   "realistaNeta": 220.66,
    "capital": {
     "500": 90.14,
     "1000": 93.7,
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8341,
-  "n": 1887,
-  "gan": 5260.84,
-  "nNeta": 782,
-  "neta": 1080.63
+  "conDato": 8335,
+  "n": 1886,
+  "gan": 5260.53,
+  "nNeta": 783,
+  "neta": 1081.61
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2595
+   "n": 2593
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3479
+   "n": 3476
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1521
+   "n": 1519
   },
   {
    "et": "5–30 s",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 49
+   "n": 50
   }
  ],
  "porEvento": [
@@ -717,10 +717,18 @@
   },
   {
    "h": 1798693200000,
-   "n": 1
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798694545061,
+   "titulo": "Next GPT Sol (6.3+) released on...?",
+   "dur": 3004.107,
+   "gan": 1.18,
+   "neta": 0.98,
+   "lado": "si"
+  },
   {
    "inicio": 1798693205252,
    "titulo": "Next GPT Sol (6.3+) released on...?",
@@ -831,14 +839,6 @@
    "dur": 0.397,
    "gan": 0.68,
    "neta": 0.21,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798668410704,
-   "titulo": "Aston Villa FC vs. Liverpool FC",
-   "dur": 2.523,
-   "gan": 4.23,
-   "neta": 0,
    "lado": "no"
   }
  ]
