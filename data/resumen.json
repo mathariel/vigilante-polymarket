@@ -1,50 +1,50 @@
 {
- "actualizado": 1798742878949,
- "inicio": 1797718499335,
+ "actualizado": 1798745897111,
+ "inicio": 1797718505285,
  "ejecucion": {
-  "inicio": 1798739878571,
-  "fin": 1798742878949,
-  "mensajes": 7545388,
+  "inicio": 1798742896708,
+  "fin": 1798745897111,
+  "mensajes": 7663755,
   "reconexiones": 0,
-  "eventos": 574,
+  "eventos": 575,
   "errores": [],
-  "nuevos": 40,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 137,
+  "nuevosRentables": 7,
+  "nuevosNeta": 21.51
  },
- "total": 7942,
- "falsos": 3109,
+ "total": 8079,
+ "falsos": 3122,
  "largos": {
-  "episodios": 25735,
-  "eventos": 133,
+  "episodios": 25590,
+  "eventos": 134,
   "dias": 7
  },
  "enEspera": {
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.304,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 3255,
-   "gan": 9584.88,
-   "nNeta": 1307,
-   "neta": 2277.02
+   "n": 3292,
+   "gan": 9830.85,
+   "nNeta": 1331,
+   "neta": 2403.53
   },
   {
    "s": 2,
-   "n": 1430,
-   "gan": 3945.27,
-   "nNeta": 562,
-   "neta": 664.94
+   "n": 1438,
+   "gan": 3978.67,
+   "nNeta": 567,
+   "neta": 686.13
   },
   {
    "s": 5,
-   "n": 798,
-   "gan": 2062.03,
-   "nNeta": 335,
-   "neta": 361.39
+   "n": 800,
+   "gan": 2066.48,
+   "nNeta": 337,
+   "neta": 362.4
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 127.05
   }
  ],
- "rentables": 2879,
+ "rentables": 2952,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 88,
-   "descartadas": 575,
-   "neta": 202.35,
-   "dias": 11.76,
-   "semana": 120.47
+   "ops": 90,
+   "descartadas": 580,
+   "neta": 207.4,
+   "dias": 11.79,
+   "semana": 123.11
   },
   {
    "capital": 1000,
-   "ops": 103,
-   "descartadas": 575,
-   "neta": 271.61,
-   "dias": 11.76,
-   "semana": 161.7
+   "ops": 105,
+   "descartadas": 580,
+   "neta": 292.25,
+   "dias": 11.79,
+   "semana": 173.47
   },
   {
    "capital": 2000,
-   "ops": 124,
-   "descartadas": 575,
-   "neta": 354.7,
-   "dias": 11.76,
-   "semana": 211.16
+   "ops": 126,
+   "descartadas": 580,
+   "neta": 375.34,
+   "dias": 11.79,
+   "semana": 222.79
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 84.2,
-   "episodios": 2188,
-   "sospechosas": 22,
-   "realistaNeta": 232.49,
+   "horas": 85,
+   "episodios": 2325,
+   "sospechosas": 29,
+   "realistaNeta": 254,
    "capital": {
-    "500": 95.77,
-    "1000": 99.33,
-    "2000": 104.57
+    "500": 100.82,
+    "1000": 119.97,
+    "2000": 125.21
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 77,
+  "n": 84,
   "top": [
    {
     "inicio": 1798634735851,
@@ -227,6 +227,26 @@
     "ret": 51.5
    },
    {
+    "inicio": 1798743514637,
+    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+    "lado": "si",
+    "dur": 1.838,
+    "gan": 39.59,
+    "neta": 31.43,
+    "costo": 295.05,
+    "ret": 13.4
+   },
+   {
+    "inicio": 1798743561575,
+    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+    "lado": "si",
+    "dur": 0.238,
+    "gan": 38,
+    "neta": 30.25,
+    "costo": 344.33,
+    "ret": 11
+   },
+   {
     "inicio": 1797831063544,
     "titulo": "Highest temperature in Warsaw on December 21?",
     "lado": "si",
@@ -235,6 +255,16 @@
     "neta": 31.04,
     "costo": 41.44,
     "ret": 75.4
+   },
+   {
+    "inicio": 1798743560232,
+    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+    "lado": "no",
+    "dur": 0.767,
+    "gan": 30.76,
+    "neta": 28.3,
+    "costo": 280.86,
+    "ret": 11
    },
    {
     "inicio": 1798700462101,
@@ -285,67 +315,37 @@
     "neta": 13.89,
     "costo": 85,
     "ret": 17.6
-   },
-   {
-    "inicio": 1798301218849,
-    "titulo": "Lowest temperature in Hong Kong on December 26?",
-    "lado": "si",
-    "dur": 0.024,
-    "gan": 14.06,
-    "neta": 13.92,
-    "costo": 53.52,
-    "ret": 26.3
-   },
-   {
-    "inicio": 1798292985500,
-    "titulo": "PSS Sleman vs. Persija Jakarta",
-    "lado": "si",
-    "dur": 0.855,
-    "gan": 13.4,
-    "neta": 11.23,
-    "costo": 70.56,
-    "ret": 19
-   },
-   {
-    "inicio": 1797777175984,
-    "titulo": "Neftchi Baku PFC vs. Gabala FK",
-    "lado": "si",
-    "dur": 0.319,
-    "gan": 11.43,
-    "neta": 9.79,
-    "costo": 48.57,
-    "ret": 23.5
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7865,
-  "n": 1786,
-  "gan": 4759.48,
-  "nNeta": 728,
-  "neta": 871.66
+  "conDato": 7995,
+  "n": 1798,
+  "gan": 4800.2,
+  "nNeta": 735,
+  "neta": 893.17
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2410
+   "n": 2483
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3322
+   "n": 3367
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1409
+   "n": 1426
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 554
+   "n": 556
   },
   {
    "et": "30 s–5 min",
@@ -409,6 +409,13 @@
    "mediana": 0.155
   },
   {
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "n": 182,
+   "gan": 365.88,
+   "neta": 177.94,
+   "mediana": 0.124
+  },
+  {
    "titulo": "A Team Test: South Africa A vs England Lions",
    "n": 178,
    "gan": 477.38,
@@ -421,20 +428,9 @@
    "gan": 309.19,
    "neta": 19.72,
    "mediana": 0.366
-  },
-  {
-   "titulo": "Crystal Palace FC vs. Arsenal FC",
-   "n": 134,
-   "gan": 261.22,
-   "neta": 23.18,
-   "mediana": 0.347
   }
  ],
  "porHora": [
-  {
-   "h": 1798466400000,
-   "n": 17
-  },
   {
    "h": 1798470000000,
    "n": 67
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798740000000,
-   "n": 40
+   "n": 162
+  },
+  {
+   "h": 1798743600000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1798742746532,
+   "inicio": 1798743703269,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 31.729,
-   "gan": 1.51,
+   "dur": 0.614,
+   "gan": 1.15,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798743671567,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.598,
+   "gan": 0.62,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798743661344,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.089,
+   "gan": 0.96,
+   "neta": 0.69,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798743660956,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.38,
+   "gan": 1.33,
+   "neta": 0.95,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798743658062,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.181,
+   "gan": 1.95,
+   "neta": 0.84,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798743643186,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.034,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798742521687,
+   "inicio": 1798743640810,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.039,
-   "gan": 3.18,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.402,
+   "gan": 0.74,
+   "neta": 0.15,
+   "lado": "no"
   },
   {
-   "inicio": 1798742505327,
+   "inicio": 1798743640791,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.605,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.012,
+   "gan": 0.74,
+   "neta": 0.15,
+   "lado": "no"
   },
   {
-   "inicio": 1798742461256,
+   "inicio": 1798743640767,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.07,
-   "gan": 0.55,
+   "dur": 0.002,
+   "gan": 0.75,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798742449849,
+   "inicio": 1798743614692,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 1.095,
-   "gan": 0.73,
+   "dur": 0.003,
+   "gan": 0.74,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798742248364,
+   "inicio": 1798743614682,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.385,
+   "dur": 0.005,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798743614668,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.009,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798743601699,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 0.1,
    "gan": 0.61,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798742247504,
+   "inicio": 1798743600659,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.337,
-   "gan": 0.64,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.086,
+   "gan": 1.4,
+   "neta": 0.59,
+   "lado": "no"
   },
   {
-   "inicio": 1798742244340,
+   "inicio": 1798743600650,
    "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 3.056,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798742244032,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.202,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798742243597,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.103,
-   "gan": 0.59,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798742242802,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.497,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798741872410,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.01,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798741872182,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.026,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798741872071,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.028,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798741871965,
-   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
-   "dur": 0.024,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.008,
+   "gan": 1,
+   "neta": 0.21,
+   "lado": "no"
   }
  ]
 }
