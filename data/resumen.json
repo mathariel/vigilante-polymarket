@@ -1,21 +1,21 @@
 {
- "actualizado": 1798706621807,
+ "actualizado": 1798709641652,
  "inicio": 1797709379281,
  "ejecucion": {
-  "inicio": 1798703621412,
-  "fin": 1798706621807,
-  "mensajes": 6738256,
+  "inicio": 1798706641283,
+  "fin": 1798709641652,
+  "mensajes": 6958872,
   "reconexiones": 1,
-  "eventos": 495,
+  "eventos": 502,
   "errores": [],
-  "nuevos": 18,
+  "nuevos": 0,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8314,
- "falsos": 3102,
+ "total": 8140,
+ "falsos": 3086,
  "largos": {
-  "episodios": 25291,
+  "episodios": 25488,
   "eventos": 132,
   "dias": 7
  },
@@ -23,28 +23,28 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.303,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3400,
-   "gan": 10277.93,
-   "nNeta": 1390,
-   "neta": 2481.35
+   "n": 3334,
+   "gan": 10022.65,
+   "nNeta": 1347,
+   "neta": 2392.1
   },
   {
    "s": 2,
-   "n": 1511,
-   "gan": 4254.97,
-   "nNeta": 607,
-   "neta": 796.75
+   "n": 1483,
+   "gan": 4126.15,
+   "nNeta": 589,
+   "neta": 748.94
   },
   {
    "s": 5,
-   "n": 825,
-   "gan": 2146.55,
-   "nNeta": 349,
-   "neta": 393.18
+   "n": 816,
+   "gan": 2110.76,
+   "nNeta": 342,
+   "neta": 382.59
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 126.24
   }
  ],
- "rentables": 3091,
+ "rentables": 2988,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 80,
-   "descartadas": 610,
-   "neta": 203.65,
-   "dias": 11.51,
-   "semana": 123.81
+   "ops": 81,
+   "descartadas": 592,
+   "neta": 203.35,
+   "dias": 11.54,
+   "semana": 123.32
   },
   {
    "capital": 1000,
-   "ops": 95,
-   "descartadas": 610,
-   "neta": 279.84,
-   "dias": 11.51,
-   "semana": 170.13
+   "ops": 98,
+   "descartadas": 592,
+   "neta": 275.8,
+   "dias": 11.54,
+   "semana": 167.26
   },
   {
    "capital": 2000,
-   "ops": 119,
-   "descartadas": 610,
-   "neta": 376.97,
-   "dias": 11.51,
-   "semana": 229.19
+   "ops": 122,
+   "descartadas": 592,
+   "neta": 367.36,
+   "dias": 11.54,
+   "semana": 222.79
   }
  ],
  "maxBloqueoH": 24,
@@ -199,7 +199,7 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 74.2,
+   "horas": 75,
    "episodios": 2075,
    "sospechosas": 22,
    "realistaNeta": 225.7,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8236,
-  "n": 1878,
-  "gan": 5128.32,
-  "nNeta": 782,
-  "neta": 1023.04
+  "conDato": 8062,
+  "n": 1841,
+  "gan": 4964.67,
+  "nNeta": 756,
+  "neta": 965.67
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2559
+   "n": 2487
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3426
+   "n": 3373
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1501
+   "n": 1461
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 579
+   "n": 570
   },
   {
    "et": "30 s–5 min",
@@ -372,13 +372,6 @@
    "gan": 451.56,
    "neta": 19.5,
    "mediana": 0.22
-  },
-  {
-   "titulo": "FC Basel 1893 vs. FC Zurich",
-   "n": 260,
-   "gan": 614.56,
-   "neta": 227.04,
-   "mediana": 0.387
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -428,6 +421,13 @@
    "gan": 309.19,
    "neta": 19.72,
    "mediana": 0.366
+  },
+  {
+   "titulo": "Crystal Palace FC vs. Arsenal FC",
+   "n": 134,
+   "gan": 261.22,
+   "neta": 23.18,
+   "mediana": 0.347
   }
  ],
  "porHora": [
