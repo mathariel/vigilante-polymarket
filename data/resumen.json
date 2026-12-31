@@ -1,50 +1,50 @@
 {
- "actualizado": 1798757966823,
- "inicio": 1797730580852,
+ "actualizado": 1798760980750,
+ "inicio": 1797733600000,
  "ejecucion": {
-  "inicio": 1798754966446,
-  "fin": 1798757966823,
-  "mensajes": 7564425,
+  "inicio": 1798757980456,
+  "fin": 1798760980750,
+  "mensajes": 7555607,
   "reconexiones": 0,
-  "eventos": 592,
+  "eventos": 581,
   "errores": [],
-  "nuevos": 58,
-  "nuevosRentables": 31,
-  "nuevosNeta": 9.14
+  "nuevos": 22,
+  "nuevosRentables": 9,
+  "nuevosNeta": 4.29
  },
- "total": 8182,
- "falsos": 3128,
+ "total": 8203,
+ "falsos": 3131,
  "largos": {
-  "episodios": 25502,
+  "episodios": 25485,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 80,
+  "episodios": 79,
   "eventos": 7
  },
  "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 3337,
-   "gan": 9875.96,
-   "nNeta": 1366,
-   "neta": 2420.35
+   "n": 3346,
+   "gan": 9884.55,
+   "nNeta": 1375,
+   "neta": 2424.64
   },
   {
    "s": 2,
-   "n": 1460,
-   "gan": 4004.26,
-   "nNeta": 587,
-   "neta": 699.21
+   "n": 1463,
+   "gan": 4006.73,
+   "nNeta": 590,
+   "neta": 700.2
   },
   {
    "s": 5,
-   "n": 807,
-   "gan": 2074.18,
-   "nNeta": 344,
-   "neta": 368.85
+   "n": 808,
+   "gan": 2075.19,
+   "nNeta": 345,
+   "neta": 369.31
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 125.83
   }
  ],
- "rentables": 3031,
+ "rentables": 3052,
  "porCapital": [
   {
    "capital": 500,
    "ops": 92,
-   "descartadas": 605,
+   "descartadas": 606,
    "neta": 208.17,
-   "dias": 11.84,
-   "semana": 123.08
+   "dias": 11.85,
+   "semana": 122.92
   },
   {
    "capital": 1000,
    "ops": 111,
-   "descartadas": 605,
+   "descartadas": 606,
    "neta": 298.32,
-   "dias": 11.84,
-   "semana": 176.39
+   "dias": 11.85,
+   "semana": 176.15
   },
   {
    "capital": 2000,
-   "ops": 136,
-   "descartadas": 605,
-   "neta": 388.04,
-   "dias": 11.84,
-   "semana": 229.43
+   "ops": 144,
+   "descartadas": 606,
+   "neta": 392.31,
+   "dias": 11.85,
+   "semana": 231.65
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 88.3,
-   "episodios": 2432,
+   "horas": 89.2,
+   "episodios": 2454,
    "sospechosas": 29,
-   "realistaNeta": 273.04,
+   "realistaNeta": 277.33,
    "capital": {
     "500": 101.59,
     "1000": 126.05,
-    "2000": 137.91
+    "2000": 142.18
    },
    "cumple": true
   }
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8098,
-  "n": 1843,
-  "gan": 4845.31,
-  "nNeta": 770,
-  "neta": 909.99
+  "conDato": 8119,
+  "n": 1852,
+  "gan": 4853.9,
+  "nNeta": 779,
+  "neta": 914.28
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2518
+   "n": 2522
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3403
+   "n": 3414
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1451
+   "n": 1456
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 565
+   "n": 566
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798480800000,
-   "n": 58
-  },
   {
    "h": 1798484400000,
    "n": 12
@@ -718,127 +714,131 @@
   {
    "h": 1798754400000,
    "n": 58
+  },
+  {
+   "h": 1798758000000,
+   "n": 22
   }
  ],
  "recientes": [
   {
-   "inicio": 1798757430132,
+   "inicio": 1798760517550,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.474,
-   "gan": 0.99,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757427633,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 2.036,
+   "dur": 0.385,
    "gan": 0.73,
-   "neta": 0.14,
+   "neta": 0.49,
    "lado": "si"
   },
   {
-   "inicio": 1798757406919,
+   "inicio": 1798760517452,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 18.922,
-   "gan": 0.73,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757387000,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 2.786,
-   "gan": 0.58,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757380695,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 5.828,
+   "dur": 0.072,
    "gan": 0.54,
-   "neta": 0,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1798757380015,
+   "inicio": 1798759495290,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.075,
+   "dur": 0.025,
+   "gan": 0.54,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759495040,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.199,
+   "gan": 0.54,
+   "neta": 0.21,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759490504,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 3.546,
    "gan": 0.56,
-   "neta": 0,
+   "neta": 0.02,
    "lado": "si"
   },
   {
-   "inicio": 1798757376604,
+   "inicio": 1798759430393,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 3.081,
+   "dur": 10.424,
+   "gan": 1.01,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759428218,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.073,
+   "gan": 1.09,
+   "neta": 0.49,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759425976,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 1.235,
+   "gan": 1.49,
+   "neta": 0.87,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759423597,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.093,
+   "gan": 0.9,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759423415,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.139,
+   "gan": 0.54,
+   "neta": 0.3,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759421681,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.052,
+   "gan": 1.37,
+   "neta": 0.95,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759419803,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.737,
+   "gan": 0.73,
+   "neta": 0.35,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798759418795,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.733,
    "gan": 0.51,
-   "neta": 0.1,
+   "neta": 0.31,
    "lado": "si"
   },
   {
-   "inicio": 1798757375469,
+   "inicio": 1798759413905,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.171,
-   "gan": 0.89,
-   "neta": 0.14,
+   "dur": 2.126,
+   "gan": 0.53,
+   "neta": 0.32,
    "lado": "si"
   },
   {
-   "inicio": 1798757375243,
+   "inicio": 1798759413503,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.202,
-   "gan": 0.5,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757371726,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 1.755,
-   "gan": 1.04,
-   "neta": 0.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757368476,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 3.224,
-   "gan": 0.94,
-   "neta": 0.19,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757368274,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.178,
-   "gan": 0.66,
-   "neta": 0.14,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757364786,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 1.735,
-   "gan": 0.67,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757354374,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.037,
-   "gan": 0.51,
-   "neta": 0.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798757350574,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.854,
-   "gan": 0.59,
-   "neta": 0.07,
+   "dur": 0.3,
+   "gan": 0.53,
+   "neta": 0.32,
    "lado": "si"
   }
  ]
