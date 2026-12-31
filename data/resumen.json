@@ -1,21 +1,21 @@
 {
- "actualizado": 1798676392784,
+ "actualizado": 1798679416270,
  "inicio": 1797703398402,
  "ejecucion": {
-  "inicio": 1798673392415,
-  "fin": 1798676392784,
-  "mensajes": 6622370,
+  "inicio": 1798676415878,
+  "fin": 1798679416270,
+  "mensajes": 7313903,
   "reconexiones": 0,
-  "eventos": 467,
+  "eventos": 465,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8597,
- "falsos": 3143,
+ "total": 8595,
+ "falsos": 3135,
  "largos": {
-  "episodios": 24891,
+  "episodios": 24907,
   "eventos": 129,
   "dias": 7
  },
@@ -27,8 +27,8 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3494,
-   "gan": 10548.5,
+   "n": 3493,
+   "gan": 10547.03,
    "nNeta": 1409,
    "neta": 2546.98
   },
@@ -61,24 +61,24 @@
    "ops": 80,
    "descartadas": 614,
    "neta": 205,
-   "dias": 11.23,
-   "semana": 127.73
+   "dias": 11.27,
+   "semana": 127.35
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 614,
    "neta": 282.54,
-   "dias": 11.23,
-   "semana": 176.04
+   "dias": 11.27,
+   "semana": 175.52
   },
   {
    "capital": 2000,
    "ops": 117,
    "descartadas": 614,
    "neta": 381.76,
-   "dias": 11.23,
-   "semana": 237.86
+   "dias": 11.27,
+   "semana": 237.15
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 65.8,
-   "episodios": 2038,
+   "horas": 66.7,
+   "episodios": 2040,
    "sospechosas": 21,
    "realistaNeta": 218.74,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8520,
-  "n": 1916,
-  "gan": 5314.67,
+  "conDato": 8518,
+  "n": 1915,
+  "gan": 5313.2,
   "nNeta": 787,
   "neta": 1081.33
  },
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2647
+   "n": 2645
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3561
+   "n": 3562
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1558
+   "n": 1557
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798405200000,
-   "n": 11
-  },
   {
    "h": 1798408800000,
    "n": 6
@@ -718,9 +714,29 @@
   {
    "h": 1798671600000,
    "n": 2
+  },
+  {
+   "h": 1798675200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798677766846,
+   "titulo": "Donald Trump # Truth Social posts December 25 - January 1, 2027?",
+   "dur": 0.225,
+   "gan": 1.34,
+   "neta": 0.75,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798676485630,
+   "titulo": "USD x Iranian rials End of December?",
+   "dur": 0.006,
+   "gan": 1.17,
+   "neta": 0.93,
+   "lado": "si"
+  },
   {
    "inicio": 1798671620910,
    "titulo": "Highest temperature in Paris on December 31?",
@@ -823,22 +839,6 @@
    "dur": 0.117,
    "gan": 1.15,
    "neta": 0.82,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667412708,
-   "titulo": "Ipswich Town FC vs. Chelsea FC",
-   "dur": 0.131,
-   "gan": 0.74,
-   "neta": 0.41,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667412553,
-   "titulo": "Ipswich Town FC vs. Chelsea FC",
-   "dur": 0.131,
-   "gan": 1.1,
-   "neta": 0.83,
    "lado": "si"
   }
  ]
