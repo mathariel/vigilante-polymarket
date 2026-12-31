@@ -1,21 +1,21 @@
 {
- "actualizado": 1798700569203,
+ "actualizado": 1798703602544,
  "inicio": 1797706366525,
  "ejecucion": {
-  "inicio": 1798697568875,
-  "fin": 1798700569203,
-  "mensajes": 6637374,
-  "reconexiones": 0,
-  "eventos": 489,
+  "inicio": 1798700602270,
+  "fin": 1798703602544,
+  "mensajes": 6948550,
+  "reconexiones": 3,
+  "eventos": 488,
   "errores": [],
   "nuevos": 3,
   "nuevosRentables": 2,
-  "nuevosNeta": 0.86
+  "nuevosNeta": 0.96
  },
- "total": 8413,
- "falsos": 3101,
+ "total": 8374,
+ "falsos": 3098,
  "largos": {
-  "episodios": 25174,
+  "episodios": 25227,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.3,
+ "mediana": 0.301,
  "captura": [
   {
    "s": 0.5,
-   "n": 3418,
-   "gan": 10434.35,
-   "nNeta": 1397,
-   "neta": 2547.55
+   "n": 3410,
+   "gan": 10415.78,
+   "nNeta": 1398,
+   "neta": 2548.37
   },
   {
    "s": 2,
-   "n": 1519,
-   "gan": 4387.4,
-   "nNeta": 610,
-   "neta": 855.89
+   "n": 1518,
+   "gan": 4386.47,
+   "nNeta": 612,
+   "neta": 857.32
   },
   {
    "s": 5,
-   "n": 824,
-   "gan": 2169.55,
-   "nNeta": 348,
-   "neta": 400.2
+   "n": 827,
+   "gan": 2172.1,
+   "nNeta": 351,
+   "neta": 402.21
   },
   {
    "s": 30,
-   "n": 242,
-   "gan": 619.81,
-   "nNeta": 128,
-   "neta": 122.89
+   "n": 245,
+   "gan": 622.36,
+   "nNeta": 131,
+   "neta": 124.9
   }
  ],
- "rentables": 3125,
+ "rentables": 3106,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 613,
+   "descartadas": 615,
    "neta": 205,
-   "dias": 11.47,
-   "semana": 125.12
+   "dias": 11.49,
+   "semana": 124.92
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 613,
+   "descartadas": 615,
    "neta": 282.54,
-   "dias": 11.47,
-   "semana": 172.44
+   "dias": 11.49,
+   "semana": 172.17
   },
   {
    "capital": 2000,
    "ops": 117,
-   "descartadas": 613,
+   "descartadas": 615,
    "neta": 381.76,
-   "dias": 11.47,
-   "semana": 233
+   "dias": 11.49,
+   "semana": 232.63
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 72.5,
-   "episodios": 2052,
+   "horas": 73.3,
+   "episodios": 2056,
    "sospechosas": 22,
-   "realistaNeta": 222.35,
+   "realistaNeta": 224.36,
    "capital": {
     "500": 90.14,
     "1000": 93.7,
@@ -320,27 +320,27 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8335,
-  "n": 1889,
-  "gan": 5263.46,
-  "nNeta": 786,
-  "neta": 1083.3
+  "conDato": 8296,
+  "n": 1886,
+  "gan": 5261.24,
+  "nNeta": 788,
+  "neta": 1084.73
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2594
+   "n": 2582
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3475
+   "n": 3454
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1517
+   "n": 1508
   },
   {
    "et": "5–30 s",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 51
+   "n": 54
   }
  ],
  "porEvento": [
@@ -389,9 +389,9 @@
   },
   {
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "n": 213,
-   "gan": 166.45,
-   "neta": 75.9,
+   "n": 214,
+   "gan": 176.03,
+   "neta": 83.64,
    "mediana": 0.027
   },
   {
@@ -717,10 +717,42 @@
   },
   {
    "h": 1798700400000,
-   "n": 1
+   "n": 5
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798702168502,
+   "titulo": "Next GPT Sol (6.3+) released on...?",
+   "dur": 1433.77,
+   "gan": 0.64,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798702246371,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.005,
+   "gan": 9.58,
+   "neta": 7.74,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798701703726,
+   "titulo": "Next GPT Sol (6.3+) released on...?",
+   "dur": 464.475,
+   "gan": 0.64,
+   "neta": 0.48,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798700572571,
+   "titulo": "Next GPT Sol (6.3+) released on...?",
+   "dur": 1130.826,
+   "gan": 1.27,
+   "neta": 1.05,
+   "lado": "si"
+  },
   {
    "inicio": 1798697553111,
    "titulo": "Next GPT Sol (6.3+) released on...?",
@@ -807,38 +839,6 @@
    "dur": 0.024,
    "gan": 0.9,
    "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798679468671,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.101,
-   "gan": 0.85,
-   "neta": 0.59,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798677766846,
-   "titulo": "Donald Trump # Truth Social posts December 25 - January 1, 2027?",
-   "dur": 0.225,
-   "gan": 1.34,
-   "neta": 0.75,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798676485630,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.006,
-   "gan": 1.17,
-   "neta": 0.93,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798671620910,
-   "titulo": "Highest temperature in Paris on December 31?",
-   "dur": 0.683,
-   "gan": 1.3,
-   "neta": 1.26,
    "lado": "si"
   }
  ]
