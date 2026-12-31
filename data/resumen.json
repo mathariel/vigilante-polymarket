@@ -1,21 +1,21 @@
 {
- "actualizado": 1798721760473,
+ "actualizado": 1798724776234,
  "inicio": 1797712384486,
  "ejecucion": {
-  "inicio": 1798718760111,
-  "fin": 1798721760473,
-  "mensajes": 7161599,
+  "inicio": 1798721775850,
+  "fin": 1798724776234,
+  "mensajes": 6796530,
   "reconexiones": 0,
-  "eventos": 532,
+  "eventos": 534,
   "errores": [],
-  "nuevos": 6,
+  "nuevos": 0,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8015,
- "falsos": 3101,
+ "total": 8000,
+ "falsos": 3103,
  "largos": {
-  "episodios": 25625,
+  "episodios": 25646,
   "eventos": 132,
   "dias": 7
  },
@@ -23,12 +23,12 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.301,
+ "mediana": 0.302,
  "captura": [
   {
    "s": 0.5,
-   "n": 3267,
-   "gan": 9764.37,
+   "n": 3266,
+   "gan": 9763.58,
    "nNeta": 1304,
    "neta": 2280.72
   },
@@ -54,31 +54,31 @@
    "neta": 127.05
   }
  ],
- "rentables": 2921,
+ "rentables": 2920,
  "porCapital": [
   {
    "capital": 500,
    "ops": 87,
    "descartadas": 573,
    "neta": 201.71,
-   "dias": 11.67,
-   "semana": 120.96
+   "dias": 11.71,
+   "semana": 120.62
   },
   {
    "capital": 1000,
    "ops": 102,
    "descartadas": 573,
    "neta": 270.97,
-   "dias": 11.67,
-   "semana": 162.5
+   "dias": 11.71,
+   "semana": 162.03
   },
   {
    "capital": 2000,
    "ops": 123,
    "descartadas": 573,
    "neta": 354.06,
-   "dias": 11.67,
-   "semana": 212.33
+   "dias": 11.71,
+   "semana": 211.72
   }
  ],
  "maxBloqueoH": 24,
@@ -199,7 +199,7 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 78.3,
+   "horas": 79.2,
    "episodios": 2101,
    "sospechosas": 22,
    "realistaNeta": 230.69,
@@ -320,7 +320,7 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7937,
+  "conDato": 7922,
   "n": 1791,
   "gan": 4757.23,
   "nNeta": 725,
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2458
+   "n": 2450
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3338
+   "n": 3332
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1417
+   "n": 1416
   },
   {
    "et": "5–30 s",
