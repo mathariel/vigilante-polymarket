@@ -1,21 +1,21 @@
 {
- "actualizado": 1798718738552,
+ "actualizado": 1798721760473,
  "inicio": 1797712384486,
  "ejecucion": {
-  "inicio": 1798715738295,
-  "fin": 1798718738552,
-  "mensajes": 7037230,
+  "inicio": 1798718760111,
+  "fin": 1798721760473,
+  "mensajes": 7161599,
   "reconexiones": 0,
-  "eventos": 529,
+  "eventos": 532,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 2,
-  "nuevosNeta": 2.58
+  "nuevos": 6,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8069,
- "falsos": 3090,
+ "total": 8015,
+ "falsos": 3101,
  "largos": {
-  "episodios": 25574,
+  "episodios": 25625,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.302,
+ "mediana": 0.301,
  "captura": [
   {
    "s": 0.5,
-   "n": 3292,
-   "gan": 9802.09,
-   "nNeta": 1311,
-   "neta": 2287.17
+   "n": 3267,
+   "gan": 9764.37,
+   "nNeta": 1304,
+   "neta": 2280.72
   },
   {
    "s": 2,
-   "n": 1456,
-   "gan": 3984.68,
-   "nNeta": 567,
-   "neta": 670.76
+   "n": 1435,
+   "gan": 3942.67,
+   "nNeta": 560,
+   "neta": 663.78
   },
   {
    "s": 5,
-   "n": 810,
-   "gan": 2077.58,
-   "nNeta": 336,
-   "neta": 363.33
+   "n": 799,
+   "gan": 2056.32,
+   "nNeta": 333,
+   "neta": 360.23
   },
   {
    "s": 30,
-   "n": 248,
-   "gan": 625.15,
+   "n": 246,
+   "gan": 623.33,
    "nNeta": 134,
    "neta": 127.05
   }
  ],
- "rentables": 2931,
+ "rentables": 2921,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 89,
-   "descartadas": 579,
-   "neta": 204.25,
-   "dias": 11.64,
-   "semana": 122.8
+   "ops": 87,
+   "descartadas": 573,
+   "neta": 201.71,
+   "dias": 11.67,
+   "semana": 120.96
   },
   {
    "capital": 1000,
-   "ops": 104,
-   "descartadas": 579,
-   "neta": 273.51,
-   "dias": 11.64,
-   "semana": 164.44
+   "ops": 102,
+   "descartadas": 573,
+   "neta": 270.97,
+   "dias": 11.67,
+   "semana": 162.5
   },
   {
    "capital": 2000,
-   "ops": 125,
-   "descartadas": 579,
-   "neta": 356.6,
-   "dias": 11.64,
-   "semana": 214.4
+   "ops": 123,
+   "descartadas": 573,
+   "neta": 354.06,
+   "dias": 11.67,
+   "semana": 212.33
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 77.5,
-   "episodios": 2095,
+   "horas": 78.3,
+   "episodios": 2101,
    "sospechosas": 22,
    "realistaNeta": 230.69,
    "capital": {
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7991,
-  "n": 1813,
-  "gan": 4800.15,
-  "nNeta": 733,
-  "neta": 876.86
+  "conDato": 7937,
+  "n": 1791,
+  "gan": 4757.23,
+  "nNeta": 725,
+  "neta": 869.86
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2474
+   "n": 2458
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3352
+   "n": 3338
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1430
+   "n": 1417
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 562
+   "n": 553
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 191
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798441200000,
-   "n": 17
-  },
   {
    "h": 1798444800000,
    "n": 4
@@ -718,9 +714,61 @@
   {
    "h": 1798714800000,
    "n": 20
+  },
+  {
+   "h": 1798718400000,
+   "n": 6
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798721464320,
+   "titulo": "Al Ettifaq Saudi Club vs. Al Fayha Saudi Club",
+   "dur": 0.568,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798720673662,
+   "titulo": "FC Felgueiras vs. CF Estrela da Amadora",
+   "dur": 0.787,
+   "gan": 0.51,
+   "neta": 0.43,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798720441216,
+   "titulo": "FC Felgueiras vs. CF Estrela da Amadora",
+   "dur": 0.673,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798720351974,
+   "titulo": "FC Felgueiras vs. CF Estrela da Amadora",
+   "dur": 4.716,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798720281475,
+   "titulo": "FC Felgueiras vs. CF Estrela da Amadora",
+   "dur": 0.785,
+   "gan": 0.5,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798720281347,
+   "titulo": "FC Felgueiras vs. CF Estrela da Amadora",
+   "dur": 0.032,
+   "gan": 1.73,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798718217005,
    "titulo": "USD x Iranian rials End of December?",
@@ -791,54 +839,6 @@
    "dur": 34.24,
    "gan": 0.75,
    "neta": 0.53,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715657807,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 14.168,
-   "gan": 0.66,
-   "neta": 0.44,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715652409,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 4.787,
-   "gan": 0.57,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715580767,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 71.598,
-   "gan": 0.62,
-   "neta": 0.35,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715577139,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 3.563,
-   "gan": 0.6,
-   "neta": 0.33,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715574737,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.099,
-   "gan": 0.63,
-   "neta": 0.36,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715573137,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.099,
-   "gan": 0.59,
-   "neta": 0.32,
    "lado": "si"
   }
  ]
