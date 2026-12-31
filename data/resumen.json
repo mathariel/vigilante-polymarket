@@ -1,21 +1,21 @@
 {
- "actualizado": 1798703602544,
- "inicio": 1797706366525,
+ "actualizado": 1798706621807,
+ "inicio": 1797709379281,
  "ejecucion": {
-  "inicio": 1798700602270,
-  "fin": 1798703602544,
-  "mensajes": 6948550,
-  "reconexiones": 3,
-  "eventos": 488,
+  "inicio": 1798703621412,
+  "fin": 1798706621807,
+  "mensajes": 6738256,
+  "reconexiones": 1,
+  "eventos": 495,
   "errores": [],
-  "nuevos": 3,
-  "nuevosRentables": 2,
-  "nuevosNeta": 0.96
+  "nuevos": 18,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8374,
- "falsos": 3098,
+ "total": 8314,
+ "falsos": 3102,
  "largos": {
-  "episodios": 25227,
+  "episodios": 25291,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.301,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3410,
-   "gan": 10415.78,
-   "nNeta": 1398,
-   "neta": 2548.37
+   "n": 3400,
+   "gan": 10277.93,
+   "nNeta": 1390,
+   "neta": 2481.35
   },
   {
    "s": 2,
-   "n": 1518,
-   "gan": 4386.47,
-   "nNeta": 612,
-   "neta": 857.32
+   "n": 1511,
+   "gan": 4254.97,
+   "nNeta": 607,
+   "neta": 796.75
   },
   {
    "s": 5,
-   "n": 827,
-   "gan": 2172.1,
-   "nNeta": 351,
-   "neta": 402.21
+   "n": 825,
+   "gan": 2146.55,
+   "nNeta": 349,
+   "neta": 393.18
   },
   {
    "s": 30,
-   "n": 245,
-   "gan": 622.36,
-   "nNeta": 131,
-   "neta": 124.9
+   "n": 246,
+   "gan": 623.9,
+   "nNeta": 132,
+   "neta": 126.24
   }
  ],
- "rentables": 3106,
+ "rentables": 3091,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
-   "descartadas": 615,
-   "neta": 205,
-   "dias": 11.49,
-   "semana": 124.92
+   "descartadas": 610,
+   "neta": 203.65,
+   "dias": 11.51,
+   "semana": 123.81
   },
   {
    "capital": 1000,
    "ops": 95,
-   "descartadas": 615,
-   "neta": 282.54,
-   "dias": 11.49,
-   "semana": 172.17
+   "descartadas": 610,
+   "neta": 279.84,
+   "dias": 11.51,
+   "semana": 170.13
   },
   {
    "capital": 2000,
-   "ops": 117,
-   "descartadas": 615,
-   "neta": 381.76,
-   "dias": 11.49,
-   "semana": 232.63
+   "ops": 119,
+   "descartadas": 610,
+   "neta": 376.97,
+   "dias": 11.51,
+   "semana": 229.19
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 73.3,
-   "episodios": 2056,
+   "horas": 74.2,
+   "episodios": 2075,
    "sospechosas": 22,
-   "realistaNeta": 224.36,
+   "realistaNeta": 225.7,
    "capital": {
     "500": 90.14,
     "1000": 93.7,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8296,
-  "n": 1886,
-  "gan": 5261.24,
-  "nNeta": 788,
-  "neta": 1084.73
+  "conDato": 8236,
+  "n": 1878,
+  "gan": 5128.32,
+  "nNeta": 782,
+  "neta": 1023.04
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2582
+   "n": 2559
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3454
+   "n": 3426
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1508
+   "n": 1501
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 582
+   "n": 579
   },
   {
    "et": "30 s–5 min",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 54
+   "n": 55
   }
  ],
  "porEvento": [
@@ -375,10 +375,10 @@
   },
   {
    "titulo": "FC Basel 1893 vs. FC Zurich",
-   "n": 288,
-   "gan": 719,
-   "neta": 258.63,
-   "mediana": 0.333
+   "n": 260,
+   "gan": 614.56,
+   "neta": 227.04,
+   "mediana": 0.387
   },
   {
    "titulo": "Sporting CP vs. Estoril Praia",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798434000000,
-   "n": 2
-  },
   {
    "h": 1798437600000,
    "n": 7
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798700400000,
-   "n": 5
+   "n": 6
+  },
+  {
+   "h": 1798704000000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1798702168502,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 1433.77,
-   "gan": 0.64,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798702246371,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.005,
-   "gan": 9.58,
-   "neta": 7.74,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798701703726,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 464.475,
-   "gan": 0.64,
-   "neta": 0.48,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798700572571,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 1130.826,
-   "gan": 1.27,
-   "neta": 1.05,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798697553111,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 3015.767,
-   "gan": 0.99,
-   "neta": 0.83,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798700462101,
-   "titulo": "Highest temperature in Manila on December 31?",
-   "dur": 0.009,
-   "gan": 20.57,
-   "neta": 20.39,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798699293087,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 5.183,
-   "gan": 0.92,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798699260027,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 10.149,
-   "gan": 1.02,
-   "neta": 0.43,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798694545061,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 3004.107,
-   "gan": 1.18,
-   "neta": 0.98,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798693205252,
-   "titulo": "Next GPT Sol (6.3+) released on...?",
-   "dur": 1325.167,
-   "gan": 1.12,
-   "neta": 0.94,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798689915304,
-   "titulo": "Donald Trump # Truth Social posts December 25 - January 1, 2027?",
-   "dur": 0.006,
-   "gan": 0.55,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798688658314,
-   "titulo": "CS Cartaginés vs. Deportivo Saprissa",
-   "dur": 0.454,
-   "gan": 12.69,
-   "neta": 5.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798688632312,
-   "titulo": "CS Cartaginés vs. Deportivo Saprissa",
-   "dur": 0.113,
-   "gan": 5.73,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798688317363,
-   "titulo": "CS Cartaginés vs. Deportivo Saprissa",
-   "dur": 0.982,
-   "gan": 1.26,
-   "neta": 0.45,
+   "inicio": 1798706407813,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.079,
+   "gan": 1.01,
+   "neta": 0.26,
    "lado": "no"
   },
   {
-   "inicio": 1798685043547,
-   "titulo": "CS Cartaginés vs. Deportivo Saprissa",
-   "dur": 0.024,
-   "gan": 0.9,
+   "inicio": 1798706094258,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 1.334,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705855178,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.304,
+   "gan": 1.01,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705815647,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.185,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705477982,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.353,
+   "gan": 1.07,
+   "neta": 0.31,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705358026,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.013,
+   "gan": 0.62,
+   "neta": 0.28,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705356987,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.048,
+   "gan": 0.72,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705356905,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.044,
+   "gan": 0.5,
    "neta": 0.26,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705356815,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.029,
+   "gan": 0.56,
+   "neta": 0.37,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705289741,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.612,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705271455,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.033,
+   "gan": 0.52,
+   "neta": 0.1,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705271187,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.001,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798705205128,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.301,
+   "gan": 1.92,
+   "neta": 0.25,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798705204826,
+   "titulo": "Central Coast Mariners FC vs. Melbourne City FC",
+   "dur": 0.199,
+   "gan": 1.92,
+   "neta": 0.26,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798703447215,
+   "titulo": "Next GPT Sol (6.3+) released on...?",
+   "dur": 1304.018,
+   "gan": 1.54,
+   "neta": 1.34,
    "lado": "si"
   }
  ]
