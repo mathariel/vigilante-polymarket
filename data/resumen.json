@@ -1,21 +1,21 @@
 {
- "actualizado": 1798679416270,
+ "actualizado": 1798682447993,
  "inicio": 1797703398402,
  "ejecucion": {
-  "inicio": 1798676415878,
-  "fin": 1798679416270,
-  "mensajes": 7313903,
+  "inicio": 1798679447689,
+  "fin": 1798682447993,
+  "mensajes": 7238107,
   "reconexiones": 0,
-  "eventos": 465,
+  "eventos": 470,
   "errores": [],
-  "nuevos": 2,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8595,
- "falsos": 3135,
+ "total": 8582,
+ "falsos": 3133,
  "largos": {
-  "episodios": 24907,
+  "episodios": 24928,
   "eventos": 129,
   "dias": 7
  },
@@ -23,19 +23,19 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.298,
+ "mediana": 0.299,
  "captura": [
   {
    "s": 0.5,
-   "n": 3493,
-   "gan": 10547.03,
+   "n": 3489,
+   "gan": 10530.94,
    "nNeta": 1409,
    "neta": 2546.98
   },
   {
    "s": 2,
-   "n": 1539,
-   "gan": 4428.29,
+   "n": 1538,
+   "gan": 4424.7,
    "nNeta": 609,
    "neta": 852.74
   },
@@ -54,31 +54,31 @@
    "neta": 120.1
   }
  ],
- "rentables": 3138,
+ "rentables": 3139,
  "porCapital": [
   {
    "capital": 500,
    "ops": 80,
    "descartadas": 614,
    "neta": 205,
-   "dias": 11.27,
-   "semana": 127.35
+   "dias": 11.3,
+   "semana": 126.96
   },
   {
    "capital": 1000,
    "ops": 95,
    "descartadas": 614,
    "neta": 282.54,
-   "dias": 11.27,
-   "semana": 175.52
+   "dias": 11.3,
+   "semana": 174.98
   },
   {
    "capital": 2000,
    "ops": 117,
    "descartadas": 614,
    "neta": 381.76,
-   "dias": 11.27,
-   "semana": 237.15
+   "dias": 11.3,
+   "semana": 236.43
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 3,
-   "horas": 66.7,
-   "episodios": 2040,
+   "horas": 67.5,
+   "episodios": 2041,
    "sospechosas": 21,
    "realistaNeta": 218.74,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8518,
-  "n": 1915,
-  "gan": 5313.2,
+  "conDato": 8505,
+  "n": 1914,
+  "gan": 5309.61,
   "nNeta": 787,
   "neta": 1081.33
  },
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2645
+   "n": 2640
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3562
+   "n": 3557
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1557
+   "n": 1554
   },
   {
    "et": "5–30 s",
@@ -389,9 +389,9 @@
   },
   {
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "n": 210,
-   "gan": 163.66,
-   "neta": 74.45,
+   "n": 211,
+   "gan": 164.51,
+   "neta": 75.04,
    "mediana": 0.026
   },
   {
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798408800000,
-   "n": 6
-  },
   {
    "h": 1798412400000,
    "n": 3
@@ -718,9 +714,21 @@
   {
    "h": 1798675200000,
    "n": 2
+  },
+  {
+   "h": 1798678800000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798679468671,
+   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
+   "dur": 0.101,
+   "gan": 0.85,
+   "neta": 0.59,
+   "lado": "si"
+  },
   {
    "inicio": 1798677766846,
    "titulo": "Donald Trump # Truth Social posts December 25 - January 1, 2027?",
@@ -831,14 +839,6 @@
    "dur": 0.5,
    "gan": 0.59,
    "neta": 0.29,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798667412839,
-   "titulo": "Ipswich Town FC vs. Chelsea FC",
-   "dur": 0.117,
-   "gan": 1.15,
-   "neta": 0.82,
    "lado": "si"
   }
  ]
