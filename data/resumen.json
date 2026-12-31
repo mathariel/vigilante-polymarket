@@ -1,21 +1,21 @@
 {
- "actualizado": 1798724776234,
+ "actualizado": 1798727791956,
  "inicio": 1797712384486,
  "ejecucion": {
-  "inicio": 1798721775850,
-  "fin": 1798724776234,
-  "mensajes": 6796530,
+  "inicio": 1798724791613,
+  "fin": 1798727791956,
+  "mensajes": 6565435,
   "reconexiones": 0,
-  "eventos": 534,
+  "eventos": 530,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 1,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8000,
- "falsos": 3103,
+ "total": 7980,
+ "falsos": 3101,
  "largos": {
-  "episodios": 25646,
+  "episodios": 25674,
   "eventos": 132,
   "dias": 7
  },
@@ -23,19 +23,19 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.302,
+ "mediana": 0.303,
  "captura": [
   {
    "s": 0.5,
-   "n": 3266,
-   "gan": 9763.58,
-   "nNeta": 1304,
-   "neta": 2280.72
+   "n": 3260,
+   "gan": 9756.06,
+   "nNeta": 1305,
+   "neta": 2282.13
   },
   {
    "s": 2,
-   "n": 1435,
-   "gan": 3942.67,
+   "n": 1432,
+   "gan": 3939.06,
    "nNeta": 560,
    "neta": 663.78
   },
@@ -61,24 +61,24 @@
    "ops": 87,
    "descartadas": 573,
    "neta": 201.71,
-   "dias": 11.71,
-   "semana": 120.62
+   "dias": 11.74,
+   "semana": 120.29
   },
   {
    "capital": 1000,
    "ops": 102,
    "descartadas": 573,
    "neta": 270.97,
-   "dias": 11.71,
-   "semana": 162.03
+   "dias": 11.74,
+   "semana": 161.59
   },
   {
    "capital": 2000,
    "ops": 123,
    "descartadas": 573,
    "neta": 354.06,
-   "dias": 11.71,
-   "semana": 211.72
+   "dias": 11.74,
+   "semana": 211.14
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 79.2,
-   "episodios": 2101,
+   "horas": 80,
+   "episodios": 2102,
    "sospechosas": 22,
    "realistaNeta": 230.69,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7922,
-  "n": 1791,
-  "gan": 4757.23,
+  "conDato": 7902,
+  "n": 1788,
+  "gan": 4753.62,
   "nNeta": 725,
   "neta": 869.86
  },
@@ -330,17 +330,17 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2450
+   "n": 2441
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3332
+   "n": 3325
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1416
+   "n": 1412
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798444800000,
-   "n": 4
-  },
   {
    "h": 1798448400000,
    "n": 18
@@ -718,9 +714,21 @@
   {
    "h": 1798718400000,
    "n": 6
+  },
+  {
+   "h": 1798725600000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798727120262,
+   "titulo": "Al Ettifaq Saudi Club vs. Al Fayha Saudi Club",
+   "dur": 0.87,
+   "gan": 0.75,
+   "neta": 0.05,
+   "lado": "no"
+  },
   {
    "inicio": 1798721464320,
    "titulo": "Al Ettifaq Saudi Club vs. Al Fayha Saudi Club",
@@ -831,14 +839,6 @@
    "dur": 1.886,
    "gan": 0.62,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798715672031,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 34.24,
-   "gan": 0.75,
-   "neta": 0.53,
    "lado": "si"
   }
  ]
