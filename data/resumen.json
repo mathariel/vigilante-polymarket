@@ -1,21 +1,21 @@
 {
- "actualizado": 1798733823270,
- "inicio": 1797713087584,
+ "actualizado": 1798736843443,
+ "inicio": 1797715448356,
  "ejecucion": {
-  "inicio": 1798730822983,
-  "fin": 1798733823270,
-  "mensajes": 8037167,
+  "inicio": 1798733843075,
+  "fin": 1798736843443,
+  "mensajes": 7418705,
   "reconexiones": 0,
-  "eventos": 520,
+  "eventos": 514,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 1,
-  "nuevosNeta": 0.64
+  "nuevos": 20,
+  "nuevosRentables": 2,
+  "nuevosNeta": 1.16
  },
- "total": 7929,
- "falsos": 3091,
+ "total": 7897,
+ "falsos": 3097,
  "largos": {
-  "episodios": 25747,
+  "episodios": 25780,
   "eventos": 132,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.303,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3242,
-   "gan": 9718.12,
-   "nNeta": 1304,
-   "neta": 2275.73
+   "n": 3238,
+   "gan": 9566.24,
+   "nNeta": 1306,
+   "neta": 2277.16
   },
   {
    "s": 2,
-   "n": 1424,
-   "gan": 3929.4,
-   "nNeta": 560,
-   "neta": 663.78
+   "n": 1422,
+   "gan": 3935.42,
+   "nNeta": 562,
+   "neta": 664.94
   },
   {
    "s": 5,
    "n": 795,
-   "gan": 2050.41,
-   "nNeta": 333,
-   "neta": 360.23
+   "gan": 2058.22,
+   "nNeta": 335,
+   "neta": 361.39
   },
   {
    "s": 30,
-   "n": 244,
-   "gan": 619.79,
+   "n": 243,
+   "gan": 617.94,
    "nNeta": 134,
    "neta": 127.05
   }
  ],
- "rentables": 2899,
+ "rentables": 2877,
  "porCapital": [
   {
    "capital": 500,
    "ops": 88,
-   "descartadas": 573,
+   "descartadas": 575,
    "neta": 202.35,
-   "dias": 11.78,
-   "semana": 120.26
+   "dias": 11.77,
+   "semana": 120.34
   },
   {
    "capital": 1000,
    "ops": 103,
-   "descartadas": 573,
+   "descartadas": 575,
    "neta": 271.61,
-   "dias": 11.78,
-   "semana": 161.42
+   "dias": 11.77,
+   "semana": 161.53
   },
   {
    "capital": 2000,
    "ops": 124,
-   "descartadas": 573,
+   "descartadas": 575,
    "neta": 354.7,
-   "dias": 11.78,
-   "semana": 210.81
+   "dias": 11.77,
+   "semana": 210.95
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 81.7,
-   "episodios": 2122,
+   "horas": 82.5,
+   "episodios": 2142,
    "sospechosas": 22,
-   "realistaNeta": 231.33,
+   "realistaNeta": 232.49,
    "capital": {
     "500": 95.77,
     "1000": 99.33,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 7852,
-  "n": 1781,
-  "gan": 4746.9,
-  "nNeta": 726,
-  "neta": 870.5
+  "conDato": 7820,
+  "n": 1777,
+  "gan": 4748.86,
+  "nNeta": 728,
+  "neta": 871.66
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2424
+   "n": 2396
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3302
+   "n": 3304
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1405
+   "n": 1399
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 551
+   "n": 552
   },
   {
    "et": "30 s–5 min",
@@ -355,7 +355,7 @@
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 55
+   "n": 54
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798459200000,
-   "n": 27
-  },
   {
    "h": 1798462800000,
    "n": 10
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798732800000,
-   "n": 4
+   "n": 21
+  },
+  {
+   "h": 1798736400000,
+   "n": 3
   }
  ],
  "recientes": [
   {
-   "inicio": 1798732861219,
-   "titulo": "Highest temperature in Shanghai on January 1?",
-   "dur": 0.328,
-   "gan": 0.51,
-   "neta": 0.45,
+   "inicio": 1798736622541,
+   "titulo": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club",
+   "dur": 1,
+   "gan": 1.43,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798736417224,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 1.417,
+   "gan": 1.1,
+   "neta": 0.52,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798736407761,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 0.744,
+   "gan": 6.34,
+   "neta": 2.92,
    "lado": "si"
   },
   {
-   "inicio": 1798732860447,
-   "titulo": "Highest temperature in Shanghai on January 1?",
-   "dur": 0.01,
+   "inicio": 1798735333170,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 6.053,
+   "gan": 0.64,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798735318087,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 0.713,
+   "gan": 1.92,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798735308060,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 5.843,
+   "gan": 1.47,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798735306587,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 0.586,
    "gan": 0.6,
-   "neta": 0.55,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798732859490,
-   "titulo": "Highest temperature in Shanghai on January 1?",
-   "dur": 0.871,
-   "gan": 0.51,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798732859446,
-   "titulo": "Highest temperature in Shanghai on January 1?",
-   "dur": 0.007,
-   "gan": 0.77,
-   "neta": 0.69,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798731971763,
+   "inicio": 1798735306468,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0.09,
-   "gan": 0.71,
+   "dur": 0.1,
+   "gan": 0.57,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798731895150,
+   "inicio": 1798735306266,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0.733,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798731894881,
-   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC - Halftime Result",
-   "dur": 0.256,
-   "gan": 3.78,
+   "dur": 0.139,
+   "gan": 0.57,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798731637538,
-   "titulo": "USD x Iranian rials End of December?",
-   "dur": 0.059,
-   "gan": 0.52,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798730801960,
+   "inicio": 1798735266730,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
    "dur": 0.103,
-   "gan": 2.2,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798735266062,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 0.09,
+   "gan": 0.88,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798735259646,
+   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "dur": 0.096,
+   "gan": 0.89,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798730651060,
+   "inicio": 1798735259439,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 1.944,
-   "gan": 2.21,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798730650950,
-   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0,
+   "dur": 0.103,
    "gan": 0.65,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798730621624,
+   "inicio": 1798734714689,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 25.413,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "si"
+   "dur": 6.708,
+   "gan": 4.86,
+   "neta": 1.02,
+   "lado": "no"
   },
   {
-   "inicio": 1798730593805,
+   "inicio": 1798734621288,
    "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0.815,
-   "gan": 0.84,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798730583691,
-   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0.023,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798729810296,
-   "titulo": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "dur": 0.214,
-   "gan": 0.87,
-   "neta": 0,
-   "lado": "si"
+   "dur": 0.046,
+   "gan": 0.57,
+   "neta": 0.03,
+   "lado": "no"
   }
  ]
 }
