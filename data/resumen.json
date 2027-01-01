@@ -1,50 +1,50 @@
 {
- "actualizado": 1798818309374,
- "inicio": 1797739650610,
+ "actualizado": 1798821340305,
+ "inicio": 1797742661519,
  "ejecucion": {
-  "inicio": 1798815309106,
-  "fin": 1798818309374,
-  "mensajes": 15336581,
+  "inicio": 1798818340022,
+  "fin": 1798821340305,
+  "mensajes": 14018066,
   "reconexiones": 0,
-  "eventos": 668,
+  "eventos": 654,
   "errores": [],
-  "nuevos": 193,
+  "nuevos": 84,
   "nuevosRentables": 4,
-  "nuevosNeta": 12.32
+  "nuevosNeta": 1.88
  },
- "total": 8606,
- "falsos": 3264,
+ "total": 8689,
+ "falsos": 3319,
  "largos": {
-  "episodios": 25033,
-  "eventos": 133,
+  "episodios": 24898,
+  "eventos": 132,
   "dias": 7
  },
  "enEspera": {
   "episodios": 77,
   "eventos": 6
  },
- "mediana": 0.299,
+ "mediana": 0.298,
  "captura": [
   {
    "s": 0.5,
-   "n": 3493,
-   "gan": 10292.31,
-   "nNeta": 1464,
-   "neta": 2500.74
+   "n": 3517,
+   "gan": 10403.5,
+   "nNeta": 1479,
+   "neta": 2566.82
   },
   {
    "s": 2,
-   "n": 1525,
-   "gan": 4185.11,
-   "nNeta": 635,
-   "neta": 717.57
+   "n": 1531,
+   "gan": 4195.07,
+   "nNeta": 638,
+   "neta": 719.02
   },
   {
    "s": 5,
-   "n": 837,
-   "gan": 2081.85,
-   "nNeta": 369,
-   "neta": 377.06
+   "n": 838,
+   "gan": 2084.15,
+   "nNeta": 370,
+   "neta": 377.56
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 130.38
   }
  ],
- "rentables": 3237,
+ "rentables": 3274,
  "porCapital": [
   {
    "capital": 500,
    "ops": 95,
-   "descartadas": 661,
+   "descartadas": 664,
    "neta": 215.02,
-   "dias": 12.44,
-   "semana": 121
+   "dias": 12.46,
+   "semana": 120.81
   },
   {
    "capital": 1000,
    "ops": 116,
-   "descartadas": 661,
+   "descartadas": 664,
    "neta": 298.41,
-   "dias": 12.44,
-   "semana": 167.94
+   "dias": 12.46,
+   "semana": 167.66
   },
   {
    "capital": 2000,
    "ops": 146,
-   "descartadas": 661,
+   "descartadas": 664,
    "neta": 394.17,
-   "dias": 12.44,
-   "semana": 221.82
+   "dias": 12.46,
+   "semana": 221.47
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 105,
-   "episodios": 2868,
-   "sospechosas": 36,
-   "realistaNeta": 313.84,
+   "horas": 105.8,
+   "episodios": 2952,
+   "sospechosas": 40,
+   "realistaNeta": 315.72,
    "capital": {
     "500": 106.19,
     "1000": 133.34,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 91,
+  "n": 95,
   "top": [
    {
     "inicio": 1798634735851,
@@ -247,6 +247,16 @@
     "ret": 11
    },
    {
+    "inicio": 1798818752555,
+    "titulo": "NEOM SC vs. Al Ahli Saudi Club",
+    "lado": "no",
+    "dur": 0.003,
+    "gan": 32.69,
+    "neta": 31.02,
+    "costo": 124.85,
+    "ret": 26.2
+   },
+   {
     "inicio": 1797831063544,
     "titulo": "Highest temperature in Warsaw on December 21?",
     "lado": "si",
@@ -265,6 +275,16 @@
     "neta": 28.3,
     "costo": 280.86,
     "ret": 11
+   },
+   {
+    "inicio": 1798818752560,
+    "titulo": "NEOM SC vs. Al Ahli Saudi Club",
+    "lado": "no",
+    "dur": 0.115,
+    "gan": 23.99,
+    "neta": 22.84,
+    "costo": 86.01,
+    "ret": 27.9
    },
    {
     "inicio": 1798700462101,
@@ -295,57 +315,37 @@
     "neta": 16,
     "costo": 81.26,
     "ret": 21.2
-   },
-   {
-    "inicio": 1798580965085,
-    "titulo": "Reading FC vs. Peterborough United FC",
-    "lado": "no",
-    "dur": 0.004,
-    "gan": 17.24,
-    "neta": 16,
-    "costo": 81.26,
-    "ret": 21.2
-   },
-   {
-    "inicio": 1798580965092,
-    "titulo": "Reading FC vs. Peterborough United FC",
-    "lado": "no",
-    "dur": 0.004,
-    "gan": 17.24,
-    "neta": 16,
-    "costo": 81.26,
-    "ret": 21.2
    }
   ]
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8515,
-  "n": 1942,
-  "gan": 5066.35,
-  "nNeta": 844,
-  "neta": 940.58
+  "conDato": 8594,
+  "n": 1951,
+  "gan": 5084.6,
+  "nNeta": 848,
+  "neta": 942.46
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2669
+   "n": 2706
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3573
+   "n": 3607
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1524
+   "n": 1535
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 590
+   "n": 591
   },
   {
    "et": "30 s–5 min",
@@ -361,8 +361,8 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 469,
-   "gan": 774.55,
+   "n": 468,
+   "gan": 773.13,
    "neta": 63,
    "mediana": 0.56
   },
@@ -424,17 +424,13 @@
   },
   {
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "n": 173,
-   "gan": 141.25,
-   "neta": 56.23,
-   "mediana": 0.754
+   "n": 175,
+   "gan": 142.73,
+   "neta": 56.97,
+   "mediana": 0.753
   }
  ],
  "porHora": [
-  {
-   "h": 1798531200000,
-   "n": 125
-  },
   {
    "h": 1798534800000,
    "n": 45
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798815600000,
-   "n": 193
+   "n": 215
+  },
+  {
+   "h": 1798819200000,
+   "n": 62
   }
  ],
  "recientes": [
   {
-   "inicio": 1798818297733,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.132,
+   "inicio": 1798821329575,
+   "titulo": "Bristol City FC vs. West Ham United FC",
+   "dur": 2.063,
+   "gan": 0.99,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798821320455,
+   "titulo": "Swansea City AFC vs. Charlton Athletic FC",
+   "dur": 0.86,
+   "gan": 0.65,
+   "neta": 0.03,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798821313785,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.005,
+   "gan": 0.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798821313699,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.061,
    "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798818271913,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.011,
-   "gan": 0.58,
-   "neta": 0.1,
+   "inicio": 1798821291099,
+   "titulo": "Walsall FC vs. Cheltenham Town FC",
+   "dur": 0.079,
+   "gan": 12.32,
+   "neta": 9.57,
    "lado": "si"
   },
   {
-   "inicio": 1798818271699,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.144,
-   "gan": 5.63,
-   "neta": 0.28,
+   "inicio": 1798821291094,
+   "titulo": "Walsall FC vs. Cheltenham Town FC",
+   "dur": 0.003,
+   "gan": 2.66,
+   "neta": 2.12,
    "lado": "si"
   },
   {
-   "inicio": 1798818257469,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.72,
-   "gan": 4.03,
-   "neta": 3.64,
+   "inicio": 1798821104730,
+   "titulo": "Bristol City FC vs. West Ham United FC",
+   "dur": 0.306,
+   "gan": 1.68,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798818200191,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.014,
-   "gan": 0.58,
+   "inicio": 1798821007134,
+   "titulo": "AFC Wimbledon vs. Peterborough United FC",
+   "dur": 0.207,
+   "gan": 1.98,
+   "neta": 1.61,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798820909326,
+   "titulo": "Wrexham AFC vs. Bolton Wanderers FC",
+   "dur": 0.951,
+   "gan": 1.24,
+   "neta": 0.68,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798820793810,
+   "titulo": "Bristol City FC vs. West Ham United FC",
+   "dur": 0.485,
+   "gan": 5.82,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798820777261,
+   "titulo": "Bristol City FC vs. West Ham United FC",
+   "dur": 0.311,
+   "gan": 2.14,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798818199980,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.214,
-   "gan": 0.78,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798818200180,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.004,
-   "gan": 0.83,
+   "inicio": 1798820777079,
+   "titulo": "Bristol City FC vs. West Ham United FC",
+   "dur": 0.053,
+   "gan": 0.8,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798818200114,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.06,
-   "gan": 0.58,
+   "inicio": 1798820770572,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.351,
+   "gan": 2.1,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798818199887,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.088,
-   "gan": 0.61,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798818197281,
+   "inicio": 1798820729617,
    "titulo": "Birmingham City FC vs. Portsmouth FC",
-   "dur": 0.363,
-   "gan": 0.85,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798818197242,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.004,
-   "gan": 0.75,
+   "dur": 0.158,
+   "gan": 1.67,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798818197217,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.012,
-   "gan": 0.5,
+   "inicio": 1798820724892,
+   "titulo": "Sheffield Wednesday FC vs. Huddersfield Town AFC",
+   "dur": 0.579,
+   "gan": 1,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798818197173,
-   "titulo": "Barnsley FC vs. Notts County FC",
-   "dur": 0.004,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798818101125,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.754,
-   "gan": 0.71,
-   "neta": 0.13,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798818095798,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 5.067,
-   "gan": 14.19,
-   "neta": 12.49,
    "lado": "si"
   }
  ]
