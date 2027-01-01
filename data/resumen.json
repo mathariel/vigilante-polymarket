@@ -1,21 +1,21 @@
 {
- "actualizado": 1798824358898,
- "inicio": 1797742661519,
+ "actualizado": 1798827374229,
+ "inicio": 1797745695495,
  "ejecucion": {
-  "inicio": 1798821358496,
-  "fin": 1798824358898,
-  "mensajes": 11579032,
+  "inicio": 1798824373827,
+  "fin": 1798827374229,
+  "mensajes": 8469124,
   "reconexiones": 0,
-  "eventos": 600,
+  "eventos": 533,
   "errores": [],
-  "nuevos": 110,
-  "nuevosRentables": 14,
-  "nuevosNeta": 8.69
+  "nuevos": 25,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8788,
- "falsos": 3343,
+ "total": 8813,
+ "falsos": 3349,
  "largos": {
-  "episodios": 24780,
+  "episodios": 24752,
   "eventos": 131,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3540,
-   "gan": 10415.88,
-   "nNeta": 1491,
-   "neta": 2583.91
+   "n": 3547,
+   "gan": 10429.56,
+   "nNeta": 1493,
+   "neta": 2585.24
   },
   {
    "s": 2,
-   "n": 1541,
-   "gan": 4199.01,
+   "n": 1544,
+   "gan": 4205.56,
    "nNeta": 642,
    "neta": 723.36
   },
   {
    "s": 5,
-   "n": 842,
-   "gan": 2088.15,
+   "n": 843,
+   "gan": 2090.19,
    "nNeta": 369,
    "neta": 379.04
   },
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3332,
+ "rentables": 3335,
  "porCapital": [
   {
    "capital": 500,
    "ops": 95,
    "descartadas": 664,
    "neta": 215.02,
-   "dias": 12.48,
-   "semana": 120.64
+   "dias": 12.51,
+   "semana": 120.3
   },
   {
    "capital": 1000,
    "ops": 116,
    "descartadas": 664,
    "neta": 298.41,
-   "dias": 12.48,
-   "semana": 167.43
+   "dias": 12.51,
+   "semana": 166.96
   },
   {
    "capital": 2000,
    "ops": 146,
    "descartadas": 664,
    "neta": 394.17,
-   "dias": 12.48,
-   "semana": 221.16
+   "dias": 12.51,
+   "semana": 220.54
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 106.7,
-   "episodios": 3062,
+   "horas": 107.5,
+   "episodios": 3087,
    "sospechosas": 40,
    "realistaNeta": 324.41,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8693,
-  "n": 1967,
-  "gan": 5094.83,
+  "conDato": 8718,
+  "n": 1970,
+  "gan": 5101.38,
   "nNeta": 857,
   "neta": 950.13
  },
@@ -330,22 +330,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2746
+   "n": 2753
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3649
+   "n": 3663
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1548
+   "n": 1551
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 596
+   "n": 597
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798538400000,
-   "n": 18
-  },
   {
    "h": 1798542000000,
    "n": 9
@@ -717,129 +713,133 @@
   },
   {
    "h": 1798822800000,
-   "n": 2
+   "n": 18
+  },
+  {
+   "h": 1798826400000,
+   "n": 9
   }
  ],
  "recientes": [
   {
-   "inicio": 1798822574785,
-   "titulo": "Wrexham AFC vs. Bolton Wanderers FC",
-   "dur": 1783.715,
-   "gan": 1.16,
-   "neta": 1.07,
+   "inicio": 1798827038429,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.087,
+   "gan": 0.54,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798823062653,
-   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.314,
-   "gan": 0.9,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798823044815,
-   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 1.404,
-   "gan": 0.74,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798822790912,
-   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.1,
-   "gan": 0.83,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798822749685,
-   "titulo": "Birmingham City FC vs. Portsmouth FC",
-   "dur": 0.57,
-   "gan": 0.51,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798822747615,
-   "titulo": "Birmingham City FC vs. Portsmouth FC",
-   "dur": 0.146,
-   "gan": 0.62,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798822746625,
-   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.334,
-   "gan": 0.95,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798822746565,
-   "titulo": "Birmingham City FC vs. Portsmouth FC",
+   "inicio": 1798826946447,
+   "titulo": "Burnley FC vs. Sheffield United FC",
    "dur": 0.306,
-   "gan": 0.62,
-   "neta": 0.01,
+   "gan": 2.42,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798822737985,
+   "inicio": 1798826563398,
    "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.369,
-   "gan": 0.5,
+   "dur": 0.967,
+   "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798822737928,
+   "inicio": 1798826558836,
    "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
-   "dur": 0.015,
-   "gan": 0.5,
+   "dur": 0.024,
+   "gan": 0.69,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798822683599,
-   "titulo": "Birmingham City FC vs. Portsmouth FC",
-   "dur": 2.985,
-   "gan": 1.05,
-   "neta": 0.27,
+   "inicio": 1798826533857,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.061,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798826521550,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 4.069,
+   "gan": 3.51,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798826519950,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 1.474,
+   "gan": 1.08,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798826512652,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.142,
+   "gan": 1.25,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798822533586,
-   "titulo": "Wigan Athletic FC vs. Bradford City AFC",
-   "dur": 0.096,
-   "gan": 0.51,
-   "neta": 0.3,
+   "inicio": 1798826504150,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 8.273,
+   "gan": 3.94,
+   "neta": 0.17,
    "lado": "si"
   },
   {
-   "inicio": 1798822519092,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.048,
-   "gan": 0.5,
-   "neta": 0.28,
-   "lado": "si"
+   "inicio": 1798826296873,
+   "titulo": "Burnley FC vs. Sheffield United FC",
+   "dur": 0.307,
+   "gan": 3.83,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798822519017,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.006,
-   "gan": 0.5,
-   "neta": 0.28,
-   "lado": "si"
+   "inicio": 1798826292474,
+   "titulo": "Burnley FC vs. Sheffield United FC",
+   "dur": 0.318,
+   "gan": 2.25,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798822518977,
-   "titulo": "Derby County FC vs. Blackburn Rovers FC",
-   "dur": 0.027,
-   "gan": 0.5,
-   "neta": 0.28,
-   "lado": "si"
+   "inicio": 1798826265175,
+   "titulo": "Burnley FC vs. Sheffield United FC",
+   "dur": 2.903,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798826260730,
+   "titulo": "Burnley FC vs. Sheffield United FC",
+   "dur": 0.298,
+   "gan": 1.1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798825935481,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.127,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798825935267,
+   "titulo": "Al Nassr Saudi Club vs. Al Hilal Saudi Club",
+   "dur": 0.113,
+   "gan": 0.63,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
