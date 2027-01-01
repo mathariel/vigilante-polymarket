@@ -1,21 +1,21 @@
 {
- "actualizado": 1798815296721,
+ "actualizado": 1798818309374,
  "inicio": 1797739650610,
  "ejecucion": {
-  "inicio": 1798812296321,
-  "fin": 1798815296721,
-  "mensajes": 10265400,
+  "inicio": 1798815309106,
+  "fin": 1798818309374,
+  "mensajes": 15336581,
   "reconexiones": 0,
-  "eventos": 645,
+  "eventos": 668,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 193,
+  "nuevosRentables": 4,
+  "nuevosNeta": 12.32
  },
- "total": 8419,
- "falsos": 3192,
+ "total": 8606,
+ "falsos": 3264,
  "largos": {
-  "episodios": 25288,
+  "episodios": 25033,
   "eventos": 133,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 77,
   "eventos": 6
  },
- "mediana": 0.304,
+ "mediana": 0.299,
  "captura": [
   {
    "s": 0.5,
-   "n": 3453,
-   "gan": 10163.11,
-   "nNeta": 1447,
-   "neta": 2459.94
+   "n": 3493,
+   "gan": 10292.31,
+   "nNeta": 1464,
+   "neta": 2500.74
   },
   {
    "s": 2,
-   "n": 1519,
-   "gan": 4173.41,
-   "nNeta": 634,
-   "neta": 709.09
+   "n": 1525,
+   "gan": 4185.11,
+   "nNeta": 635,
+   "neta": 717.57
   },
   {
    "s": 5,
-   "n": 836,
-   "gan": 2075.98,
-   "nNeta": 368,
-   "neta": 368.58
+   "n": 837,
+   "gan": 2081.85,
+   "nNeta": 369,
+   "neta": 377.06
   },
   {
    "s": 30,
-   "n": 248,
-   "gan": 602.08,
+   "n": 247,
+   "gan": 597.33,
    "nNeta": 140,
    "neta": 130.38
   }
  ],
- "rentables": 3178,
+ "rentables": 3237,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 94,
-   "descartadas": 659,
-   "neta": 210.41,
-   "dias": 12.41,
-   "semana": 118.68
+   "ops": 95,
+   "descartadas": 661,
+   "neta": 215.02,
+   "dias": 12.44,
+   "semana": 121
   },
   {
    "capital": 1000,
-   "ops": 115,
-   "descartadas": 659,
-   "neta": 291.12,
-   "dias": 12.41,
-   "semana": 164.2
+   "ops": 116,
+   "descartadas": 661,
+   "neta": 298.41,
+   "dias": 12.44,
+   "semana": 167.94
   },
   {
    "capital": 2000,
-   "ops": 144,
-   "descartadas": 659,
-   "neta": 382.42,
-   "dias": 12.41,
-   "semana": 215.7
+   "ops": 146,
+   "descartadas": 661,
+   "neta": 394.17,
+   "dias": 12.44,
+   "semana": 221.82
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 104.2,
-   "episodios": 2675,
-   "sospechosas": 35,
-   "realistaNeta": 301.52,
+   "horas": 105,
+   "episodios": 2868,
+   "sospechosas": 36,
+   "realistaNeta": 313.84,
    "capital": {
-    "500": 101.59,
-    "1000": 126.05,
-    "2000": 142.74
+    "500": 106.19,
+    "1000": 133.34,
+    "2000": 154.49
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 90,
+  "n": 91,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8329,
-  "n": 1932,
-  "gan": 5048.43,
-  "nNeta": 840,
-  "neta": 928.26
+  "conDato": 8515,
+  "n": 1942,
+  "gan": 5066.35,
+  "nNeta": 844,
+  "neta": 940.58
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2585
+   "n": 2669
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3488
+   "n": 3573
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1507
+   "n": 1524
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 588
+   "n": 590
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 193
+   "n": 192
   },
   {
    "et": "> 5 min",
@@ -424,17 +424,13 @@
   },
   {
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "n": 170,
-   "gan": 122.32,
-   "neta": 39.97,
-   "mediana": 0.843
+   "n": 173,
+   "gan": 141.25,
+   "neta": 56.23,
+   "mediana": 0.754
   }
  ],
  "porHora": [
-  {
-   "h": 1798527600000,
-   "n": 2
-  },
   {
    "h": 1798531200000,
    "n": 125
@@ -718,128 +714,132 @@
   {
    "h": 1798812000000,
    "n": 14
+  },
+  {
+   "h": 1798815600000,
+   "n": 193
   }
  ],
  "recientes": [
   {
-   "inicio": 1798814832961,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.15,
-   "gan": 1.27,
+   "inicio": 1798818297733,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.132,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798818271913,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.011,
+   "gan": 0.58,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798818271699,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.144,
+   "gan": 5.63,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798818257469,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.72,
+   "gan": 4.03,
+   "neta": 3.64,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798818200191,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.014,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798818199980,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.214,
+   "gan": 0.78,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798818200180,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.004,
+   "gan": 0.83,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798818200114,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.06,
+   "gan": 0.58,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798818199887,
+   "titulo": "Derby County FC vs. Blackburn Rovers FC",
+   "dur": 0.088,
+   "gan": 0.61,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798814787979,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 13.67,
-   "gan": 2.26,
-   "neta": 0,
+   "inicio": 1798818197281,
+   "titulo": "Birmingham City FC vs. Portsmouth FC",
+   "dur": 0.363,
+   "gan": 0.85,
+   "neta": 0.04,
    "lado": "si"
   },
   {
-   "inicio": 1798814765421,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 4.368,
+   "inicio": 1798818197242,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.004,
    "gan": 0.75,
    "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798814764874,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.136,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798814722491,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.775,
-   "gan": 13.05,
-   "neta": 5.17,
    "lado": "no"
   },
   {
-   "inicio": 1798814335409,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.026,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798814334301,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 1.029,
+   "inicio": 1798818197217,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.012,
    "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798812711179,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.757,
-   "gan": 1.6,
-   "neta": 0.05,
+   "inicio": 1798818197173,
+   "titulo": "Barnsley FC vs. Notts County FC",
+   "dur": 0.004,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798812702559,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.004,
-   "gan": 0.64,
-   "neta": 0,
+   "inicio": 1798818101125,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.754,
+   "gan": 0.71,
+   "neta": 0.13,
    "lado": "si"
   },
   {
-   "inicio": 1798812702340,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.115,
-   "gan": 0.64,
-   "neta": 0,
+   "inicio": 1798818095798,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 5.067,
+   "gan": 14.19,
+   "neta": 12.49,
    "lado": "si"
-  },
-  {
-   "inicio": 1798812492379,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.486,
-   "gan": 2.7,
-   "neta": 0.59,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798812492372,
-   "titulo": "NEOM SC vs. Al Ahli Saudi Club",
-   "dur": 0.004,
-   "gan": 0.56,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798812330254,
-   "titulo": "Blackpool FC vs. Doncaster Rovers FC",
-   "dur": 0.99,
-   "gan": 5.17,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798812330201,
-   "titulo": "Blackpool FC vs. Doncaster Rovers FC",
-   "dur": 0.033,
-   "gan": 5.17,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798811094961,
-   "titulo": "Millwall FC vs. Wolverhampton Wanderers FC",
-   "dur": 0.001,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "no"
   }
  ]
 }
