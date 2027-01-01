@@ -1,21 +1,21 @@
 {
- "actualizado": 1798800199833,
+ "actualizado": 1798803216597,
  "inicio": 1797739650610,
  "ejecucion": {
-  "inicio": 1798797199454,
-  "fin": 1798800199833,
-  "mensajes": 7615644,
+  "inicio": 1798800216226,
+  "fin": 1798803216597,
+  "mensajes": 8241097,
   "reconexiones": 0,
-  "eventos": 617,
+  "eventos": 623,
   "errores": [],
-  "nuevos": 0,
+  "nuevos": 2,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 8383,
- "falsos": 3167,
+ "total": 8385,
+ "falsos": 3180,
  "largos": {
-  "episodios": 25329,
+  "episodios": 25318,
   "eventos": 134,
   "dias": 7
  },
@@ -54,31 +54,31 @@
    "neta": 130.38
   }
  ],
- "rentables": 3169,
+ "rentables": 3171,
  "porCapital": [
   {
    "capital": 500,
    "ops": 94,
    "descartadas": 659,
    "neta": 210.41,
-   "dias": 12.25,
-   "semana": 120.23
+   "dias": 12.29,
+   "semana": 119.89
   },
   {
    "capital": 1000,
    "ops": 115,
    "descartadas": 659,
    "neta": 291.12,
-   "dias": 12.25,
-   "semana": 166.35
+   "dias": 12.29,
+   "semana": 165.87
   },
   {
    "capital": 2000,
    "ops": 144,
    "descartadas": 659,
    "neta": 382.42,
-   "dias": 12.25,
-   "semana": 218.51
+   "dias": 12.29,
+   "semana": 217.89
   }
  ],
  "maxBloqueoH": 24,
@@ -199,9 +199,9 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 100,
-   "episodios": 2638,
-   "sospechosas": 32,
+   "horas": 100.8,
+   "episodios": 2640,
+   "sospechosas": 34,
    "realistaNeta": 301.52,
    "capital": {
     "500": 101.59,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 87,
+  "n": 89,
   "top": [
    {
     "inicio": 1798634735851,
@@ -330,12 +330,12 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2576
+   "n": 2577
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3472
+   "n": 3473
   },
   {
    "et": "1–5 s",
@@ -424,17 +424,13 @@
   },
   {
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "n": 168,
-   "gan": 120.62,
-   "neta": 38.33,
-   "mediana": 0.854
+   "n": 170,
+   "gan": 122.32,
+   "neta": 39.97,
+   "mediana": 0.843
   }
  ],
  "porHora": [
-  {
-   "h": 1798513200000,
-   "n": 104
-  },
   {
    "h": 1798516800000,
    "n": 1
@@ -718,9 +714,29 @@
   {
    "h": 1798794000000,
    "n": 4
+  },
+  {
+   "h": 1798801200000,
+   "n": 2
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798802607717,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.275,
+   "gan": 0.85,
+   "neta": 0.82,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798802607404,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.009,
+   "gan": 0.85,
+   "neta": 0.82,
+   "lado": "si"
+  },
   {
    "inicio": 1798796466999,
    "titulo": "Western Sydney Wanderers FC vs. Macarthur FC",
@@ -824,22 +840,6 @@
    "gan": 0.56,
    "neta": 0,
    "lado": "no"
-  },
-  {
-   "inicio": 1798792739034,
-   "titulo": "Western Sydney Wanderers FC vs. Macarthur FC",
-   "dur": 0.001,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798792308472,
-   "titulo": "Western Sydney Wanderers FC vs. Macarthur FC",
-   "dur": 0.855,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "si"
   }
  ]
 }
