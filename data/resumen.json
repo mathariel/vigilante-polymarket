@@ -1,21 +1,21 @@
 {
- "actualizado": 1798776067456,
+ "actualizado": 1798779081441,
  "inicio": 1797739650610,
  "ejecucion": {
-  "inicio": 1798773067081,
-  "fin": 1798776067456,
-  "mensajes": 7618994,
+  "inicio": 1798776081098,
+  "fin": 1798779081441,
+  "mensajes": 5873299,
   "reconexiones": 0,
-  "eventos": 569,
+  "eventos": 574,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 24,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.1
  },
- "total": 8296,
- "falsos": 3134,
+ "total": 8320,
+ "falsos": 3149,
  "largos": {
-  "episodios": 25415,
+  "episodios": 25380,
   "eventos": 134,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3398,
-   "gan": 9909.18,
-   "nNeta": 1426,
-   "neta": 2428.32
+   "n": 3408,
+   "gan": 10036.43,
+   "nNeta": 1427,
+   "neta": 2428.42
   },
   {
    "s": 2,
-   "n": 1500,
-   "gan": 4021.36,
+   "n": 1504,
+   "gan": 4139.54,
    "nNeta": 627,
    "neta": 700.76
   },
   {
    "s": 5,
-   "n": 828,
-   "gan": 2078.67,
+   "n": 830,
+   "gan": 2081.35,
    "nNeta": 365,
    "neta": 365.63
   },
@@ -54,31 +54,31 @@
    "neta": 127.43
   }
  ],
- "rentables": 3140,
+ "rentables": 3143,
  "porCapital": [
   {
    "capital": 500,
    "ops": 94,
-   "descartadas": 649,
+   "descartadas": 650,
    "neta": 210.41,
-   "dias": 11.98,
-   "semana": 122.97
+   "dias": 12.01,
+   "semana": 122.62
   },
   {
    "capital": 1000,
    "ops": 115,
-   "descartadas": 649,
+   "descartadas": 650,
    "neta": 291.12,
-   "dias": 11.98,
-   "semana": 170.14
+   "dias": 12.01,
+   "semana": 169.65
   },
   {
    "capital": 2000,
    "ops": 144,
-   "descartadas": 649,
+   "descartadas": 650,
    "neta": 382.42,
-   "dias": 11.98,
-   "semana": 223.5
+   "dias": 12.01,
+   "semana": 222.85
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 93.3,
-   "episodios": 2550,
+   "horas": 94.2,
+   "episodios": 2574,
    "sospechosas": 29,
-   "realistaNeta": 291.22,
+   "realistaNeta": 291.32,
    "capital": {
     "500": 101.59,
     "1000": 126.05,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8212,
-  "n": 1904,
-  "gan": 4878.53,
-  "nNeta": 830,
-  "neta": 917.96
+  "conDato": 8236,
+  "n": 1910,
+  "gan": 4999.93,
+  "nNeta": 831,
+  "neta": 918.06
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2546
+   "n": 2555
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3439
+   "n": 3448
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1480
+   "n": 1484
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 582
+   "n": 584
   },
   {
    "et": "30 s–5 min",
@@ -424,17 +424,13 @@
   },
   {
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "n": 166,
-   "gan": 119.27,
-   "neta": 37.99,
+   "n": 167,
+   "gan": 119.77,
+   "neta": 38.09,
    "mediana": 0.843
   }
  ],
  "porHora": [
-  {
-   "h": 1798495200000,
-   "n": 2
-  },
   {
    "h": 1798498800000,
    "n": 16
@@ -718,128 +714,132 @@
   {
    "h": 1798768800000,
    "n": 1
+  },
+  {
+   "h": 1798776000000,
+   "n": 24
   }
  ],
  "recientes": [
   {
-   "inicio": 1798771496769,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.131,
-   "gan": 0.62,
+   "inicio": 1798778856328,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.452,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798767509060,
-   "titulo": "Anthropic’s Market Cap end of December 2026?",
-   "dur": 0.01,
-   "gan": 0.51,
-   "neta": 0.34,
+   "inicio": 1798778856109,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.023,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798778856068,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.023,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798778856029,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.022,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798778855988,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.023,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798778855843,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.006,
+   "gan": 0.57,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798778785982,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 2.611,
+   "gan": 1.82,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798766349842,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 1.289,
-   "gan": 0.55,
-   "neta": 0.17,
+   "inicio": 1798778784123,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.103,
+   "gan": 0.6,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798766341016,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 8.801,
+   "inicio": 1798778779317,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.105,
    "gan": 0.5,
-   "neta": 0.12,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798766290901,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 50.086,
-   "gan": 0.59,
-   "neta": 0.14,
+   "inicio": 1798778778545,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.684,
+   "gan": 0.5,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798766284209,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 4.661,
-   "gan": 1.09,
-   "neta": 0.18,
+   "inicio": 1798778775849,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 1.512,
+   "gan": 0.89,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798766276784,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 3.327,
-   "gan": 0.72,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766114816,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 96.667,
-   "gan": 0.6,
-   "neta": 0.01,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766101315,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.457,
-   "gan": 0.64,
-   "neta": 0.06,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766101233,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.047,
-   "gan": 0.6,
-   "neta": 0.08,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766081535,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 19.685,
-   "gan": 0.52,
-   "neta": 0.04,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766040904,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 40.24,
-   "gan": 1.16,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766037087,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 3.781,
-   "gan": 1.2,
-   "neta": 0.51,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798766020820,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 16.232,
-   "gan": 1.34,
-   "neta": 0.65,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798765981482,
-   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 38.834,
+   "inicio": 1798778772531,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.55,
    "gan": 0.66,
-   "neta": 0.06,
+   "neta": 0,
    "lado": "si"
+  },
+  {
+   "inicio": 1798778772102,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.16,
+   "gan": 0.66,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798778767511,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.521,
+   "gan": 1.53,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798777201088,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.161,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "no"
   }
  ]
 }
