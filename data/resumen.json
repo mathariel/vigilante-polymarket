@@ -1,21 +1,21 @@
 {
- "actualizado": 1798836417275,
+ "actualizado": 1798839431270,
  "inicio": 1797745695495,
  "ejecucion": {
-  "inicio": 1798833416979,
-  "fin": 1798836417276,
-  "mensajes": 6987197,
+  "inicio": 1798836430889,
+  "fin": 1798839431270,
+  "mensajes": 7547305,
   "reconexiones": 0,
-  "eventos": 540,
+  "eventos": 546,
   "errores": [],
-  "nuevos": 8,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 1,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.03
  },
- "total": 8870,
+ "total": 8871,
  "falsos": 3370,
  "largos": {
-  "episodios": 24682,
+  "episodios": 24685,
   "eventos": 132,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3576,
-   "gan": 10511.55,
-   "nNeta": 1503,
-   "neta": 2601.62
+   "n": 3577,
+   "gan": 10512.06,
+   "nNeta": 1504,
+   "neta": 2601.65
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3356,
+ "rentables": 3357,
  "porCapital": [
   {
    "capital": 500,
    "ops": 95,
-   "descartadas": 667,
+   "descartadas": 668,
    "neta": 215.02,
-   "dias": 12.59,
-   "semana": 119.53
+   "dias": 12.63,
+   "semana": 119.2
   },
   {
    "capital": 1000,
    "ops": 116,
-   "descartadas": 667,
+   "descartadas": 668,
    "neta": 298.41,
-   "dias": 12.59,
-   "semana": 165.89
+   "dias": 12.63,
+   "semana": 165.43
   },
   {
    "capital": 2000,
    "ops": 146,
-   "descartadas": 667,
+   "descartadas": 668,
    "neta": 394.17,
-   "dias": 12.59,
-   "semana": 219.12
+   "dias": 12.63,
+   "semana": 218.52
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 110,
-   "episodios": 3146,
+   "horas": 110.8,
+   "episodios": 3147,
    "sospechosas": 42,
-   "realistaNeta": 338.78,
+   "realistaNeta": 338.81,
    "capital": {
     "500": 106.19,
     "1000": 133.34,
@@ -320,11 +320,11 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8773,
-  "n": 1984,
-  "gan": 5162,
-  "nNeta": 862,
-  "neta": 964.5
+  "conDato": 8774,
+  "n": 1985,
+  "gan": 5162.51,
+  "nNeta": 863,
+  "neta": 964.53
  },
  "duraciones": [
   {
@@ -340,7 +340,7 @@
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1568
+   "n": 1569
   },
   {
    "et": "5–30 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798549200000,
-   "n": 2
-  },
   {
    "h": 1798552800000,
    "n": 14
@@ -718,9 +714,21 @@
   {
    "h": 1798833600000,
    "n": 8
+  },
+  {
+   "h": 1798837200000,
+   "n": 1
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798838428579,
+   "titulo": "Leeds United FC vs. Everton FC",
+   "dur": 1.53,
+   "gan": 0.51,
+   "neta": 0.03,
+   "lado": "si"
+  },
   {
    "inicio": 1798835054962,
    "titulo": "Leeds United FC vs. Everton FC - Halftime Result",
@@ -832,14 +840,6 @@
    "gan": 2.41,
    "neta": 0,
    "lado": "si"
-  },
-  {
-   "inicio": 1798830604587,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 1.143,
-   "gan": 9.25,
-   "neta": 0.29,
-   "lado": "no"
   }
  ]
 }
