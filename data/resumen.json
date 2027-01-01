@@ -1,21 +1,21 @@
 {
- "actualizado": 1798842444357,
+ "actualizado": 1798845459077,
  "inicio": 1797745695495,
  "ejecucion": {
-  "inicio": 1798839444070,
-  "fin": 1798842444357,
-  "mensajes": 7501604,
+  "inicio": 1798842458685,
+  "fin": 1798845459077,
+  "mensajes": 7740985,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 549,
   "errores": [],
-  "nuevos": 1,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 3,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.1
  },
- "total": 8872,
+ "total": 8875,
  "falsos": 3370,
  "largos": {
-  "episodios": 24687,
+  "episodios": 24686,
   "eventos": 132,
   "dias": 7
  },
@@ -27,10 +27,10 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3578,
-   "gan": 10512.76,
-   "nNeta": 1504,
-   "neta": 2601.65
+   "n": 3579,
+   "gan": 10513.27,
+   "nNeta": 1505,
+   "neta": 2601.75
   },
   {
    "s": 2,
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3357,
+ "rentables": 3360,
  "porCapital": [
   {
    "capital": 500,
    "ops": 95,
-   "descartadas": 668,
+   "descartadas": 669,
    "neta": 215.02,
-   "dias": 12.66,
-   "semana": 118.87
+   "dias": 12.7,
+   "semana": 118.55
   },
   {
    "capital": 1000,
    "ops": 116,
-   "descartadas": 668,
+   "descartadas": 669,
    "neta": 298.41,
-   "dias": 12.66,
-   "semana": 164.98
+   "dias": 12.7,
+   "semana": 164.52
   },
   {
    "capital": 2000,
    "ops": 146,
-   "descartadas": 668,
+   "descartadas": 669,
    "neta": 394.17,
-   "dias": 12.66,
-   "semana": 217.92
+   "dias": 12.7,
+   "semana": 217.32
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 111.7,
-   "episodios": 3148,
+   "horas": 112.5,
+   "episodios": 3151,
    "sospechosas": 42,
-   "realistaNeta": 338.81,
+   "realistaNeta": 338.91,
    "capital": {
     "500": 106.19,
     "1000": 133.34,
@@ -320,22 +320,22 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8775,
-  "n": 1986,
-  "gan": 5163.21,
-  "nNeta": 863,
-  "neta": 964.53
+  "conDato": 8778,
+  "n": 1987,
+  "gan": 5163.72,
+  "nNeta": 864,
+  "neta": 964.63
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2764
+   "n": 2766
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3691
+   "n": 3692
   },
   {
    "et": "1–5 s",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798552800000,
-   "n": 14
-  },
   {
    "h": 1798556400000,
    "n": 7
@@ -718,9 +714,37 @@
   {
    "h": 1798837200000,
    "n": 2
+  },
+  {
+   "h": 1798840800000,
+   "n": 3
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798844221536,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.502,
+   "gan": 0.51,
+   "neta": 0.1,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798844221340,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.005,
+   "gan": 1.03,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798844221287,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.005,
+   "gan": 2.52,
+   "neta": 1.58,
+   "lado": "si"
+  },
   {
    "inicio": 1798840676851,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
@@ -814,30 +838,6 @@
    "titulo": "Burnley FC vs. Sheffield United FC",
    "dur": 0.736,
    "gan": 0.52,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798830821298,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 0.032,
-   "gan": 0.54,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798830763047,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 0.589,
-   "gan": 0.58,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798830761037,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 0.37,
-   "gan": 0.56,
    "neta": 0,
    "lado": "si"
   }
