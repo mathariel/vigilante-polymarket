@@ -1,84 +1,84 @@
 {
- "actualizado": 1798763999285,
- "inicio": 1797733600000,
+ "actualizado": 1798767015906,
+ "inicio": 1797736624512,
  "ejecucion": {
-  "inicio": 1798760998903,
-  "fin": 1798763999285,
-  "mensajes": 7598984,
+  "inicio": 1798764015535,
+  "fin": 1798767015906,
+  "mensajes": 7555390,
   "reconexiones": 0,
-  "eventos": 586,
+  "eventos": 573,
   "errores": [],
-  "nuevos": 14,
-  "nuevosRentables": 5,
-  "nuevosNeta": 1.34
+  "nuevos": 80,
+  "nuevosRentables": 47,
+  "nuevosNeta": 12.55
  },
- "total": 8216,
+ "total": 8296,
  "falsos": 3130,
  "largos": {
-  "episodios": 25478,
+  "episodios": 25405,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 79,
-  "eventos": 7
+  "episodios": 77,
+  "eventos": 6
  },
- "mediana": 0.302,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3350,
-   "gan": 9874.84,
-   "nNeta": 1379,
-   "neta": 2415.77
+   "n": 3399,
+   "gan": 9911.23,
+   "nNeta": 1426,
+   "neta": 2428.32
   },
   {
    "s": 2,
-   "n": 1464,
-   "gan": 3995.17,
-   "nNeta": 591,
-   "neta": 690.78
+   "n": 1501,
+   "gan": 4023.41,
+   "nNeta": 627,
+   "neta": 700.76
   },
   {
    "s": 5,
-   "n": 808,
-   "gan": 2062.68,
-   "nNeta": 345,
-   "neta": 359.37
+   "n": 828,
+   "gan": 2078.67,
+   "nNeta": 365,
+   "neta": 365.63
   },
   {
    "s": 30,
-   "n": 242,
-   "gan": 610.67,
-   "nNeta": 133,
-   "neta": 125.83
+   "n": 246,
+   "gan": 614.77,
+   "nNeta": 137,
+   "neta": 127.43
   }
  ],
- "rentables": 3065,
+ "rentables": 3139,
  "porCapital": [
   {
    "capital": 500,
    "ops": 94,
-   "descartadas": 610,
+   "descartadas": 649,
    "neta": 210.41,
-   "dias": 11.85,
-   "semana": 124.33
+   "dias": 11.88,
+   "semana": 123.97
   },
   {
    "capital": 1000,
    "ops": 115,
-   "descartadas": 610,
+   "descartadas": 649,
    "neta": 291.12,
-   "dias": 11.85,
-   "semana": 172.02
+   "dias": 11.88,
+   "semana": 171.52
   },
   {
    "capital": 2000,
-   "ops": 143,
-   "descartadas": 610,
-   "neta": 382.38,
-   "dias": 11.85,
-   "semana": 225.95
+   "ops": 144,
+   "descartadas": 649,
+   "neta": 382.42,
+   "dias": 11.88,
+   "semana": 225.3
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 4,
-   "horas": 90,
-   "episodios": 2468,
+   "horas": 90.8,
+   "episodios": 2548,
    "sospechosas": 29,
-   "realistaNeta": 278.67,
+   "realistaNeta": 291.22,
    "capital": {
     "500": 101.59,
     "1000": 126.05,
-    "2000": 142.7
+    "2000": 142.74
    },
    "cumple": true
   }
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8132,
-  "n": 1856,
-  "gan": 4844.19,
-  "nNeta": 783,
-  "neta": 905.41
+  "conDato": 8212,
+  "n": 1905,
+  "gan": 4880.58,
+  "nNeta": 830,
+  "neta": 917.96
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2527
+   "n": 2546
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3421
+   "n": 3438
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1457
+   "n": 1481
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 566
+   "n": 582
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 190
+   "n": 194
   },
   {
    "et": "> 5 min",
@@ -423,18 +423,14 @@
    "mediana": 0.24
   },
   {
-   "titulo": "Chelsea FC vs. Aston Villa FC",
-   "n": 163,
-   "gan": 309.19,
-   "neta": 19.72,
-   "mediana": 0.366
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "n": 166,
+   "gan": 119.27,
+   "neta": 37.99,
+   "mediana": 0.843
   }
  ],
  "porHora": [
-  {
-   "h": 1798488000000,
-   "n": 31
-  },
   {
    "h": 1798491600000,
    "n": 45
@@ -717,128 +713,132 @@
   },
   {
    "h": 1798761600000,
-   "n": 1
+   "n": 23
+  },
+  {
+   "h": 1798765200000,
+   "n": 58
   }
  ],
  "recientes": [
   {
-   "inicio": 1798761785867,
-   "titulo": "Highest temperature in Shanghai on January 1?",
-   "dur": 0.005,
-   "gan": 0.51,
-   "neta": 0.47,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761458374,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.387,
-   "gan": 0.53,
-   "neta": 0.24,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761458169,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.104,
-   "gan": 0.51,
-   "neta": 0.22,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761448840,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 5.113,
-   "gan": 0.61,
-   "neta": 0.25,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761447762,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.805,
-   "gan": 0.52,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761447569,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.093,
-   "gan": 0.52,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761447361,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.1,
-   "gan": 0.52,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761447165,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.094,
-   "gan": 0.52,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761446558,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.508,
-   "gan": 0.59,
-   "neta": 0.18,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761446153,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.32,
+   "inicio": 1798766349842,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 1.289,
    "gan": 0.55,
+   "neta": 0.17,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766341016,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 8.801,
+   "gan": 0.5,
+   "neta": 0.12,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766290901,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 50.086,
+   "gan": 0.59,
    "neta": 0.14,
    "lado": "si"
   },
   {
-   "inicio": 1798761445962,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.09,
-   "gan": 0.5,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761444173,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.099,
-   "gan": 0.52,
-   "neta": 0.16,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761433901,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 4.958,
-   "gan": 0.77,
-   "neta": 0.42,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798761433233,
-   "titulo": "How many Jensen Huang affairs will be reported by December 31?",
-   "dur": 0.591,
-   "gan": 0.7,
-   "neta": 0.26,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798760517550,
+   "inicio": 1798766284209,
    "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
-   "dur": 0.385,
-   "gan": 0.73,
-   "neta": 0.49,
+   "dur": 4.661,
+   "gan": 1.09,
+   "neta": 0.18,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766276784,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 3.327,
+   "gan": 0.72,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766114816,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 96.667,
+   "gan": 0.6,
+   "neta": 0.01,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766101315,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.457,
+   "gan": 0.64,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766101233,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 0.047,
+   "gan": 0.6,
+   "neta": 0.08,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766081535,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 19.685,
+   "gan": 0.52,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766040904,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 40.24,
+   "gan": 1.16,
+   "neta": 0.46,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766037087,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 3.781,
+   "gan": 1.2,
+   "neta": 0.51,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798766020820,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 16.232,
+   "gan": 1.34,
+   "neta": 0.65,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798765981482,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 38.834,
+   "gan": 0.66,
+   "neta": 0.06,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798765975427,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 6.052,
+   "gan": 2.17,
+   "neta": 1.41,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798765949797,
+   "titulo": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "dur": 3.123,
+   "gan": 0.55,
+   "neta": 0.23,
    "lado": "si"
   }
  ]
