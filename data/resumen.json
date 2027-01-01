@@ -1,19 +1,19 @@
 {
- "actualizado": 1798782096265,
+ "actualizado": 1798785114081,
  "inicio": 1797739650610,
  "ejecucion": {
-  "inicio": 1798779095957,
-  "fin": 1798782096265,
-  "mensajes": 5567179,
+  "inicio": 1798782113748,
+  "fin": 1798785114081,
+  "mensajes": 5222840,
   "reconexiones": 0,
-  "eventos": 566,
+  "eventos": 555,
   "errores": [],
-  "nuevos": 19,
-  "nuevosRentables": 4,
-  "nuevosNeta": 2.1
+  "nuevos": 3,
+  "nuevosRentables": 0,
+  "nuevosNeta": 0
  },
- "total": 8339,
- "falsos": 3150,
+ "total": 8342,
+ "falsos": 3152,
  "largos": {
   "episodios": 25365,
   "eventos": 134,
@@ -23,19 +23,19 @@
   "episodios": 77,
   "eventos": 6
  },
- "mediana": 0.303,
+ "mediana": 0.304,
  "captura": [
   {
    "s": 0.5,
-   "n": 3415,
-   "gan": 10057.57,
+   "n": 3417,
+   "gan": 10059.3,
    "nNeta": 1433,
    "neta": 2433.4
   },
   {
    "s": 2,
-   "n": 1507,
-   "gan": 4143.75,
+   "n": 1508,
+   "gan": 4144.53,
    "nNeta": 629,
    "neta": 700.99
   },
@@ -61,24 +61,24 @@
    "ops": 94,
    "descartadas": 654,
    "neta": 210.41,
-   "dias": 12.05,
-   "semana": 122.26
+   "dias": 12.08,
+   "semana": 121.91
   },
   {
    "capital": 1000,
    "ops": 115,
    "descartadas": 654,
    "neta": 291.12,
-   "dias": 12.05,
-   "semana": 169.16
+   "dias": 12.08,
+   "semana": 168.67
   },
   {
    "capital": 2000,
    "ops": 144,
    "descartadas": 654,
    "neta": 382.42,
-   "dias": 12.05,
-   "semana": 222.21
+   "dias": 12.08,
+   "semana": 221.56
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 95,
-   "episodios": 2593,
+   "horas": 95.8,
+   "episodios": 2596,
    "sospechosas": 29,
    "realistaNeta": 293.42,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8255,
-  "n": 1915,
-  "gan": 5013.69,
+  "conDato": 8258,
+  "n": 1917,
+  "gan": 5015.42,
   "nNeta": 835,
   "neta": 920.16
  },
@@ -335,12 +335,12 @@
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3455
+   "n": 3456
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1490
+   "n": 1492
   },
   {
    "et": "5–30 s",
@@ -717,10 +717,34 @@
   },
   {
    "h": 1798779600000,
-   "n": 19
+   "n": 22
   }
  ],
  "recientes": [
+  {
+   "inicio": 1798782136895,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 3.363,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798782134478,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 0.349,
+   "gan": 0.5,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798782131388,
+   "titulo": "Auckland FC vs. Adelaide United FC",
+   "dur": 1.541,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "si"
+  },
   {
    "inicio": 1798781354498,
    "titulo": "Auckland FC vs. Adelaide United FC",
@@ -815,30 +839,6 @@
    "dur": 0.04,
    "gan": 0.56,
    "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798780879305,
-   "titulo": "Auckland FC vs. Adelaide United FC",
-   "dur": 0.008,
-   "gan": 0.56,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798780877279,
-   "titulo": "Auckland FC vs. Adelaide United FC",
-   "dur": 1.825,
-   "gan": 7.75,
-   "neta": 1.82,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798780652340,
-   "titulo": "Auckland FC vs. Adelaide United FC",
-   "dur": 4.277,
-   "gan": 0.68,
-   "neta": 0.06,
    "lado": "no"
   }
  ]
