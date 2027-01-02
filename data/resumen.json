@@ -1,21 +1,21 @@
 {
- "actualizado": 1798890687556,
+ "actualizado": 1798893703740,
  "inicio": 1797751738152,
  "ejecucion": {
-  "inicio": 1798887687253,
-  "fin": 1798890687556,
-  "mensajes": 6380180,
-  "reconexiones": 7,
-  "eventos": 558,
+  "inicio": 1798890703335,
+  "fin": 1798893703741,
+  "mensajes": 8433106,
+  "reconexiones": 0,
+  "eventos": 566,
   "errores": [],
-  "nuevos": 1,
+  "nuevos": 22,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9192,
- "falsos": 3452,
+ "total": 9214,
+ "falsos": 3467,
  "largos": {
-  "episodios": 24347,
+  "episodios": 24314,
   "eventos": 135,
   "dias": 7
  },
@@ -27,22 +27,22 @@
  "captura": [
   {
    "s": 0.5,
-   "n": 3723,
-   "gan": 10800.26,
-   "nNeta": 1529,
-   "neta": 2620.88
+   "n": 3731,
+   "gan": 10817.19,
+   "nNeta": 1530,
+   "neta": 2622.41
   },
   {
    "s": 2,
-   "n": 1630,
-   "gan": 4457.13,
+   "n": 1635,
+   "gan": 4466.26,
    "nNeta": 658,
    "neta": 754
   },
   {
    "s": 5,
-   "n": 887,
-   "gan": 2176.36,
+   "n": 891,
+   "gan": 2181.72,
    "nNeta": 375,
    "neta": 394.93
   },
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3414,
+ "rentables": 3422,
  "porCapital": [
   {
    "capital": 500,
    "ops": 96,
    "descartadas": 681,
    "neta": 217.78,
-   "dias": 13.16,
-   "semana": 115.86
+   "dias": 13.19,
+   "semana": 115.55
   },
   {
    "capital": 1000,
    "ops": 117,
    "descartadas": 681,
    "neta": 303.93,
-   "dias": 13.16,
-   "semana": 161.69
+   "dias": 13.19,
+   "semana": 161.26
   },
   {
    "capital": 2000,
    "ops": 151,
    "descartadas": 681,
    "neta": 402.47,
-   "dias": 13.16,
-   "semana": 214.11
+   "dias": 13.19,
+   "semana": 213.55
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 6,
-   "horas": 125,
-   "episodios": 3490,
+   "horas": 125.8,
+   "episodios": 3512,
    "sospechosas": 43,
    "realistaNeta": 356.23,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9094,
-  "n": 2098,
-  "gan": 5388.08,
+  "conDato": 9116,
+  "n": 2104,
+  "gan": 5402.5,
   "nNeta": 881,
   "neta": 981.95
  },
@@ -330,22 +330,22 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2878
+   "n": 2884
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3789
+   "n": 3799
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1635
+   "n": 1637
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 631
+   "n": 635
   },
   {
    "et": "30 s–5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798588800000,
-   "n": 2
-  },
   {
    "h": 1798596000000,
    "n": 3
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798887600000,
-   "n": 1
+   "n": 5
+  },
+  {
+   "h": 1798891200000,
+   "n": 18
   }
  ],
  "recientes": [
   {
-   "inicio": 1798889705997,
-   "titulo": "Cagliari Calcio vs. Genoa CFC",
-   "dur": 1.303,
-   "gan": 1.57,
+   "inicio": 1798893647280,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 1.779,
+   "gan": 4.29,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798887529080,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 93.936,
-   "gan": 0.63,
+   "inicio": 1798893596891,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.266,
+   "gan": 0.75,
+   "neta": 0.37,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798893596512,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.379,
+   "gan": 0.66,
+   "neta": 0.28,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798893596404,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.095,
+   "gan": 0.75,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798893596203,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.097,
+   "gan": 0.75,
+   "neta": 0.33,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798893495823,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.893,
+   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798887411348,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 117.605,
+   "inicio": 1798893495781,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.021,
    "gan": 0.6,
-   "neta": 0,
+   "neta": 0.08,
    "lado": "no"
   },
   {
-   "inicio": 1798886863766,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 13.872,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798886862200,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 1.117,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798886862172,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 0.01,
-   "gan": 0.63,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798886818459,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 2.857,
-   "gan": 0.78,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798886818233,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 0.179,
-   "gan": 1.07,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798886216347,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.154,
-   "gan": 0.51,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798886216143,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.154,
+   "inicio": 1798893495769,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.011,
    "gan": 0.5,
-   "neta": 0.07,
-   "lado": "si"
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798886215911,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.166,
-   "gan": 0.5,
-   "neta": 0.07,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798886215449,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.432,
-   "gan": 2.29,
-   "neta": 1.15,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798886213648,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 1.654,
-   "gan": 0.6,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798886213451,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.153,
-   "gan": 0.54,
+   "inicio": 1798893495424,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.19,
+   "gan": 10.01,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798886213237,
-   "titulo": "Sydney FC vs. Brisbane Roar FC",
-   "dur": 0.148,
-   "gan": 0.54,
+   "inicio": 1798893495191,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.183,
+   "gan": 5.65,
+   "neta": 0.02,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798893494572,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.139,
+   "gan": 2.89,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798893494556,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 0.004,
+   "gan": 0.59,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798893092722,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 19.413,
+   "gan": 1.56,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798893086633,
+   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
+   "dur": 6.084,
+   "gan": 2,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798891599021,
+   "titulo": "Cagliari Calcio vs. Genoa CFC - Halftime Result",
+   "dur": 0.126,
+   "gan": 4.09,
    "neta": 0,
    "lado": "si"
   }
