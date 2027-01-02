@@ -1,21 +1,21 @@
 {
- "actualizado": 1798893703740,
+ "actualizado": 1798896730456,
  "inicio": 1797751738152,
  "ejecucion": {
-  "inicio": 1798890703335,
-  "fin": 1798893703741,
-  "mensajes": 8433106,
+  "inicio": 1798893730184,
+  "fin": 1798896730456,
+  "mensajes": 9890223,
   "reconexiones": 0,
-  "eventos": 566,
+  "eventos": 581,
   "errores": [],
-  "nuevos": 22,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 69,
+  "nuevosRentables": 23,
+  "nuevosNeta": 9.22
  },
- "total": 9214,
- "falsos": 3467,
+ "total": 9237,
+ "falsos": 3473,
  "largos": {
-  "episodios": 24314,
+  "episodios": 24290,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.297,
+ "mediana": 0.296,
  "captura": [
   {
    "s": 0.5,
-   "n": 3731,
-   "gan": 10817.19,
-   "nNeta": 1530,
-   "neta": 2622.41
+   "n": 3745,
+   "gan": 10777.73,
+   "nNeta": 1544,
+   "neta": 2634.67
   },
   {
    "s": 2,
-   "n": 1635,
-   "gan": 4466.26,
-   "nNeta": 658,
-   "neta": 754
+   "n": 1636,
+   "gan": 4429.18,
+   "nNeta": 661,
+   "neta": 756.59
   },
   {
    "s": 5,
-   "n": 891,
-   "gan": 2181.72,
-   "nNeta": 375,
-   "neta": 394.93
+   "n": 893,
+   "gan": 2160.64,
+   "nNeta": 379,
+   "neta": 398.87
   },
   {
    "s": 30,
-   "n": 256,
-   "gan": 609.52,
-   "nNeta": 139,
-   "neta": 130.85
+   "n": 259,
+   "gan": 613.81,
+   "nNeta": 141,
+   "neta": 131.97
   }
  ],
- "rentables": 3422,
+ "rentables": 3445,
  "porCapital": [
   {
    "capital": 500,
    "ops": 96,
-   "descartadas": 681,
+   "descartadas": 693,
    "neta": 217.78,
    "dias": 13.19,
-   "semana": 115.55
+   "semana": 115.57
   },
   {
    "capital": 1000,
    "ops": 117,
-   "descartadas": 681,
+   "descartadas": 693,
    "neta": 303.93,
    "dias": 13.19,
-   "semana": 161.26
+   "semana": 161.29
   },
   {
    "capital": 2000,
    "ops": 151,
-   "descartadas": 681,
+   "descartadas": 693,
    "neta": 402.47,
    "dias": 13.19,
-   "semana": 213.55
+   "semana": 213.58
   }
  ],
  "maxBloqueoH": 24,
@@ -199,10 +199,10 @@
   {
    "lunes": "2026-12-28",
    "dias": 6,
-   "horas": 125.8,
-   "episodios": 3512,
-   "sospechosas": 43,
-   "realistaNeta": 356.23,
+   "horas": 126.7,
+   "episodios": 3581,
+   "sospechosas": 45,
+   "realistaNeta": 365.45,
    "capital": {
     "500": 108.95,
     "1000": 138.86,
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 98,
+  "n": 100,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,42 +320,42 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9116,
-  "n": 2104,
-  "gan": 5402.5,
-  "nNeta": 881,
-  "neta": 981.95
+  "conDato": 9137,
+  "n": 2120,
+  "gan": 5383.18,
+  "nNeta": 893,
+  "neta": 989.48
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2884
+   "n": 2894
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3799
+   "n": 3807
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1637
+   "n": 1640
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 635
+   "n": 634
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 198
+   "n": 199
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 58
+   "n": 60
   }
  ],
  "porEvento": [
@@ -368,10 +368,10 @@
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 309,
-   "gan": 436,
-   "neta": 19.5,
-   "mediana": 0.195
+   "n": 274,
+   "gan": 383.56,
+   "neta": 18.46,
+   "mediana": 0.183
   },
   {
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
@@ -424,17 +424,13 @@
   },
   {
    "titulo": "A Team Test: South Africa A vs England Lions",
-   "n": 171,
-   "gan": 456.24,
+   "n": 168,
+   "gan": 450.06,
    "neta": 34.31,
-   "mediana": 0.231
+   "mediana": 0.213
   }
  ],
  "porHora": [
-  {
-   "h": 1798596000000,
-   "n": 3
-  },
   {
    "h": 1798599600000,
    "n": 37
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798891200000,
-   "n": 18
+   "n": 29
+  },
+  {
+   "h": 1798894800000,
+   "n": 58
   }
  ],
  "recientes": [
   {
-   "inicio": 1798893647280,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 1.779,
-   "gan": 4.29,
+   "inicio": 1798896726230,
+   "titulo": "How high will oil futures open on January 3?",
+   "dur": 3.956,
+   "gan": 0.7,
    "neta": 0,
-   "lado": "si"
+   "lado": "no"
   },
   {
-   "inicio": 1798893596891,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.266,
-   "gan": 0.75,
-   "neta": 0.37,
-   "lado": "si"
+   "inicio": 1798896722749,
+   "titulo": "How high will oil futures open on January 3?",
+   "dur": 3.129,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
   },
   {
-   "inicio": 1798893596512,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.379,
+   "inicio": 1798896207284,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 0.046,
    "gan": 0.66,
-   "neta": 0.28,
+   "neta": 0.42,
    "lado": "si"
   },
   {
-   "inicio": 1798893596404,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.095,
-   "gan": 0.75,
-   "neta": 0.33,
+   "inicio": 1798896207216,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 0.038,
+   "gan": 0.7,
+   "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1798893596203,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.097,
-   "gan": 0.75,
-   "neta": 0.33,
+   "inicio": 1798896206900,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 0.203,
+   "gan": 0.9,
+   "neta": 0.63,
    "lado": "si"
   },
   {
-   "inicio": 1798893495823,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.893,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1798896206872,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 0.02,
+   "gan": 0.87,
+   "neta": 0.57,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798896205902,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 0.923,
+   "gan": 0.54,
+   "neta": 0.31,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798895846253,
+   "titulo": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid - Halftime Result",
+   "dur": 0.019,
+   "gan": 0.55,
+   "neta": 0.38,
    "lado": "no"
   },
   {
-   "inicio": 1798893495781,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.021,
-   "gan": 0.6,
+   "inicio": 1798895751579,
+   "titulo": "SD Eibar vs. Real Sociedad de Fútbol B",
+   "dur": 0.083,
+   "gan": 0.74,
    "neta": 0.08,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798893495769,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.011,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798893495424,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.19,
-   "gan": 10.01,
+   "inicio": 1798895676671,
+   "titulo": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+   "dur": 0.005,
+   "gan": 1.95,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798893495191,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.183,
-   "gan": 5.65,
-   "neta": 0.02,
-   "lado": "no"
+   "inicio": 1798895676036,
+   "titulo": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+   "dur": 0.516,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "si"
   },
   {
-   "inicio": 1798893494572,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.139,
-   "gan": 2.89,
+   "inicio": 1798895586433,
+   "titulo": "Cagliari Calcio vs. Genoa CFC",
+   "dur": 3.737,
+   "gan": 0.57,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798893494556,
+   "inicio": 1798895583626,
    "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 0.004,
-   "gan": 0.59,
+   "dur": 1.195,
+   "gan": 1.55,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798893092722,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 19.413,
-   "gan": 1.56,
+   "inicio": 1798895533788,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 1.625,
+   "gan": 0.76,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798893086633,
-   "titulo": "Brighton & Hove Albion FC vs. Manchester United FC",
-   "dur": 6.084,
-   "gan": 2,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798891599021,
-   "titulo": "Cagliari Calcio vs. Genoa CFC - Halftime Result",
-   "dur": 0.126,
-   "gan": 4.09,
+   "inicio": 1798895460576,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 5.656,
+   "gan": 0.63,
    "neta": 0,
    "lado": "si"
   }
