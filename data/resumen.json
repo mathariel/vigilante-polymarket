@@ -1,21 +1,21 @@
 {
- "actualizado": 1798881642800,
+ "actualizado": 1798884656940,
  "inicio": 1797751738152,
  "ejecucion": {
-  "inicio": 1798878642506,
-  "fin": 1798881642800,
-  "mensajes": 6216309,
+  "inicio": 1798881656643,
+  "fin": 1798884656940,
+  "mensajes": 6335479,
   "reconexiones": 0,
-  "eventos": 542,
+  "eventos": 547,
   "errores": [],
-  "nuevos": 56,
+  "nuevos": 27,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9133,
- "falsos": 3413,
+ "total": 9160,
+ "falsos": 3429,
  "largos": {
-  "episodios": 24430,
+  "episodios": 24393,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.298,
+ "mediana": 0.297,
  "captura": [
   {
    "s": 0.5,
-   "n": 3698,
-   "gan": 10780.76,
+   "n": 3709,
+   "gan": 10790.83,
    "nNeta": 1528,
    "neta": 2620.27
   },
   {
    "s": 2,
-   "n": 1617,
-   "gan": 4450.67,
+   "n": 1624,
+   "gan": 4456.36,
    "nNeta": 658,
    "neta": 754
   },
   {
    "s": 5,
-   "n": 875,
-   "gan": 2168.89,
+   "n": 881,
+   "gan": 2175.26,
    "nNeta": 375,
    "neta": 394.93
   },
   {
    "s": 30,
-   "n": 250,
-   "gan": 605.14,
+   "n": 253,
+   "gan": 607.74,
    "nNeta": 139,
    "neta": 130.85
   }
  ],
- "rentables": 3405,
+ "rentables": 3406,
  "porCapital": [
   {
    "capital": 500,
    "ops": 96,
    "descartadas": 680,
    "neta": 217.78,
-   "dias": 13.06,
-   "semana": 116.74
+   "dias": 13.09,
+   "semana": 116.43
   },
   {
    "capital": 1000,
    "ops": 117,
    "descartadas": 680,
    "neta": 303.93,
-   "dias": 13.06,
-   "semana": 162.92
+   "dias": 13.09,
+   "semana": 162.49
   },
   {
    "capital": 2000,
    "ops": 151,
    "descartadas": 680,
    "neta": 402.47,
-   "dias": 13.06,
-   "semana": 215.74
+   "dias": 13.09,
+   "semana": 215.17
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 6,
-   "horas": 122.5,
-   "episodios": 3427,
+   "horas": 123.3,
+   "episodios": 3454,
    "sospechosas": 43,
    "realistaNeta": 355.65,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 9035,
-  "n": 2081,
-  "gan": 5377.09,
+  "conDato": 9062,
+  "n": 2089,
+  "gan": 5384.05,
   "nNeta": 880,
   "neta": 981.37
  },
@@ -330,27 +330,27 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2862
+   "n": 2876
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3766
+   "n": 3771
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1627
+   "n": 1629
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 625
+   "n": 628
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 192
+   "n": 195
   },
   {
    "et": "> 5 min",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798581600000,
-   "n": 26
-  },
   {
    "h": 1798585200000,
    "n": 6
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798880400000,
-   "n": 12
+   "n": 24
+  },
+  {
+   "h": 1798884000000,
+   "n": 15
   }
  ],
  "recientes": [
   {
-   "inicio": 1798881577543,
-   "titulo": "How much lower will US futures open on Sunday Jan 3?",
-   "dur": 0.009,
+   "inicio": 1798884642669,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.094,
+   "gan": 1.21,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884505243,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.197,
+   "gan": 0.85,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884502581,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.005,
    "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798881577007,
-   "titulo": "How much lower will US futures open on Sunday Jan 3?",
-   "dur": 0.503,
-   "gan": 0.62,
+   "inicio": 1798884480086,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.006,
+   "gan": 1.05,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798881572528,
-   "titulo": "How much lower will US futures open on Sunday Jan 3?",
-   "dur": 4.446,
-   "gan": 0.6,
-   "neta": 0,
+   "inicio": 1798884478364,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.004,
+   "gan": 0.54,
+   "neta": 0.07,
    "lado": "no"
   },
   {
-   "inicio": 1798880434485,
-   "titulo": "How much lower will US futures open on Sunday Jan 3?",
-   "dur": 1111.921,
-   "gan": 0.62,
+   "inicio": 1798884442400,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.517,
+   "gan": 0.59,
    "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798881441326,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.037,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798881178131,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 120.999,
-   "gan": 0.91,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798881119567,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 20.392,
-   "gan": 0.66,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798881099513,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 19.994,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798881081728,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 17.727,
-   "gan": 0.62,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798880952861,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 4.867,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798880927811,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 9.769,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798880479086,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 192.504,
-   "gan": 0.52,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798880374088,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 13.161,
-   "gan": 0.6,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798880386893,
-   "titulo": "Highest temperature in Lucknow on January 2?",
-   "dur": 0.027,
-   "gan": 3.5,
-   "neta": 3.32,
    "lado": "si"
   },
   {
-   "inicio": 1798880368916,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 3.33,
-   "gan": 0.6,
+   "inicio": 1798884345806,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.01,
+   "gan": 1.05,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884345703,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.022,
+   "gan": 0.74,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884345692,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.006,
+   "gan": 0.69,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884315845,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.017,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884272355,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.273,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884270815,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.516,
+   "gan": 1.32,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884268093,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 0.605,
+   "gan": 0.84,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884265916,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 1.56,
+   "gan": 1.27,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798884258598,
+   "titulo": "Sydney FC vs. Brisbane Roar FC",
+   "dur": 5.108,
+   "gan": 2.99,
    "neta": 0,
    "lado": "no"
   }
