@@ -1,50 +1,50 @@
 {
- "actualizado": 1798869578659,
+ "actualizado": 1798872595510,
  "inicio": 1797751738152,
  "ejecucion": {
-  "inicio": 1798866578270,
-  "fin": 1798869578659,
-  "mensajes": 7355397,
+  "inicio": 1798869595207,
+  "fin": 1798872595510,
+  "mensajes": 6962019,
   "reconexiones": 0,
-  "eventos": 531,
+  "eventos": 537,
   "errores": [],
-  "nuevos": 26,
+  "nuevos": 20,
   "nuevosRentables": 6,
-  "nuevosNeta": 6.5
+  "nuevosNeta": 3.55
  },
- "total": 8981,
- "falsos": 3393,
+ "total": 9000,
+ "falsos": 3394,
  "largos": {
-  "episodios": 24586,
+  "episodios": 24569,
   "eventos": 135,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 79,
+  "episodios": 80,
   "eventos": 7
  },
  "mediana": 0.295,
  "captura": [
   {
    "s": 0.5,
-   "n": 3614,
-   "gan": 10695.43,
-   "nNeta": 1520,
-   "neta": 2615.31
+   "n": 3624,
+   "gan": 10706.16,
+   "nNeta": 1527,
+   "neta": 2620.18
   },
   {
    "s": 2,
-   "n": 1566,
-   "gan": 4399.84,
-   "nNeta": 655,
-   "neta": 750.46
+   "n": 1571,
+   "gan": 4406.63,
+   "nNeta": 658,
+   "neta": 754
   },
   {
    "s": 5,
-   "n": 843,
-   "gan": 2131.31,
-   "nNeta": 372,
-   "neta": 391.39
+   "n": 849,
+   "gan": 2139.15,
+   "nNeta": 375,
+   "neta": 394.93
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3391,
+ "rentables": 3404,
  "porCapital": [
   {
    "capital": 500,
    "ops": 96,
-   "descartadas": 675,
+   "descartadas": 680,
    "neta": 217.78,
-   "dias": 12.93,
-   "semana": 117.89
+   "dias": 12.95,
+   "semana": 117.68
   },
   {
    "capital": 1000,
    "ops": 117,
-   "descartadas": 675,
+   "descartadas": 680,
    "neta": 303.93,
-   "dias": 12.93,
-   "semana": 164.53
+   "dias": 12.95,
+   "semana": 164.24
   },
   {
    "capital": 2000,
-   "ops": 150,
-   "descartadas": 675,
-   "neta": 401.63,
-   "dias": 12.93,
-   "semana": 217.41
+   "ops": 151,
+   "descartadas": 680,
+   "neta": 402.47,
+   "dias": 12.95,
+   "semana": 217.49
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 6,
-   "horas": 119.2,
-   "episodios": 3274,
-   "sospechosas": 42,
-   "realistaNeta": 352.1,
+   "horas": 120,
+   "episodios": 3294,
+   "sospechosas": 43,
+   "realistaNeta": 355.65,
    "capital": {
     "500": 108.95,
     "1000": 138.86,
-    "2000": 161.95
+    "2000": 162.79
    },
    "cumple": true
   }
@@ -214,7 +214,7 @@
  "criterioSemanal": 10,
  "sospechosas": {
   "umbral": 0.1,
-  "n": 97,
+  "n": 98,
   "top": [
    {
     "inicio": 1798634735851,
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8884,
-  "n": 2000,
-  "gan": 5304.16,
-  "nNeta": 874,
-  "neta": 977.82
+  "conDato": 8902,
+  "n": 2009,
+  "gan": 5312.89,
+  "nNeta": 880,
+  "neta": 981.37
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2814
+   "n": 2823
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3729
+   "n": 3732
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1592
+   "n": 1593
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 598
+   "n": 604
   },
   {
    "et": "30 s–5 min",
@@ -361,8 +361,8 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 465,
-   "gan": 768.11,
+   "n": 464,
+   "gan": 767.06,
    "neta": 63,
    "mediana": 0.557
   },
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798567200000,
-   "n": 25
-  },
   {
    "h": 1798570800000,
    "n": 89
@@ -718,127 +714,131 @@
   {
    "h": 1798866000000,
    "n": 37
+  },
+  {
+   "h": 1798869600000,
+   "n": 20
   }
  ],
  "recientes": [
   {
-   "inicio": 1798869079900,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 1.378,
-   "gan": 0.7,
-   "neta": 0.38,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868963344,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.322,
-   "gan": 0.94,
-   "neta": 0.49,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868890760,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.427,
-   "gan": 0.74,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868890711,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.048,
-   "gan": 0.61,
-   "neta": 0.2,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868890612,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.058,
-   "gan": 0.74,
-   "neta": 0.34,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868888371,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 2.24,
-   "gan": 0.61,
+   "inicio": 1798872041704,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 0.031,
+   "gan": 0.66,
    "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798872032670,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 9.029,
+   "gan": 0.8,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798872005844,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 26.815,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798872005673,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 0.011,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798871543787,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.004,
+   "gan": 0.51,
+   "neta": 0.09,
    "lado": "si"
   },
   {
-   "inicio": 1798868868017,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.226,
+   "inicio": 1798871410125,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.004,
    "gan": 0.56,
-   "neta": 0,
+   "neta": 0.36,
    "lado": "si"
   },
   {
-   "inicio": 1798868867713,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.098,
-   "gan": 0.56,
-   "neta": 0,
+   "inicio": 1798871394794,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.005,
+   "gan": 1.32,
+   "neta": 0.79,
    "lado": "si"
   },
   {
-   "inicio": 1798868866156,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.094,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868865347,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.687,
-   "gan": 0.56,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868865244,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.097,
-   "gan": 0.77,
-   "neta": 0,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798868865143,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.095,
+   "inicio": 1798871393934,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.859,
    "gan": 0.59,
+   "neta": 0.19,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798871385091,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 1.172,
+   "gan": 0.68,
+   "neta": 0.09,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798871371265,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 9.474,
+   "gan": 0.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798868861985,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 3.151,
+   "inicio": 1798871371162,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.085,
+   "gan": 0.54,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798871370142,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.975,
+   "gan": 0.79,
+   "neta": 0.04,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798871370056,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.034,
    "gan": 0.52,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798868860158,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 1.821,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1798871358206,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 1.055,
+   "gan": 0.71,
+   "neta": 0.44,
    "lado": "si"
   },
   {
-   "inicio": 1798868856705,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 3.351,
-   "gan": 0.52,
-   "neta": 0,
+   "inicio": 1798871332710,
+   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "dur": 0.02,
+   "gan": 0.8,
+   "neta": 0.33,
    "lado": "si"
   }
  ]
