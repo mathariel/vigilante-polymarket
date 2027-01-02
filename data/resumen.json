@@ -1,50 +1,50 @@
 {
- "actualizado": 1798860531965,
- "inicio": 1797745700646,
+ "actualizado": 1798863544995,
+ "inicio": 1797745701430,
  "ejecucion": {
-  "inicio": 1798857531568,
-  "fin": 1798860531965,
-  "mensajes": 6109881,
+  "inicio": 1798860544573,
+  "fin": 1798863544995,
+  "mensajes": 6564950,
   "reconexiones": 0,
-  "eventos": 525,
+  "eventos": 528,
   "errores": [],
-  "nuevos": 0,
-  "nuevosRentables": 0,
-  "nuevosNeta": 0
+  "nuevos": 50,
+  "nuevosRentables": 3,
+  "nuevosNeta": 5.7
  },
- "total": 8874,
- "falsos": 3377,
+ "total": 8924,
+ "falsos": 3383,
  "largos": {
-  "episodios": 24694,
+  "episodios": 24642,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 81,
+  "episodios": 82,
   "eventos": 8
  },
  "mediana": 0.298,
  "captura": [
   {
    "s": 0.5,
-   "n": 3578,
-   "gan": 10512.23,
-   "nNeta": 1505,
-   "neta": 2601.75
+   "n": 3597,
+   "gan": 10581.34,
+   "nNeta": 1508,
+   "neta": 2607.45
   },
   {
    "s": 2,
-   "n": 1557,
-   "gan": 4264.11,
-   "nNeta": 646,
-   "neta": 737.61
+   "n": 1563,
+   "gan": 4309.91,
+   "nNeta": 649,
+   "neta": 743.31
   },
   {
    "s": 5,
-   "n": 844,
-   "gan": 2100.87,
-   "nNeta": 370,
-   "neta": 385.51
+   "n": 845,
+   "gan": 2133.34,
+   "nNeta": 371,
+   "neta": 391.16
   },
   {
    "s": 30,
@@ -54,31 +54,31 @@
    "neta": 130.85
   }
  ],
- "rentables": 3359,
+ "rentables": 3366,
  "porCapital": [
   {
    "capital": 500,
-   "ops": 95,
-   "descartadas": 669,
-   "neta": 215.02,
-   "dias": 12.86,
-   "semana": 117.04
+   "ops": 96,
+   "descartadas": 671,
+   "neta": 217.78,
+   "dias": 12.9,
+   "semana": 118.22
   },
   {
    "capital": 1000,
-   "ops": 116,
-   "descartadas": 669,
-   "neta": 298.41,
-   "dias": 12.86,
-   "semana": 162.43
+   "ops": 117,
+   "descartadas": 671,
+   "neta": 303.93,
+   "dias": 12.9,
+   "semana": 164.99
   },
   {
    "capital": 2000,
-   "ops": 146,
-   "descartadas": 669,
-   "neta": 394.17,
-   "dias": 12.86,
-   "semana": 214.55
+   "ops": 147,
+   "descartadas": 671,
+   "neta": 399.82,
+   "dias": 12.9,
+   "semana": 217.04
   }
  ],
  "maxBloqueoH": 24,
@@ -199,14 +199,14 @@
   {
    "lunes": "2026-12-28",
    "dias": 5,
-   "horas": 116.7,
-   "episodios": 3151,
+   "horas": 117.5,
+   "episodios": 3201,
    "sospechosas": 42,
-   "realistaNeta": 338.91,
+   "realistaNeta": 344.61,
    "capital": {
-    "500": 106.19,
-    "1000": 133.34,
-    "2000": 154.49
+    "500": 108.95,
+    "1000": 138.86,
+    "2000": 160.14
    },
    "cumple": true
   }
@@ -320,32 +320,32 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8777,
-  "n": 1987,
-  "gan": 5163.72,
-  "nNeta": 864,
-  "neta": 964.63
+  "conDato": 8827,
+  "n": 1996,
+  "gan": 5213.87,
+  "nNeta": 867,
+  "neta": 970.33
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2766
+   "n": 2783
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3692
+   "n": 3713
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1569
+   "n": 1580
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 598
+   "n": 599
   },
   {
    "et": "30 s–5 min",
@@ -431,14 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798556400000,
-   "n": 7
-  },
-  {
-   "h": 1798560000000,
-   "n": 45
-  },
   {
    "h": 1798563600000,
    "n": 1
@@ -718,126 +710,134 @@
   {
    "h": 1798840800000,
    "n": 3
+  },
+  {
+   "h": 1798858800000,
+   "n": 1
+  },
+  {
+   "h": 1798862400000,
+   "n": 49
   }
  ],
  "recientes": [
   {
-   "inicio": 1798844221536,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.502,
-   "gan": 0.51,
-   "neta": 0.1,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798844221340,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.005,
-   "gan": 1.03,
-   "neta": 0.46,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798844221287,
-   "titulo": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "dur": 0.005,
-   "gan": 2.52,
-   "neta": 1.58,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798840676851,
+   "inicio": 1798863524953,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 2.407,
-   "gan": 0.7,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798838428579,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 1.53,
-   "gan": 0.51,
-   "neta": 0.03,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798835054962,
-   "titulo": "Leeds United FC vs. Everton FC - Halftime Result",
-   "dur": 0.616,
-   "gan": 0.58,
-   "neta": 0.32,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798834865466,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 1.057,
-   "gan": 0.5,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798834862310,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0.265,
-   "gan": 0.53,
-   "neta": 0.17,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798834861648,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0.342,
-   "gan": 0.97,
-   "neta": 0.09,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798834861197,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0.31,
-   "gan": 2.41,
-   "neta": 0.11,
-   "lado": "si"
-  },
-  {
-   "inicio": 1798834186915,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0.277,
-   "gan": 0.63,
-   "neta": 0.09,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798834186698,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0.152,
-   "gan": 3.88,
-   "neta": 0.55,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798834186693,
-   "titulo": "Leeds United FC vs. Everton FC",
-   "dur": 0,
+   "dur": 0.305,
    "gan": 1.95,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798831024902,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 0.829,
-   "gan": 0.86,
-   "neta": 0.55,
+   "inicio": 1798863524131,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.701,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863523474,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.433,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863523397,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.008,
+   "gan": 0.53,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863522118,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 1.183,
+   "gan": 1.29,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863522017,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.064,
+   "gan": 1.29,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863521379,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.047,
+   "gan": 1.41,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863517736,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 3.568,
+   "gan": 1.1,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863517682,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.034,
+   "gan": 1.41,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863517423,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.212,
+   "gan": 7.37,
+   "neta": 0.01,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863517389,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.025,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863514156,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 3.12,
+   "gan": 1,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798863394349,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 2.528,
+   "gan": 5.19,
+   "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798830821356,
-   "titulo": "Burnley FC vs. Sheffield United FC",
-   "dur": 0.736,
-   "gan": 0.52,
+   "inicio": 1798863394148,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.101,
+   "gan": 5.19,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798863393447,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.602,
+   "gan": 5.24,
    "neta": 0,
    "lado": "si"
   }
