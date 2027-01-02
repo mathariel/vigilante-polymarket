@@ -1,21 +1,21 @@
 {
- "actualizado": 1798878628326,
+ "actualizado": 1798881642800,
  "inicio": 1797751738152,
  "ejecucion": {
-  "inicio": 1798875627953,
-  "fin": 1798878628326,
-  "mensajes": 6138001,
+  "inicio": 1798878642506,
+  "fin": 1798881642800,
+  "mensajes": 6216309,
   "reconexiones": 0,
-  "eventos": 534,
+  "eventos": 542,
   "errores": [],
-  "nuevos": 3,
+  "nuevos": 56,
   "nuevosRentables": 0,
   "nuevosNeta": 0
  },
- "total": 9077,
- "falsos": 3408,
+ "total": 9133,
+ "falsos": 3413,
  "largos": {
-  "episodios": 24486,
+  "episodios": 24430,
   "eventos": 135,
   "dias": 7
  },
@@ -23,62 +23,62 @@
   "episodios": 80,
   "eventos": 7
  },
- "mediana": 0.296,
+ "mediana": 0.298,
  "captura": [
   {
    "s": 0.5,
-   "n": 3664,
-   "gan": 10734.13,
-   "nNeta": 1527,
-   "neta": 2620.18
+   "n": 3698,
+   "gan": 10780.76,
+   "nNeta": 1528,
+   "neta": 2620.27
   },
   {
    "s": 2,
-   "n": 1590,
-   "gan": 4419.6,
+   "n": 1617,
+   "gan": 4450.67,
    "nNeta": 658,
    "neta": 754
   },
   {
    "s": 5,
-   "n": 856,
-   "gan": 2144.45,
+   "n": 875,
+   "gan": 2168.89,
    "nNeta": 375,
    "neta": 394.93
   },
   {
    "s": 30,
-   "n": 246,
-   "gan": 597.04,
+   "n": 250,
+   "gan": 605.14,
    "nNeta": 139,
    "neta": 130.85
   }
  ],
- "rentables": 3404,
+ "rentables": 3405,
  "porCapital": [
   {
    "capital": 500,
    "ops": 96,
    "descartadas": 680,
    "neta": 217.78,
-   "dias": 13.02,
-   "semana": 117.05
+   "dias": 13.06,
+   "semana": 116.74
   },
   {
    "capital": 1000,
    "ops": 117,
    "descartadas": 680,
    "neta": 303.93,
-   "dias": 13.02,
-   "semana": 163.36
+   "dias": 13.06,
+   "semana": 162.92
   },
   {
    "capital": 2000,
    "ops": 151,
    "descartadas": 680,
    "neta": 402.47,
-   "dias": 13.02,
-   "semana": 216.32
+   "dias": 13.06,
+   "semana": 215.74
   }
  ],
  "maxBloqueoH": 24,
@@ -199,8 +199,8 @@
   {
    "lunes": "2026-12-28",
    "dias": 6,
-   "horas": 121.7,
-   "episodios": 3371,
+   "horas": 122.5,
+   "episodios": 3427,
    "sospechosas": 43,
    "realistaNeta": 355.65,
    "capital": {
@@ -320,9 +320,9 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8979,
-  "n": 2049,
-  "gan": 5340.86,
+  "conDato": 9035,
+  "n": 2081,
+  "gan": 5377.09,
   "nNeta": 880,
   "neta": 981.37
  },
@@ -330,32 +330,32 @@
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2844
+   "n": 2862
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3759
+   "n": 3766
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1615
+   "n": 1627
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 610
+   "n": 625
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 190
+   "n": 192
   },
   {
    "et": "> 5 min",
    "rapido": false,
-   "n": 56
+   "n": 58
   }
  ],
  "porEvento": [
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798578000000,
-   "n": 129
-  },
   {
    "h": 1798581600000,
    "n": 26
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798876800000,
-   "n": 2
+   "n": 46
+  },
+  {
+   "h": 1798880400000,
+   "n": 12
   }
  ],
  "recientes": [
   {
-   "inicio": 1798878179136,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 1.063,
-   "gan": 1.25,
+   "inicio": 1798881577543,
+   "titulo": "How much lower will US futures open on Sunday Jan 3?",
+   "dur": 0.009,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798877971140,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 2.133,
-   "gan": 2.84,
+   "inicio": 1798881577007,
+   "titulo": "How much lower will US futures open on Sunday Jan 3?",
+   "dur": 0.503,
+   "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798876009795,
-   "titulo": "How high will oil futures open on January 3?",
-   "dur": 17.916,
+   "inicio": 1798881572528,
+   "titulo": "How much lower will US futures open on Sunday Jan 3?",
+   "dur": 4.446,
    "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798875392657,
+   "inicio": 1798880434485,
+   "titulo": "How much lower will US futures open on Sunday Jan 3?",
+   "dur": 1111.921,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798881441326,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.006,
+   "dur": 0.037,
+   "gan": 0.7,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798881178131,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 120.999,
+   "gan": 0.91,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798881119567,
+   "titulo": "How much lower will US markets open on Jan 4?",
+   "dur": 20.392,
    "gan": 0.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874458569,
+   "inicio": 1798881099513,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 1.575,
-   "gan": 0.51,
+   "dur": 19.994,
+   "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874458409,
+   "inicio": 1798881081728,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.152,
-   "gan": 0.51,
+   "dur": 17.727,
+   "gan": 0.62,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874458382,
+   "inicio": 1798880952861,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.021,
-   "gan": 0.51,
+   "dur": 4.867,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874433090,
+   "inicio": 1798880927811,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.026,
-   "gan": 0.51,
+   "dur": 9.769,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874402135,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.925,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798874400017,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 1.069,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798874399669,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.004,
-   "gan": 0.51,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798874107998,
+   "inicio": 1798880479086,
    "titulo": "How high will oil futures open on January 3?",
-   "dur": 204.578,
-   "gan": 0.61,
+   "dur": 192.504,
+   "gan": 0.52,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874304419,
+   "inicio": 1798880374088,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 2.802,
-   "gan": 0.51,
+   "dur": 13.161,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798874269357,
-   "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 1.884,
-   "gan": 0.71,
-   "neta": 0,
-   "lado": "no"
+   "inicio": 1798880386893,
+   "titulo": "Highest temperature in Lucknow on January 2?",
+   "dur": 0.027,
+   "gan": 3.5,
+   "neta": 3.32,
+   "lado": "si"
   },
   {
-   "inicio": 1798874134790,
+   "inicio": 1798880368916,
    "titulo": "How much lower will US markets open on Jan 4?",
-   "dur": 0.003,
-   "gan": 1.01,
+   "dur": 3.33,
+   "gan": 0.6,
    "neta": 0,
    "lado": "no"
   }
