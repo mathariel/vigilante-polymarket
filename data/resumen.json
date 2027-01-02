@@ -1,60 +1,60 @@
 {
- "actualizado": 1798863544995,
- "inicio": 1797745701430,
+ "actualizado": 1798866561254,
+ "inicio": 1797748714048,
  "ejecucion": {
-  "inicio": 1798860544573,
-  "fin": 1798863544995,
-  "mensajes": 6564950,
+  "inicio": 1798863560853,
+  "fin": 1798866561254,
+  "mensajes": 6987414,
   "reconexiones": 0,
-  "eventos": 528,
+  "eventos": 530,
   "errores": [],
-  "nuevos": 50,
-  "nuevosRentables": 3,
-  "nuevosNeta": 5.7
+  "nuevos": 47,
+  "nuevosRentables": 1,
+  "nuevosNeta": 0.99
  },
- "total": 8924,
- "falsos": 3383,
+ "total": 8955,
+ "falsos": 3384,
  "largos": {
-  "episodios": 24642,
+  "episodios": 24618,
   "eventos": 134,
   "dias": 7
  },
  "enEspera": {
-  "episodios": 82,
-  "eventos": 8
+  "episodios": 78,
+  "eventos": 7
  },
- "mediana": 0.298,
+ "mediana": 0.294,
  "captura": [
   {
    "s": 0.5,
-   "n": 3597,
-   "gan": 10581.34,
-   "nNeta": 1508,
-   "neta": 2607.45
+   "n": 3601,
+   "gan": 10605.71,
+   "nNeta": 1512,
+   "neta": 2608.62
   },
   {
    "s": 2,
-   "n": 1563,
-   "gan": 4309.91,
-   "nNeta": 649,
-   "neta": 743.31
+   "n": 1559,
+   "gan": 4316.48,
+   "nNeta": 650,
+   "neta": 744.3
   },
   {
    "s": 5,
-   "n": 845,
-   "gan": 2133.34,
+   "n": 842,
+   "gan": 2130.73,
    "nNeta": 371,
    "neta": 391.16
   },
   {
    "s": 30,
-   "n": 246,
-   "gan": 597.39,
+   "n": 245,
+   "gan": 596.43,
    "nNeta": 139,
    "neta": 130.85
   }
  ],
- "rentables": 3366,
+ "rentables": 3377,
  "porCapital": [
   {
    "capital": 500,
@@ -62,7 +62,7 @@
    "descartadas": 671,
    "neta": 217.78,
    "dias": 12.9,
-   "semana": 118.22
+   "semana": 118.21
   },
   {
    "capital": 1000,
@@ -70,15 +70,15 @@
    "descartadas": 671,
    "neta": 303.93,
    "dias": 12.9,
-   "semana": 164.99
+   "semana": 164.97
   },
   {
    "capital": 2000,
-   "ops": 147,
+   "ops": 148,
    "descartadas": 671,
-   "neta": 399.82,
+   "neta": 400.81,
    "dias": 12.9,
-   "semana": 217.04
+   "semana": 217.56
   }
  ],
  "maxBloqueoH": 24,
@@ -198,15 +198,15 @@
   },
   {
    "lunes": "2026-12-28",
-   "dias": 5,
-   "horas": 117.5,
-   "episodios": 3201,
+   "dias": 6,
+   "horas": 118.3,
+   "episodios": 3248,
    "sospechosas": 42,
-   "realistaNeta": 344.61,
+   "realistaNeta": 345.6,
    "capital": {
     "500": 108.95,
     "1000": 138.86,
-    "2000": 160.14
+    "2000": 161.13
    },
    "cumple": true
   }
@@ -320,37 +320,37 @@
  },
  "realista": {
   "reaccion": 0.5,
-  "conDato": 8827,
-  "n": 1996,
-  "gan": 5213.87,
-  "nNeta": 867,
-  "neta": 970.33
+  "conDato": 8858,
+  "n": 1991,
+  "gan": 5219.62,
+  "nNeta": 868,
+  "neta": 971.32
  },
  "duraciones": [
   {
    "et": "< 0.1 s",
    "rapido": true,
-   "n": 2783
+   "n": 2804
   },
   {
    "et": "0.1–1 s",
    "rapido": true,
-   "n": 3713
+   "n": 3724
   },
   {
    "et": "1–5 s",
    "rapido": false,
-   "n": 1580
+   "n": 1582
   },
   {
    "et": "5–30 s",
    "rapido": false,
-   "n": 599
+   "n": 597
   },
   {
    "et": "30 s–5 min",
    "rapido": false,
-   "n": 190
+   "n": 189
   },
   {
    "et": "> 5 min",
@@ -361,17 +361,17 @@
  "porEvento": [
   {
    "titulo": "Test Match: Australia vs New Zealand",
-   "n": 467,
-   "gan": 771.13,
+   "n": 465,
+   "gan": 768.11,
    "neta": 63,
-   "mediana": 0.56
+   "mediana": 0.557
   },
   {
    "titulo": "Test Match: South Africa vs England",
-   "n": 323,
-   "gan": 451.56,
+   "n": 313,
+   "gan": 440.83,
    "neta": 19.5,
-   "mediana": 0.22
+   "mediana": 0.197
   },
   {
    "titulo": "How many Jensen Huang affairs will be reported by December 31?",
@@ -431,10 +431,6 @@
   }
  ],
  "porHora": [
-  {
-   "h": 1798563600000,
-   "n": 1
-  },
   {
    "h": 1798567200000,
    "n": 25
@@ -717,127 +713,131 @@
   },
   {
    "h": 1798862400000,
-   "n": 49
+   "n": 85
+  },
+  {
+   "h": 1798866000000,
+   "n": 11
   }
  ],
  "recientes": [
   {
-   "inicio": 1798863524953,
+   "inicio": 1798866237107,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.305,
-   "gan": 1.95,
+   "dur": 0.174,
+   "gan": 1.34,
    "neta": 0,
-   "lado": "no"
+   "lado": "si"
   },
   {
-   "inicio": 1798863524131,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.701,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863523474,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.433,
-   "gan": 0.53,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863523397,
+   "inicio": 1798866237020,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
    "dur": 0.008,
+   "gan": 0.55,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798866236912,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.093,
+   "gan": 1.34,
+   "neta": 0,
+   "lado": "si"
+  },
+  {
+   "inicio": 1798866227630,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.276,
+   "gan": 0.6,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798866226628,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.009,
+   "gan": 0.62,
+   "neta": 0,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798866226625,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0,
    "gan": 0.53,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798863522118,
+   "inicio": 1798866226313,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 1.183,
-   "gan": 1.29,
+   "dur": 0.29,
+   "gan": 14.96,
+   "neta": 4.53,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798866223825,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.082,
+   "gan": 0.5,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798863522017,
+   "inicio": 1798866219272,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.064,
-   "gan": 1.29,
+   "dur": 2.415,
+   "gan": 0.95,
+   "neta": 0.08,
+   "lado": "no"
+  },
+  {
+   "inicio": 1798866219220,
+   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
+   "dur": 0.028,
+   "gan": 0.66,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798863521379,
+   "inicio": 1798866217176,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.047,
-   "gan": 1.41,
+   "dur": 2.04,
+   "gan": 3.11,
    "neta": 0,
    "lado": "no"
   },
   {
-   "inicio": 1798863517736,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 3.568,
-   "gan": 1.1,
-   "neta": 0.01,
-   "lado": "no"
+   "inicio": 1798865406579,
+   "titulo": "Highest temperature in Helsinki on January 2?",
+   "dur": 0.004,
+   "gan": 0.74,
+   "neta": 0.73,
+   "lado": "si"
   },
   {
-   "inicio": 1798863517682,
+   "inicio": 1798864148927,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.034,
-   "gan": 1.41,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863517423,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.212,
-   "gan": 7.37,
-   "neta": 0.01,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863517389,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.025,
-   "gan": 0.55,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863514156,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 3.12,
-   "gan": 1,
-   "neta": 0,
-   "lado": "no"
-  },
-  {
-   "inicio": 1798863394349,
-   "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 2.528,
-   "gan": 5.19,
+   "dur": 1.163,
+   "gan": 0.84,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798863394148,
+   "inicio": 1798864112662,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.101,
-   "gan": 5.19,
+   "dur": 0.727,
+   "gan": 1.66,
    "neta": 0,
    "lado": "si"
   },
   {
-   "inicio": 1798863393447,
+   "inicio": 1798864111951,
    "titulo": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-   "dur": 0.602,
-   "gan": 5.24,
+   "dur": 0.705,
+   "gan": 4.25,
    "neta": 0,
    "lado": "si"
   }
